@@ -1,1 +1,440 @@
-
+{
+"id": "k1",
+"code": "K1",
+"titleDe": "Kapitel 1: Hallo und guten Tag",
+"titleAr": "الفصل الأول: مرحباً ونهارك سعيد",
+"questions": [
+{
+"q": "Wie ___ Sie?",
+"options": [
+"heiße",
+"heißen",
+"heißt"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي heißen. مع ضمير الاحترام الرسمي (Sie) في زمن المضارع (Präsens) نستخدم نهاية (-en) المطابقة للمصدر، لذا نقول Wie heißen Sie?. الاختيار heiße خاص بـ ich، والاختيار heißt خاص بـ du أو er/sie/es أو ihr. تذكّر دائماً أن Sie الكبيرة تأخذ نهاية المصدر (-en).",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Das ist Erik. ___ kommt aus Dänemark.",
+"options": [
+"Sie",
+"Es",
+"Er"
+],
+"correct": 2,
+"explain": "الإجابة الصحيحة هي Er. إريك اسم مذكر مفرد عاقل، فنستخدم له ضمير الغائب المذكر er. الاختيار Sie يشير إلى المؤنث أو الجمع أو الاحترام، والاختيار Es يشير إلى الاسم المحايد. تذكّر: المفرد المذكر العاقل يقابله ضمير er.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Wir ___ Deutsch.",
+"options": [
+"lernt",
+"lernen",
+"lerne"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي lernen. مع الضمير wir في المضارع المنتظم نضيف نهاية (-en) إلى جذر الفعل lern-، فتصبح lernen. الاختيار lernt يناسب er/sie/es أو ihr، والاختيار lerne يناسب ich. تذكّر أن wir و sie/Sie يأخذان (-en) في المضارع.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "___ Kind spielt draußen.",
+"options": [
+"Der",
+"Das",
+"Die"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Das. كلمة Kind محايدة (neutrum) في حالة الرفع (Nominativ)، وأداة التعريف الخاصة بها هي das. الاختيار Der للمذكر والاختيار Die للمؤنث المفرد أو الجمع. تذكّر ربط كل اسم بأداته منذ البداية: das Kind.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Ich komme ___ Ägypten.",
+"options": [
+"in",
+"aus",
+"auf"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي aus. نستخدم حرف الجر aus للتعبير عن الموطن أو البلد الذي يأتي منه الشخص (Herkunft). الاختيار in يُستخدم لمكان السكن (مثل in Kairo)، وauf غير مستخدم هنا. تذكّر: من أين تأتي؟ الجواب يبدأ بـ aus.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Was bedeutet „Wie geht es dir?“ auf Arabisch?",
+"options": [
+"ما اسمك؟",
+"كيف حالك؟",
+"أين تسكن؟"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي كيف حالك؟. التعبير Wie geht es dir? يُستخدم للسؤال عن الحال بصيغة غير رسمية للمفرد. الاختيار الأول يقابل Wie heißt du? والثالث يقابل Wo wohnst du?. تذكّر أن dir تعود على المخاطب المفرد غير الرسمي.",
+"difficulty": "easy",
+"category": "Redemittel"
+},
+{
+"q": "Du ___ sehr gut Englisch.",
+"options": [
+"sprichst",
+"sprechst",
+"spricht"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي sprichst. الفعل sprechen فعل ذو تغير صوتي (Vokalwechsel) في المضارع؛ حيث يتحول حرف (e) إلى (i) مع الضمير du ويأخذ نهاية (-st). الاختيار sprechst خطأ لأنه لم يغير حرف العلة، والاختيار spricht خاص بـ er/sie/es. تذكّر: du sprichst و er/sie/es spricht.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "„Guten Morgen!“ sagt man ***.",
+"options": [
+"في الصباح",
+"في المساء",
+"عند النوم"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي في الصباح. تحية Guten Morgen! تُقال في فترة الصباح، بينما Guten Abend! للمساء وGute Nacht! عند النوم أو الوداع ليلاً. تذكّر ربط كل تحية بوقت اليوم المناسب.",
+"difficulty": "easy",
+"category": "Redemittel"
+},
+{
+"q": "Ich ___ Peter.",
+"options": [
+"bin",
+"bist",
+"ist"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي bin. الفعل sein (يكون) غير منتظم، وتصريفه مع الضمير ich هو bin. الاختيار bist خاص بـ du، والاختيار ist خاص بـ er/sie/es. تذكّر تصريف sein في المفرد: ich bin, du bist, er/sie/es ist.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Welche Buchstabenkombination steht am Anfang von „Sport“ und klingt wie „schp“?",
+"options": [
+"st",
+"sp",
+"qu"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي sp. في بداية الكلمة أو المقطع تُنطق sp في الألمانية (شب) كما في Sport و Spiel. الاختيار st يُنطق (شت) في البداية كما في Straße، وqu يُنطق (كف) كما في Qualität. تذكّر قاعدة النطق: sp في البداية = شب.",
+"difficulty": "easy",
+"category": "Verständnis"
+},
+{
+"q": "„Danke!“ – „***!“",
+"options": [
+"Bitte",
+"Wirklich",
+"Woher"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Bitte. الرد المعتاد والمهذب على كلمة Danke! (شكراً) هو Bitte (عفواً / على الرحب والسعة). الاختيار Wirklich يعني حقاً، وWoher أداة استفهام بمعنى من أين. تذكّر: Danke يقابلها Bitte.",
+"difficulty": "easy",
+"category": "Alltagssituationen"
+},
+{
+"q": "Wähle den richtigen Satzbau für einen Aussagesatz mit Zeitangabe:",
+"options": [
+"Jetzt ich lerne Deutsch.",
+"Jetzt lerne ich Deutsch.",
+"Jetzt Deutsch ich lerne."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Jetzt lerne ich Deutsch.. في الجملة الخبرية (Aussagesatz) يجب أن يبقى الفعل المصرف (lerne) في الموقع الثاني (Position 2) دائماً، وعندما نبدأ بـ Jetzt في الموقع الأول ينتقل الفاعل ich إلى ما بعد الفعل. الاختياران الآخران يضعان الفعل في غير موضعه الصحيح. تذكّر: الفعل المصرف في الجملة الخبرية دائماً في المركز الثاني.",
+"difficulty": "medium",
+"category": "Satzbau"
+},
+{
+"q": "Du ___ viel und er ___ viel.",
+"options": [
+"arbeitst / redet",
+"arbeitest / redet",
+"arbeitest / red"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي arbeitest / redet. جذر الفعل arbeiten ينتهي بحرف (-t) وجذر reden ينتهي بـ (-d)، لذلك نضيف حرف (-e) لتسهيل النطق مع du و er/sie/es قبل نهاية التصريف. الاختيار الأول يفتقد حرف الـ e في arbeitst، والثالث يفتقد نهاية (-et) في redet. تذكّر: جذر ينتهي بـ d أو t يضيف (-e-) مع du و er/sie/es و ihr.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Hast du ein Auto? – Nein, ich habe ___ Auto.",
+"options": [
+"nicht",
+"kein",
+"keine"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي kein. لنفي اسم نكرة مذكر أو محايد في حالة الرفع (مثل ein Auto) نستخدم kein. الاختيار nicht لا ينفي الاسم النكرة مباشرة هنا، والاختيار keine يُستخدم مع المؤنث أو الجمع. تذكّر: الاسم النكرة بلا أداة تعريف يُنفى بـ kein / keine.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Welcher Satz enthält einen Fehler?",
+"options": [
+"Du heißt Mario und tanzt gern.",
+"Du heißst Mario und tanzt gern.",
+"Ich wohne in Kairo."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Du heißst Mario und tanzt gern.. هذا هو الاختيار الخاطئ لأن الفعل heißen ينتهي جذره بـ (ß)، ومع الضمير du نضيف (-t) فقط لتصبح du heißt دون إضافة حرف s إضافي. الجملتان الأخريان صحيحتان نحوياً وإملائياً. تذكّر: إذا انتهى الجذر بـ -s, -ß, -ss, -z نضيف (-t) فقط مع du.",
+"difficulty": "medium",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Wähle die richtige Ja/Nein-Frage:",
+"options": [
+"Du wohnst in Berlin?",
+"Wohnen Sie in Berlin?",
+"Wo wohnen Sie in Berlin?"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Wohnen Sie in Berlin?. في سؤال نعم/لا (Ja/Nein-Frage) يبدأ السؤال مباشرة بالفعل المصرف في الموقع الأول (Position 1)، يليه الفاعل Sie. الجملة الأولى جملة خبرية تبدأ بالفاعل، والثالثة سؤال بأداة استفهام Wo. تذكّر: سؤال نعم/لا يبدأ بالفعل مباشرة.",
+"difficulty": "medium",
+"category": "Satzbau"
+},
+{
+"q": "Ich lerne jetzt Griechisch. – „***!“",
+"options": [
+"Interessant",
+"Woher",
+"Kein"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Interessant. من ردود التفاعل المناسبة في المحادثة (Reaktionen im Gespräch) عند سماع معلومة جديدة أن نقول Interessant! (مثير للاهتمام!). الاختياران الآخران لا يمثلان رد فعل محادثة مناسباً. تذكّر تعبيرات التفاعل مثل Interessant و Toll و Super و Wirklich.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Die Brille ist schön. ___ kommt aus Ägypten.",
+"options": [
+"Er",
+"Sie",
+"Es"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Sie. كلمة Brille مؤنثة في الألمانية وأداتها die، لذا نعوض عنها بضمير الغائب المؤنث sie (وتُكتب بحرف كبير هنا لأنها في بداية الجملة). الاختيار Er للمذكر والاختيار Es للمحايد. تذكّر: الضمير يعود على جنس الاسم في الألمانية (die Brille -> sie).",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Ich spreche Englisch ___ Französisch.",
+"options": [
+"oder",
+"und",
+"kein"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي und. نستخدم حرف العطف und (و) لربط لغتين يتحدثهما المتكلم معاً (إضافة/جمع). الاختيار oder يعني (أو) ويُستخدم للاختيار بين بديلين، وkein أداة نفي. تذكّر: und للربط والجمع، وoder للتخيير.",
+"difficulty": "medium",
+"category": "Lückentext"
+},
+{
+"q": "Welche Frage passt zur Antwort: „Ich komme aus Spanien.“?",
+"options": [
+"Wo wohnst du?",
+"Woher kommst du?",
+"Wie heißt du?"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Woher kommst du?. السؤال بـ Woher يسأل عن الموطن أو المصدر (من أين تأتي)، والإجابة تبدأ بـ Ich komme aus.... السؤال الأول يسأل عن مكان السكن (Wo)، والثالث يسأل عن الاسم (Wie). تذكّر ربط أداة السؤال بالإجابة: Woher -> aus.",
+"difficulty": "medium",
+"category": "Verständnis"
+},
+{
+"q": "Ich koche nicht ___ gern.",
+"options": [
+"so",
+"ein",
+"wer"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي so. في الدرس يرد التعبير ich koche nicht (so) gern للدلالة على عدم تفضيل الطبخ كثيراً. الاختيار ein أداة تنكير، وwer أداة استفهام. تذكّر أن gern(e) تأتي بعد الفعل لتوضيح درجة الاستمتاع بالنشاط.",
+"difficulty": "medium",
+"category": "Redemittel"
+},
+{
+"q": "*** Frau liest ___ Buch.",
+"options": [
+"Ein / eine",
+"Eine / ein",
+"Eine / eine"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Eine / ein. كلمة Frau مؤنثة وتأخذ أداة التنكير eine، بينما كلمة Buch محايدة (das Buch) وتأخذ أداة التنكير ein. الاختيارات الأخرى تعكس الأدوات أو تكرر أداة المؤنث خطأً. تذكّر: eine للمؤنث، وein للمذكر والمحايد.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Welcher Diphthong wird wie ein langes „i“ ausgesprochen?",
+"options": [
+"ei",
+"ie",
+"au"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي ie. في قواعد النطق بالدرس تُنطق ie كحرف (ي) طويلة كما في Tier و viel. أما ei فتُنطق قريبة من (آي) كما في Eis و Bein، وau تُنطق (آو) كما في Haus و Auto. تذكّر: ie = ي طويلة، ei = آي.",
+"difficulty": "medium",
+"category": "Verständnis"
+},
+{
+"q": "Du verstehst den Lehrer nicht. Was sagst du?",
+"options": [
+"Ich verstehe das nicht. Noch einmal, bitte!",
+"Guten Appetit! Wie geht es Ihnen?",
+"Das sind Erik und Paola."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Ich verstehe das nicht. Noch einmal, bitte!. هذا التعبير مخصص لطلب إعادة الكلام عند عدم الفهم في المواقف الدراسية واليومية. الاختيار الثاني يُقال عند الأكل والتحية، والثالث للتعريف بشخصين. تذكّر العبارات الصفية الأساسية للتواصل.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welcher Satz enthält einen Fehler?",
+"options": [
+"Kinder spielen draußen.",
+"Ein Kinder spielen draußen.",
+"Die Kinder sind laut."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Ein Kinder spielen draußen.. هذا هو الاختيار الخاطئ لأن اسم الجمع (Kinder) لا يأخذ أداة التنكير ein. الجملة الأولى صحيحة باستخدام الجمع النكرة دون أداة، والثالثة صحيحة باستخدام أداة التعريف للجمع die. تذكّر: لا يوجد أداة تنكير للجمع في اللغة الألمانية.",
+"difficulty": "medium",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "A: „Was machst du gern in der Freizeit?“ – B: „Ich spiele nicht gern Fußball, ___ ich koche gern.“",
+"options": [
+"oder",
+"und",
+"aber"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي und. في إطار حروف العطف المقدمة في الدرس (und و oder) نستخدم und لربط الجملة الأولى التي تنفي لعب كرة القدم بالثانية التي تثبت حب الطبخ كنشاط إضافي للمتحدث. الاختيار oder للتخيير بين بديلين، وaber لم يرد ضمن حروف العطف المقررة في الدرس. تذكّر الاقتصار على قواعد وحروف الدرس المقررة.",
+"difficulty": "hard",
+"category": "Lückentext"
+},
+{
+"q": "Ein neuer Kollege spricht sehr schnell. Du möchtest ihn höflich nach seiner Herkunft und seinem Wohnort fragen. Wie fragst du?",
+"options": [
+"Woher kommst du und wo wohnst du?",
+"Woher kommen Sie und wo wohnen Sie?",
+"Wie heißen Sie und was ist dein Name?"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Woher kommen Sie und wo wohnen Sie?. عند مخاطبة شخص رسمي أو زميل جديد بصيغة الاحترام نستخدم Sie مع تصريف الفعل بنهاية (-en) في kommen و wohnen. الاختيار الأول يستخدم صيغة du غير الرسمية، والثالث يمزج بين Sie الرسمية وdein غير الرسمية. تذكّر الاتساق في صيغة المخاطب داخل السؤال.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+},
+{
+"q": "Ordne die Wörter zu einer korrekten W-Frage: „spricht / Welche / er / Sprachen / ?“",
+"options": [
+"Welche Sprachen spricht er?",
+"Welche er spricht Sprachen?",
+"Spricht welche Sprachen er?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Welche Sprachen spricht er?. في السؤال بأداة استفهام (W-Frage) تأتي أداة الاستفهام وما يرتبط بها (Welche Sprachen) في البداية، ثم الفعل المصرف spricht في الموقع الثاني، ثم الفاعل er. الاختيار الثاني يضع الفعل بعد الفاعل، والثالث يبدأ بالفعل كسؤال نعم/لا. تذكّر: أداة الاستفهام أولاً، ثم الفعل المصرف، ثم الفاعل.",
+"difficulty": "hard",
+"category": "Satzbau"
+},
+{
+"q": "Hissam kommt aus Ägypten und wohnt in Luxor. Er spricht Arabisch und Deutsch. Welche Aussage stimmt aufgrund dieser Angaben?",
+"options": [
+"Er wohnt in Ägypten und spricht nur Arabisch.",
+"Er kommt aus Ägypten, wohnt aber in einer Stadt in Ägypten und spricht zwei Sprachen.",
+"Er kommt aus Luxor und spricht kein Deutsch."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Er kommt aus Ägypten, wohnt aber in einer Stadt in Ägypten und spricht zwei Sprachen.. النص يوضح أن حسام من مصر (aus Ägypten)، ويسكن في الأقصر (in Luxor)، ويتحدث العربية والألمانية (لغتين). الاختيار الأول يناقض تحدثه الألمانية، والثالث يعكس الموطن واللغة. تذكّر قراءة المعطيات بدقة قبل اختيار الاستنتاج.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Hast du eine Brille? – „___, ich habe ___ Brille, aber ich habe ___ Handy.“",
+"options": [
+"Ja / eine / ein",
+"Nein / keine / ein",
+"Nein / keine / kein"
+],
+"correct": 2,
+"explain": "الإجابة الصحيحة هي Nein / keine / kein. الإجابة المنفية تبدأ بـ Nein، ثم ننفي الاسم المؤنث النكرة Brille بأداة keine، ثم ننفي الاسم المحايد النكرة Handy (das Handy) بأداة kein. الاختيار الأول إثبات، والثاني يستخدم ein المثبتة بدلاً من kein للنفي. تذكّر: النفي بـ kein للمذكر والمحايد، وkeine للمؤنث والجمع.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "Welcher Satz enthält einen Fehler bei Verbkonjugation oder Satzbau?",
+"options": [
+"Ihr arbeitet gern und ihr lernt jetzt Deutsch.",
+"Ihr arbeit gern und ihr lernt jetzt Deutsch.",
+"Wir kommen aus Schweden und wohnen in Köln."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Ihr arbeit gern und ihr lernt jetzt Deutsch.. هذا هو الاختيار الخاطئ لأن جذر arbeiten ينتهي بـ (-t)، ومع الضمير ihr يجب أن نضيف (-et) لتصبح ihr arbeitet لا ihr arbeit. الجملتان الأخريان صحيحتان تماماً. تذكّر إضافة (-e-) الفاصلة مع ihr في الأفعال التي ينتهي جذرها بـ d أو t.",
+"difficulty": "hard",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Du möchtest im Unterricht fragen, wie ein deutsches Wort ausgesprochen oder formuliert wird. Welcher Ausdruck passt?",
+"options": [
+"Wie sagt man das auf Deutsch?",
+"Guten Appetit! Noch einmal, bitte!",
+"Was machen Sie gern in der Freizeit?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Wie sagt man das auf Deutsch?. يُستخدم هذا التعبير للسؤال عن كيفية قول أو التعبير عن شيء باللغة الألمانية. الاختيار الثاني يمزج تحية الطعام بطلب الإعادة دون سياق مناسب، والثالث يسأل عن الهوايات في وقت الفراغ. تذكّر استخدام Wie sagt man das auf Deutsch? عند السؤال عن الصياغة الألمانية.",
+"difficulty": "hard",
+"category": "Redemittel"
+},
+{
+"q": "Warum heißt es im Kapitel 1 „Das Mädchen“, obwohl es um eine weibliche Person geht?",
+"options": [
+"Weil alle Substantive im Plural „das“ bekommen.",
+"Weil das Nomen im Nominativ neutral ist und „das“ als bestimmten Artikel hat.",
+"Weil „Mädchen“ immer mit „ein“ negiert wird."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Weil das Nomen im Nominativ neutral ist und „das“ als bestimmten Artikel hat.. في اللغة الألمانية يتحدد جنس الاسم وأداته حسب قواعد اللغة، وكلمة Mädchen تعامل كاسم محايد (neutrum) فتأخذ das في حالة الرفع. الاختيار الأول غير صحيح لأن الجمع يأخذ die، والثالث غير دقيق حول النفي. تذكّر أن الجنس النحوي في الألمانية لا يتطابق دائماً مع المعنى الحقيقي.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Verbinde die beiden Teile sinnvoll zu einem Satz: „Ich spiele gern Fußball. / Ich höre gern Musik.“",
+"options": [
+"Ich spiele gern Fußball und ich höre gern Musik.",
+"Ich spiele gern Fußball oder ich höre gern Musik.",
+"Ich spiele gern Fußball kein ich höre gern Musik."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Ich spiele gern Fußball und ich höre gern Musik.. نربط بين نشاطين يحبهما المتحدث معاً باستخدام حرف العطف und. استخدام oder يجعل النشاطين خياراً بديلاً لا يجمعهما معاً، وkein لا تُستخدم كأداة ربط بين جملتين. تذكّر اختيار und عند جمع أنشطة أو معلومات متكاملة.",
+"difficulty": "hard",
+"category": "Satzbau"
+},
+{
+"q": "Ein Freund sagt: „Lars tanzt gern.“ Du bist überrascht und möchtest nachfragen, ob das stimmt. Was sagst du?",
+"options": [
+"Wirklich?",
+"Auf Wiedersehen!",
+"Ich komme aus Ägypten."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Wirklich?. في قائمة ردود المحادثة بالدرس (Reaktionen im Gespräch) تُستخدم كلمة Wirklich? (حقاً؟) للتعبير عن الدهشة أو الاستفهام التأكيدي بعد سماع جملة مثل Lars tanzt gern.. الاختيار الثاني للوداع، والثالث للإخبار عن الموطن. تذكّر ردود المحادثة في الدرس واستخدامها في سياقها.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welche Kombination von Verbform und Pronomen ist in einem Aussagesatz korrekt?",
+"options": [
+"Sie (Plural) kommt aus Italien.",
+"Das sind Erik und Paola. Sie kommen aus Dänemark und Italien.",
+"Ich wohnst in Madrid."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Das sind Erik und Paola. Sie kommen aus Dänemark und Italien.. إريك وباولا شخصان (جمع)، لذا نستخدم الفعل sind والضمير sie للجمع مع الفعل kommen المنتهي بـ (-en). الجملة الأولى تخلط بين الجمع والفعل المفرد kommt، والثالثة تضع نهاية (-st) مع الضمير ich. تذكّر مطابقة الفعل والضمير للعدد (مفرد أم جمع).",
+"difficulty": "hard",
+"category": "Grammatik"
+}
+]
+}
