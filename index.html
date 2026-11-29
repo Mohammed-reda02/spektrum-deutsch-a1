@@ -284,7 +284,7 @@
                 <i class="fa-solid fa-file-export text-sky-600 text-base w-5 text-center"></i>
                 <div>
                   <div class="font-extrabold">Aktuelles Kapitel als JSON</div>
-                  <div class="text-[10px] text-slate-400 font-normal">Datei für lessons/ auf GitHub</div>
+                  <div class="text-[10px] text-slate-400 font-normal">Dateien für lessons/ &amp; questions/ auf GitHub</div>
                 </div>
               </button>
             </div>
@@ -1840,14 +1840,25 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
 
                   <!-- Explanation Feedback -->
                   ${isAnswered ? `
-                    <div class="mt-3.5 pt-3 border-t border-slate-200/80 dark:border-slate-700/80 flex items-start gap-2 text-xs sm:text-sm ${
-                      isCorrect ? 'text-emerald-800 dark:text-emerald-300' : 'text-red-800 dark:text-red-300'
+                    <div class="mt-4 p-3.5 rounded-xl border-l-4 text-xs sm:text-sm space-y-2 ${
+                      isCorrect
+                        ? 'bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-500 text-emerald-900 dark:text-emerald-200'
+                        : 'bg-red-50/80 dark:bg-red-950/40 border-red-500 text-red-900 dark:text-red-200'
                     }">
-                      <i class="fa-solid ${isCorrect ? 'fa-circle-check text-emerald-600' : 'fa-circle-info text-red-600'} mt-1 shrink-0"></i>
-                      <div>
-                        <span class="font-extrabold">${isCorrect ? 'Richtig, sehr gut!' : `Falsch — die richtige Antwort ist (${letters[item.correct]}): ${item.options[item.correct]}`}</span>
-                        ${explainText ? `<p class="text-slate-600 dark:text-slate-300 mt-0.5">${explainText}</p>` : ''}
+                      <div class="flex items-start gap-2">
+                        <i class="fa-solid ${isCorrect ? 'fa-circle-check text-emerald-600 dark:text-emerald-400' : 'fa-circle-xmark text-red-600 dark:text-red-400'} mt-0.5 shrink-0 text-base"></i>
+                        <div class="font-extrabold leading-snug" dir="auto">
+                          ${isCorrect
+                            ? 'Richtig, sehr gut!'
+                            : `Falsch — die richtige Antwort ist (${letters[item.correct] || ''}): <span class="underline">${escHtml(item.options[item.correct] || '')}</span>`}
+                        </div>
                       </div>
+                      ${explainText.trim() ? `
+                        <div class="pt-2 border-t ${isCorrect ? 'border-emerald-200/80 dark:border-emerald-800/60' : 'border-red-200/80 dark:border-red-800/60'} flex items-start gap-2 text-slate-700 dark:text-slate-200 leading-relaxed" dir="auto">
+                          <i class="fa-solid fa-lightbulb text-amber-500 mt-0.5 shrink-0"></i>
+                          <p class="whitespace-pre-line m-0">${escHtml(explainText.trim())}</p>
+                        </div>
+                      ` : ''}
                     </div>
                   ` : ''}
                 </div>
@@ -3288,20 +3299,26 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
     })();
 
     // ==================== REMOTE LESSONS (GitHub Pages JSON) — BLOCK A ====================
-    const remoteIds = new Set();      // ids of chapters that came from GitHub (never saved to localStorage)
-    const remoteCache = new Map();    // id -> { key, chapter, questions, shortcuts } (also prevents duplicates)
+    const remoteIds = new Set();          // ids of chapters whose lesson content came from GitHub (never saved to localStorage)
+    const remoteQuestionIds = new Set();  // ids of chapters whose questions came from GitHub (preserves local questions if remote questions fail)
+    const remoteCache = new Map();        // id -> { key, lessonKey, chapter, questions, hasRemoteQuestions, questionsFailed, shortcuts }
     let remoteManifest = null;
-    let remoteOrder = [];             // chapter ids in manifest order
-    let remoteFailures = [];          // [{ id, title, file, error }]
-    let remoteStatus = 'idle';        // 'idle' | 'loading' | 'done' | 'offline'
+    let remoteOrder = [];                 // chapter ids in manifest order
+    let remoteFailures = [];              // [{ id, title, file, error }]
+    let remoteStatus = 'idle';            // 'idle' | 'loading' | 'done' | 'offline'
     let remoteError = '';
-    let chapterTouched = false;       // true once the student has opened a chapter
+    let chapterTouched = false;           // true once the student has opened a chapter
 
-    const escHtml = s => String(s).replace(/&/g, '&').replace(/</g, '<').replace(/>/g, '>').replace(/"/g, '"');
+    const escHtml = s => String(s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
 
-    // --- What may be saved to localStorage: everything EXCEPT remote chapters ---
+    // --- What may be saved to localStorage: everything EXCEPT remote data ---
     function localBookData() { return bookData.filter(c => !remoteIds.has(c.id)); }
-    function localQuizBank() { const o = {}; Object.keys(quizBank).forEach(k => { if (!remoteIds.has(k)) o[k] = quizBank[k]; }); return o; }
+    function localQuizBank() { const o = {}; Object.keys(quizBank).forEach(k => { if (!remoteQuestionIds.has(k)) o[k] = quizBank[k]; }); return o; }
     function localShortcutsBank() { const o = {}; Object.keys(shortcutsBank).forEach(k => { if (!remoteIds.has(k)) o[k] = shortcutsBank[k]; }); return o; }
 
     // --- Fetch helpers ---
@@ -3317,6 +3334,25 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
     }
 
     // --- Validation: throws an Error with a readable message ---
+    function validateQuestionsArray(arr) {
+      const err = m => { throw new Error(m); };
+      if (!Array.isArray(arr)) err('"questions" muss eine Liste [ ] sein');
+      arr.forEach((q, i) => {
+        const o = q && q.options;
+        if (!q || !(q.q || q.question) || !Array.isArray(o) || o.length < 2 || !Number.isInteger(q.correct) || q.correct < 0 || q.correct >= o.length) {
+          err('Frage ' + (i + 1) + ' ist ungültig (Text, mind. 2 Optionen, correct = 0..' + ((o && o.length - 1) || 1) + ')');
+        }
+      });
+      return arr;
+    }
+
+    function validateQuestionsFile(data, expectedId) {
+      const err = m => { throw new Error(m); };
+      if (!data || typeof data !== 'object' || Array.isArray(data)) err('Die Fragendatei enthält kein gültiges Objekt');
+      if (!data.chapterId || String(data.chapterId).toLowerCase() !== expectedId) err('chapterId in der Fragendatei passt nicht zum Manifest');
+      return validateQuestionsArray(data.questions);
+    }
+
     function validateChapter(ch, expectedId) {
       const err = m => { throw new Error(m); };
       if (!ch || typeof ch !== 'object' || Array.isArray(ch)) err('Die Datei enthält kein Kapitel-Objekt');
@@ -3330,12 +3366,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (r.examples !== undefined && !Array.isArray(r.examples)) err('Regel ' + (i + 1) + ': examples muss eine Liste sein');
         if (r.table && (!Array.isArray(r.table.headers) || !Array.isArray(r.table.rows))) err('Regel ' + (i + 1) + ': table braucht headers und rows');
       });
-      (ch.questions || []).forEach((q, i) => {
-        const o = q && q.options;
-        if (!q || !(q.q || q.question) || !Array.isArray(o) || o.length < 2 || !Number.isInteger(q.correct) || q.correct < 0 || q.correct >= o.length) {
-          err('Frage ' + (i + 1) + ' ist ungültig (Text, mind. 2 Optionen, correct = 0..' + ((o && o.length - 1) || 1) + ')');
-        }
-      });
+      if (ch.questions !== undefined) validateQuestionsArray(ch.questions);
       return ch;
     }
 
@@ -3355,7 +3386,12 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         structures: (ch.structures || []).map(s => ({ de: s.de || '', ar: s.ar || '', ex: s.ex || '' }))
       };
     }
-    const normalizeQuestions = a => (Array.isArray(a) ? a : []).map(q => ({ q: q.q || q.question || '', options: q.options.map(String), correct: q.correct, explain: q.explain || q.explanation || '' }));
+    const normalizeQuestions = a => (Array.isArray(a) ? a : []).map(q => ({
+      q: q.q || q.question || '',
+      options: (q.options || []).map(String),
+      correct: q.correct,
+      explain: q.explain || q.explanation || ''
+    }));
     const normalizeShortcuts = a => (Array.isArray(a) ? a : []).map(s => ({ title: s.title || '', body: s.body || '', ex: s.ex || '' }));
 
     // --- Main loader. onlyIds = retry just these chapters ---
@@ -3380,32 +3416,89 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         .map(x => x.e)
         .filter(e => { const id = String(e.id).toLowerCase(); if (seen.has(id)) return false; seen.add(id); return true; }); // duplicate ids in manifest: first wins
       remoteOrder = entries.map(e => String(e.id).toLowerCase());
-      remoteFailures = onlyIds ? remoteFailures.filter(f => !onlyIds.includes(f.id)) : [];
-      const todo = entries.filter(e => !onlyIds || onlyIds.includes(String(e.id).toLowerCase()));
+      const retrySet = onlyIds ? new Set(onlyIds.map(x => String(x).toLowerCase())) : null;
+      remoteFailures = retrySet ? remoteFailures.filter(f => !retrySet.has(f.id)) : [];
+      const todo = entries.filter(e => !retrySet || retrySet.has(String(e.id).toLowerCase()));
+
       await Promise.all(todo.map(async e => {
-        const id = String(e.id).toLowerCase(), key = id + '@' + (e.version || 0);
-        if (remoteCache.has(id) && remoteCache.get(id).key === key) return; // already loaded in this session
-        try {
-          const raw = await fetchJson(lessonUrl(e.file) + '?v=' + encodeURIComponent(e.version || 0)); // new version = new URL = no stale cache
-          validateChapter(raw, id);
-          remoteCache.set(id, { key, chapter: normalizeChapter(raw), questions: normalizeQuestions(raw.questions), shortcuts: normalizeShortcuts(raw.shortcuts) });
-        } catch (err) {
-          remoteFailures.push({ id, title: e.titleDe || e.code || id, file: e.file, error: err.message });
+        const id = String(e.id).toLowerCase();
+        const ver = e.version ?? 0;
+        const qVer = e.questionsVersion ?? ver;
+        const qFile = e.questionsFile || '';
+        const lessonKey = id + '@' + ver + '@' + e.file;
+        const fullKey = lessonKey + '|' + qFile + '@' + qVer;
+        const cached = remoteCache.get(id);
+        if (cached && cached.key === fullKey && !cached.questionsFailed) return; // already loaded & valid in this session
+
+        let chapter = cached && cached.lessonKey === lessonKey ? cached.chapter : null;
+        let shortcuts = cached && cached.lessonKey === lessonKey ? cached.shortcuts : [];
+        let legacyQuestions = null;
+
+        // 1. Fetch & validate lesson JSON (skip refetch if only questions failed earlier and lessonKey matches)
+        if (!chapter) {
+          try {
+            const raw = await fetchJson(lessonUrl(e.file) + '?v=' + encodeURIComponent(ver));
+            validateChapter(raw, id);
+            chapter = normalizeChapter(raw);
+            shortcuts = normalizeShortcuts(raw.shortcuts);
+            if (!qFile && Array.isArray(raw.questions)) legacyQuestions = normalizeQuestions(raw.questions);
+          } catch (err) {
+            remoteFailures.push({ id, title: e.titleDe || e.code || id, file: e.file, error: err.message });
+            return;
+          }
         }
+
+        // 2. Fetch & validate separate questions JSON (if declared in manifest)
+        let questions = legacyQuestions;
+        let hasRemoteQuestions = Array.isArray(legacyQuestions);
+        let questionsFailed = false;
+
+        if (qFile) {
+          try {
+            const rawQ = await fetchJson(lessonUrl(qFile) + '?v=' + encodeURIComponent(qVer));
+            const validQ = validateQuestionsFile(rawQ, id);
+            questions = normalizeQuestions(validQ);
+            hasRemoteQuestions = true;
+          } catch (qErr) {
+            questionsFailed = true;
+            remoteFailures.push({ id, title: e.titleDe || e.code || id, file: qFile, error: qErr.message });
+          }
+        }
+
+        remoteCache.set(id, {
+          key: fullKey,
+          lessonKey,
+          chapter,
+          questions: hasRemoteQuestions ? questions : null,
+          hasRemoteQuestions,
+          questionsFailed,
+          shortcuts
+        });
       }));
+
       applyRemoteLessons();
       remoteStatus = 'done'; renderRemoteBanner();
       refreshAfterRemote();
     }
-    function retryRemoteLessons() { loadRemoteLessons(remoteFailures.map(f => f.id)); }
+    function retryRemoteLessons() { loadRemoteLessons([...new Set(remoteFailures.map(f => f.id))]); }
 
     // Remote chapters first (manifest order), then local-only legacy chapters. Remote wins on the same id.
     function applyRemoteLessons() {
       const ordered = remoteOrder.filter(id => remoteCache.has(id));
-      remoteIds.clear(); ordered.forEach(id => remoteIds.add(id));
+      remoteIds.clear();
+      remoteQuestionIds.clear();
+      ordered.forEach(id => remoteIds.add(id));
       const clone = x => JSON.parse(JSON.stringify(x));
       bookData = [...ordered.map(id => clone(remoteCache.get(id).chapter)), ...bookData.filter(c => !remoteIds.has(c.id))];
-      ordered.forEach(id => { quizBank[id] = clone(remoteCache.get(id).questions); shortcutsBank[id] = clone(remoteCache.get(id).shortcuts); });
+      ordered.forEach(id => {
+        const entry = remoteCache.get(id);
+        shortcutsBank[id] = clone(entry.shortcuts);
+        // Only overwrite quizBank[id] when remote questions loaded cleanly (never silently wipe existing questions)
+        if (entry.hasRemoteQuestions) {
+          quizBank[id] = clone(entry.questions);
+          remoteQuestionIds.add(id);
+        }
+      });
     }
 
     function refreshAfterRemote() {
@@ -3432,14 +3525,14 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         html = '<i class="fa-solid fa-triangle-exclamation mr-1.5"></i>Die Online-Kapitel konnten nicht geladen werden (' + escHtml(remoteError) + '). Bereits gespeicherte Kapitel bleiben nutzbar.' + btn('loadRemoteLessons()');
       } else if (remoteFailures.length) {
         cls = 'bg-amber-50 border-amber-400 text-amber-900 dark:bg-amber-950/60 dark:text-amber-100';
-        html = '<i class="fa-solid fa-triangle-exclamation mr-1.5"></i>' + remoteFailures.length + ' Kapitel konnten nicht geladen werden:<ul class="list-disc ml-6 font-normal">' +
+        html = '<i class="fa-solid fa-triangle-exclamation mr-1.5"></i>' + remoteFailures.length + ' Datei(en) konnten nicht geladen werden:<ul class="list-disc ml-6 font-normal">' +
           remoteFailures.map(f => '<li><b>' + escHtml(f.title) + '</b> (' + escHtml(f.file) + '): ' + escHtml(f.error) + '</li>').join('') + '</ul>' + btn('retryRemoteLessons()');
       }
       el.className = html ? 'no-print mb-4 p-4 rounded-2xl border-2 text-xs sm:text-sm font-bold ' + cls : 'no-print hidden mb-4';
       el.innerHTML = html;
     }
 
-    // --- Export for GitHub (works for imported previews too) ---
+    // --- Export for GitHub (separate lesson & questions JSON files) ---
     function downloadJSONFile(name, data) {
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
@@ -3449,26 +3542,56 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
     function exportChapterAsJSON(chId = currentChapterId) {
       const ch = bookData.find(c => c.id === chId);
       if (!ch) return showToast('Kein Kapitel zum Exportieren gefunden.');
-      downloadJSONFile('lesson-' + ch.id + '.json', { ...ch, questions: quizBank[ch.id] || [], shortcuts: shortcutsBank[ch.id] || [] });
-      showToast('lesson-' + ch.id + '.json geladen – in den Ordner lessons/ auf GitHub hochladen.');
+      const { questions: _stripQuestions, ...lessonOnly } = ch;
+      const lessonPayload = { ...lessonOnly, shortcuts: shortcutsBank[ch.id] || [] };
+      const questionsPayload = { chapterId: ch.id, questions: normalizeQuestions(quizBank[ch.id] || []) };
+      downloadJSONFile('lesson-' + ch.id + '.json', lessonPayload);
+      setTimeout(() => downloadJSONFile('questions-' + ch.id + '.json', questionsPayload), 250);
+      showToast('lesson-' + ch.id + '.json & questions-' + ch.id + '.json geladen – in lessons/ & questions/ auf GitHub hochladen.');
     }
-    function exportAllChapters() { // for the one-time migration: every chapter + a ready manifest
-      const manifest = { schemaVersion: 1, chapters: bookData.map((c, i) => ({ id: c.id, code: c.code, titleDe: c.titleDe, titleAr: c.titleAr || '', order: i + 1, file: 'lessons/lesson-' + c.id + '.json', version: 1 })) };
-      bookData.forEach((c, i) => setTimeout(() => exportChapterAsJSON(c.id), i * 500)); // browser may ask: "allow multiple downloads"
-      setTimeout(() => downloadJSONFile('lessons-manifest.json', manifest), bookData.length * 500);
+    function exportAllChapters() { // one-time migration: separated lesson + questions files + manifest v2
+      const manifest = {
+        schemaVersion: 2,
+        chapters: bookData.map((c, i) => ({
+          id: c.id,
+          code: c.code,
+          titleDe: c.titleDe,
+          titleAr: c.titleAr || '',
+          order: i + 1,
+          file: 'lessons/lesson-' + c.id + '.json',
+          questionsFile: 'questions/questions-' + c.id + '.json',
+          version: 1
+        }))
+      };
+      // ponytail: staggered browser downloads (800ms per chapter = 2 files) so browsers don't drop files; user may need to allow multiple downloads
+      bookData.forEach((c, i) => setTimeout(() => exportChapterAsJSON(c.id), i * 800));
+      setTimeout(() => downloadJSONFile('lessons-manifest.json', manifest), bookData.length * 800 + 300);
     }
 
     // --- One small runnable check: type lessonsSelfCheck() in the console. No red message = OK ---
     function lessonsSelfCheck() {
-      validateChapter({ id: 'k9', titleDe: 'T', questions: [{ q: 'x', options: ['a', 'b'], correct: 1 }] }, 'k9');
-      [null, { id: 'k9' }, { id: 'zz', titleDe: 'T' }, { id: 'k9', titleDe: 'T', rules: {} },
-       { id: 'k9', titleDe: 'T', questions: [{ q: 'x', options: ['a'], correct: 0 }] }].forEach((b, i) => {
+      // 1. HTML escaping
+      console.assert(escHtml('<img src="x" onerror='alert(1)'>&') === '&lt;img src=&quot;x&quot; onerror=&#39;alert(1)&#39;&gt;&amp;', 'escHtml failed');
+      // 2. Lesson validation
+      validateChapter({ id: 'k9', titleDe: 'T' }, 'k9');
+      [null, { id: 'k9' }, { id: 'zz', titleDe: 'T' }, { id: 'k9', titleDe: 'T', rules: {} }].forEach((b, i) => {
         let threw = false; try { validateChapter(b, 'k9'); } catch (e) { threw = true; }
-        console.assert(threw, 'invalid case ' + i + ' was accepted');
+        console.assert(threw, 'invalid lesson case ' + i + ' was accepted');
       });
-      bookData.push({ id: 'zz' }); remoteIds.add('zz');
+      // 3. Questions file validation & normalization (explain + explanation)
+      const qv = validateQuestionsFile({ chapterId: 'k9', questions: [{ q: 'x', options: ['a', 'b'], correct: 1, explanation: 'e' }] }, 'k9');
+      console.assert(normalizeQuestions(qv)[0].explain === 'e', 'explanation alias failed');
+      [null, { chapterId: 'zz', questions: [] }, { chapterId: 'k9', questions: {} },
+       { chapterId: 'k9', questions: [{ q: 'x', options: ['a'], correct: 0 }] },
+       { chapterId: 'k9', questions: [{ q: 'x', options: ['a', 'b'], correct: 2 }] }].forEach((b, i) => {
+        let threw = false; try { validateQuestionsFile(b, 'k9'); } catch (e) { threw = true; }
+        console.assert(threw, 'invalid questions case ' + i + ' was accepted');
+      });
+      // 4. Local/remote isolation
+      bookData.push({ id: 'zz' }); remoteIds.add('zz'); quizBank.zz = []; remoteQuestionIds.add('zz');
       console.assert(!localBookData().some(c => c.id === 'zz'), 'remote chapter leaked into local data');
-      bookData.pop(); remoteIds.delete('zz');
+      console.assert(!('zz' in localQuizBank()), 'remote questions leaked into local quiz data');
+      bookData.pop(); remoteIds.delete('zz'); delete quizBank.zz; remoteQuestionIds.delete('zz');
       console.log('lessonsSelfCheck finished');
     }
 
