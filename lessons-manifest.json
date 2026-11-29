@@ -1,1 +1,15 @@
-
+{
+  "schemaVersion": 2,
+  "chapters": [
+    {
+      "id": "k1",
+      "code": "K1",
+      "titleDe": "Kapitel 1",
+      "titleAr": "الفصل الأول",
+      "order": 1,
+      "file": "lessons/lesson-k1.json",
+      "questionsFile": "questions/questions-k1.json",
+      "version": 1
+    }
+  ]
+}
