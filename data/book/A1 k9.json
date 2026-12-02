@@ -1,0 +1,602 @@
+{
+"id": "k9",
+"code": "K9",
+"titleDe": "Kapitel 9: Arbeit, Probleme und Termine",
+"titleAr": "العمل، المشكلات والمواعيد",
+"curriculumTopics": "Bürotätigkeiten, Tätigkeiten im Beruf, Probleme im Büro und technische Probleme, Datumsangaben und Ordnungszahlen, Termine vereinbaren, verschieben und absagen, Telefonieren mit dem Kundenservice, Gründe für eine Verspätung (weil), Wichtig im Job und Arbeitsatmosphäre, E-Mails: Anrede und Gruß (2), Personalpronomen im Akkusativ, Temporalangaben und Zeitpräpositionen (um, an, in, vor, nach, zwischen, von ... bis, seit), Verben mit Besonderheiten (halten, laufen) sowie Verben im Präsens und Perfekt",
+"introAr": "في الدرس التاسع (Kapitel 9: Arbeit, Probleme und Termine) من مستوى A1+ يتعلم الطالب كيفية تسمية الأنشطة والمهام المكتبية والمهنية، والتحدث عن العمل والوظيفة، ووصف المشكلات الفنية والأعطال في مكان العمل والتعامل مع خدمة العملاء هاتفياً، واستخدام الأعداد الترتيبية (Ordnungszahlen) وصياغة التواريخ بدقة، والاتفاق على المواعيد أو تأجيلها أو إلغائها كتابياً وشفهياً، وذكر أسباب التأخير والأعطال باستخدام جملة weil السببية، وفهم نصوص حول الانضباط في المواعيد وما يهم الموظفين في العمل، وصياغة رسائل البريد الإلكتروني الرسمية والودية المتقدمة.",
+"rules": [
+{
+"num": 1,
+"titleDe": "Ordnungszahlen und Datumsangaben (am fünften April / am elften Mai)",
+"titleAr": "الأعداد الترتيبية (Ordnungszahlen) وصياغة التواريخ والمواعيد",
+"deExplanation": "Ordnungszahlen werden für Datumsangaben verwendet. Bis 19 hängt man an die Grundzahl „-te“ an (der erste, der dritte, der siebte, der achte, der elfte). Ab 20 hängt man „-ste“ an (der zwanzigste). Steht das Datum nach der Präposition „am“ (an + dem) im Dativ, endet die Ordnungszahl immer auf „-ten“ bzw. „-sten“: „am ersten“, „am fünften April“, „am elften Mai“, „am zwanzigsten“. Ein Punkt nach der Zahl steht für die Endung der Ordnungszahl.",
+"arExplanation": "تُستخدم الأعداد الترتيبية في الألمانية لتحديد التواريخ والأيام والترتيب. القاعدة الأساسية لتكوينها: 1) من 1 إلى 19 نضيف إلى الرقم الأصلي اللاحقة (-te)، مع بعض التغييرات الخاصة: 1 -> erste، 3 -> dritte، 7 -> siebte، 8 -> achte. 2) من 20 فما فوق نضيف اللاحقة (-ste) مثل zwanzigste. 3) عند استخدام التاريخ مع حرف الجر am (وهو المستخدم دائماً لتحديد يوم الموعد) يتحول الرقم إلى حالة Dativ وتصبح نهايته إجبارياً (-ten) للأرقام حتى 19، و(-sten) للأرقام من 20 فما فوق، مثل: am fünften April (في الخامس من أبريل)، am elften Mai (في الحادي عشر من مايو)، am zwanzigsten (في العشرين). وتوضع النقطة بعد الرقم لتدل على أنه عدد ترتيبي (z. B. am 11. Mai).",
+"satzbau": "am + Ordnungszahl (auf -ten / -sten) + Monatsname / Nomen",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Der Monteur",
+"labelAr": "الفاعل (الفني / الميكانيكي)"
+},
+{
+"role": "verb",
+"de": "kann",
+"labelAr": "الفعل الناقص المصرف (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "erst am elften Mai",
+"labelAr": "الظرف الزمني مع التاريخ (am + عدد ترتيبي بـ -ten + الشهر)"
+},
+{
+"role": "extra",
+"de": "vorbeikommen.",
+"labelAr": "المصدر في نهاية الجملة (Satzende)"
+}
+],
+"ar": "لا يمكن للفني الحضور إلا في الحادي عشر من مايو."
+},
+"table": {
+"headers": [
+"الرقم الأصلي",
+"العدد الترتيبي المرفوع (der ...)",
+"صيغة التاريخ مع am (في يوم ...)",
+"مثال كامل من الدرس"
+],
+"rows": [
+[
+"1 (eins)",
+"der erste",
+"am ersten",
+"Der Kurs beginnt am ersten September."
+],
+[
+"3 (drei)",
+"der dritte",
+"am dritten",
+"Der neue Drucker kommt zwischen dem 3. und 5. Mai."
+],
+[
+"5 (fünf)",
+"der fünfte",
+"am fünften",
+"Ich erwarte den Monteur am fünften April."
+],
+[
+"7 (sieben)",
+"der siebte",
+"am siebten",
+"Die Besprechung ist am siebten Juli."
+],
+[
+"8 (acht)",
+"der achte",
+"am achten",
+"Er kommt am achten August."
+],
+[
+"11 (elf)",
+"der elfte",
+"am elften",
+"Am elften Mai bin ich nicht da."
+],
+[
+"12 (zwölf)",
+"der zwölfte",
+"am zwölften",
+"Geht es vielleicht auch am zwölften Mai?"
+],
+[
+"20 (zwanzig)",
+"der zwanzigste",
+"am zwanzigsten",
+"Wir vereinbaren einen Termin am zwanzigsten Oktober."
+]
+]
+},
+"shortcut": "مع التاريخ بعد am: من 1 إلى 19 ينتهي بـ -ten (am 5. = am fünften)؛ ومن 20 فما فوق ينتهي بـ -sten (am 20. = am zwanzigsten).",
+"examples": [
+{
+"de": "Ich erwarte den Monteur am fünften April.",
+"ar": "أنا أنتظر الفني في الخامس من أبريل."
+},
+{
+"de": "Der Monteur kann erst am elften Mai vorbeikommen.",
+"ar": "لا يمكن للفني أن يمر إلا في الحادي عشر من مايو."
+},
+{
+"de": "Geht es vielleicht auch am zwölften Mai?",
+"ar": "هل يناسب الأمر ربما أيضاً في الثاني عشر من مايو؟"
+}
+]
+},
+{
+"num": 2,
+"titleDe": "Personalpronomen im Akkusativ (Wiederholung und Festigung)",
+"titleAr": "ضمائر النصب المتصلة بالمفعول به المباشر (Personalpronomen im Akkusativ)",
+"deExplanation": "Wenn ein Personalpronomen als direktes Akkusativobjekt steht (nach Verben wie anrufen, stören, verbinden, informieren, abholen, lieben, scannen, übersetzen), ändert es seine Form: ich -> mich, du -> dich, er -> ihn, sie -> sie, es -> es, wir -> uns, ihr -> euch, sie/Sie -> sie/Sie.",
+"arExplanation": "تُستخدم ضمائر النصب عندما يقع الضمير مفعولاً به مباشراً للأفعال المكتبية والتواصلية التي تطلب حالة Akkusativ (مثل: anrufen يتصل بـ، verbinden يوصل هاتفياً بـ، informieren يبلغ/يخبر، abholen يستقبل/يحضر، stören يزعج). تتغير بعض الضمائر جذرياً: ich تصبح mich، وdu تصبح dich، وer تصبح ihn، وwir تصبح uns، وihr تصبح euch؛ بينما تبقى sie (المفرد) وes وsie (الجمع) وSie (الرسمية) بنفس شكلها الظاهري.",
+"satzbau": "Subjekt + Verb (Pos. 2) + Akkusativpronomen + Rest",
+"satzbauDemo": {
+"parts": [
+{
+"role": "verb",
+"de": "Können",
+"labelAr": "الفعل المصرف في Pos. 1 (سؤال طلب مهذب)"
+},
+{
+"role": "subjekt",
+"de": "Sie",
+"labelAr": "الفاعل للاحترام"
+},
+{
+"role": "rest",
+"de": "mich bitte mit Frau Müller",
+"labelAr": "ضمير المفعول Akkusativ (mich) + شبه الجملة"
+},
+{
+"role": "extra",
+"de": "verbinden?",
+"labelAr": "المصدر في نهاية الجملة"
+}
+],
+"ar": "هل يمكنك من فضلك تحويلي هاتفياً إلى السيدة مولر؟"
+},
+"table": {
+"headers": [
+"ضمير الفاعل (Nominativ)",
+"ضمير المفعول به (Akkusativ)",
+"مثال تطبيقي من اتصالات ومواقف الدرس",
+"الترجمة العربية"
+],
+"rows": [
+[
+"ich",
+"mich",
+"Können Sie mich bitte mit Frau Müller verbinden? / Bitte informieren Sie mich über die Preise.",
+"هل يمكنك تحويلي إلى السيدة مولر؟ / رجاءً أبلغني بالأسعار."
+],
+[
+"du",
+"dich",
+"Ich habe dich gestern im Büro nicht gesehen.",
+"لم أركَ بالأمس في المكتب."
+],
+[
+"er",
+"ihn",
+"Der Chef sucht Otto, aber ich finde ihn nicht.",
+"المدير يبحث عن أوتو، لكني لا أجده."
+],
+[
+"sie (مفرد)",
+"sie",
+"Sabine hat viel zu tun, bitte ruf sie morgen an.",
+"سابينه مشغولة جداً، رجاءً اتصل بها غداً."
+],
+[
+"es",
+"es",
+"Das Dokument ist fertig, Martin leitet es weiter.",
+"الوثيقة جاهزة، ومارتن يمررها."
+],
+[
+"wir",
+"uns",
+"Der Monteur besucht uns am Mittwoch.",
+"الفني سيزورنا يوم الأربعاء."
+],
+[
+"ihr",
+"euch",
+"Ich rufe euch später an.",
+"سأتصل بكم لاحقاً."
+],
+[
+"sie (جمع)",
+"sie",
+"Die Gäste warten, Otto holt sie vom Flughafen ab.",
+"الضيوف ينتظرون، وأوتو يستقبلهم من المطار."
+],
+[
+"Sie (رسمي)",
+"Sie",
+"Was kann ich für Sie tun?",
+"ما الذي يمكنني أن أفعله لحضرتك؟"
+]
+]
+},
+"shortcut": "في اتصالات المكتب: mich (حوّلني/أبلغني)، ihn (هو كمفعول به)، uns (نحن كمفعول)، Sie (لحضرتك).",
+"examples": [
+{
+"de": "Können Sie mich bitte mit Frau Müller verbinden?",
+"ar": "هل يمكنك من فضلك توصيلي بالسيدة مولر؟"
+},
+{
+"de": "Bitte informieren Sie mich über die Preise.",
+"ar": "رجاءً أبلغني بالأسعار."
+},
+{
+"de": "Bitte rufen Sie mich morgen an.",
+"ar": "رجاءً اتصل بي غداً."
+}
+]
+},
+{
+"num": 3,
+"titleDe": "Temporalangaben und Zeitpräpositionen (Wann? und Wie lange?)",
+"titleAr": "التعبيرات الزمنية وحروف الجر الدالة على الوقت والمدة الزمنية",
+"deExplanation": "Temporale Präpositionen beantworten die Fragen „Wann?“ oder „Wie lange?“. Bei „Wann?“: „um“ + Akkusativ (Uhrzeit: um 8.00 Uhr); „an“ + Dativ = „am“ (Tage, Tageszeiten, Datum: am Montag, am Abend, am 11. Mai); „in“ + Dativ = „im“ (Monate, Jahreszeiten: im Januar, im Winter; feste Wendung: im Moment); „vor / nach“ + Dativ (vor/nach dem Mittagessen); „zwischen“ + Dativ (zwischen dem 3. und 5. Mai). Bei „Wie lange?“: „von ... bis ...“ (Dativ bei von, Akkusativ bei bis: von 11.00 bis 12.00 Uhr); „seit“ + Dativ (seit fünf Jahren).",
+"arExplanation": "تُقسم حروف الجر الزمنية في هذا الدرس إلى نوعين رئيسيين: 1) للإجابة عن السؤال Wann? (متى؟): نستخدم um مع الساعات المحددة (um 8.00 Uhr)؛ و am (وهي دمج an + dem) مع الأيام وفترات اليوم والتواريخ (am Montag / am Abend / am 11. Mai)؛ و im (وهي دمج in + dem) مع الشهور وفصول السنة (im Januar / im Winter) والتعبير الثابت im Moment (في هذه اللحظة/حالياً)؛ و vor و nach مع حالة Dativ لبيان ما قبل أو بعد حدث ما (vor dem Mittagessen قبل الغداء / nach dem Mittagessen بعد الغداء)؛ و zwischen مع Dativ لبيان الفترة الواقعة بين موعدين (zwischen dem 3. und 5. Mai بين 3 و5 مايو). 2) للإجابة عن السؤال Wie lange? (كم المدة؟): نستخدم von ... bis ... (من ... إلى ...: von 11.00 bis 12.00 Uhr)؛ و seit مع حالة Dativ لبيان حدث بدأ في الماضي وما زال مستمراً (seit fünf Jahren منذ خمس سنوات).",
+"satzbau": "Subjekt + Verb (Pos. 2) + Temporale Präposition + Zeitangabe + Rest",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Die Besprechung",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "ist",
+"labelAr": "الفعل المصرف (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "nach dem Mittagessen.",
+"labelAr": "حرف الجر nach + اسم محايد في Dativ (nach dem)"
+}
+],
+"ar": "الاجتماع بعد وجبة الغداء."
+},
+"table": {
+"headers": [
+"السؤال",
+"حرف الجر",
+"الحالة الإعرابية",
+"الاستخدام والنموذج من الدرس"
+],
+"rows": [
+[
+"Wann? (متى؟)",
+"um",
+"+ Akkusativ",
+"Uhrzeit: Ich komme um 8.00 Uhr."
+],
+[
+"Wann? (متى؟)",
+"an (am = an dem)",
+"+ Dativ",
+"Tage / Tageszeiten / Datum: am Montag, am Abend, am 11. Mai"
+],
+[
+"Wann? (متى؟)",
+"in (im = in dem)",
+"+ Dativ",
+"Monate / Jahreszeiten: im Januar, im Winter; im Moment"
+],
+[
+"Wann? (متى؟)",
+"vor / nach",
+"+ Dativ",
+"Reihenfolge: vor dem Mittagessen, nach dem Mittagessen"
+],
+[
+"Wann? (متى؟)",
+"zwischen",
+"+ Dativ",
+"Zeitraum zwischen zwei Daten: zwischen dem 3. und 5. Mai"
+],
+[
+"Wie lange? (كم المدة؟)",
+"von ... bis ...",
+"+ Dativ / + Akkusativ",
+"Dauer: Die Besprechung dauert von 11.00 bis 12.00 Uhr."
+],
+[
+"Wie lange? (كم المدة؟)",
+"seit",
+"+ Dativ",
+"Beginn in Vergangenheit bis heute: Ich lerne seit fünf Jahren Deutsch."
+]
+]
+},
+"shortcut": "الساعات = um؛ الأيام والتواريخ = am؛ الشهور والفصول = im؛ قبل وبعد = vor/nach + dem؛ بين تاريخين = zwischen dem ... und ...؛ والمدة = von ... bis / seit.",
+"examples": [
+{
+"de": "Der Kurs ist am Montag und im Moment habe ich keine Zeit.",
+"ar": "الدورة يوم الاثنين، وفي هذه اللحظة ليس لديّ وقت."
+},
+{
+"de": "Die Besprechung ist vor/nach dem Mittagessen.",
+"ar": "الاجتماع يكون قبل/بعد وجبة الغداء."
+},
+{
+"de": "Der neue Drucker kommt zwischen dem 3. und 5. Mai.",
+"ar": "ستصل الطابعة الجديدة بين 3 و5 مايو."
+},
+{
+"de": "Die Besprechung dauert von 11.00 bis 12.00 Uhr.",
+"ar": "يستمر الاجتماع من الساعة 11:00 حتى الساعة 12:00."
+}
+]
+},
+{
+"num": 4,
+"titleDe": "Verben: Besonderheiten im Präsens (halten, laufen) und Berufsverben im Perfekt",
+"titleAr": "الأفعال: تغيرات الحاضر (halten, laufen) وأفعال العمل والمكتب في الماضي المركب (Perfekt)",
+"deExplanation": "Die Verben „halten“ und „laufen“ haben im Präsens einen Vokalwechsel von a zu ä bei du und er/sie/es: du hältst, er/sie/es hält; du läufst, er/sie/es läuft. Die Berufs- und Büroverben bilden das Perfekt überwiegend mit „haben“ (hat übersetzt, hat gescannt, hat ausgedruckt, hat weitergeleitet, hat vereinbart, hat verschoben, hat kontrolliert), während Bewegungs- und Prozessverben „sein“ verlangen (ist vorbeigekommen, ist schiefgegangen, wie ist es gelaufen?).",
+"arExplanation": "يتضمن الدرس أفعالاً ذات تغييرات خاصة في زمن المضارع: الفعلان halten (يعقد/يلقي محاضرة) و laufen (يسير/يجري، ويُستخدم أيضاً بمعنى «كيف تسير الأمور؟») يغيران حرف a إلى ä مع الضميرين du و er/sie/es (du hältst، er/sie/es hält؛ du läufst، er/sie/es läuft). كما يتضمن الدرس تصريف أفعال العمل والمكتب والاتصالات في الماضي المركب (Perfekt): الأغلبية الساحقة تأخذ الفعل المساعد haben مثل: hat übersetzt (ترجم)، hat gescannt (مسح ضوئياً)، hat ausgedruckt (طبع)، hat weitergeleitet (مرر)، hat vereinbart (حدد موعداً)، hat verschoben (أجّل)، hat abgesagt (ألغى). بينما تأخذ أفعال الحركة والمصير الفعل المساعد sein مثل: ist vorbeigekommen (مرّ/حضر شخصياً)، ist schiefgegangen (سارت الأمور بشكل خاطئ/فشلت)، و ist gelaufen (كيف سارت الأمور؟).",
+"satzbau": "Subjekt + haben / sein (Pos. 2) + ... + Partizip II (Satzende)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Klaus",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "hat",
+"labelAr": "الفعل المساعد haben في Pos. 2"
+},
+{
+"role": "rest",
+"de": "den Termin mit dem Monteur",
+"labelAr": "المفعول به وشبه الجملة"
+},
+{
+"role": "extra",
+"de": "verschoben.",
+"labelAr": "اسم المفعول Partizip II لفعل غير منفصل شاذ (verschoben)"
+}
+],
+"ar": "لقد قام كلاوس بتأجيل الموعد مع الفني."
+},
+"table": {
+"headers": [
+"الفعل في المصدر",
+"صيغة الحاضر (Präsens)",
+"صيغة الماضي المركب (Perfekt)",
+"المعنى بالعربية"
+],
+"rows": [
+[
+"halten (a -> ä)",
+"Martin hält einen Vortrag.",
+"Martin hat einen Vortrag gehalten.",
+"يلقي محاضرة / ألقى محاضرة"
+],
+[
+"laufen (a -> ä)",
+"Wie läuft es?",
+"Wie ist es gelaufen? (mit sein)",
+"كيف تسير الأمور؟ / كيف سارت؟"
+],
+[
+"vereinbaren",
+"Petra vereinbart einen Termin.",
+"Petra hat einen Termin vereinbart.",
+"يتفق على موعد / حدد موعداً"
+],
+[
+"verschieben",
+"Klaus verschiebt den Termin.",
+"Klaus hat den Termin verschoben.",
+"يؤجل موعداً / أجّل الموعد"
+],
+[
+"absagen",
+"Wir sagen den Termin ab.",
+"Wir haben den Termin abgesagt.",
+"يلغي موعداً / ألغى الموعد"
+],
+[
+"vorbeikommen",
+"Der Monteur kommt vorbei.",
+"Der Monteur ist vorbeigekommen. (mit sein)",
+"يمر شخصياً / حضر الفني"
+],
+[
+"schiefgehen",
+"Heute geht alles schief.",
+"Gestern ist alles schiefgegangen. (mit sein)",
+"تسير الأمور بشكل سيئ / سارت خاطئة"
+],
+[
+"weiterleiten",
+"Martin leitet das Dokument weiter.",
+"Martin hat das Dokument weitergeleitet.",
+"يمرر وثيقة / مرر الوثيقة"
+]
+]
+},
+"shortcut": "halten -> hält / laufen -> läuft (مع du و er/sie/es)؛ ومعظم أفعال المواعيد تأخذ haben، بينما vorbeikommen و schiefgehen تأخذان sein.",
+"examples": [
+{
+"de": "Martin hält einen Vortrag und hat ihn erfolgreich gehalten.",
+"ar": "مارتن يلقي محاضرة وقد ألقاها بنجاح."
+},
+{
+"de": "Wie läuft es bei der Arbeit? – Gestern ist leider alles schiefgegangen.",
+"ar": "كيف تسير الأمور في العمل؟ – بالأمس سارت كل الأمور بشكل خاطئ للأسف."
+},
+{
+"de": "Der Monteur ist am Mittwoch vorbeigekommen und hat die Technik kontrolliert.",
+"ar": "حضر الفني يوم الأربعاء وفحص المعدات والتقنية."
+}
+]
+},
+{
+"num": 5,
+"titleDe": "Kausale Nebensätze mit „weil“ (Gründe für Verspätung und Probleme)",
+"titleAr": "الجمل الفرعية السببية مع „weil“ لبيان أسباب التأخير والمشكلات الفنية",
+"deExplanation": "Die Konjunktion „weil“ leitet einen Kausalsatz (Nebensatz) ein, der den Grund für eine Handlung, Verspätung oder Panne nennt (Warum?). Im weil-Nebensatz steht das konjugierte Verb immer am Satzende.",
+"arExplanation": "يُستخدم الرابط weil لبيان العلة والسبب (لماذا تأخر فلان؟ لماذا لم يعمل الجهاز؟). يدخل weil جملة فرعية (Nebensatz) يكون فيها الفاعل مباشرة بعد weil، بينما يذهب الفعل المصرف دائماً إلى نهاية الجملة تماماً (Verb am Ende). وإذا كانت الجملة في الماضي المركب أو مع فعل مساعد، فإن الفعل المساعد المصرف (war, hatte, hat, stand) هو الذي يأتي في آخر كلمة بالجملة.",
+"satzbau": "Hauptsatz, + weil + Subjekt + ... + Verb (am Ende)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Der Direktor",
+"labelAr": "فاعل الجملة الرئيسية"
+},
+{
+"role": "verb",
+"de": "ist zu spät gekommen,",
+"labelAr": "فعل الجملة الرئيسية في الماضي"
+},
+{
+"role": "extra",
+"de": "weil",
+"labelAr": "رابط السببية weil"
+},
+{
+"role": "subjekt",
+"de": "er",
+"labelAr": "فاعل الجملة الفرعية"
+},
+{
+"role": "rest",
+"de": "im Stau",
+"labelAr": "شبه الجملة المجرورة"
+},
+{
+"role": "extra",
+"de": "stand.",
+"labelAr": "الفعل المصرف في نهاية الجملة الفرعية (am Ende)"
+}
+],
+"ar": "تأخر المدير لأنه كان عالقاً في الازدحام المروري."
+},
+"table": {
+"headers": [
+"المشكلة أو الحدث (الجملة الرئيسية)",
+"رابط السبب",
+"سبب المشكلة مع الفعل في النهاية (weil-Satz)",
+"الترجمة العربية"
+],
+"rows": [
+[
+"Der Direktor ist zu spät gekommen,",
+"weil",
+"er im Stau stand.",
+"تأخر المدير لأنه كان عالقاً في الزحام."
+],
+[
+"Wir haben keinen Kaffee getrunken,",
+"weil",
+"die Kaffeemaschine kaputt war.",
+"لم نشرب قهوة لأن آلة القهوة كانت معطلة."
+],
+[
+"Wir haben keine E-Mails beantwortet,",
+"weil",
+"wir keine Internetverbindung hatten.",
+"لم نرد على الرسائل لأنه لم يكن لدينا اتصال بالإنترنت."
+],
+[
+"Martin hat das Projekt nicht präsentiert,",
+"weil",
+"die Technik nicht funktioniert hat.",
+"لم يقدم مارتن المشروع لأن التقنية لم تعمل."
+],
+[
+"Otto hat die Dokumente nicht kopiert,",
+"weil",
+"er kein Kopierpapier hatte.",
+"لم ينسخ أوتو المستندات لأنه لم يكن لديه ورق تصوير."
+]
+]
+},
+"shortcut": "مع weil: الفاعل بعد weil مباشرة، والفعل المصرف (stand / war / hatte / hat) يطير إلى آخر كلمة في الجملة.",
+"examples": [
+{
+"de": "Wir haben keine E-Mails beantwortet, weil wir keine Internetverbindung hatten.",
+"ar": "لم نجب على رسائل البريد الإلكتروني لأننا لم نكن نملك اتصالاً بالإنترنت."
+},
+{
+"de": "Martin hat das Projekt nicht präsentiert, weil die Technik nicht funktioniert hat.",
+"ar": "لم يقدم مارتن المشروع لأن التقنية لم تكن تعمل."
+},
+{
+"de": "Frau Müller hat keinen Termin vereinbart, weil Frau Kaufmann nicht im Büro war.",
+"ar": "لم تحدد السيدة مولر موعداً لأن السيدة كاوفمان لم تكن في المكتب."
+}
+]
+}
+],
+"structures": [
+{
+"de": "Was kann ich für Sie tun? / Kann ich bitte (Frau Müller) sprechen? / Können Sie mich bitte mit ... verbinden?",
+"ar": "ماذا يمكنني أن أفعل لحضرتك؟ / هل يمكنني التحدث مع (السيدة مولر) من فضلك؟ / هل يمكنك تحويلي هاتفياً إلى ...؟ — يُستخدم في بداية المكالمات الهاتفية الرسمية وخدمة العملاء.",
+"ex": "Was kann ich für Sie tun? – Können Sie mich bitte mit Frau Müller verbinden?"
+},
+{
+"de": "Ich möchte gerne einen Termin vereinbaren / verschieben / absagen.",
+"ar": "أودّ بكل سرور الاتفاق على موعد / تأجيل موعد / إلغاء موعد. — يُستخدم لإدارة المواعيد وتحديدها هاتفياً أو كتابياً.",
+"ex": "Ich möchte gerne einen Termin mit Dr. Klein vereinbaren."
+},
+{
+"de": "Wann haben Sie Zeit? / Wann kann der Monteur vorbeikommen? / In dieser Woche geht es nicht mehr.",
+"ar": "متى يتوفر لديك وقت؟ / متى يمكن للفني أن يحضر شخصياً؟ / هذا الأسبوع لم يعد الأمر ممكناً. — يُستخدم للاستفسار عن المواعيد المتاحة للفنيين والزيارات.",
+"ex": "Wann kann der Monteur vorbeikommen? – In dieser Woche geht es leider nicht mehr."
+},
+{
+"de": "Geht es vielleicht auch am (zwölften Mai)? / Ich erwarte (den Monteur) am (fünften April).",
+"ar": "هل يناسب الأمر ربما أيضاً في (الثاني عشر من مايو)؟ / أنا أنتظر (الفني) في (الخامس من أبريل). — يُستخدم لاقتراح أو تأكيد تاريخ محدد لموعد.",
+"ex": "Geht es vielleicht auch am zwölften Mai? – Ja, das passt gut."
+},
+{
+"de": "Leider kann ich zu dem Termin nicht pünktlich kommen. / Ich komme ca. 30 Minuten später.",
+"ar": "للأسف لا يمكنني الحضور إلى الموعد في الوقت المحدد. / سأصل متأخراً بنحو 30 دقيقة. — يُستخدم للاعتذار المسبق عن التأخير وإبلاغ الطرف الآخر.",
+"ex": "Leider kann ich nicht pünktlich kommen, denn ich stehe im Stau. Ich komme ca. 30 Minuten später."
+},
+{
+"de": "Ich habe ein Problem mit (meiner Waschmaschine / dem Kopierer). / Die Technik funktioniert nicht / Der Drucker ist kaputt.",
+"ar": "لديّ مشكلة في (غسالتي / آلة النسخ). / التقنية لا تعمل / الطابعة معطلة. — يُستخدم للإبلاغ عن الأعطال والمشكلات الفنية لخدمة الصيانة.",
+"ex": "Ich habe ein Problem mit meinem Drucker: Das Gerät funktioniert einfach nicht."
+},
+{
+"de": "Alles geht schief. / Kannst du das Problem (irgendwie) lösen? / Wir brauchen eine schnelle Reparatur.",
+"ar": "كل شيء يسير بشكل خاطئ! / هل يمكنك حل المشكلة (بأي طريقة)؟ / نحتاج إلى إصلاح سريع. — يُستخدم لوصف الأزمات التقنية وطلب التدخل السريع.",
+"ex": "Heute geht wirklich alles schief! Wir brauchen eine schnelle Reparatur."
+},
+{
+"de": "Sehr geehrte Frau (Sommer) / Sehr geehrter Herr (Winter) / Liebe Frau ... / Lieber Herr ... / Lieber (Rudi) / Mit besten Grüßen / Herzliche Grüße",
+"ar": "صيغ افتتاح وختام الرسائل الإلكترونية الرسمية وشبه الرسمية والودية المتقدمة: السيد المحترم / السيدة المحترمة / عزيزي ... / مع أطيب وأحر التحيات.",
+"ex": "Sehr geehrte Frau Sommer, ... Mit besten Grüßen, Otto Gruber"
+},
+{
+"de": "Ich habe viel zu tun. / Einen Termin vereinbaren / verschieben / absagen.",
+"ar": "لديّ الكثير من الأعمال والمشاغل. / الاتفاق على موعد / تأجيل موعد / إلغاء موعد. — تعبيرات شائعة لوصف ضغط العمل والتعامل مع المواعيد.",
+"ex": "Frau Müller hat heute sehr viel zu tun."
+}
+],
+"dialogues": [
+{
+"title": "Tätigkeiten im Büro und am Arbeitsplatz – المهام اليومية في بيئة العمل والمكتب",
+"de": "Fragensteller: Guten Tag, Sabine! Was sind deine wichtigsten Tätigkeiten am Arbeitsplatz?\nSabine: Guten Tag! Ich habe viele Besprechungen, führe wichtige Telefongespräche und spreche oft mit Kunden und Mitarbeitern. Fast jeden Tag lese und beantworte ich viele E-Mails, leite wichtige Nachrichten weiter und übersetze Dokumente ins Deutsche.\nFragensteller: Und was hat dein Kollege Otto heute alles gemacht?\nSabine: Otto hat Dokumente gescannt und ausgedruckt, die Technik im Besprechungsraum kontrolliert und bei der Besprechung das Protokoll geschrieben. Vorhin hat er außerdem Gäste vom Flughafen abgeholt und einen wichtigen Termin mit einer Kundin vereinbart.\nFragensteller: Welche Tätigkeit machst du besonders gern, und was magst du nicht so gern?\nSabine: Ich mag das persönliche Sprechen mit Kunden sehr, aber ich schreibe nicht gern lange Berichte. Wir haben heute wirklich sehr viel zu tun!",
+"ar": "المحاور: نهارك سعيد يا سابينه! ما هي أهم مهامك في مكان العمل؟\nسابينه: نهارك سعيد! لديّ الكثير من الاجتماعات، وأجري مكالمات هاتفية مهمة وأتحدث كثيراً مع العملاء والموظفين. وتقريباً كل يوم أقرأ وأجيب على العديد من رسائل البريد الإلكتروني، وأمرر الرسائل المهمة وأترجم وثائق إلى الألمانية.\nالمحاور: وماذا فعل زميلك أوتو اليوم؟\nسابينه: قام أوتو بمسح الوثائق ضوئياً وطباعتها، وفحص الأجهزة والتقنية في قاعة الاجتماعات، وكتب محضر الاجتماع أثناء الجلسة. وقبل قليل استقبل أيضاً ضيوفاً من المطار وحدد موعداً مهماً مع إحدى العميلات.\nالمحاور: ما العمل الذي تفضلين القيام به، وما الذي لا تحبينه كثيراً؟\nسابينه: أحب التحدث الشخصي مع العملاء كثيراً، لكني لا أحب كتابة التقارير الطويلة. لدينا اليوم حقاً الكثير جداً من الأعمال!"
+},
+{
+"title": "Technische Probleme und Kundenservice – الأعطال الفنية والتواصل مع خدمة العملاء",
+"de": "Kundenservice: Kundenservice Müller, Guten Tag. Was kann ich für Sie tun?\nKunde: Guten Tag! Hier ist Otto. Ich habe ein großes Problem mit meinem Kopierer und dem Drucker. Die Geräte funktionieren seit gestern nicht mehr, und der Drucker ist komplett kaputt.\nKundenservice: Das tut mir leid. Haben Sie schon die Kabel und das Kopierpapier kontrolliert?\nKunde: Ja, alles überprüft. Heute geht bei uns im Büro einfach alles schief! Wir haben auch keine stabile Internetverbindung und können keine E-Mails beantworten. Wir sind überhaupt nicht zufrieden und brauchen eine sehr schnelle Reparatur vor Ort. Können Sie das Problem irgendwie schnell lösen?\nKundenservice: Selbstverständlich. Ich schicke Ihnen unseren Techniker vorbei. Bitte informieren Sie mich noch kurz über Ihre genaue Adresse.",
+"ar": "خدمة العملاء: خدمة عملاء مِيلر، نهاركم سعيد. ماذا يمكنني أن أفعل لحضرتك؟\nالعميل: نهارك سعيد! هنا أوتو. لديّ مشكلة كبيرة في آلة النسخ وطابعتي. الأجهزة لا تعمل منذ الأمس، والطابعة معطلة تماماً.\nخدمة العملاء: يؤسفني ذلك. هل قمت بفحص الكابلات وورق النسخ؟\nالعميل: نعم، فحصت كل شيء. اليوم تسير كل الأمور في مكتبنا بشكل خاطئ تماماً! كما أنه ليس لدينا اتصال مستقر بالإنترنت ولا يمكننا الرد على رسائل البريد. نحن لسنا راضين إطلاقاً ونحتاج إلى إصلاح سريع للغاية في الموقع. هل يمكنك حل المشكلة بأي طريقة سريعة؟\nخدمة العملاء: بكل تأكيد. سأرسل لك الفني المتخصص. رجاءً أبلغني فقط بعنوانك الدقيق."
+},
+{
+"title": "Termine vereinbaren, verschieben und Verspätung melden – إدارة المواعيد والاعتذار عن التأخير",
+"de": "Herr Gruber: Guten Tag, Frau Sommer! Ich möchte gerne einen Termin mit Dr. Klein vereinbaren. Wann haben Sie Zeit?\nSekretariat: Guten Tag, Herr Gruber! In dieser Woche geht es leider nicht mehr. Wann kann der Monteur oder wann können Sie vorbeikommen?\nHerr Gruber: Ich erwarte den Monteur eigentlich am fünften April. Geht es bei Dr. Klein vielleicht am elften Mai?\nSekretariat: Am elften Mai ist Dr. Klein leider nicht im Haus. Geht es vielleicht auch am zwölften Mai um 10.00 Uhr?\nHerr Gruber: Ja, der zwölfte Mai um 10.00 Uhr passt ausgezeichnet! Ich trage mir den Termin ein.\n...\n(Am Tag des Termins am Telefon):\nHerr Gruber: Guten Tag, Frau Sommer! Es tut mir furchtbar leid, aber der Direktor und ich stehen im Stau. Leider kann ich zu dem Termin mit Dr. Klein nicht pünktlich kommen, weil auf der Autobahn ein Unfall passiert ist. Ich komme ca. 30 Minuten später.\nSekretariat: Vielen Dank für die Information, Herr Gruber. Das ist kein Problem, wir verschieben das Gespräch um eine halbe Stunde. Fahren Sie bitte vorsichtig!",
+"ar": "السيد غروبر: نهارك سعيد يا سيدة زومر! أودّ بكل سرور الاتفاق على موعد مع دكتور كلاين. متى يتوفر لديكم وقت؟\nالسكرتارية: نهارك سعيد سيد غروبر! في هذا الأسبوع لم يعد الأمر ممكناً للأسف. متى يمكن للفني أو متى يمكنك أنت الحضور؟\nالسيد غروبر: أنا أنتظر الفني في الواقع في الخامس من أبريل. هل يناسب دكتور كلاين ربما في الحادي عشر من مايو؟\nالسكرتارية: في الحادي عشر من مايو لن يكون دكتور كلاين موجوداً في المكتب للأسف. هل يناسب الأمر ربما أيضاً في الثاني عشر من مايو في الساعة 10:00؟\nالسيد غروبر: نعم، الثاني عشر من مايو في العاشرة صباحاً يناسبني ممتازاً! سأسجل الموعد عندي.\n...\n(في يوم الموعد عبر الهاتف):\nالسيد غروبر: نهارك سعيد سيدة زومر! يؤسفني جداً، لكن المدير وأنا عالقان في الازدحام المروري. للأسف لا يمكنني الحضور إلى الموعد مع دكتور كلاين في الموعد المحدد، لأن حادثاً وقع على الطريق السريع. سأصل متأخراً بنحو 30 دقيقة.\nالسكرتارية: شكراً جزيلاً لك على إبلاغنا يا سيد غروبر. لا توجد مشكلة، سنؤجل الحديث لمدة نصف ساعة. رجاءً قُد بحذر!"
+},
+{
+"title": "Wichtig im Job und Arbeitsatmosphäre – معايير بيئة العمل المثالية للموظفين في ألمانيا",
+"de": "Für eine erfolgreiche berufliche Tätigkeit spielen viele Faktoren eine wichtige Rolle. Eine aktuelle Umfrage zeigt interessante Ergebnisse: In Deutschland finden 98 Prozent der Mitarbeiter eine positive Arbeitsatmosphäre besonders wichtig. Sie möchten gern in einem freundlichen Team arbeiten, denn nette Kollegen und eine gute Kommunikation im Team machen die tägliche Arbeit sehr angenehm. 93 von 100 Mitarbeitern finden außerdem einen fairen Chef wichtig. Auf Platz 3 liegt ein gutes Gehalt, denn jeder braucht Geld zum Leben. Danach kommt mit 81 Prozent eine gute Work-Life-Balance: Die Beschäftigten wünschen sich interessante Aufgaben, damit die Arbeit nicht langweilig ist, aber auch genügend Freizeit und Zeit für die Familie.",
+"ar": "تلعب عوامل متعددة دوراً حاسماً في تحقيق النجاح والرضا المهني في العمل. ويُظهر استطلاع رأي حديث نتائج لافتة: في ألمانيا يرى 98 بالمئة من الموظفين أن بيئة وأجواء العمل الإيجابية مهمة للغاية. فهم يرغبون في العمل ضمن فريق عمل ودود، لأن الزملاء اللطفاء والتواصل الجيد داخل الفريق يجعلان العمل اليومي ممتعاً ومريحاً. كما يرى 93 من كل 100 موظف أن المدير العادل والمنصف أمر جوهري. وفي المرتبة الثالثة يأتي الراتب الجيد، إذ يحتاج المرء إلى المال لتغطية نفقات المعيشة. وبعد ذلك تأتي بنسبة 81 بالمئة الموازنة الجيدة بين العمل والحياة الشخصية (Work-Life-Balance): حيث يتمنى العاملون مهام عمل مشوقة تمنع الملل، مع الاحتفاظ في الوقت نفسه بوقت فراغ كافٍ وفسحة من الوقت للعائلة."
+}
+],
+"questions": [],
+"shortcuts": []
+}

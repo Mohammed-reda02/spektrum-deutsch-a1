@@ -1,0 +1,760 @@
+{
+"id": "k1",
+"code": "K1",
+"titleDe": "Kapitel 1: Hallo und guten Tag",
+"titleAr": "الفصل الأول: مرحباً ونهارك سعيد",
+"curriculumTopics": "Begrüßung und Verabschiedung – Sich vorstellen – Fragen zur Person – Länder und Sprachen – Hobbys – Konjugation der Verben – Personalpronomen – Satzbau – Aussprache (Diphthonge, sch/sp/st, Alphabet)",
+"introAr": "يُعرّفك الدرس الأول في Spektrum Deutsch A1+ بأساسيات التواصل اليومي باللغة الألمانية: التحية والوداع، التعريف بالنفس وبشخص آخر، طرح الأسئلة الشخصية الأساسية، الحديث عن البلدان واللغات والهوايات، بالإضافة إلى قواعد النطق الأساسية، الضمائر الشخصية، تصريف الأفعال في المضارع، وبناء الجملة.",
+"rules": [
+{
+"num": 1,
+"titleDe": "Aussprache: Diphthonge und besondere Buchstabenkombinationen",
+"titleAr": "النطق: الأصوات المركبة (Diphthonge) ومجموعات الحروف الخاصة",
+"deExplanation": "Diphthonge verbinden zwei Vokale zu einem Laut (z. B. ei, ie, au, äu/eu). Konsonantenverbindungen wie sch, sp, st und ch haben feste Ausspracheregeln am Wortanfang oder nach bestimmten Vokalen.",
+"arExplanation": "في الألمانية توجد أصوات مركبة من حرفين متحركين (Diphthonge) مثل ei و ie و au و äu/eu، ولكل منها نطق ثابت يختلف أحياناً عن نطق الحروف منفردة. كما توجد مجموعات حروف ساكنة شائعة مثل sch و sp و st و ch؛ فمثلاً sp و st في بداية الكلمة أو المقطع يُنطقان بصوت (ش) متبوعاً بالصوت التالي، بينما ch بعد حروف مثل a و o و u يُنطق من الحلق، وبعد حروف مثل i و e يُنطق نطقاً خفيفاً أمامياً.",
+"satzbau": "Wort / Silbe + Lautregel + Beispielwort",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Spiel",
+"labelAr": "الكلمة (تبدأ بـ sp)"
+},
+{
+"role": "verb",
+"de": "→ [شپيل]",
+"labelAr": "النطق الصوتي الموضح"
+},
+{
+"role": "rest",
+"de": "im Kurs.",
+"labelAr": "سياق الاستخدام في الجملة"
+}
+],
+"ar": "كلمة (لعبة / مباراة) تُنطق بـ (شپ) في البداية."
+},
+"table": {
+"headers": [
+"التركيب / الحرف",
+"النطق التقريبي",
+"أمثلة من الدرس"
+],
+"rows": [
+[
+"ei",
+"آي (ai)",
+"Eis, Bein, Ei"
+],
+[
+"ie",
+"يـ طويلة (ii)",
+"Tier, viel"
+],
+[
+"au",
+"آو (au)",
+"Haus, Auto, Baum"
+],
+[
+"äu / eu",
+"أوي (oi)",
+"Häuser, Bäume, Euro, neun"
+],
+[
+"sch",
+"ش (sch)",
+"Schule, Schüler, Schach"
+],
+[
+"sp / st (في البداية)",
+"شپ / شت",
+"Sport, Spiel, Fußballspiel, Straße, Stein"
+],
+[
+"ch (بعد a, o, u)",
+"خ / صوت خلفي",
+"Dach, Buch, auch"
+],
+[
+"ch (بعد e, i أو في Ich)",
+"تش/ش خفيف أمامي",
+"ich, Geschichte"
+],
+[
+"qu",
+"كف (kw)",
+"bequem, Qualität"
+],
+[
+"eh / ah",
+"إطالة حرف العلة (e / a)",
+"sehen, mehr, Jahr, fahren, ja"
+]
+]
+},
+"shortcut": "تذكّر: (ie) = ياء طويلة، (ei) = آي، (äu و eu) = أوي، و(sp / st) في أول الكلمة أو المقطع = شپ / شت. انتبه ألا تخلط بين (ei) و (ie) فهما يغيران المعنى.",
+"examples": [
+{
+"de": "Das Eis ist kalt und das Auto ist neu.",
+"ar": "المثلجات باردة والسيارة جديدة."
+},
+{
+"de": "Er spielt gern Fußball auf der Straße.",
+"ar": "هو يحب لعب كرة القدم في الشارع."
+},
+{
+"de": "Ich sehe ein Buch und fahre im Jahr nach Deutschland.",
+"ar": "أنا أرى كتاباً وأسافر في السنة إلى ألمانيا."
+}
+]
+},
+{
+"num": 2,
+"titleDe": "Personalpronomen (Nominativ)",
+"titleAr": "الضمائر الشخصية في حالة الرفع (Nominativ)",
+"deExplanation": "Personalpronomen ersetzen oder bezeichnen Personen im Satz: ich, du, er, sie, es (Singular), wir, ihr, sie (Plural) und Sie (höfliche Anrede).",
+"arExplanation": "الضمائر الشخصية في حالة الرفع تُستخدم للدلالة على الفاعل في الجملة وتنقسم إلى مفرد (ich, du, er, sie, es)، وجمع (wir, ihr, sie)، وصيغة الاحترام الرسمية (Sie) التي تُكتب دائماً بحرف S كبير وتُستخدم للمخاطب الرسمي مفرداً أو جمعاً.",
+"satzbau": "Personalpronomen (Pos. 1) + konjugiertes Verb (Pos. 2) + Ergänzung",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Wir",
+"labelAr": "الفاعل / الضمير (نحن)"
+},
+{
+"role": "verb",
+"de": "lernen",
+"labelAr": "الفعل المصرف (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "Deutsch.",
+"labelAr": "المفعول / بقية الجملة"
+}
+],
+"ar": "نحن نتعلم الألمانية."
+},
+"table": {
+"headers": [
+"النوع",
+"الضمير",
+"المعنى بالعربية",
+"مثال من الدرس"
+],
+"rows": [
+[
+"Singular (مفرد)",
+"ich",
+"أنا",
+"Ich heiße Michael."
+],
+[
+"Singular (مفرد)",
+"du",
+"أنتَ / أنتِ (غير رسمي)",
+"Wie heißt du?"
+],
+[
+"Singular (مفرد)",
+"er",
+"هو (للمذكر)",
+"Das ist Erik. Er kommt aus Dänemark."
+],
+[
+"Singular (مفرد)",
+"sie",
+"هي (للمؤنث)",
+"Das ist Paola. Sie kommt aus Italien."
+],
+[
+"Singular (مفرد)",
+"es",
+"هو / هي (للمحايد)",
+"Das Kind spielt, es spricht Deutsch."
+],
+[
+"Plural (جمع)",
+"wir",
+"نحن",
+"Wir lernen Deutsch."
+],
+[
+"Plural (جمع)",
+"ihr",
+"أنتم / أنتن (جمع غير رسمي)",
+"Welche Sprachen sprecht ihr?"
+],
+[
+"Plural (جمع)",
+"sie",
+"هم / هن (جمع الغائبين)",
+"Das sind Erik und Paola. Sie kommen aus Dänemark und Italien."
+],
+[
+"formell (رسمي)",
+"Sie",
+"حضرتك / حضراتكم",
+"Wie heißen Sie?"
+]
+]
+},
+"shortcut": "فرق بين sie الصغيرة: (هي للمفرد المؤنث) تأخذ تصريف المفرد er/sie/es، بينما (هم/هن للجمع) تأخذ تصريف الجمع مثل wir/sie. أما Sie الكبيرة فهي دائماً للاحترام الرسمي.",
+"examples": [
+{
+"de": "Das ist Erik. Er kommt aus Dänemark.",
+"ar": "هذا إريك. هو يأتي من الدنمارك."
+},
+{
+"de": "Das ist Paola. Sie kommt aus Italien.",
+"ar": "هذه باولا. هي تأتي من إيطاليا."
+},
+{
+"de": "Das sind Erik und Paola. Sie kommen aus Dänemark und Italien.",
+"ar": "هؤلاء إريك وباولا. هم يأتون من الدنمارك وإيطاليا."
+}
+]
+},
+{
+"num": 3,
+"titleDe": "Konjugation der Verben im Präsens (Regelmäßig, Stammendungen und Besonderheiten)",
+"titleAr": "تصريف الأفعال في المضارع (المنتظم، نهايات الجذر، والحالات الخاصة)",
+"deExplanation": "Im Präsens hängen die meisten Verben Endungen an den Verbstamm an (-e, -st, -t, -en, -t, -en). Bei Stammende auf -d/-t wird vor -st/-t oft ein -e- eingefügt; bei -s/-ß/-x/-z entfällt das -s bei du. Unregelmäßige Verben wie sein, haben und sprechen haben eigene Formen.",
+"arExplanation": "لتصريف الفعل المنتظم في المضارع نحذف (-en) أو (-n) من المصدر لنحصل على الجذر (Stamm) ثم نضيف النهايات حسب الضمير. وإذا انتهى جذر الفعل بـ (d أو t) نضيف (e) لتسهيل النطق مع du و er/sie/es و ihr (مثل arbeitet / antwortet / redet). وإذا انتهى الجذر بـ (ß, s, ss, z) نكتفي بـ (-t) مع du بدلاً من (-st) (مثل du heißt / du tanzt). كما توجد أفعال ذات تغييرات خاصة مثل sprechen (du sprichst / er spricht) وأفعال شائعة غير منتظمة مثل sein و haben.",
+"satzbau": "Subjekt + konjugiertes Verb (Pos. 2) + Objekt / Adverb",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Du",
+"labelAr": "الفاعل (du)"
+},
+{
+"role": "verb",
+"de": "arbeitest",
+"labelAr": "الفعل + e + st لتسهيل النطق"
+},
+{
+"role": "rest",
+"de": "viel.",
+"labelAr": "ظرف الكمية / بقية الجملة"
+}
+],
+"ar": "أنت تعمل كثيراً."
+},
+"table": {
+"headers": [
+"Pronomen",
+"lernen (منتظم)",
+"arbeiten (جذر ينتهي بـ t)",
+"heißen / tanzen (نهاية صفير)",
+"sprechen (تغيير e → i)",
+"sein",
+"haben"
+],
+"rows": [
+[
+"ich",
+"lerne",
+"arbeite",
+"heiße / tanze",
+"spreche",
+"bin",
+"habe"
+],
+[
+"du",
+"lernst",
+"arbeitest",
+"heißt / tanzt",
+"sprichst",
+"bist",
+"hast"
+],
+[
+"er/sie/es",
+"lernt",
+"arbeitet",
+"heißt / tanzt",
+"spricht",
+"ist",
+"hat"
+],
+[
+"wir",
+"lernen",
+"arbeiten",
+"heißen / tanzen",
+"sprechen",
+"sind",
+"haben"
+],
+[
+"ihr",
+"lernt",
+"arbeitet",
+"heißt / tanzt",
+"sprecht",
+"seid",
+"habt"
+],
+[
+"sie / Sie",
+"lernen",
+"arbeiten",
+"heißen / tanzen",
+"sprechen",
+"sind",
+"haben"
+]
+]
+},
+"shortcut": "النهايات الأساسية: ich (-e)، du (-st)، er/sie/es (-t)، wir (-en)، ihr (-t)، sie/Sie (-en). مع d/t في الجذر أضف حرف e قبل st و t لسهولة النطق، ومع sprechen يتحول e إلى i مع du و er/sie/es.",
+"examples": [
+{
+"de": "Ich lerne Deutsch und du sprichst sehr gut Englisch.",
+"ar": "أنا أتعلم الألمانية وأنت تتحدث الإنجليزية جيداً جداً."
+},
+{
+"de": "Du arbeitest viel und er redet viel.",
+"ar": "أنت تعمل كثيراً وهو يتحدث كثيراً."
+},
+{
+"de": "Ich bin Peter und ich habe ein Auto.",
+"ar": "أنا بيتر ولديّ سيارة."
+}
+]
+},
+{
+"num": 4,
+"titleDe": "Satzbau: Aussagesatz, W-Frage und Ja/Nein-Frage",
+"titleAr": "بناء الجملة: الجملة الخبرية، السؤال بأداة استفهام، وسؤال نعم أو لا",
+"deExplanation": "Im Aussagesatz steht das konjugierte Verb auf Position 2. In W-Fragen steht das Fragewort auf Position 1 und das Verb auf Position 2. In Ja/Nein-Fragen steht das konjugierte Verb auf Position 1.",
+"arExplanation": "في الجملة الخبرية العادية (Aussagesatz) يحتل الفعل المُصرّف دائماً الموضع الثاني (Position 2) أياً كان العنصر الذي يبدأ به الموضع الأول (مثل الفاعل أو ظرف الزمان). في السؤال بأداة استفهام (W-Frage) تأتي أداة الاستفهام في الموضع الأول ويليها الفعل في الموضع الثاني. أما في سؤال (Ja/Nein-Frage) فيبدأ السؤال مباشرةً بالفعل المُصرّف في الموضع الأول.",
+"satzbau": "Aussage: Pos. 1 + Verb (Pos. 2) + Rest | W-Frage: Fragewort (Pos. 1) + Verb (Pos. 2) + Subjekt | Ja/Nein: Verb (Pos. 1) + Subjekt + Rest",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Jetzt",
+"labelAr": "ظرف زمان في الموضع الأول (Pos. 1)"
+},
+{
+"role": "verb",
+"de": "lerne",
+"labelAr": "الفعل في الموضع الثاني (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "ich Deutsch.",
+"labelAr": "الفاعل (ich) والمفعول (Deutsch)"
+}
+],
+"ar": "الآن أتعلم أنا الألمانية."
+},
+"table": {
+"headers": [
+"نوع الجملة",
+"Position 1",
+"Position 2",
+"Position 3 / Ende",
+"المعنى بالعربية"
+],
+"rows": [
+[
+"Aussagesatz (الفاعل أولاً)",
+"Ich",
+"wohne",
+"in Madrid.",
+"أنا أسكن في مدريد."
+],
+[
+"Aussagesatz (عنصر آخر أولاً)",
+"Jetzt",
+"lerne",
+"ich Deutsch.",
+"الآن أتعلم الألمانية."
+],
+[
+"W-Frage (أداة استفهام)",
+"Woher",
+"kommen",
+"Sie?",
+"من أين تأتي حضرتك؟"
+],
+[
+"Ja/Nein-Frage (الفعل أولاً)",
+"Sprechen",
+"Sie",
+"Deutsch?",
+"هل تتحدث حضرتك الألمانية؟"
+]
+]
+},
+"shortcut": "قاعدة الموضع الثاني الذهبية: في الجملة الخبرية والسؤال بـ W، الفعل رقم 2 دائماً. إذا بدأنا بـ Jetzt مثلاً، ينتقل الفاعل ich بعد الفعل مباشرة.",
+"examples": [
+{
+"de": "Mein Name ist Mario Martinez.",
+"ar": "اسمي ماريو مارتينيث."
+},
+{
+"de": "Wo wohnst du? – Ich wohne in Berlin.",
+"ar": "أين تسكن؟ – أنا أسكن في برلين."
+},
+{
+"de": "Wohnst du in Deutschland? – Ja, ich wohne in Deutschland.",
+"ar": "هل تسكن في ألمانيا؟ – نعم، أنا أسكن في ألمانيا."
+}
+]
+},
+{
+"num": 5,
+"titleDe": "Fragewörter (Wer, Was, Wo, Woher, Wohin, Wann, Warum, Wie, Welche)",
+"titleAr": "أدوات الاستفهام الأساسية",
+"deExplanation": "Fragewörter erfragen Personen (wer), Sachen/Sachverhalte (was), Orte/Aufenthaltsorte (wo), Herkunft (woher), Ziele/Richtungen (wohin), Zeit (wann), Gründe (warum), Art und Weise/Befinden (wie) oder Auswahl (welche).",
+"arExplanation": "لكل أداة استفهام وظيفة محددة: wer للسؤال عن عاقل، was للسؤال عن شيء أو معلومة، wo للسؤال عن مكان الثبات أو السكن، woher للسؤال عن الموطن أو مصدر القدوم، wohin للسؤال عن الوجهة والاتجاه، wann للسؤال عن الوقت، warum للسؤال عن السبب، wie للسؤال عن الكيفية أو الاسم أو الحال، وwelche للسؤال عن التحديد أو الاختيار (مثل اللغات).",
+"satzbau": "Fragewort (Pos. 1) + Verb (Pos. 2) + Subjekt + Rest",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Woher",
+"labelAr": "أداة الاستفهام (من أين / الموطن)"
+},
+{
+"role": "verb",
+"de": "kommst",
+"labelAr": "الفعل المصرف مع du (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "du?",
+"labelAr": "الفاعل المخاطب"
+}
+],
+"ar": "من أين تأتي أنت؟"
+},
+"table": {
+"headers": [
+"أداة الاستفهام",
+"المعنى بالعربية",
+"مثال من الدرس"
+],
+"rows": [
+[
+"Wer?",
+"مَن؟ (للعاقل)",
+"Wer ist das? – Das ist Maria."
+],
+[
+"Was?",
+"ماذا؟ / ما؟",
+"Was ist das? – Das ist ein Buch."
+],
+[
+"Wo?",
+"أين؟ (مكان الإقامة أو التواجد)",
+"Wo wohnst du? – Ich wohne in Berlin."
+],
+[
+"Woher?",
+"من أين؟ (الموطن / مصدر القدوم)",
+"Woher kommst du? – Ich komme aus Ägypten."
+],
+[
+"Wohin?",
+"إلى أين؟ (الوجهة / الاتجاه)",
+"Wohin gehst du? – Ich gehe nach Hause."
+],
+[
+"Wann?",
+"متى؟",
+"Wann kommst du? – Ich komme um 10 Uhr."
+],
+[
+"Warum?",
+"لماذا؟",
+"Warum lernst du Deutsch? – Denn es ist wichtig."
+],
+[
+"Wie?",
+"كيف؟ / ما؟ (للاسم أو الحال)",
+"Wie heißt du? / Wie geht es dir?"
+],
+[
+"Welche?",
+"أيّ؟ (للاختيار أو اللغات)",
+"Welche Sprachen sprecht ihr?"
+]
+]
+},
+"shortcut": "لا تخلط بين wo و woher و wohin: (wo) أين توجد/تسكن، (woher) من أين جئت، و(wohin) إلى أين تذهب.",
+"examples": [
+{
+"de": "Wer ist das? – Das ist Ali.",
+"ar": "مَن هذا؟ – هذا علي."
+},
+{
+"de": "Wohin gehst du? – Ich gehe nach Hause.",
+"ar": "إلى أين تذهب؟ – أنا أذهب إلى المنزل."
+},
+{
+"de": "Warum lernst du Deutsch? – Ich brauche es für die Arbeit.",
+"ar": "لماذا تتعلم الألمانية؟ – أنا أحتاجها للعمل."
+}
+]
+},
+{
+"num": 6,
+"titleDe": "Bestimmte und unbestimmte Artikel im Nominativ (der, die, das, die / ein, eine, ein)",
+"titleAr": "أدوات التعريف والتنكير في حالة الرفع (Nominativ)",
+"deExplanation": "Nomen haben ein Genus: maskulin (der / ein), feminin (die / eine), neutral (das / ein) und Plural (die / kein unbestimmter Artikel).",
+"arExplanation": "الأسماء في اللغة الألمانية لها جنس نحوي يُحدَّد مع حفظ الكلمة: مذكر (der في التعريف، ein في التنكير)، مؤنث (die في التعريف، eine في التنكير)، محايد (das في التعريف، ein في التنكير)، وجمع (die في التعريف، ولا توجد أداة تنكير مفردة في الجمع بل نستخدم kein/keine للنفي).",
+"satzbau": "Artikel + Nomen + Verb + Prädikat / Ergänzung",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Die Frau",
+"labelAr": "الاسم المؤنث المعرّف بـ die"
+},
+{
+"role": "verb",
+"de": "ist",
+"labelAr": "فعل الكينونة sein مصرف معها"
+},
+{
+"role": "rest",
+"de": "Lehrerin.",
+"labelAr": "الخبر / المهنة"
+}
+],
+"ar": "السيدة معلّمة."
+},
+"table": {
+"headers": [
+"الجنس / العدد",
+"أداة التعريف (bestimmt)",
+"أداة التنكير (unbestimmt)",
+"مثال من الدرس"
+],
+"rows": [
+[
+"Maskulin (مذكر)",
+"der",
+"ein",
+"der Mann ist nett. / ein Mann steht da."
+],
+[
+"Feminin (مؤنث)",
+"die",
+"eine",
+"die Frau ist Lehrerin. / eine Frau liest ein Buch."
+],
+[
+"Neutral (محايد)",
+"das",
+"ein",
+"das Kind spielt. / ein Kind lacht."
+],
+[
+"Plural (جمع)",
+"die",
+"— (لا يوجد)",
+"die Kinder sind laut. / Kinder spielen draußen."
+]
+]
+},
+"shortcut": "في حالة الرفع (Nominativ)، يتشابه (ein) مع المذكر (der) والمحايد (das)، بينما يأخذ المؤنث (die) الأداة (eine).",
+"examples": [
+{
+"de": "Der Mann ist nett und die Frau ist Lehrerin.",
+"ar": "الرجل لطيف والسيدة معلمة."
+},
+{
+"de": "Das Kind spielt und ein Auto ist neu.",
+"ar": "الطفل يلعب والسيارة جديدة."
+},
+{
+"de": "Die Kinder sind laut.",
+"ar": "الأطفال مزعجون."
+}
+]
+},
+{
+"num": 7,
+"titleDe": "Präpositionen (aus, in), Adverbien (gern/gerne), Negation (nicht / kein) und Konjunktionen (und, oder)",
+"titleAr": "حروف الجر (aus, in)، الظرف gern، النفي (nicht / kein)، وحروف العطف (und, oder)",
+"deExplanation": "Aus nennt Herkunft oder Land, in nennt den Wohn- oder Aufenthaltsort. Gern drückt Freude an einer Tätigkeit aus. Nicht verneint Verben, Adjektive oder Aussagen, während kein/keine Nomen mit unbestimmtem Artikel oder ohne Artikel verneint. Und verbindet, oder zeigt eine Alternative.",
+"arExplanation": "نستخدم حرف الجر (aus) للحديث عن الموطن أو البلد الذي نأتي منه (aus Ägypten)، و(in) للحديث عن المدينة أو المكان الذي نسكن أو نوجد فيه (in Kairo / in Berlin). ظرف (gern أو gerne) يأتي مع الفعل ليدل على حب القيام بالفعل. للنفي: نستخدم (nicht) مع الأفعال أو الصفات أو الجمل (مثل ich spiele nicht gern Fußball)، بينما نستخدم (kein / keine) لنفي اسم نكرة أو اسم جمع بلا أداة (مثل ich habe kein Auto / ich habe keine Brille / ich höre keine Musik). أما (und) فتعني (و) للعطف، و(oder) تعني (أو) للتخيير.",
+"satzbau": "Subjekt + Verb + Negation (nicht / kein) + Objekt / Adverb",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Ich",
+"labelAr": "الفاعل (ich)"
+},
+{
+"role": "verb",
+"de": "habe",
+"labelAr": "الفعل haben في الموضع الثاني"
+},
+{
+"role": "rest",
+"de": "kein Auto.",
+"labelAr": "نفي الاسم النكرة المذكر بـ kein"
+}
+],
+"ar": "ليس لديّ سيارة."
+},
+"table": {
+"headers": [
+"الفئة النحوية",
+"اللفظ / الصيغة",
+"الاستخدام والمقارنة",
+"مثال من الدرس"
+],
+"rows": [
+[
+"Präposition",
+"aus",
+"الموطن / البلد / المصدر",
+"Ich komme aus Ägypten."
+],
+[
+"Präposition",
+"in",
+"المدينة / المكان / الإقامة",
+"Ich wohne in Kairo."
+],
+[
+"Adverb",
+"gern / gerne",
+"يُعبّر عن الاستمتاع بالفعل",
+"Ich spiele gern Fußball."
+],
+[
+"Negation",
+"nicht",
+"ينفي الفعل أو الصفة أو الجملة",
+"Ich spiele nicht gern Fußball."
+],
+[
+"Negation",
+"kein / keine",
+"ينفي اسماً نكرة (kein لـ der/das، keine لـ die/الجمع)",
+"Ich habe kein Auto. / Ich habe keine Brille."
+],
+[
+"Konjunktion",
+"und / oder",
+"und = و (جمع) / oder = أو (اختيار)",
+"Ich spreche Englisch und Französisch. / Servus oder Tschüss."
+]
+]
+},
+"shortcut": "إذا أردت نفي اسم يمكن أن يأخذ (ein/eine أو جمعاً بلا أداة) فاختر (kein/keine)، أما إذا كنت تنفي فعلاً أو صفة أو عبارة فاختر (nicht).",
+"examples": [
+{
+"de": "Ich komme aus Ägypten und wohne in Kairo.",
+"ar": "أنا آتي من مصر وأسكن في القاهرة."
+},
+{
+"de": "Nein, ich habe kein Auto und keine Brille.",
+"ar": "لا، ليس لديّ سيارة وليس لديّ نظارة."
+},
+{
+"de": "Ich spreche Englisch und Französisch.",
+"ar": "أنا أتحدث الإنجليزية والفرنسية."
+}
+]
+}
+],
+"structures": [
+{
+"de": "Guten Morgen! / Guten Tag! / Guten Abend! / Gute Nacht!",
+"ar": "صباح الخير! / نهارك سعيد! / مساء الخير! / ليلة سعيدة! — تحيات حسب وقت اليوم.",
+"ex": "Guten Morgen! Wie geht es Ihnen?"
+},
+{
+"de": "Hallo! / Auf Wiedersehen! / Tschüss!",
+"ar": "مرحباً! / إلى اللقاء (رسمي)! / إلى اللقاء (غير رسمي/ودي)! — للتحية والوداع اليومي.",
+"ex": "Hallo! – Tschüss, bis morgen!"
+},
+{
+"de": "Bitte. / Danke. / Guten Appetit!",
+"ar": "من فضلك / عفواً. / شكراً. / بالهناء والشفاء! — تعبيرات لباقة وموائد الطعام.",
+"ex": "Danke schön! – Bitte!"
+},
+{
+"de": "Wer sind Sie? / Wer bist du?",
+"ar": "مَن حضرتك؟ / مَن أنتَ أو أنتِ؟ — للسؤال عن هوية الشخص.",
+"ex": "Wer bist du? – Ich bin Anna."
+},
+{
+"de": "Wie heißen Sie? / Wie heißt du? – Ich heiße ...",
+"ar": "ما اسم حضرتك؟ / ما اسمك؟ – اسمي ... — للسؤال عن الاسم وتقديمه.",
+"ex": "Wie heißt du? – Ich heiße Ali. Und du?"
+},
+{
+"de": "Mein Name ist ...",
+"ar": "اسمي ... — صيغة أخرى للتعريف بالاسم.",
+"ex": "Mein Name ist Mario Martinez."
+},
+{
+"de": "Woher kommen Sie? / Woher kommst du? – Ich komme aus ...",
+"ar": "من أين تأتي حضرتك؟ / من أين تأتي أنت؟ – أنا آتي من ... — للسؤال عن البلد أو الموطن.",
+"ex": "Woher kommst du? – Ich komme aus Ägypten. – Ich auch!"
+},
+{
+"de": "Wo wohnen Sie? / Wo wohnst du? – Ich wohne in ...",
+"ar": "أين تسكن حضرتك؟ / أين تسكن أنت؟ – أنا أسكن في ... — للسؤال عن محل الإقامة.",
+"ex": "Wo wohnst du? – Ich wohne in Kairo."
+},
+{
+"de": "Welche Sprachen sprechen Sie? / Welche Sprachen sprichst du?",
+"ar": "ما اللغات التي تتحدثها حضرتك؟ / التي تتحدثها أنت؟ — للسؤال عن اللغات.",
+"ex": "Welche Sprachen sprichst du? – Ich spreche Arabisch, Deutsch und Englisch."
+},
+{
+"de": "Wie geht es Ihnen? / Wie geht es dir? / Wie geht es euch? / Wie geht's?",
+"ar": "كيف حال حضرتك؟ / كيف حالك؟ / كيف حالكم؟ / كيف الحال؟ — للسؤال عن الحال.",
+"ex": "Wie geht es dir? – Mir geht es gut, und dir?"
+},
+{
+"de": "Was machen Sie gern / Was machst du gern in der Freizeit?",
+"ar": "ماذا تحب أن تفعل في وقت الفراغ؟ — للسؤال عن الهوايات والأنشطة المفضلة.",
+"ex": "Was machst du gern in der Freizeit? – Ich spiele gern Fußball."
+},
+{
+"de": "Ich auch. / Interessant! / Toll! Super! / Wirklich?",
+"ar": "وأنا أيضاً. / مثير للاهتمام! / رائع! ممتاز! / حقاً؟ — ردود تفاعلية أثناء الحوار.",
+"ex": "Ich lerne jetzt Griechisch. – Interessant!"
+},
+{
+"de": "Stell dich vor, bitte! / Stellen Sie sich vor! / Freut mich!",
+"ar": "عرّف نفسك من فضلك! / عرّفوا أنفسكم! / تشرفت بمعرفتك! — لطلب التعريف بالنفس والترحيب.",
+"ex": "Stell dich vor, bitte! – Ich heiße Hissam. – Freut mich!"
+},
+{
+"de": "Das ist genug. / Ich verstehe das nicht. Noch einmal bitte!",
+"ar": "هذا يكفي. / أنا لا أفهم هذا. مرة أخرى من فضلك! — للطلب في الحوار أو الفهم.",
+"ex": "Ich verstehe das nicht. Noch einmal bitte!"
+}
+],
+"dialogues": [
+{
+"title": "Sich vorstellen und über Herkunft und Wohnort sprechen",
+"de": "A: Guten Tag! Wie heißen Sie?\nB: Guten Tag! Ich heiße Mario Martinez. Und wie heißen Sie?\nA: Mein Name ist Lena Weber. Woher kommen Sie?\nB: Ich komme aus Spanien. Und Sie?\nA: Ich komme aus Deutschland, aber ich wohne in Berlin. Wo wohnen Sie?\nB: Ich wohne in Madrid.\nA: Freut mich!",
+"ar": "أ: نهارك سعيد! ما اسم حضرتك؟\nب: نهارك سعيد! اسمي ماريو مارتينيث. وما اسم حضرتك؟\nأ: اسمي لينا فيبر. من أين تأتي حضرتك؟\nب: أنا آتي من إسبانيا. وحضرتك؟\nأ: أنا آتي من ألمانيا، لكنني أسكن في برلين. أين تسكن حضرتك؟\nب: أنا أسكن في مدريد.\nأ: تشرفت بمعرفتك!"
+},
+{
+"title": "Über Sprachen, Befinden und Hobbys in der Freizeit",
+"de": "A: Hallo! Wie geht es dir?\nB: Hallo! Mir geht es gut, danke. Und dir?\nA: Sehr gut! Welche Sprachen sprichst du?\nB: Ich spreche Arabisch und Deutsch. Und du?\nA: Ich spreche Deutsch, Englisch und ein bisschen Französisch.\nB: Was machst du gern in der Freizeit?\nA: Ich spiele gern Fußball und ich höre gern Musik. Und du?\nB: Ich koche gern und ich fotografiere gern.",
+"ar": "أ: مرحباً! كيف حالك؟\nب: مرحباً! أنا بخير، شكراً. وأنت؟\nأ: بخير جداً! ما اللغات التي تتحدثها؟\nب: أنا أتحدث العربية والألمانية. وأنت؟\nأ: أنا أتحدث الألمانية والإنجليزية وقليلاً من الفرنسية.\nب: ماذا تحب أن تفعل في وقت الفراغ؟\nأ: أحب أن ألعب كرة القدم وأحب أن أستمع إلى الموسيقى. وأنت؟\nب: أحب أن أطبخ وأحب أن أصوّر."
+}
+],
+"questions": [],
+"shortcuts": []
+}

@@ -1,0 +1,505 @@
+{
+"id": "k5",
+"code": "K5",
+"titleDe": "Kapitel 5: Essen und Trinken",
+"titleAr": "الطعام والشراب",
+"curriculumTopics": "Beliebte Speisen und Getränke, Essgewohnheiten, Lebensmittel, In der Küche, Im Restaurant, Spezialitäten, Verben: mögen, Höfliche Bitte (Ich hätte gern ...), Komposita, Nomen mit Adjektiven ohne Artikel (Nominativ und Akkusativ), Negation (kein- vs. nicht, Position von nicht), Präpositionen (seit), Wendungen mit sein (bekannt sein, beliebt sein, geöffnet sein, gesund sein)",
+"introAr": "في الدرس الخامس (Kapitel 5: Essen und Trinken) من مستوى A1+ يتعلم الطالب كيفية التحدث عن الأكلات والمشروبات النموذجية في بلده، وتسمية المواد الغذائية وأدوات المطبخ، وطلب الطعام والشراب في المطعم بصيغة مهذبة، ودفع الحساب، والتعبير عما يحبه وما لا يفضله، وفهم نصوص عن عادات الأكل ومطاعم وسلع مميزة مثل كرات موزارت.",
+"rules": [
+{
+"num": 1,
+"titleDe": "Verben: mögen und höfliche Bitte (Ich hätte gern ...)",
+"titleAr": "فعل الإعجاب / التفضيل (mögen) وصيغة الطلب المهذب (Ich hätte gern ...)",
+"deExplanation": "Das Verb „mögen“ drückt Vorlieben aus (z. B. für Speisen und Getränke). Im Singular hat es einen Vokalwechsel (ich mag, du magst, er/sie/es mag). Die Formen für ich und er/sie/es sind identisch. Für höfliche Bitten im Restaurant oder Café verwendet man die feste Wendung „Ich hätte gern ...“ (+ Akkusativ).",
+"arExplanation": "يُستخدم الفعل mögen للتعبير عن الإعجاب أو الحب للأشياء، خاصة الأطعمة والمشروبات (مثل: Ich mag Kaffee). في المفرد يتغير حرف العلة من ö إلى a وتتشابه صيغتا ich و er/sie/es (ich mag / er mag بدون أي نهاية). ولتقديم طلب مهذب جداً وراقٍ في المطعم أو المقهى نستخدم التعبير الثابت Ich hätte gern ... (أودّ لو أحصل على...) متبوعاً بالاسم في حالة النصب Akkusativ.",
+"satzbau": "Subjekt + mag / magst / mögen (Pos. 2) + Akkusativ-Ergänzung",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Ich",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "hätte gern",
+"labelAr": "صيغة الطلب المهذب (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "ein Wiener Schnitzel.",
+"labelAr": "المفعول به المنصوب (Akkusativ)"
+}
+],
+"ar": "أودّ من فضلك لو أحصل على شنيتزل فيينا."
+},
+"table": {
+"headers": [
+"الضمير",
+"تصريف mögen",
+"صيغة الطلب المهذب",
+"مثال من الدرس"
+],
+"rows": [
+[
+"ich",
+"mag",
+"Ich hätte gern ...",
+"Ich mag keinen Fisch. / Ich hätte gern einen Kaffee."
+],
+[
+"du",
+"magst",
+"Hättest du gern ...?",
+"Magst du Käse? / Hättest du einen Kaffee für mich?"
+],
+[
+"er / sie / es",
+"mag",
+"Er hätte gern ...",
+"Er mag Schokolade."
+],
+[
+"wir",
+"mögen",
+"Wir hätten gern ...",
+"Wir mögen Tee."
+],
+[
+"ihr",
+"mögt",
+"Ihr hättet gern ...",
+"Mögt ihr Pizza?"
+],
+[
+"sie / Sie",
+"mögen",
+"Sie hätten gern ...",
+"Österreicher mögen Kaffee und Tee."
+]
+]
+},
+"shortcut": "مع mögen: احفظ أن ich و er/sie/es يأخذان صيغة mag بدون نهاية؛ والطلب المهذب في المطعم دائماً: Ich hätte gern + Akkusativ.",
+"examples": [
+{
+"de": "Ich mag keinen Spinat und ich trinke gern Saft.",
+"ar": "أنا لا أحب السبانخ وأشرب العصير بسرور."
+},
+{
+"de": "Ich hätte gern ein Wiener Schnitzel und ein Glas Weißwein.",
+"ar": "أودّ الحصول على شنيتزل فيينا وكأس نبيذ أبيض."
+},
+{
+"de": "Österreicher mögen Kaffee und Tee.",
+"ar": "النمساويون يحبون القهوة والشاي."
+}
+]
+},
+{
+"num": 2,
+"titleDe": "Nomen: Komposita (Zusammengesetzte Nomen)",
+"titleAr": "الأسماء المركبة (Komposita) وتحديد أداة التعريف",
+"deExplanation": "Komposita entstehen durch die Kombination von zwei oder mehr Wörtern (z. B. Nomen + Nomen). Das letzte Nomen bestimmt immer das Genus (den Artikel) und den Plural des gesamten zusammengesetzten Wortes.",
+"arExplanation": "تتكون الأسماء المركبة في الألمانية من دمج كلمتين أو أكثر معاً لتكوين كلمة واحدة ذات معنى جديد، وهو أسلوب واسع الانتشار جداً في مصطلحات الأطعمة والمشروبات. القاعدة الذهبية هنا: الاسم الأخير هو الذي يحدد أداة التعريف (der / die / das) وشكل الجمع للكلمة المركبة بأكملها، مهما كان جنس الكلمات السابقة.",
+"satzbau": "Bestimmendes Wort (Nomen/Adjektiv) + Grundnomen (bestimmt den Artikel)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "extra",
+"de": "die Tomate + der Saft",
+"labelAr": "المكونات الأصلية"
+},
+{
+"role": "verb",
+"de": "=",
+"labelAr": "الدمج"
+},
+{
+"role": "rest",
+"de": "der Tomatensaft",
+"labelAr": "الأداة تتبع الاسم الأخير (der Saft)"
+}
+],
+"ar": "عصير الطماطم (أخذ أداة der لأن Saft مذكر)."
+},
+"table": {
+"headers": [
+"الكلمة الأولى",
+"الكلمة الأخيرة وأداتها",
+"الاسم المركب الناتج",
+"المعنى بالعربية"
+],
+"rows": [
+[
+"die Tomate",
+"der Saft",
+"der Tomatensaft",
+"عصير الطماطم"
+],
+[
+"der Apfel",
+"der Kuchen",
+"der Apfelkuchen",
+"كيك التفاح"
+],
+[
+"die Kartoffel",
+"die Suppe",
+"die Kartoffelsuppe",
+"شوربة البطاطس"
+],
+[
+"die Kartoffel",
+"der Salat",
+"der Kartoffelsalat",
+"سلطة البطاطس"
+],
+[
+"der Käse",
+"das Brötchen",
+"das Käsebrötchen",
+"خبز صمولي بالجبن"
+],
+[
+"der Fisch",
+"die Suppe",
+"die Fischsuppe",
+"شوربة السمك"
+]
+]
+},
+"shortcut": "العين دائماً على الكلمة الأخيرة: جنسها وأداتها هما جنس وأداة الكلمة المركبة كاملة.",
+"examples": [
+{
+"de": "die Tomate + der Saft = der Tomatensaft",
+"ar": "طماطم + عصير = عصير الطماطم."
+},
+{
+"de": "der Käse + der Kuchen = der Käsekuchen",
+"ar": "جبن + كيك = كيك الجبن."
+},
+{
+"de": "der Schinken + das Brötchen = das Schinkenbrötchen",
+"ar": "لانشون/لحم مقدد + خبز صغير = ساندوتش صمولي باللحم."
+}
+]
+},
+{
+"num": 3,
+"titleDe": "Nomen mit Adjektiven ohne Artikel: Nominativ und Akkusativ",
+"titleAr": "الأسماء مع الصفات بدون أداة (Nullartikel) في الرفع والنصب",
+"deExplanation": "Steht vor einem Nomen kein Artikel (Nullartikel), übernimmt das Adjektiv die Endung des bestimmten Artikels, um Genus und Kasus anzuzeigen. Im Nominativ: maskulin -er (französischer Käse), feminin -e (ungarische Salami), neutral -es (deutsches Brot), Plural -e (italienische Gerichte). Im Akkusativ ändert sich nur das Maskulinum zu -en (französischen Käse), die anderen bleiben gleich.",
+"arExplanation": "عندما يأتي الاسم موصوفاً بصفة بدون أي أداة قبله (وهذا شائع جداً مع الأطعمة والمشروبات مثل الحديث عن أنواع الجبن والخبز واللحوم)، تقوم الصفة بدور الأداة وتحمل نهايتها لتدل على النوع والحالة الإعرابية. في حالة الرفع Nominativ تأخذ الصفة: -er للمذكر (französischer Käse لأن أصله der)، و-e للمؤنث (ungarische Salami لأن أصله die)، و-es للمحايد (deutsches Brot لأن أصله das)، و-e للجمع (italienische Gerichte). أما في حالة النصب Akkusativ فالوحيد الذي يتغير هو المذكر فيأخذ -en (französischen Käse مثل den)، بينما تبقى بقية الأنواع بنفس النهايات.",
+"satzbau": "Subjekt / Akkusativ-Objekt: Adjektiv (mit Endung) + Nomen ohne Artikel",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Ich",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "esse",
+"labelAr": "الفعل (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "französischen Käse und deutsches Brot.",
+"labelAr": "مفعول به مذكر (-en) ومحايد (-es) بدون أداة"
+}
+],
+"ar": "أنا آكل جبناً فرنسياً وخبزاً ألمانياً."
+},
+"table": {
+"headers": [
+"الحالة الإعرابية",
+"مذكر (maskulin)",
+"مؤنث (feminin)",
+"محايد (neutral)",
+"جمع (Plural)"
+],
+"rows": [
+[
+"الأصل (مع أداة التعريف)",
+"der Käse",
+"die Salami",
+"das Brot",
+"die Gerichte"
+],
+[
+"Nominativ (بدون أداة)",
+"französischer Käse",
+"ungarische Salami",
+"deutsches Brot",
+"italienische Gerichte"
+],
+[
+"Akkusativ (بدون أداة)",
+"französischen Käse",
+"ungarische Salami",
+"deutsches Brot",
+"italienische Gerichte"
+]
+]
+},
+"shortcut": "بدون أداة: الصفة ترتدي نهاية أداة التعريف المقابلة (der -> -er، das -> -es، die -> -e)، وفي Akkusativ المذكر يصبح -en (مثل den).",
+"examples": [
+{
+"de": "Hier gibt es französischen Käse und deutsches Brot.",
+"ar": "يوجد هنا جبن فرنسي وخبز ألماني."
+},
+{
+"de": "Ein Glas italienischer Weißwein kostet 4,20 Euro.",
+"ar": "كأس من النبيذ الأبيض الإيطالي يكلف 4.20 يورو."
+},
+{
+"de": "Wir bestellen ungarische Salami und italienische Gerichte.",
+"ar": "نحن نطلب سلامي مجرية وأطباقاً إيطالية."
+}
+]
+},
+{
+"num": 4,
+"titleDe": "Negation: kein- vs. nicht und die Position von nicht",
+"titleAr": "النفي: التفرقة بين kein و nicht وموضع nicht في الجملة",
+"deExplanation": "„kein-“ verneint Nomen mit unbestimmtem Artikel oder Nomen ohne Artikel. „nicht“ verneint Sätze, Verben, Adjektive, Adverbien, lokale Angaben und Nomen mit bestimmtem Artikel oder Possessivartikel. Die Position von „nicht“ richtet sich nach dem zu verneinenden Element: am Satzende (bei Verben), vor Infinitiven, vor Adjektiven/Adverbien oder vor lokalen Angaben.",
+"arExplanation": "تُقسم أدوات النفي في الألمانية بوضوح: 1) kein: تُستخدم حصراً لنفي الأسماء المسبوقة بأداة تنكير (ein/eine) أو الأسماء المجردة من الأداة في الجمع أو الكميات (مثل: Ich trinke keinen Alkohol / Ich habe kein Messer). 2) nicht: تنفي الأفعال، الجمل، الصفات، الظروف، حروف الجر والأماكن، والأسماء المحددة بأداة تعريف أو ملكية (مثل: Ich trinke den Kaffee nicht). موضع nicht في الجملة: يأتي في نهاية الجملة لنفي الفعل البسيط (Ich esse den Salat nicht)، ويأتي قبل المصدر (Ich kann heute nicht kochen)، وقبل الصفات والظروف (Der Salat ist nicht lecker / Ich koche nicht gern)، وقبل عبارات المكان وحروف الجر (Wir fahren heute nicht nach Köln).",
+"satzbau": "Subjekt + Verb (Pos. 2) + ... + nicht (am Satzende ODER vor Adjektiv/Lokalangabe)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Ich",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "esse",
+"labelAr": "الفعل (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "den Salat",
+"labelAr": "المفعول المعرف بأداة"
+},
+{
+"role": "extra",
+"de": "nicht.",
+"labelAr": "أداة النفي nicht في نهاية الجملة"
+}
+],
+"ar": "أنا لا آكل هذه السلطة."
+},
+"table": {
+"headers": [
+"نوع النفي / العنصر المنفي",
+"الأداة / الموضع",
+"مثال من الدرس",
+"الترجمة العربية"
+],
+"rows": [
+[
+"اسم نكرة أو بدون أداة",
+"kein- قبل الاسم مباشرة",
+"Ich trinke keinen Alkohol. / Ich habe kein Messer.",
+"أنا لا أشرب كحوليات. / ليس معي سكين."
+],
+[
+"نفي الفعل (نهاية الجملة)",
+"nicht في نهاية الجملة",
+"Ich esse den Salat nicht. / Das Essen schmeckt nicht.",
+"أنا لا آكل السلطة. / الطعام ليس طيب المذاق."
+],
+[
+"قبل المصدر (Infinitiv)",
+"nicht قبل الفعل الأخير",
+"Ich kann heute nicht kochen.",
+"لا أستطيع الطبخ اليوم."
+],
+[
+"قبل الصفة أو الظرف",
+"nicht قبل الصفة/الظرف",
+"Der Salat ist nicht lecker. / Ich koche nicht gern.",
+"السلطة ليست لذيذة. / لا أطبخ برغبة."
+],
+[
+"قبل شبه الجملة والمكان",
+"nicht قبل حرف الجر",
+"Wir fahren heute nicht nach Köln.",
+"نحن لا نسافر اليوم إلى كولونيا."
+]
+]
+},
+"shortcut": "اسم نكرة أو غير معرّف = kein-؛ فعل أو صفة أو مكان أو اسم معرّف بـ der/die/das = nicht.",
+"examples": [
+{
+"de": "Ich trinke keinen Alkohol, aber ich trinke den Kaffee nicht.",
+"ar": "أنا لا أشرب الكحول، لكنني لن أشرب هذه القهوة."
+},
+{
+"de": "Der Salat ist nicht lecker und Süßwaren sind nicht gesund.",
+"ar": "السلطة ليست لذيذة والحلويات ليست صحية."
+},
+{
+"de": "Ich kann heute nicht kochen, wir fahren nicht nach Köln.",
+"ar": "لا يمكنني الطبخ اليوم، ونحن لن نسافر إلى كولونيا."
+}
+]
+},
+{
+"num": 5,
+"titleDe": "Präpositionen (seit) und feste Wendungen mit „sein“",
+"titleAr": "حرف الجر (seit) والتعبيرات الثابتة مع فعل الكينونة sein",
+"deExplanation": "Die Präposition „seit“ drückt einen Zeitpunkt oder Zeitraum in der Vergangenheit aus, der bis in die Gegenwart andauert. Feste Wendungen mit „sein“ verbinden das Hilfsverb sein mit Prädikatsadjektiven: bekannt sein (für), beliebt sein, geöffnet sein, gesund sein.",
+"arExplanation": "حرف الجر seit يعني «منذ»، ويدل على حدث بدأ في الماضي وما زال مستمراً حتى الوقت الحاضر في صيغة المضارع (مثل: Seit 1890 produziert die Konditorei Mozartkugeln). كما يحتوي الدرس على تعبيرات وصفية بالغة الأهمية تستخدم مع فعل sein: bekannt sein für (مشهور بـ)، beliebt sein (محبوب / شائع الإقبال عليه)، geöffnet sein (مفتوح للزبائن)، gesund sein (صحي / مفيد للصحة).",
+"satzbau": "Subjekt + ist / sind (Pos. 2) + Adjektiv-Prädikat (bekannt / beliebt / geöffnet / gesund)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Die Schweiz",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "ist",
+"labelAr": "الفعل sein (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "für Käse und Schokolade",
+"labelAr": "شبه الجملة المجرورة"
+},
+{
+"role": "extra",
+"de": "bekannt.",
+"labelAr": "الصفة المكملة للتعبير الثابت"
+}
+],
+"ar": "سويسرا مشهورة بالجبن والشوكولاتة."
+},
+"table": {
+"headers": [
+"التعبير / الحرف",
+"المعنى",
+"مثال تطبيقي من الدرس",
+"الترجمة العربية"
+],
+"rows": [
+[
+"seit",
+"منذ (حدث مستمر)",
+"Toblerone gibt es seit 1908. / Seit 1890 produziert die Konditorei Mozartkugeln.",
+"شوكولاتة توبليرون موجودة منذ 1908."
+],
+[
+"bekannt sein für",
+"مشهور بـ",
+"Die Schweiz ist für Käse und Schokolade bekannt.",
+"سويسرا مشهورة بالجبن والشوكولاتة."
+],
+[
+"beliebt sein",
+"محبوب / ذو شعبية",
+"Mozartkugeln sind in Österreich sehr beliebt.",
+"كرات موزارت محبوبة جداً في النمسا."
+],
+[
+"geöffnet sein",
+"مفتوح (أوقات العمل)",
+"Das Restaurant ist von 12.00 bis 23.00 Uhr geöffnet.",
+"المطعم مفتوح من 12:00 حتى 23:00."
+],
+[
+"gesund sein",
+"صحي / مفيد",
+"Gemüse ist gesund, Süßwaren sind nicht gesund.",
+"الخضار صحي، بينما الحلويات ليست صحية."
+]
+]
+},
+"shortcut": "seit = منذ (المضارع مستمر)؛ ومع sein: معروف بـ = bekannt für، محبوب = beliebt، مفتوح = geöffnet، صحي = gesund.",
+"examples": [
+{
+"de": "Toblerone gibt es seit 1908.",
+"ar": "توبليرون موجودة منذ عام 1908."
+},
+{
+"de": "Gummibärchen sind in Deutschland sehr beliebt.",
+"ar": "حلوى الجيلي (الدببة المطاطية) محبوبة جداً في ألمانيا."
+},
+{
+"de": "Das Restaurant ist dienstags bis sonntags geöffnet.",
+"ar": "المطعم مفتوح من الثلاثاء إلى الأحد."
+}
+]
+}
+],
+"structures": [
+{
+"de": "Ich hätte gern (ein Wiener Schnitzel) / Ich möchte bitte ... / Ich nehme ...",
+"ar": "أودّ لو أحصل على ... / أريد من فضلك ... / سآخذ ... — يُستخدم لطلب الأطعمة والمشروبات في المطعم والمقهى بأسلوب مهذب.",
+"ex": "Ich hätte gern ein Wiener Schnitzel und einen Salat als Vorspeise."
+},
+{
+"de": "Kann ich bitte (das Salz / ein Wasser) haben? / Hättest du vielleicht ... für mich?",
+"ar": "هل يمكنني الحصول على (الملح / ماء) من فضلك؟ / هل لديك ... من أجلي؟ — يُستخدم لصياغة الرجاء والطلب الودي والرد عليه.",
+"ex": "Kann ich bitte das Salz haben? – Ja, natürlich, hier bitte."
+},
+{
+"de": "Guten Appetit! – Danke, gleichfalls! / Prost! / Zum Wohl!",
+"ar": "شهية طيبة! – شكراً، ولكم بالمثل! / في صحتك (نخبك)! — يُستخدم عند بدء تناول الطعام وتبادل نخب المشروبات.",
+"ex": "Guten Appetit! – Danke, gleichfalls!"
+},
+{
+"de": "Ich möchte bitte zahlen/bezahlen. / Die Rechnung bitte. / Zusammen oder getrennt?",
+"ar": "أريد أن أدفع الحساب من فضلك. / الحساب لو سمحت. / معاً أم منفصلين؟ — يُستخدم لطلب الفاتورة وتحديد طريقة الدفع في المطعم.",
+"ex": "Die Rechnung bitte. Wir möchten getrennt zahlen."
+},
+{
+"de": "Wie schmeckt (das Schnitzel)? – Es schmeckt sehr gut / ausgezeichnet / nicht gut.",
+"ar": "كيف تجد مذاق ...؟ – طعمه لذيذ جداً / ممتاز / ليس جيداً. — يُستخدم للاستفسار عن طعم الوجبة وإبداء الرأي فيها.",
+"ex": "Wie schmeckt das Schnitzel? – Es schmeckt ausgezeichnet!"
+},
+{
+"de": "Ich möchte gern einen Tisch für (vier Personen) reservieren.",
+"ar": "أودّ حجز طاولة لـ (أربعة أشخاص). — يُستخدم لحجز طاولة مسبقاً في المطعم.",
+"ex": "Ich möchte gern einen Tisch für vier Personen für heute Abend reservieren."
+},
+{
+"de": "Was isst/trinkst du gern zum Frühstück / zu Mittag / am Abend? – Zum Frühstück esse ich ...",
+"ar": "ماذا تحب أن تأكل/تشرب في وجبة الإفطار / الغداء / المساء؟ — يُستخدم للحديث عن عادات الطعام اليومية.",
+"ex": "Zum Frühstück esse ich gern Brot mit Käse und trinke einen Tee."
+},
+{
+"de": "Am liebsten esse ich ... / Ich mag ... lieber als ... / Fleisch esse ich eher selten.",
+"ar": "أكثر ما أحب أكله هو ... / أفضل ... على ... / آكل اللحم نادراً. — يُستخدم لبيان درجات التفضيل وتكرار تناول الأطعمة.",
+"ex": "Ich esse gern Pasta, aber am liebsten esse ich orientalisches Essen."
+}
+],
+"dialogues": [
+{
+"title": "Im Restaurant und Wünsche – حجز وطلب الوجبات والتعليق على الطعم ودفع الفاتورة",
+"de": "Gast: Guten Abend! Ich möchte gern einen Tisch für zwei Personen reservieren. Haben Sie einen freien Tisch?\nKellner: Guten Abend! Ja, natürlich, hier bitte. Was möchten Sie bestellen?\nGast A: Als Vorspeise nehme ich die Hühnersuppe und danach hätte ich gern ein Wiener Schnitzel mit Kartoffeln.\nGast B: Und ich esse ein Steak mit Salat und trinke ein Glas italienischen Weißwein.\nKellner: Sehr gern. Guten Appetit!\nGast A & B: Danke, gleichfalls! Prost!\n...\nKellner: Hat es Ihnen geschmeckt? Wie war das Essen?\nGast A: Danke, das Essen schmeckt ausgezeichnet! Wir möchten bitte zahlen.\nKellner: Gern. Zusammen oder getrennt?\nGast B: Zusammen, bitte. Die Rechnung, bitte.",
+"ar": "الضيف: مساء الخير! أود حجز طاولة لشخصين. هل لديكم طاولة شاغرة؟\nالنادل: مساء الخير! نعم بكل تأكيد، تفضلا هنا. ماذا تحبون أن تطلبوا؟\nالضيف (أ): كمقبلات سآخذ شوربة الدجاج، وبعد ذلك أود الحصول على شنيتزل فيينا مع البطاطس.\nالضيف (ب): وأنا سآكل ستيك مع السلطة وسأشرب كأساً من النبيذ الأبيض الإيطالي.\nالنادل: بكل سرور. شهية طيبة!\nالضيفان: شكراً، ولكم بالمثل! في صحتك!\n...\nالنادل: هل أعجبكم الطعام؟ كيف كان الأكل؟\nالضيف (أ): شكراً، الطعام طعمه ممتاز! نود أن ندفع الحساب من فضلك.\nالنادل: بكل سرور. معاً أم منفصلين؟\nالضيف (ب): معاً لو سمحت. الفاتورة من فضلك."
+},
+{
+"title": "Über Essgewohnheiten berichten – عادات الأكل والوجبات اليومية والمفضلة",
+"de": "Ahmed: Hallo Hossam! Was isst du normalerweise gern zum Frühstück?\nHossam: Hallo Ahmed! Zum Frühstück esse ich gern ein Brötchen mit Butter und Marmelade, und dazu trinke ich Kaffee. Und du?\nAhmed: Ich esse gern Brot mit Käse und trinke schwarzen Tee. Was isst man in Deutschland und Österreich zu Mittag?\nHossam: Viele Deutsche essen mittags in der Kantine Currywurst oder schnelle Gerichte, und in Österreich isst man gern Schnitzel. Am liebsten essen viele Leute Fleisch oder Nudeln mit Soße.\nAhmed: Und was gibt es am Abend?\nHossam: Abends isst man traditionell kalt: Brot mit Käse oder Wurst. Ich esse gern Pizza, aber am liebsten esse ich orientalisches Essen wie Falafel und Hummus. Fisch esse ich eher selten und Süßigkeiten nur wenig.",
+"ar": "أحمد: مرحباً حسام! ماذا تحب أن تأكل عادة في وجبة الإفطار؟\nحسام: مرحباً أحمد! في الإفطار أحب أكل خبز صمولي مع الزبدة والمربى، وأشرب معه القهوة. وأنت؟\nأحمد: أنا أحب أكل الخبز مع الجبن وأشرب الشاي الأسود. وماذا يأكل الناس في ألمانيا والنمسا في الغداء؟\nحسام: كثير من الألمان يأكلون ظهراً في مقصف العمل (الكانتين) سجق الكاري أو وجبات سريعة، وفي النمسا يفضلون أكل الشنيتزل. وأكثر ما يفضله الكثيرون هو اللحم أو المكرونة مع الصوص.\nأحمد: وماذا يتناولون في المساء؟\nحسام: في المساء يأكل الناس تقليدياً وجبة خفيفة باردة: خبزاً مع الجبن أو السجق. أنا أحب أكل البيتزا، لكن المفضل لديّ هو الأكل الشرقي كالفلافل والحمص. والسمك آكله نادراً، والحلويات بنسبة قليلة جداً."
+},
+{
+"title": "Bitten in der Küche – طلب الأدوات والأشياء داخل المطبخ",
+"de": "A: Ich koche jetzt das Abendessen, aber ich brauche ein Messer. Hast du eins?\nB: Tut mir leid, ich habe hier kein Messer. Aber hier sind die Gabel und der Löffel.\nA: Danke. Kann ich bitte auch das Salz und den Pfeffer haben?\nB: Ja, natürlich, hier bitte! Möchtest du auch Milch für die Soße?\nA: Nein danke, ich brauche keine Milch mehr. Holst du mir bitte einen großen Teller und die Pfanne?\nB: Einen Moment, ich bringe sie dir sofort aus dem Schrank.",
+"ar": "أ: أنا أطبخ العشاء الآن، لكنني أحتاج إلى سكين. هل لديك واحد؟\nب: يؤسفني ذلك، ليس لديّ سكين هنا. ولكن ها هي الشوكة والملعقة.\nأ: شكراً. هل يمكنني أيضاً أخذ الملح والفلفل لو سمحت؟\nب: نعم بالطبع، تفضل ها هما! هل تريد أيضاً حليباً من أجل الصلصة؟\nأ: لا شكراً، لا أحتاج إلى حليب إضافي. هل تحضر لي من فضلك طبقاً كبيراً والمقلاة؟\nب: لحظة واحدة، سأحضرهما لك فوراً من الخزانة."
+},
+{
+"title": "Spezialitäten und Über ein Restaurant berichten – كرات موزارت ومطعم شنيتزل بارادايس",
+"de": "Das Restaurant heißt „Schnitzelparadies“. Es ist dienstags bis sonntags von 12.00 bis 23.00 Uhr geöffnet. Man kann dort leckere Schnitzel essen, und auf der Speisekarte stehen verschiedene Gerichte mit Schnitzel und Salaten. Neben Restaurants gibt es berühmte Spezialitäten: Mozartkugeln sind in Österreich sehr beliebt. Mozartkugeln gibt es seit 1890, und der Erfinder war Paul Fürst. Die Spezialität hat den Namen von Wolfgang Amadeus Mozart. Die Firma Fürst produziert die Mozartkugeln noch heute, und man kann originale Mozartkugeln nur in Salzburg kaufen. Ebenso ist die Schweiz weltweit für Käse und Schokolade bekannt, und Toblerone gibt es schon seit 1908.",
+"ar": "المطعم اسمه «جنة الشنيتزل» (Schnitzelparadies). وهو مفتوح من الثلاثاء إلى الأحد من الساعة 12:00 حتى 23:00. يمكن للمرء هناك تناول شنيتزل لذيذ، وتضم قائمة الطعام أطباقاً متنوعة مع الشنيتزل والسلطات. وإلى جانب المطاعم توجد أكلات مميزة مشهورة: كرات موزارت (Mozartkugeln) محبوبة جداً في النمسا. كرات موزارت موجودة منذ عام 1890، وكان مبتكرها هو بول فورست. وحملت هذه الحلوى اسمها تيمناً بالموسيقار فولفغانغ أماديوس موزارت. وتنتج شركة فورست كرات موزارت حتى اليوم، ولا يمكن شراء كرات موزارت الأصلية إلا في مدينة سالزبورغ. كما تشتهر سويسرا عالمياً بالجبن والشوكولاتة، وشوكولاتة توبليرون موجودة بالفعل منذ عام 1908."
+}
+],
+"questions": [],
+"shortcuts": []
+}

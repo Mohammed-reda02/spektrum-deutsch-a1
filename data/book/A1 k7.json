@@ -1,0 +1,289 @@
+{
+    "id": "k7",
+"code": "K7",
+"titleDe": "Kapitel 7: Unterwegs",
+"titleAr": "في الطريق / أثناء السفر",
+"curriculumTopics": "Verkehrsmittel und Verkehr, Verkehrsberichte, Jahreszeiten, Monate und Wetter, Länder und beliebte Reiseziele, Urlaub, Nomen und Artikel im Dativ, Personalpronomen und Possessivartikel im Dativ, Lokalangaben und Richtungsangaben (mit, nach, zu, auf, in), Verben mit Dativ, Verben: wollen und weiterfahren (Präsens und Perfekt)",
+"introAr": "في الدرس السابع (Kapitel 7: Unterwegs) من مستوى A1+ يتعلم الطالب كيفية التحدث عن وسائل المواصلات وحركة المرور، وفهم التقارير المرورية وجداول الرحلات والمواعيد في محطة القطار والمطار، والحديث عن فصول السنة والشهور وحالة الطقس، والتخطيط للإجازة والرحلات والتعبير عن الرغبات، واستخدام حالة المجرور (Dativ) مع الأسماء والضمائر وحروف الجر بدقة متناهية.",
+"rules": [
+{
+"num": 1,
+"titleDe": "Nomen und Artikel im Dativ (der 3. Fall)",
+"titleAr": "الأسماء وأدوات التعريف والتنكير والنفي في حالة المجرور (Dativ)",
+"deExplanation": "Der Dativ antwortet auf die Frage „Wem?“ (oder nach bestimmten Präpositionen wie „mit“ auf „Womit?“). Im Dativ ändern sich die Artikel: Maskulinum und Neutrum erhalten „dem“ (unbestimmt: „einem“, negativ: „keinem“); Femininum erhält „der“ (unbestimmt: „einer“, negativ: „keiner“); der Plural erhält „den“ (negativ: „keinen“) und die meisten Nomen im Plural bekommen die Endung „-n“ (z. B. den Kindern / den Zügen).",
+"arExplanation": "حالة المجرور (Der Dativ) هي الحالة الإعرابية الثالثة في اللغة الألمانية وتجيب غالباً عن السؤال «Wem?» (لمن؟) أو «Womit?» (بماذا؟ مع وسائل المواصلات بعد حرف الجر mit). تتغير أدوات الأسماء في حالة Dativ كالتالي: المذكر والمحايد يتحولان إلى dem (وفي التنكير einem، وفي النفي keinem)؛ المؤنث يتحول إلى der (وفي التنكير einer، وفي النفي keiner)؛ أما الجمع فيأخذ أداة التعريف den (وفي النفي keinen)، وقاعدة ذهبية في الجمع: يُضاف حرف -n إلى نهاية الاسم الجمع نفسه إذا لم يكن ينتهي بـ -n أو -s أصلاً (مثل: den Kindern / den Fahrrädern).",
+"satzbau": "Subjekt + Verb (Pos. 2) + Dativ-Objekt (dem / der / einem / einer ...) + Rest",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Wir", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "fahren", "labelAr": "الفعل المصرف (Pos. 2)" },
+{ "role": "rest", "de": "mit dem Zug.", "labelAr": "حرف الجر mit + اسم مذكر في Dativ (dem Zug)" }
+],
+"ar": "نحن نسافر بالقطار."
+},
+"table": {
+"headers": ["النوع / الحالة", "مذكر (maskulin)", "مؤنث (feminin)", "محايد (neutral)", "جمع (Plural)"],
+"rows": [
+["Nominativ (أصل الرفع)", "der Zug", "die Bahn", "das Auto", "die Verkehrsmittel"],
+["Akkusativ (النصب)", "den Zug", "die Bahn", "das Auto", "die Verkehrsmittel"],
+["Dativ (معرفة bestimmt)", "dem Zug", "der Bahn", "dem Auto", "den Verkehrsmitteln (+n)"],
+["Dativ (نكرة unbestimmt)", "einem Zug", "einer Bahn", "einem Auto", "— Verkehrsmitteln (+n)"],
+["Dativ (نفي negativ)", "keinem Zug", "keiner Bahn", "keinem Auto", "keinen Verkehrsmitteln (+n)"]
+]
+},
+"shortcut": "في الـ Dativ: المذكر والمحايد يأخذان dem (أو einem)؛ المؤنث يأخذ der (أو einer)؛ والجمع يأخذ den + n على الاسم.",
+"examples": [
+{
+"de": "Wir fahren mit dem Zug und mit der Bahn.",
+"ar": "نحن نسافر بالقطار وبالترام/مترو الضواحي."
+},
+{
+"de": "Ich fahre mit einem Auto und Peter hilft den Kindern.",
+"ar": "أنا أسافر بسيارة وبيتر يساعد الأطفال."
+},
+{
+"de": "Die Menschen stehen mit ihren Autos im Stau.",
+"ar": "يقف الناس بسياراتهم في الازدحام المروري."
+}
+]
+},
+{
+"num": 2,
+"titleDe": "Personalpronomen und Possessivartikel im Dativ",
+"titleAr": "الضمائر الشخصية وضمائر الملكية في حالة المجرور (Dativ)",
+"deExplanation": "Personalpronomen und Possessivartikel passen sich im Dativ an. Personalpronomen: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen. Possessivartikel erhalten im Dativ die Endungen des bestimmten Artikels: Maskulinum/Neutrum: -em (meinem, deinem, seinem, ihrem, unserem, eurem, Ihrem); Femininum: -er (meiner, deiner, seiner, ihrer, unserer, eurer, Ihrer); Plural: -en + Nomen-Endung -n (meinen Kindern, euren Fahrrädern).",
+"arExplanation": "تتغير الضمائر الشخصية تماماً في حالة Dativ لتصبح: mir (لي)، dir (لك)، ihm (له/للمحايد)، ihr (لها)، uns (لنا)، euch (لكم)، ihnen (لهم)، Ihnen (لحضرتك/لحضراتكم). أما ضمائر الملكية (Possessivartikel) فتأخذ نهايات أداة التعريف في Dativ تماماً: -em للمذكر والمحايد (meinem Bruder / meinem Auto)، و -er للمؤنث (meiner Schwester / meiner Mutter)، و -en للجمع مع إضافة -n للاسم (meinen Freunden / euren Fahrrädern). وانتبه لتغير شكل euer مع المؤنث والجمع إلى eurer و euren.",
+"satzbau": "Subjekt + Verb (Pos. 2) + Dativpronomen / Possessivartikel im Dativ + Rest",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Das Lied", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "gefällt", "labelAr": "فعل يطلب Dativ في Pos. 2" },
+{ "role": "rest", "de": "mir sehr.", "labelAr": "ضمير شخصي في Dativ (mir) + ظرف" }
+],
+"ar": "الأغنية تعجبني كثيراً."
+},
+"table": {
+"headers": ["الضمير", "الضمير في Dativ", "مذكر/محايد ملكية (Dativ)", "مؤنث ملكية (Dativ)", "جمع ملكية (Dativ)"],
+"rows": [
+["ich", "mir", "meinem Bruder / Auto", "meiner Schwester", "meinen Freunden (+n)"],
+["du", "dir", "deinem Bruder / Auto", "deiner Schwester", "deinen Freunden (+n)"],
+["er / es", "ihm", "seinem Bruder / Auto", "seiner Schwester", "seinen Freunden (+n)"],
+["sie (مفرد)", "ihr", "ihrem Bruder / Auto", "ihrer Schwester", "ihren Freunden (+n)"],
+["wir", "uns", "unserem Bruder / Auto", "unserer Schwester", "unseren Freunden (+n)"],
+["ihr", "euch", "eurem Bruder / Auto", "eurer Schwester", "euren Freunden (+n)"],
+["sie (جمع)", "ihnen", "ihrem Bruder / Auto", "ihrer Schwester", "ihren Freunden (+n)"],
+["Sie (احترام)", "Ihnen", "Ihrem Bruder / Auto", "Ihrer Schwester", "Ihren Freunden (+n)"]
+]
+},
+"shortcut": "ضمائر Dativ الملكية: المذكر والمحايد ينتهيان بـ -em (مثل dem)، المؤنث ينتهي بـ -er (مثل der)، والجمع ينتهي بـ -en + n على الاسم.",
+"examples": [
+{
+"de": "Ich helfe meinem Bruder und danke dir für die Hilfe.",
+"ar": "أنا أساعد أخي وأشكرك على المساعدة."
+},
+{
+"de": "Fahrt ihr mit euren Fahrrädern? – Ja, Susi fährt mit ihrem Motorrad.",
+"ar": "هل تسافرون بدراجاتكم؟ – نعم، وزوزي تسافر بدراجتها النارية."
+},
+{
+"de": "Das Auto gehört meinem Vater und das Buch gefällt mir.",
+"ar": "السيارة ملك لأبي والكتاب يعجبني."
+}
+]
+},
+{
+"num": 3,
+"titleDe": "Präpositionen mit Dativ und Akkusativ (Lokalangaben: Wo? vs. Wohin?)",
+"titleAr": "حروف الجر المكانية: السؤال عن المكان الثابت (Wo? + Dativ) والاتجاه (Wohin? + Akkusativ/Dativ)",
+"deExplanation": "Präpositionen steuern feste Fälle: 1. „mit“ steht immer mit Dativ (Verkehrsmittel: mit dem Auto/Zug/Bus/Fahrrad; mit der Bahn/Fähre). 2. Lokale Richtungsangaben (Wohin?): „nach“ + Dativ ohne Artikel (Länder ohne Artikel wie nach Deutschland/Italien, Städte wie nach Berlin, nach Hause); „zu“ + Dativ (zu dem = zum Bahnhof/Flughafen/Arzt, zu der = zur Arbeit); „in“ + Akkusativ (Länder mit Artikel wie in die Türkei/Schweiz, in die Bibliothek); „auf“ + Akkusativ (auf die Insel Kreta). 3. Feste Ortsangaben (Wo?): „in“ + Dativ (in der S-Bahn, in dem = im Zug/Winter/Januar). 4. „für“ steht immer mit Akkusativ.",
+"arExplanation": "تحدد حروف الجر الحالة الإعرابية بدقة: 1) حرف الجر mit يأخذ دائماً Dativ؛ ويستخدم مع جميع وسائل المواصلات (mit dem Zug / mit dem Auto / mit der Bahn / mit dem Fahrrad). 2) لتحديد الوجهة والاتجاه (Wohin?): نستخدم nach مع المدن والدول غير المسبوقة بأداة (nach Italien / nach Berlin) ومع (nach Hause إلى البيت)؛ ونستخدم zu مع الأشخاص أو الأماكن داخل المدينة وتندمج: zu + dem = zum (zum Bahnhof / zum Arzt) و zu + der = zur (zur Arbeit)؛ ونستخدم in + Akkusativ مع الدول ذات الأداة (in die Schweiz / in die Türkei) أو الدخول لأماكن (in die Bibliothek)؛ ونستخدم auf + Akkusativ مع الجزر (auf die Insel). 3) لتحديد مكان الوجود الثابت (Wo?): نستخدم in + Dativ وتندمج in + dem = im (im Zug / im Hotel / im Januar / im Winter) ومع المؤنث in der S-Bahn. 4) حرف für يأخذ دائماً Akkusativ (Fahrkarten für den Zug).",
+"satzbau": "Subjekt + Verb (Pos. 2) + Präposition (mit / zu / nach / in / auf) + Dativ / Akkusativ",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Ich", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "fahre", "labelAr": "الفعل المصرف (Pos. 2)" },
+{ "role": "rest", "de": "mit dem Bus", "labelAr": "وسيلة المواصلات (mit + Dativ: dem Bus)" },
+{ "role": "extra", "de": "zum Bahnhof.", "labelAr": "الوجهة (zu + Dativ: zum = zu dem Bahnhof)" }
+],
+"ar": "أنا أسافر بالحافلة إلى محطة القطار."
+},
+"table": {
+"headers": ["حرف الجر", "الحالة الإعرابية", "الاستخدام والسياق", "أمثلة واضحة من الدرس"],
+"rows": [
+["mit", "+ Dativ دائماً", "وسائل المواصلات والمرافقة", "mit dem Auto, mit dem Zug, mit der Bahn, mit dem Fahrrad"],
+["nach", "+ Dativ (بدون أداة)", "مدن، دول بدون أداة، وإلى البيت", "nach Spanien, nach Berlin, nach Italien, nach Hause"],
+["zu (zum / zur)", "+ Dativ دائماً", "الذهاب لأشخاص أو منشآت ومحطات", "zum Bahnhof (zu dem), zum Arzt, zur Arbeit (zu der)"],
+["in (ins / im)", "+ Akkusativ (اتجاه) / + Dativ (ثبات)", "دول بأداة أو أماكن وشهور وفصول", "in die Schweiz (Akk.), im Zug (Dat.), im Winter / im Januar (Dat.)"],
+["auf", "+ Akkusativ", "الجزر المفتوحة والأسطح", "auf die Insel Kreta, auf den Parkplatz"],
+["für", "+ Akkusativ دائماً", "الغرض / التذاكر لمواصلة معينة", "Fahrkarten für den Zug sind teuer."]
+]
+},
+"shortcut": "مواصلات = mit dem/der؛ مدن ودول بلا أداة = nach؛ أشخاص ومحطات = zum/zur؛ دول ذات أداة = in die؛ فصول وشهور ومكان القطار = im.",
+"examples": [
+{
+"de": "Wir fahren mit dem Zug nach Österreich und im Sommer in die Schweiz.",
+"ar": "نحن نسافر بالقطار إلى النمسا وفي الصيف إلى سويسرا."
+},
+{
+"de": "Ich fahre zur Arbeit und danach zum Bahnhof.",
+"ar": "أنا أسافر إلى العمل وبعد ذلك إلى محطة القطار."
+},
+{
+"de": "Ich lese in der S-Bahn und im Januar schneit es.",
+"ar": "أنا أقرأ في قطار الضواحي وفي يناير تتساقط الثلوج."
+}
+]
+},
+{
+"num": 4,
+"titleDe": "Verben: wollen und weiterfahren (Präsens und Perfekt)",
+"titleAr": "الأفعال: الفعل الناقص wollen (يريد / ينوي) وفعل weiterfahren في المضارع والماضي",
+"deExplanation": "Das Modalverb „wollen“ drückt Absichten und feste Pläne aus (z. B. für den Urlaub). Im Singular gilt: ich will, du willst, er/sie/es will. Das Hauptverb steht im Infinitiv am Satzende. Das trennbare Verb „weiterfahren“ trennt sich im Präsens (der Bus fährt nicht weiter) und bildet das Perfekt mit sein: „ist weitergefahren“.",
+"arExplanation": "يُستخدم الفعل الناقص wollen للتعبير عن الإرادة والنية المسبقة والخطط القاطعة (خاصة مع العطلات والسفر). تصريفه في المفرد شاذ: ich will، du willst، er/sie/es will (لاحظ أن ich و er/sie/es متطابقان تماماً وبدون أي نهاية)، ويأتي الفعل الأساسي في المصدر في نهاية الجملة تماماً (Susi will nach Spanien fahren). أما الفعل المنفصل weiterfahren (مواصلة السير/القيادة) فينفصل في المضارع (fährt weiter) ويكون ماضيه المركب Perfekt باستخدام الفعل المساعد sein لأنه فعل حركة (ist weitergefahren).",
+"satzbau": "Subjekt + will / willst / wollen (Pos. 2) + Mittelfeld + Infinitiv (Satzende)",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Susi", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "will", "labelAr": "الفعل الناقص wollen مصرف في Pos. 2" },
+{ "role": "rest", "de": "im Sommer nach Spanien", "labelAr": "الزمان والوجهة (Mittelfeld)" },
+{ "role": "extra", "de": "fahren.", "labelAr": "الفعل الأساسي في المصدر في نهاية الجملة" }
+],
+"ar": "سوزي تريد السفر في الصيف إلى إسبانيا."
+},
+"table": {
+"headers": ["الضمير", "تصريف wollen", "تصريف weiterfahren (المضارع)", "صيغة Perfekt في الماضي"],
+"rows": [
+["ich", "will", "fahre weiter", "Ich bin weitergefahren."],
+["du", "willst", "fährst weiter", "Du bist weitergefahren."],
+["er / sie / es", "will", "fährt weiter", "Der Bus ist nicht weitergefahren."],
+["wir", "wollen", "fahren weiter", "Wir sind weitergefahren."],
+["ihr", "wollt", "fahrt weiter", "Ihr seid weitergefahren."],
+["sie / Sie", "wollen", "fahren weiter", "Sie sind weitergefahren."]
+]
+},
+"shortcut": "مع wollen: ich will و er will بدون نهاية؛ والمصدر في آخر الجملة. ومع weiterfahren في الماضي: ist weitergefahren مع sein.",
+"examples": [
+{
+"de": "Wohin willst du fahren? – Ich will nach Italien fahren.",
+"ar": "إلى أين تريد أن تسافر؟ – أريد السفر إلى إيطاليا."
+},
+{
+"de": "Der Bus fährt nicht weiter, alle Fahrgäste müssen aussteigen.",
+"ar": "الحافلة لن تواصل السير، ويجب على جميع الركاب النزول."
+},
+{
+"de": "Wie lange wollt ihr in Bayern bleiben?",
+"ar": "كم من الوقت تريدون البقاء في بافاريا؟"
+}
+]
+},
+{
+"num": 5,
+"titleDe": "Wetter- und Zeitstrukturen (Es ist ..., Die Sonne scheint, Es regnet/schneit)",
+"titleAr": "تراكيب الطقس والفصول والشهور والتعبيرات غير الشخصية (Es)",
+"deExplanation": "Wetterphänomene werden oft mit dem unpersönlichen Pronomen „es“ ausgedrückt: „Es ist kalt/warm/heiß/windig/neblig“, „Es regnet“ (Perfekt: es hat geregnet), „Es schneit“ (Perfekt: es hat geschneit) oder mit echtem Subjekt: „Die Sonne scheint“ (Perfekt: die Sonne hat geschienen). Monate und Jahreszeiten stehen mit „im“ (im Winter, im Sommer, im Mai, im Januar).",
+"arExplanation": "تُصاغ معظم جمل الطقس في الألمانية باستخدام الفاعل المحايد غير الشخصي «es»: فنقول es ist + الصفة (Es ist kalt بارد / warm دافئ / heiß حار / windig عاصف / neblig ضبابي)، ونستخدم أفعال الطقس الخاصة: es regnet (تمطر، وماضيها es hat geregnet)، و es schneit (تثلج، وماضيها es hat geschneit)، أو بفاعل صريح مثل Die Sonne scheint (الشمس تشرق، وماضيها die Sonne hat geschienen). وتأتي جميع فصول السنة الاثني عشر وشهور السنة مسبوقة بحرف الجر المدمج «im» (im Frühling / im Sommer / im Herbst / im Winter / im Mai / im Januar).",
+"satzbau": "Es (Pos. 1) + Verb (Pos. 2) + Adjektiv / Rest  ODER  Im + Monat/Jahreszeit + Verb + Subjekt",
+"satzbauDemo": {
+"parts": [
+{ "role": "extra", "de": "Im Mai", "labelAr": "الظرف الزمني (im + الشهر) في Pos. 1" },
+{ "role": "verb", "de": "ist", "labelAr": "الفعل المصرف في Pos. 2" },
+{ "role": "subjekt", "de": "das Wetter", "labelAr": "الفاعل" },
+{ "role": "rest", "de": "warm und sonnig.", "labelAr": "الصفة المكملة" }
+],
+"ar": "في شهر مايو يكون الطقس دافئاً ومشمساً."
+},
+"table": {
+"headers": ["الظاهرة / العنصر", "التعبير في المضارع (Präsens)", "التعبير في الماضي (Perfekt)", "الترجمة العربية"],
+"rows": [
+["المطر", "Es regnet (oft/nie).", "Es hat geregnet.", "إنها تمطر / لقد أمطرت."],
+["الثلج", "Es schneit.", "Es hat geschneit.", "إنها تثلج / لقد أثلجت."],
+["الشمس", "Die Sonne scheint.", "Die Sonne hat geschienen.", "الشمس تشرق / أشرقت."],
+["الرياح والضباب", "Es ist windig / morgens neblig.", "Es war windig / neblig.", "الجو عاصف / صباحاً ضبابي."],
+["درجات الحرارة", "Die Temperaturen liegen bei 20 Grad.", "Die Temperaturen lagen bei 20 Grad.", "درجات الحرارة تبلغ نحو 20 درجة."]
+]
+},
+"shortcut": "شهور وفصول السنة تأخذ im دائماً (im Sommer / im Januar)؛ وأفعال المطر والثلج تأخذ hat geregnet / hat geschneit في الماضي.",
+"examples": [
+{
+"de": "Im Sommer scheint die Sonne und es ist warm.",
+"ar": "في الصيف تشرق الشمس ويكون الجو دافئاً."
+},
+{
+"de": "Im Januar ist es sehr kalt, es regnet viel und es schneit.",
+"ar": "في يناير يكون الجو بارداً جداً، وتمطر كثيراً وتتساقط الثلوج."
+},
+{
+"de": "Das Wetter war sehr schön und die Sonne hat geschienen.",
+"ar": "كان الطقس جميلاً جداً والشمس أشرقت."
+}
+]
+}
+],
+"structures": [
+{
+"de": "Womit fährst du / fahren Sie zur Arbeit? – Ich fahre mit (dem Auto / dem Zug / der Bahn / dem Fahrrad).",
+"ar": "بأي وسيلة تسافر إلى العمل؟ – أسافر بـ (السيارة / القطار / الترام / الدراجة). — يُستخدم للسؤال عن وسيلة المواصلات المستخدمة والإجابة بـ mit + Dativ.",
+"ex": "Womit fahren Sie zur Arbeit? – Ich fahre meistens mit der U-Bahn."
+},
+{
+"de": "Wann / Wohin willst du / wollen Sie in den Urlaub fahren? – Ich will (im August nach Italien) fahren.",
+"ar": "متى / إلى أين تريد السفر في الإجازة؟ – أريد السفر في (أغسطس إلى إيطاليا). — يُستخدم للتخطيط للإجازات والرحلات وتحديد التوقيت والوجهة.",
+"ex": "Wohin willst du fahren? – Ich will im Sommer nach Spanien fahren."
+},
+{
+"de": "Warst du / Waren Sie schon mal in (Bayern)? – Ja, es war herrlich! / Nein, leider noch nicht.",
+"ar": "هل سبق لك زيارة (بافاريا)؟ – نعم، كان الأمر رائعاً بديعاً! / لا، للأسف ليس بعد. — يُستخدم للسؤال عن زيارة وجهة سياحية وتقييم التجربة.",
+"ex": "Warst du schon mal in Italien? – Ja, es war herrlich!"
+},
+{
+"de": "Der Zug kommt am Gleis (3) an. / Die Züge haben oft Verspätung / sind meistens pünktlich.",
+"ar": "يصل القطار على الرصيف رقم (3). / القطارات تتأخر غالباً / منضبطة المواعيد في الغالب. — يُستخدم لمتابعة وصول وانضباط القطارات بالمحطة.",
+"ex": "Der Zug aus München kommt heute am Gleis 7 an."
+},
+{
+"de": "Ich brauche Informationen über die Abfahrt und Ankunft von (Zügen / Flügen).",
+"ar": "أحتاج إلى معلومات حول مواعيد المغادرة والوصول لـ (القطارات / رحلات الطيران). — يُستخدم للاستعلام في مكاتب الاستعلامات بالمطار والمحطة.",
+"ex": "Ich brauche Informationen über die Abfahrt nach Berlin."
+},
+{
+"de": "Der Bus fährt nicht weiter. Alle Fahrgäste müssen aussteigen.",
+"ar": "الحافلة لن تواصل السير. يجب على جميع الركاب النزول. — إعلان تنبيهي ركابي شائع عند نهاية خط السير أو حدوث عطل.",
+"ex": "Achtung Fahrgäste: Der Bus fährt nicht weiter, bitte alle aussteigen!"
+},
+{
+"de": "Passagiere nach (London) gehen bitte zu Flugsteig / Gate (B 15). / Der Abflug ist um ...",
+"ar": "يرجى من المسافرين إلى (لندن) التوجه إلى بوابة الصعود (B 15). / موعد الإقلاع في تمام ... — نداء وإعلان صعود الطائرة في المطار.",
+"ex": "Passagiere nach London gehen bitte sofort zu Gate B 15."
+},
+{
+"de": "Das klingt gut! / Das klingt toll! / Bitte fahren Sie langsam! / Gute Reise!",
+"ar": "هذا يبدو جيداً! / هذا يبدو رائعاً! / رجاءً قُد ببطء! / رحلة سعيدة! — عبارات تفاعلية للموافقة والتشجيع والسلامة في السفر.",
+"ex": "Wir haben ein Wellnesshotel gebucht. – Das klingt gut!"
+}
+],
+"dialogues": [
+{
+"title": "Verkehrsmittel und Unterwegs – وسائل المواصلات والتنقل اليومي",
+"de": "A: Guten Tag! Womit fährst du normalerweise zur Arbeit?\nB: Ich fahre meistens mit dem Auto, aber wenn Stau auf der Autobahn ist, nehme ich den Bus oder die S-Bahn. Und du?\nA: Ich fahre immer mit dem Zug oder mit dem Fahrrad. Das Fahrrad ist für mich das beste Verkehrsmittel in der Stadt.\nB: Was machst du denn während der Fahrt im Zug?\nA: Ich lese im Zug die Zeitung, lerne Vokabeln oder höre Musik. Aber heute haben die Züge leider 20 Minuten Verspätung.\nB: Ja, 16 Prozent der Deutschen nutzen täglich öffentliche Verkehrsmittel. Bei langen Urlaubsreisen liegt das Flugzeug auf Platz eins, aber viele fahren auch mit dem Auto in den Urlaub.",
+"ar": "أ: نهارك سعيد! بأي وسيلة تذهب عادةً إلى العمل؟\nب: أذهب في الغالب بالسيارة، ولكن عندما يكون هناك ازدحام مروري على الطريق السريع، أستقل الحافلة أو قطار الضواحي. وأنت؟\nأ: أنا أسافر دائماً بالقطار أو بالدراجة. فالدراجة بالنسبة لي هي أفضل وسيلة مواصلات في المدينة.\nب: وماذا تفعل أثناء الرحلة في القطار؟\nأ: أقرأ الجريدة في القطار، أو أستذكر المفردات أو أستمع إلى الموسيقى. لكن اليوم للأسف تأخرت القطارات 20 دقيقة.\nب: نعم، 16 بالمئة من الألمان يستخدمون وسائل النقل العامة يومياً. وفي رحلات الإجازات الطويلة تأتي الطائرة في المرتبة الأولى، لكن الكثيرين يسافرون أيضاً بالسيارة إلى العطلة."
+},
+{
+"title": "Am Bahnhof und am Flughafen – حركة السفر وإجراءات المحطة والمطار",
+"de": "Peter fährt mit dem Auto zum Flughafen und parkt seinen Wagen auf dem Parkplatz. Danach geht er zum Check-in-Schalter, zeigt sein Flugticket und seinen Pass. Das Sicherheitspersonal kontrolliert seine Tasche, und nach der Passkontrolle wartet er am Flugsteig. Im Flugplan steht: „Flug nach London – pünktlich. Passagiere gehen bitte zu Flugsteig B 15.“ Seine Freundin Anna ist am Bahnhof. Sie kauft am Fahrkartenautomat eine Fahrkarte für den Zug. Auf dem Fahrplan sieht sie: Ihr Zug kommt am Gleis 7 an. Der Zug ist pünktlich, sauber und der Großraumwagen hat viele freie Sitzplätze. Doch plötzlich meldet der Lautsprecher: Der Bus vor dem Bahnhof fährt nicht weiter, alle Fahrgäste müssen aussteigen.",
+"ar": "يسافر بيتر بالسيارة إلى المطار ويركن سيارته في موقف السيارات. بعد ذلك يتوجه إلى كاونتر تسجيل الدخول، ويُظهر تذكرة الطيران وجواز سفره. يقوم طاقم الأمن بفحص حقيبته، وبعد مراقبة الجوازات ينتظر عند بوابة الصعود. ومكتوب في جدول الرحلات: «الرحلة إلى لندن – في موعدها. يرجى من الركاب التوجه إلى البوابة B 15». وصديقته آنا في محطة القطار؛ تشتري تذكرة للقطار من ماكينة التذاكر الآلية. وترى في جدول المواعيد: قطارها يصل على الرصيف 7. القطار منضبط ونظيف وعربة الركاب الواسعة بها العديد من المقاعد الشاغرة. لكن فجأة يُعلن عبر مكبر الصوت: الحافلة أمام المحطة لن تواصل السير، ويجب على جميع الركاب النزول."
+},
+{
+"title": "Urlaubsplanung und Reiseziele – التخطيط للإجازة والسفر إلى إيطاليا",
+"de": "Frau Schmidt: Hallo Ali! Sag mal, wann willst du in den Urlaub fahren?\nAli: Hallo Frau Schmidt! Ich will im August in den Urlaub fahren.\nFrau Schmidt: Wohin willst du fahren?\nAli: Ich will nach Italien fahren, genauer gesagt nach Rom.\nFrau Schmidt: Oh, wie schön! Und wie lange willst du dort bleiben?\nAli: Ich will zwei Wochen bleiben. Ich war schon mal für eine Woche da, und es war herrlich! Die Sonne hat jeden Tag geschienen, es war warm und das Essen war super lecker.\nFrau Schmidt: Und was willst du dieses Mal im Urlaub machen?\nAli: Ich will am Strand liegen, schwimmen, viele Sehenswürdigkeiten besuchen und tolle Fotos machen. In Achenkirch gibt es auch ein schönes Wellnesshotel, aber Italien gefällt mir am besten.\nFrau Schmidt: Das klingt absolut toll! Gute Reise und viel Spaß!\nAli: Vielen Dank, Frau Schmidt!",
+"ar": "السيدة شميت: مرحباً يا علي! قل لي، متى تريد السفر في الإجازة؟\nعلي: أهلاً سيدة شميت! أريد السفر في العطلة في شهر أغسطس.\nالسيدة شميت: وإلى أين تريد أن تسافر؟\nعلي: أريد السفر إلى إيطاليا، وبالتحديد إلى مدينة روما.\nالسيدة شميت: يا للروعة! وكم من الوقت تريد البقاء هناك؟\nعلي: أريد البقاء لمدة أسبوعين. لقد سبق لي أن ذهبت إلى هناك لمدة أسبوع، وكان الأمر رائعاً حقاً! سطعت الشمس كل يوم، وكان الجو دافئاً والطعام لذيذاً للغاية.\nالسيدة شميت: وماذا تريد أن تفعل هذه المرة في الإجازة؟\nعلي: أريد الاستلقاء على الشاطئ، والسباحة، وزيارة الكثير من المعالم السياحية والتقاط صور بديعة. وتوجد في آخنكيرش أيضاً فنادق استجمام جميلة، لكن إيطاليا تعجبني أكثر من أي مكان.\nالسيدة شميت: هذا يبدو رائعاً بحق! رحلة سعيدة وأتمنى لك وقتاً ممتعاً!\nعلي: شكراً جزيلاً سيدة شميت!"
+},
+{
+"title": "Jahreszeiten, Monate und Wetter – فصول السنة والشهور وحالة الطقس",
+"de": "Das Jahr hat vier Jahreszeiten: den Frühling, den Sommer, den Herbst und den Winter. Mein Lieblingsmonat ist der Mai. Im Mai ist das Wetter in meinem Heimatland warm und sonnig, die Blumen blühen und die Temperaturen liegen oft bei 22 Grad. Im Sommer scheint die Sonne intensiv und es ist heiß. Den Januar mag ich dagegen nicht so gern: Im Winter ist es sehr kalt, die Tage sind kurz und die Nächte lang. Morgens ist es neblig, es regnet viel oder es schneit tagelang. Wenn es windig und nass ist, bleibe ich am liebsten zu Hause und trinke heißen Tee.",
+"ar": "يضم العام أربعة فصول: الربيع، والصيف، والخريف، والشتاء. شهري المفضل هو شهر مايو. في مايو يكون الطقس في موطني دافئاً ومشمساً، وتتفتح الأزهار وتكون درجات الحرارة غالباً حول 22 درجة. وفي الصيف تشرق الشمس بحرارة ويكون الجو حاراً. أما شهر يناير فلا أحبه كثيراً: فالجو في الشتاء شديد البرودة، وتكون الأيام قصيرة والليالي طويلة. وفي الصباح يسود الضباب، وتمطر كثيراً أو تتساقط الثلوج لأيام متتالية. وعندما يكون الطقس عاصفاً ورطباً، أفضل البقاء في المنزل وشرب الشاي الساخن."
+}
+],
+"questions": [],
+"shortcuts": []
+}

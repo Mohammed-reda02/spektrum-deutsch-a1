@@ -1,0 +1,595 @@
+{
+"id": "k11",
+"code": "K11",
+"titleDe": "Kapitel 11: Wohnen",
+"titleAr": "السكن والعيش",
+"curriculumTopics": "Allgemeine Informationen zum Thema Wohnen, Wohnung und Möbel, Vor- und Nachteile verschiedener Wohnformen, Wohnungsanzeige und Wohnungssuche, Wegbeschreibung, Hausordnung und Tätigkeiten im Haushalt, Adjektive: Superlativ, Lokalangaben und Wechselpräpositionen (Schwerpunkt Ortsangaben: Wo? + Dativ vs. Wohin? + Akkusativ), Verben: dürfen, Personalpronomen im Dativ, Verben und Wendungen mit Dativergänzung (danken, gehören, gratulieren, helfen, passen, Wie geht es dir?, Es tut mir leid)",
+"introAr": "في الدرس الحادي عشر (Kapitel 11: Wohnen) من مستوى A1+ يتعلم الطالب كيفية فهم معلومات عامة وإحصائية حول السكن وأشكاله، ووصف الشقة والغرف والأثاث، وتحديد مزايا وعيوب أشكال السكن المختلفة (مثل البيت المستقل أو السكن المشترك WG)، وقراءة إعلانات الشقق والتفاعل معها والرد عليها، ووصف الطريق والاتجاهات بدقة، والتحدث عن أنشطة المنزل وقواعد نظام البناء (Hausordnung)، مع إتقان صيغة التفضيل القصوى (Superlativ)، وحروف الجر المتغيرة (Wechselpräpositionen) بين المكان الثابت والحركة، وفعل السماح dürfen، وحالة المجرور Dativ مع الضمائر وأفعالها وتعبيراتها الخاصة.",
+"rules": [
+{
+"num": 1,
+"titleDe": "Adjektive: Superlativ (am ...-sten und der/die/das ...-ste)",
+"titleAr": "صيغة التفضيل العليا (Superlativ): التركيب وحالاته الخاصة",
+"deExplanation": "Der Superlativ drückt die höchste Stufe eines Vergleichs aus. Er wird meist mit „am ...-(e)sten“ gebildet (schön -> am schönsten, preiswert -> am preiswertesten). Steht der Superlativ direkt vor einem Nomen mit bestimmtem Artikel, lautet die Endung „-(e)ste“ (das schönste Haus, die teuerste Stadt). Bei Adjektiven auf -d, -t, -s, -ß, -z wird zur Aussprache ein -e- eingefügt (-esten / -este). Einsilbige Adjektive mit a, o, u erhalten oft einen Umlaut (alt -> älter -> am ältesten, groß -> am größten, warm -> am wärmsten). Unregelmäßige Formen: gut -> am besten, viel -> am meisten, hoch -> am höchsten, nah -> am nächsten, gern -> am liebsten.",
+"arExplanation": "تُعبر صيغة التفضيل العليا (Superlativ) عن الدرجة القصوى في الصفة (الأفضل، الأكبر، الأغلى). وتأتي في شكلين أساسيين: 1) صيغة مطلقة بدون اسم باستخدام: am + الصفة + sten (مثل: am schönsten الأجمل، am teuersten الأغلى). 2) صفة سابقة لاسم معرف بأداة تعريف (der / die / das + الصفة + ste + الاسم)، مثل: das schönste Haus (أجمل منزل)، die teuerste Stadt (أغلى مدينة). حالات خاصة يجب مراعاتها: إذا انتهت الصفة بـ -d أو -t أو -s أو -z يضاف حرف -e- لتسهيل النطق (preiswert -> am preiswertesten / die preiswerteste Stadt، alt -> am ältesten). الصفات ذات المقطع الواحد التي تحوي a أو o أو u تأخذ غالباً Umlaut (groß -> am größten، warm -> am wärmsten). وهناك شواذ يجب حفظها: gut -> am besten، viel -> am meisten، hoch -> am höchsten، nah -> am nächsten، gern -> am liebsten.",
+"satzbau": "am + Adjektiv-Stamm + -(e)sten  ODER  der/die/das + Adjektiv-Stamm + -(e)ste + Nomen",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "München",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "ist",
+"labelAr": "الفعل المصرف (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "die teuerste Stadt",
+"labelAr": "صيغة التفضيل مع أداة التعريف المؤنثة (die + teuerste + Stadt)"
+},
+{
+"role": "extra",
+"de": "in Deutschland.",
+"labelAr": "شبه الجملة المكملة"
+}
+],
+"ar": "ميونخ هي أغلى مدينة في ألمانيا."
+},
+"table": {
+"headers": [
+"الصيغة الأساسية (Positiv)",
+"صيغة المقارنة (Komparativ)",
+"صيغة التفضيل المطلقة (am ...-sten)",
+"صيغة التفضيل مع أداة واسم (der/die/das ...-ste)",
+"المعنى بالعربية"
+],
+"rows": [
+[
+"schön",
+"schöner",
+"am schönsten",
+"das schönste Haus",
+"جميل / أجمل / الأجمل"
+],
+[
+"preiswert",
+"preiswerter",
+"am preiswertesten",
+"die preiswerteste Stadt",
+"مناسب السعر / أرخص / الأنسب سعراً"
+],
+[
+"teuer",
+"teurer",
+"am teuersten",
+"die teuerste Stadt",
+"غالٍ / أغلى / الأغلى"
+],
+[
+"alt",
+"älter",
+"am ältesten",
+"die älteste Stadt",
+"قديم / أقدم / الأقدم"
+],
+[
+"groß",
+"größer",
+"am größten",
+"das größte Haus",
+"كبير / أكبر / الأكبر"
+],
+[
+"warm",
+"wärmer",
+"am wärmsten",
+"das wärmste Zimmer",
+"دافئ / أدفأ / الأدفأ"
+],
+[
+"hoch",
+"höher",
+"am höchsten",
+"die höchsten Preise (Pl.)",
+"مرتفع / أعلى / الأعلى"
+],
+[
+"gut",
+"besser",
+"am besten",
+"das beste Haus",
+"جيد / أفضل / الأفضل"
+],
+[
+"viel",
+"mehr",
+"am meisten",
+"die meisten Mieter (Pl.)",
+"كثير / أكثر / الأكثر"
+],
+[
+"gern",
+"lieber",
+"am liebsten",
+"das liebste Hobby",
+"محبب / أفضل / الأحب إلى النفس"
+]
+]
+},
+"shortcut": "am + -sten (am schönsten)؛ ومع أداة التعريف die/das/der + -ste (die teuerste Stadt)؛ وشواذ التفضيل: gut -> am besten، viel -> am meisten، hoch -> am höchsten.",
+"examples": [
+{
+"de": "München ist die teuerste Stadt in Deutschland, dort zahlt man die höchsten Mieten.",
+"ar": "ميونخ هي أغلى مدينة في ألمانيا، وهناك يدفع المرء أعلى الإيجارات."
+},
+{
+"de": "Die meisten Haushalte bestehen aus zwei oder drei Personen.",
+"ar": "معظم الأسر المعيشية تتكون من شخصين أو ثلاثة أشخاص."
+},
+{
+"de": "Im Osten von Deutschland sind die Wohnungen preiswerter als im Westen.",
+"ar": "في شرق ألمانيا تكون الشقق أنسب سعراً وأرخص من الغرب."
+}
+]
+},
+{
+"num": 2,
+"titleDe": "Lokalangaben: Wechselpräpositionen (Wo? + Dativ vs. Wohin? + Akkusativ)",
+"titleAr": "حروف الجر المكانية المتغيرة (Wechselpräpositionen): السؤال بـ Wo? (+ Dativ) والسؤال بـ Wohin? (+ Akkusativ)",
+"deExplanation": "Die neun Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen) verlangen den Dativ bei einer Ortsangabe (Frage: „Wo?“ – Zustand, feste Lage) und den Akkusativ bei einer Richtungsangabe (Frage: „Wohin?“ – Bewegung, Ziel). Typische Lageverben mit Dativ: stehen (steht an der Wand), liegen (liegt auf dem Boden), hängen (hängt über dem Waschbecken), sitzen (sitzt auf dem Sofa). Typische Richtungsverben mit Akkusativ: stellen (stellt an die Wand), legen (legt auf den Tisch), hängen (hängt an die Wand), setzen (setzt auf den Stuhl).",
+"arExplanation": "تُعد حروف الجر المكانية المشتركة/المتغيرة التسعة (an على جانب/جدار، auf على سطح أفقي، hinter خلف، in في/داخل، neben بجانب، über فوق بدون ملامسة، unter تحت، vor أمام، zwischen بين) من أهم قواعد الدرس: 1) إذا كنا نصف موقعاً أو ثباتاً ونجيب عن السؤال «Wo?» (أين؟)، فإن حرف الجر يأخذ دائماً حالة المجرور (Dativ)، وتستخدم معه أفعال السكون: stehen (واقف/موضوع رأسياً)، liegen (مستلقٍ/موضوع أفقياً)، sitzen (جالس)، hängen (معلّق)؛ مثل: Die Waschmaschine steht an der Wand / Das Waschbecken ist neben der Waschmaschine / Die Wäsche ist im Wäschekorb. 2) إذا كنا نصف حركة موجهة أو انتقالاً ونجيب عن السؤال «Wohin?» (إلى أين؟)، فإن حرف الجر يأخذ حالة النصب (Akkusativ)، وتستخدم معه أفعال وضع الأشياء بنشاط وحركة: stellen (يضع رأسياً)، legen (يضع أفقياً)، setzen (يُجلس)، hängen (يُعلّق)؛ مثل: Wohin stellt ihr die Waschmaschine? – An die Wand.",
+"satzbau": "Wo? (Zustand): Subjekt + Verb (stehen/liegen/hängen) + Wechselpräposition + Dativ\nWohin? (Aktion): Subjekt + Verb (stellen/legen/hängen) + Akkusativobjekt + Wechselpräposition + Akkusativ",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Die Waschmaschine",
+"labelAr": "الفاعل"
+},
+{
+"role": "verb",
+"de": "steht",
+"labelAr": "فعل السكون والوضع الرأسي (Pos. 2)"
+},
+{
+"role": "rest",
+"de": "an der Wand.",
+"labelAr": "حرف الجر المتغير an + اسم مؤنث في Dativ (der Wand)"
+}
+],
+"ar": "الغسالة تقف/موضوعة بجانب الحائط."
+},
+"table": {
+"headers": [
+"حرف الجر المتغير",
+"المكان الثابت (Wo? + Dativ)",
+"الاتجاه والحركة (Wohin? + Akkusativ)",
+"المعنى والاستخدام"
+],
+"rows": [
+[
+"an",
+"Die Waschmaschine steht an der Wand.",
+"Ich stelle die Waschmaschine an die Wand.",
+"على تماس رأسي / بجانب الحائط"
+],
+[
+"auf",
+"Das Waschmittel steht auf der Waschmaschine.",
+"Ich stelle das Waschmittel auf die Waschmaschine.",
+"على سطح أفقي ملامس"
+],
+[
+"hinter",
+"Das Hemd liegt hinter der Waschmaschine.",
+"Das Hemd fällt hinter die Waschmaschine.",
+"خلف"
+],
+[
+"in (im = in dem)",
+"Die Wäsche ist im Wäschekorb.",
+"Ich lege die Wäsche in den Wäschekorb.",
+"في / داخل"
+],
+[
+"neben",
+"Das Waschbecken ist neben der Waschmaschine.",
+"Ich stelle den Eimer neben die Waschmaschine.",
+"بجانب"
+],
+[
+"über",
+"Der Spiegel hängt über dem Waschbecken.",
+"Er hängt den Spiegel über das Waschbecken.",
+"فوق (بدون ملامسة مباشرة)"
+],
+[
+"unter",
+"Der Schrank steht unter dem Waschbecken.",
+"Ich stelle den Mülleimer unter das Waschbecken.",
+"تحت"
+],
+[
+"vor",
+"Otto steht vor dem Waschbecken.",
+"Otto stellt sich vor das Waschbecken.",
+"أمام"
+],
+[
+"zwischen",
+"Das Handtuch hängt zwischen dem Waschbecken und der Waschmaschine.",
+"Ich hänge das Handtuch zwischen das Waschbecken und die Waschmaschine.",
+"بين شيئين أو أكثر"
+]
+]
+},
+"shortcut": "أين؟ (Wo) = ثبات وموقع -> Dativ (dem/der/dem/den)؛ إلى أين؟ (Wohin) = حركة ونقل -> Akkusativ (den/die/das/die).",
+"examples": [
+{
+"de": "Wo steht die Waschmaschine? – An der Wand.",
+"ar": "أين تقف الغسالة؟ – بجانب الحائط."
+},
+{
+"de": "Wohin stellt ihr die Waschmaschine? – An die Wand.",
+"ar": "إلى أين تضعون الغسالة؟ – إلى جانب الحائط."
+},
+{
+"de": "Der Spiegel hängt über dem Waschbecken und der Schrank steht unter dem Waschbecken.",
+"ar": "المرآة معلقة فوق حوض الغسيل والخزانة موضوعة تحت حوض الغسيل."
+}
+]
+},
+{
+"num": 3,
+"titleDe": "Modalverben: dürfen (Erlaubnis und Verbot)",
+"titleAr": "الفعل الناقص dürfen (السماح والإذن والمنع/الحظر)",
+"deExplanation": "Das Modalverb „dürfen“ drückt eine Erlaubnis aus. Mit Verneinung („nicht dürfen“ oder „kein-“) drückt es ein klares Verbot oder eine Vorschrift (z. B. in der Hausordnung) aus. Im Singular hat es einen Vokalwechsel von ü zu a: ich darf, du darfst, er/sie/es darf (ohne Endung bei ich und er/sie/es). Das Hauptverb steht im Infinitiv am Satzende.",
+"arExplanation": "يُستخدم الفعل الناقص dürfen للتعبير عن الإذن أو السماح بفعل شيء؛ وعندما يقترن بالنفي (nicht dürfen أو keine) فإنه يعبر عن حظر ومنع قطعي أو قاعدة إلزامية في نظام السكن والمبنى (Hausordnung) مثل منع التدخين أو منع إدخال الحيوانات. تصريفه في المفرد يتغير فيه حرف ü إلى a وتتشابه صيغتا ich و er/sie/es بدون نهاية: ich darf، du darfst، er/sie/es darf، وفي الجمع يعود الحرف الأصلي: wir dürfen، ihr dürft، sie/Sie dürfen. وكشأن سائر الأفعال الناقصة، يأتي الفعل الأساسي في صيغة المصدر (Infinitiv) في نهاية الجملة تماماً.",
+"satzbau": "Subjekt + darf / darfst / dürfen (Pos. 2) + Mittelfeld (nicht / keine ...) + Infinitiv (Satzende)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "subjekt",
+"de": "Man",
+"labelAr": "الفاعل المبني للمجهول/المرء"
+},
+{
+"role": "verb",
+"de": "darf",
+"labelAr": "الفعل الناقص dürfen مصرف في Pos. 2"
+},
+{
+"role": "rest",
+"de": "keine Haustiere",
+"labelAr": "المفعول المنفي (Akkusativ)"
+},
+{
+"role": "extra",
+"de": "mitbringen.",
+"labelAr": "الفعل الأساسي في المصدر في نهاية الجملة"
+}
+],
+"ar": "لا يُسمح للمرء بإحضار حيوانات أليفة."
+},
+"table": {
+"headers": [
+"الضمير",
+"تصريف dürfen",
+"مثال كامل من الدرس",
+"الترجمة العربية"
+],
+"rows": [
+[
+"ich",
+"darf",
+"Ich darf in der Wohnung nicht rauchen.",
+"لا يُسمح لي بالتدخين في الشقة."
+],
+[
+"du",
+"darfst",
+"Darfst du hier Partys feiern?",
+"هل يُسمح لك بإقامة حفلات هنا؟"
+],
+[
+"er / sie / es / man",
+"darf",
+"Erika darf in der Wohnung nicht rauchen. / Man darf keine Partys feiern.",
+"لا يُسمح لإريكا بالتدخين. / لا يُسمح بإقامة حفلات."
+],
+[
+"wir",
+"dürfen",
+"Wir dürfen den Garten gemeinsam benutzen.",
+"يُسمح لنا باستخدام الحديقة معاً."
+],
+[
+"ihr",
+"dürft",
+"Dürft ihr Haustiere halten?",
+"هل يُسمح لكم بتربية حيوانات أليفة؟"
+],
+[
+"sie / Sie",
+"dürfen",
+"Die Mieter dürfen nach 22 Uhr keinen Lärm machen.",
+"لا يُسمح للمستأجرين بإصدار ضجيج بعد العاشرة مساءً."
+]
+]
+},
+"shortcut": "dürfen = مسموح به؛ nicht dürfen = ممنوع ومحظور تماماً؛ وتذكّر: ich darf و er darf بدون حرف t وبدون Umlaut.",
+"examples": [
+{
+"de": "Erika darf in der Wohnung nicht rauchen.",
+"ar": "لا يُسمح لإريكا بالتدخين في الشقة."
+},
+{
+"de": "Man darf keine Haustiere mitbringen und keine lauten Partys feiern.",
+"ar": "لا يُسمح بإحضار حيوانات أليفة ولا بإقامة حفلات صاخبة."
+},
+{
+"de": "Hier darf man parken, aber dort darf man nicht halten.",
+"ar": "هنا يُسمح بركن السيارة، ولكن هناك لا يُسمح بالتوقف."
+}
+]
+},
+{
+"num": 4,
+"titleDe": "Personalpronomen und Verben mit Dativergänzung (danken, gehören, gratulieren, helfen, passen)",
+"titleAr": "الضمائر الشخصية في حالة Dativ والأفعال والتعبيرات التي تطلب مفعولاً مجروراً",
+"deExplanation": "Einige wichtige Verben verlangen eine feste Dativergänzung (Dativobjekt): danken (Ich danke dir), gehören (Das Auto gehört mir), gratulieren (Ich gratuliere dir zum Geburtstag), helfen (Kannst du mir helfen?), passen (Der Anzug passt mir / Der Termin passt mir). Ebenso verlangen feste Wendungen den Dativ: „Wie geht es dir / Ihnen?“, „Es tut mir leid“.",
+"arExplanation": "تتطلب مجموعة من الأفعال والتعبيرات الشائعة في الألمانية مفعولاً به في حالة المجرور (Dativ) حصراً، ولا تقبل Akkusativ أبداً: 1) danken (يشكر شخصاً: Ich danke dir / Ihnen). 2) gehören (يخص / ملك لشخص: Das Auto gehört mir / Wem gehört das?). 3) gratulieren (يهنئ شخصاً: Ich gratuliere dir zum Geburtstag). 4) helfen (يساعد شخصاً: Kannst du mir helfen?). 5) passen (يناسب شخصاً في المقاس أو الموعد: Der Anzug passt mir / Das passt mir gut). بالإضافة إلى التعبيرات اليومية الراسخة: «Wie geht es dir / Ihnen?» (كيف حالك/حالكم؟) و «Es tut mir leid» (أنا آسف / يؤسفني ذلك).",
+"satzbau": "Subjekt + Verb mit Dativ (Pos. 2) + Dativobjekt (mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen)",
+"satzbauDemo": {
+"parts": [
+{
+"role": "verb",
+"de": "Kannst",
+"labelAr": "فعل ناقص مصرف في Pos. 1 (سؤال طلب)"
+},
+{
+"role": "subjekt",
+"de": "du",
+"labelAr": "الفاعل"
+},
+{
+"role": "rest",
+"de": "mir",
+"labelAr": "ضمير شخصي في Dativ بعد الفعل helfen"
+},
+{
+"role": "extra",
+"de": "helfen?",
+"labelAr": "مصدر الفعل helfen في نهاية الجملة"
+}
+],
+"ar": "هل يمكنك مساعدتي؟"
+},
+"table": {
+"headers": [
+"الفعل / التعبير",
+"الحالة الإعرابية",
+"مثال كامل من الدرس",
+"الترجمة العربية"
+],
+"rows": [
+[
+"danken",
+"+ Dativ",
+"Ich danke dir für die Unterstützung.",
+"أشكرك على الدعم والمساعدة."
+],
+[
+"gehören",
+"+ Dativ",
+"Das Auto gehört mir. / Die Wohnung gehört meinen Eltern.",
+"السيارة ملكي. / الشقة ملك لوالديّ."
+],
+[
+"gratulieren",
+"+ Dativ",
+"Ich gratuliere dir zum Geburtstag / zum Einzug.",
+"أهنئك بعيد ميلادك / بالانتقال للمنزل الجديد."
+],
+[
+"helfen",
+"+ Dativ",
+"Kannst du mir beim Umzug helfen?",
+"هل يمكنك مساعدتي في الانتقال؟"
+],
+[
+"passen",
+"+ Dativ",
+"Der Anzug passt mir gut. / Der Termin passt mir.",
+"البدلة تناسبني. / الموعد يلائمني."
+],
+[
+"Wie geht es ...?",
+"+ Dativ",
+"Wie geht es dir? – Danke, mir geht es gut.",
+"كيف حالك؟ – شكراً، أنا بخير."
+],
+[
+"Es tut ... leid",
+"+ Dativ",
+"Es tut mir leid, das Zimmer ist nicht mehr frei.",
+"يؤسفني ذلك، الغرفة لم تعد شاغرة."
+]
+]
+},
+"shortcut": "أفعال لا تنسى تأخذ Dativ دائماً: helfen, danken, gehören, gratulieren, passen ومعها Wie geht's dir? و Es tut mir leid.",
+"examples": [
+{
+"de": "Kannst du mir beim Haushalt helfen?",
+"ar": "هل يمكنك مساعدتي في أعمال المنزل؟"
+},
+{
+"de": "Das Auto gehört mir und der Termin passt mir ausgezeichnet.",
+"ar": "السيارة ملكي والموعد يناسبني بشكل ممتاز."
+},
+{
+"de": "Wie geht es dir? – Es tut mir leid, ich habe heute keine Zeit.",
+"ar": "كيف حالك؟ – يؤسفني ذلك، ليس لديّ وقت اليوم."
+}
+]
+},
+{
+"num": 5,
+"titleDe": "Wegbeschreibung und lokale Richtungsadverbien (geradeaus, nach links/rechts)",
+"titleAr": "وصف الطريق وإعطاء الاتجاهات وظروف المكان والحركة",
+"deExplanation": "Bei der Wegbeschreibung verwendet man Richtungsadverbien wie „geradeaus“, „nach links“, „nach rechts“, „an der Kreuzung“, „bis zur Ampel / Querstraße“, „Richtung ...“ und Präpositionen wie „an“ (+ Dativ: an der Haltestelle / an der Kreuzung) oder „bis zu“ (+ Dativ: bis zur zweiten Querstraße / bis zum Bahnhof). Im Imperativ formuliert man die Wegweisung klar: „Gehen Sie geradeaus!“, „Biegen Sie nach rechts ab!“, „Steigen Sie an der fünften Haltestelle aus!“.",
+"arExplanation": "عند وصف الطريق لشخص يسأل عن العنوان نستخدم مفردات وظروف اتجاه محددة بدقة: geradeaus (إلى الأمام مباشرة)، nach links (إلى اليسار)، nach rechts (إلى اليمين)، an der Kreuzung (عند التقاطع)، an der Ampel (عند إشارة المرور)، am Kreisverkehr (عند الدوار)، Richtung ... (باتجاه ...)، bis zur ersten / zweiten Querstraße (حتى الشارع العرضي الأول / الثاني). وغالباً ما تصاغ إرشادات الطريق بصيغة الأمر الرسمي المهذب: Nehmen Sie den Bus ... / Steigen Sie an der fünften Haltestelle aus! / Gehen Sie dann geradeaus!",
+"satzbau": "Verb (Imperativ Pos. 1) + Sie + Richtungsangabe / Adverb + Rest",
+"satzbauDemo": {
+"parts": [
+{
+"role": "verb",
+"de": "Gehen Sie",
+"labelAr": "فعل أمر رسمي موجه للمارة (Pos. 1)"
+},
+{
+"role": "rest",
+"de": "dann geradeaus",
+"labelAr": "ظرف الاتجاه للأمام مباشرة"
+},
+{
+"role": "extra",
+"de": "bis zur ersten Ampel.",
+"labelAr": "تحديد مسافة المسار (bis zu + Dativ المؤنث: zur)"
+}
+],
+"ar": "امشِ بعد ذلك للأمام مباشرة حتى أول إشارة مرور."
+},
+"table": {
+"headers": [
+"التعبير أو الظرف",
+"المعنى",
+"مثال كامل من قسم Wegbeschreibung",
+"الترجمة العربية"
+],
+"rows": [
+[
+"geradeaus",
+"للأمام مباشرة",
+"Gehen Sie dann geradeaus.",
+"امشِ بعد ذلك للأمام مباشرة."
+],
+[
+"nach links / rechts",
+"إلى اليسار / إلى اليمين",
+"Biegen Sie nach links ab. / An der Kreuzung gehen Sie nach rechts.",
+"انعطف يساراً. / عند التقاطع اتجه يميناً."
+],
+[
+"Richtung ...",
+"باتجاه ...",
+"Nehmen Sie am besten den Bus Richtung Grünwald.",
+"استقل من الأفضل الحافلة المتجهة نحو غرينفالد."
+],
+[
+"an der Haltestelle aussteigen",
+"النزول عند الموقف",
+"Steigen Sie an der fünften Haltestelle aus.",
+"انزل عند المحطة/الموقف الخامس."
+],
+[
+"bis zu (+ Dativ)",
+"حتى نصل إلى ...",
+"Gehen Sie bis zur Inselstraße / bis zur zweiten Querstraße.",
+"امشِ حتى شارع الجزيرة / حتى الشارع العرضي الثاني."
+],
+[
+"die Kreuzung / die Ampel / der Kreisverkehr",
+"تقاطع / إشارة مرور / دوار",
+"Dann kommt eine Kreuzung, eine Ampel oder ein Kreisverkehr.",
+"ثم يأتي تقاطع أو إشارة مرور أو دوار."
+]
+]
+},
+"shortcut": "للاتجاهات: geradeaus (سيدة/على طول)، nach links/rechts (شمال/يمين)، an der Kreuzung (عند التقاطع)، bis zur Ampel (لحد الإشارة).",
+"examples": [
+{
+"de": "Nehmen Sie am Bahnhof am besten den Bus Richtung Grünwald.",
+"ar": "استقل في محطة القطار من الأفضل الحافلة باتجاه غرينفالد."
+},
+{
+"de": "Steigen Sie an der fünften Haltestelle aus und gehen Sie nach rechts.",
+"ar": "انزل عند الموقف الخامس واتجه إلى اليمين."
+},
+{
+"de": "An der Kreuzung gehen Sie nach links bis zur ersten Ampel.",
+"ar": "عند التقاطع اتجه يساراً حتى تصل إلى أول إشارة مرور."
+}
+]
+}
+],
+"structures": [
+{
+"de": "Wie ist die Wohnung? / Die Wohnung liegt in der Stadtmitte / am Stadtrand / auf dem Land.",
+"ar": "كيف هي الشقة؟ / الشقة تقع في وسط المدينة / عند أطراف المدينة / في الريف. — يُستخدم لوصف موقع وموقع الشقة أو المنزل.",
+"ex": "Die Wohnung liegt im Stadtzentrum und hat eine gute Aussicht."
+},
+{
+"de": "Die Wohnung hat (ein Wohnzimmer, zwei Bäder, einen Balkon, eine Terrasse, einen Garten, eine Garage).",
+"ar": "تتكون الشقة من (غرفة معيشة، حمامين، شرفة، تراس، حديقة، مرآب سيارة). — يُستخدم لذكر تقسيم الغرف ومرافق الشقة.",
+"ex": "Die Wohnung hat drei Zimmer, eine moderne Küche, ein Bad und einen großen Balkon."
+},
+{
+"de": "Ein Vorteil ist (die Ruhe). / Ein Nachteil ist (der Lärm / der Verkehr). / (Viele Autos) stören mich (nicht).",
+"ar": "من المزايا (الهدوء). / من العيوب (الضوضاء / الزحام). / (كثرة السيارات) تزعجني / لا تزعجني. — يُستخدم لتقييم مميزات وعيوب المسكن.",
+"ex": "Ein großer Vorteil ist die Ruhe, aber der Lärm von der Straße stört mich manchmal."
+},
+{
+"de": "in eine Wohnung einziehen / in eine andere Stadt umziehen / ausziehen",
+"ar": "ينتقل للسكن في شقة جديدة / يعزل وينتقل إلى مدينة أخرى / يخلي المسكن ويغادره. — أفعال أساسية مرتبطة بتغيير السكن والانتقال.",
+"ex": "Wann bist du in die neue Wohnung eingezogen? – Wir sind letzte Woche umgezogen."
+},
+{
+"de": "Wie hoch ist die Miete mit / ohne Nebenkosten? / Hier kostet ein Quadratmeter (15,44 Euro) Miete.",
+"ar": "كم يبلغ الإيجار مع / بدون المصاريف الإضافية؟ / هنا يكلف المتر المربع (15.44 يورو) إيجاراً. — يُستخدم للاستفسار عن تكاليف الإيجار ومصاريف الخدمات.",
+"ex": "Wie hoch ist die Miete inklusive Nebenkosten? – Die Kaltmiete beträgt 650 Euro."
+},
+{
+"de": "Kannst du mir helfen? / Ich muss noch Geschirr spülen, Wäsche waschen und bügeln, sauber machen, das Zimmer aufräumen, Staub saugen.",
+"ar": "هل يمكنك مساعدتي؟ / ما زال يتوجب عليّ غسل الأواني، وغسل الملابس وكيّها، والتنظيف، وترتيب الغرفة، وكنس الغبار بالمكنسة. — قائمة المهام المنزلية والأعمال اليومية.",
+"ex": "Kannst du mir im Haushalt helfen? Ich muss noch Staub saugen und das Bad putzen."
+},
+{
+"de": "Man darf keine Haustiere mitbringen / Man darf keine lauten Partys feiern.",
+"ar": "لا يُسمح بإحضار حيوانات أليفة / لا يُسمح بإقامة حفلات صاخبة. — قواعد ونظام البناء والتعليمات السكنية (Hausordnung).",
+"ex": "Laut Hausordnung darf man nach 22 Uhr keine laute Musik hören."
+},
+{
+"de": "Wie komme ich zu ...? / Nehmen Sie den Bus ... / Steigen Sie an der ... Haltestelle aus / Gehen Sie geradeaus / nach links / nach rechts.",
+"ar": "كيف أصل إلى ...؟ / استقل الحافلة رقم ... / انزل عند المحطة رقم ... / امشِ للأمام مباشرة / اتجه يساراً / اتجه يميناً. — تعبيرات طلب وإعطاء وصف الطريق والاتجاهات.",
+"ex": "Entschuldigung, wie komme ich zur Post? – Gehen Sie geradeaus und dann an der Ampel nach links."
+}
+],
+"dialogues": [
+{
+"title": "Allgemeine Informationen über das Wohnen – السكن في ألمانيا ومقارنة مع مصر",
+"de": "In Deutschland gibt es rund 40 Millionen Privathaushalte. Rund 43 Prozent der Bürger besitzen Wohneigentum, also ein eigenes Haus oder eine eigene Wohnung, während etwa 57 Prozent zur Miete wohnen und Mieter sind. Die teuerste Stadt ist München; dort zahlt man sehr hohe Mieten und ein Quadratmeter kostet oft über 15 Euro Miete. Die meisten Haushalte bestehen aus zwei Personen, und viele junge Leute oder Studenten wohnen gerne in Wohngemeinschaften (WGs), um Kosten zu sparen. In Ägypten hingegen besitzen rund 60 Prozent der Bürger eine eigene Wohnung, und die Haushalte sind oft größer: Viele Familien bestehen aus vier oder fünf Personen und wohnen gemeinsam in einem Haus oder einer Wohnung.",
+"ar": "يوجد في ألمانيا نحو 40 مليون أسرة معيشية خاصة. ويمتلك نحو 43 بالمئة من المواطنين مسكناً خاصاً، أي منزلاً مستقلاً أو شقة خاصة، بينما يسكن نحو 57 بالمئة بالإيجار وهم مستأجرون. وتعتبر ميونخ أغلى مدينة؛ حيث يدفع المرء إيجارات مرتفعة للغاية ويكلف المتر المربع فيها غالباً أكثر من 15 يورو إيجاراً. وتتكون معظم الأسر المعيشية من شخصين اثنين، ويفضل الكثير من الشباب أو الطلاب السكن في سكن جامعي مشترك (WG) لتقليل النفقات. وعلى النقيض من ذلك، يمتلك نحو 60 بالمئة من المواطنين في مصر شققاً خاصة بهم، وتكون الأسر المعيشية في الغالب أكبر حجماً: حيث تتكون عائلات كثيرة من 4 أو 5 أفراد ويعيشون معاً في منزل أو شقة واحدة."
+},
+{
+"title": "Wohnungssuche und WG-Zimmer – البحث عن سكن ومراسلة إعلان شقة مشتركة",
+"de": "Interessent: Hallo Max! Ich habe deine Anzeige an der Universität gelesen und finde das Zimmerangebot in eurer WG sehr interessant.\nMax: Hallo! Ja, das Zimmer ist noch frei. Wir suchen eine nette Mitbewohnerin oder einen netten Mitbewohner. Die Wohnung liegt im Stadtzentrum, ganz in der Nähe der Universität.\nInteressent: Das klingt ideal! Wie groß ist das Zimmer und wie hoch ist die Miete mit allen Nebenkosten?\nMax: Das Zimmer hat 18 Quadratmeter, ist hell und voll möbliert. Die Warmmiete beträgt 380 Euro inklusive Heizung, Strom und Internet. Wir teilen uns die Küche und das Bad gemeinsam.\nInteressent: Gibt es einen Balkon oder einen Garten?\nMax: Ja, wir haben einen kleinen Balkon nach hinten zum Innenhof, und ein großer Vorteil ist die absolute Ruhe. Ein Nachteil ist vielleicht, dass es im Haus keinen Aufzug gibt und man Treppen steigen muss.\nInteressent: Das stört mich überhaupt nicht. Kann ich mir die Wohnung bald persönlich ansehen?\nMax: Sehr gerne! Passt es dir morgen Abend gegen 18 Uhr?",
+"ar": "المهتم بالسكن: مرحباً يا ماكس! قرأت إعلانك في لوحة الجامعة وأجد عرض الغرفة في سكنكم المشترك مغرياً ومثيراً للاهتمام.\nماكس: مرحباً! نعم، الغرفة لا تزال شاغرة. نحن نبحث عن زميل سكن أو زميلة لطيفة. الشقة تقع في وسط المدينة، قريبة جداً من الجامعة.\nالمهتم بالسكن: هذا يبدو مثالياً! كم مساحة الغرفة وكم يبلغ الإيجار شاملاً جميع المصاريف الإضافية؟\nماكس: الغرفة مساحتها 18 متراً مربعاً، ومضيئة ومفروشة بالكامل. الإيجار الإجمالي يبلغ 380 يورو متضمناً التدفئة والكهرباء والإنترنت. ونتشارك المطبخ والحمام معاً.\nالمهتم بالسكن: هل يوجد شرفة أو حديقة؟\nماكس: نعم، لدينا شرفة صغيرة مطلة للخلف على الفناء الداخلي، ومن المزايا الكبرى الهدوء التام. وقد يكون العيب الوحيد عدم وجود مصعد في المبنى واضطرار المرء لصعود الدرج.\nالمهتم بالسكن: هذا لا يزعجني على الإطلاق. هل يمكنني معاينة الشقة قريباً بنفسي؟\nماكس: بكل سرور! هل يناسبك مساء الغد حوالي الساعة السادسة؟"
+},
+{
+"title": "Tätigkeiten im Haushalt und Hausordnung – أعمال المنزل ونظام العمارة",
+"de": "Lisa: Hallo Ben! Kannst du mir bitte heute im Haushalt helfen?\nBen: Ja klar, was liegt denn alles an?\nLisa: Wir haben am Wochenende Freunde eingeladen. Ich muss noch das schmutzige Geschirr spülen, die Wäsche waschen, danach die Hemden bügeln und das Bad gründlich putzen. Kannst du bitte in allen Zimmern Staub saugen und die Küche sauber machen?\nBen: Mache ich sofort! Sag mal, dürfen wir am Samstagabend eigentlich auf dem Balkon Musik hören und etwas feiern?\nLisa: Vorsicht! In der Hausordnung steht ganz klar: Nach 22 Uhr gilt Nachtruhe, und man darf keine lauten Partys feiern. Außerdem darf man im Treppenhaus und in den Fluren nicht rauchen und keine Haustiere mitbringen, wenn die Nachbarn sich gestört fühlen.\nBen: Verstanden, wir halten uns an die Regeln!",
+"ar": "ليزا: مرحباً يا بن! هل يمكنك مساعدتي اليوم في أعمال المنزل من فضلك؟\nبن: نعم بالتأكيد، ما المهام المطلوبة؟\nليزا: لقد دعونا أصدقاء في عطلة نهاية الأسبوع. ما زال يتوجب عليّ غسل الصحون المتسخة، وغسل الملابس، ثم كيّ القمصان وتنظيف الحمام جيداً. هل يمكنك كنس الغبار بالمكنسة في جميع الغرف وتنظيف المطبخ؟\nبن: سأفعل ذلك فوراً! قل لي، هل يُسمح لنا مساء السبت بسماع الموسيقى في الشرفة والاحتفال قليلاً؟\nليزا: احذر! نظام العمارة ينص بوضوح شديد: بعد العاشرة مساءً يسري وقت الهدوء الليلي، ولا يُسمح بإقامة حفلات صاخبة. وإلى جانب ذلك يُمنع التدخين في بيت الدرج والممرات ويُمنع إحضار حيوانات أليفة إذا شعر الجيران بالإزعاج.\nبن: مفهوم تماماً، سنلتزم بالقواعد!"
+},
+{
+"title": "Wegbeschreibung zur neuen Wohnung – وصف الطريق للوصول إلى الشقة الجديدة",
+"de": "Besucher: Entschuldigung, ich suche die Inselstraße 14. Wie komme ich am besten dorthin?\nPassant: Das ist ganz einfach. Nehmen Sie hier am Hauptbahnhof am besten den Bus der Linie 12 Richtung Grünwald. Fahren Sie vier Stationen und steigen Sie an der fünften Haltestelle aus.\nBesucher: Und wie geht es nach dem Aussteigen weiter?\nPassant: Gehen Sie nach dem Aussteigen zuerst ein paar Meter geradeaus. Dann kommt eine große Kreuzung mit einer Ampel. An der Kreuzung biegen Sie nach links ab in die Blumenstraße. Gehen Sie weiter bis zur ersten Querstraße, dort sehen Sie einen Kreisverkehr. Biegen Sie am Kreisverkehr nach rechts ab; das ist schon die Inselstraße. Die Hausnummer 14 liegt direkt auf der rechten Seite neben der Bäckerei.\nBesucher: Vielen herzlichen Dank für die genaue Beschreibung!\nPassant: Gern geschehen, einen schönen Tag noch!",
+"ar": "الزائر: معذرة، أنا أبحث عن شارع الجزيرة (Inselstraße) رقم 14. كيف أصل إلى هناك بأفضل طريقة؟\nالمار: الأمر بسيط للغاية. استقل هنا في محطة القطار المركزية من الأفضل حافلة الخط 12 المتجهة نحو غرينفالد (Grünwald). سر أربع محطات وانزل عند الموقف الخامس.\nالزائر: وكيف أواصل السير بعد النزول؟\nالمار: بعد النزول امشِ أولاً بضعة أمتار للأمام مباشرة. ثم سيقابلك تقاطع كبير به إشارة مرور. عند التقاطع انعطف يساراً إلى شارع الزهور. واصل السير حتى أول شارع عرضي، وهناك سترى دواراً. انعطف عند الدوار يميناً؛ وسيكون هذا هو شارع الجزيرة بالفعل. ورقم المبنى 14 يقع مباشرة على الجانب الأيمن بجوار المخبز.\nالزائر: شكراً جزيلاً لك على هذا الوصف الدقيق!\nالمار: على الرحب والسعة، أتمنى لك يوماً جميلاً!"
+}
+],
+"questions": [],
+"shortcuts": []
+}

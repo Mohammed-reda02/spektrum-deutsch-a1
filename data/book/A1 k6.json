@@ -1,0 +1,348 @@
+{
+"id": "k6",
+"code": "K6",
+"titleDe": "Kapitel 6: Gestern und heute",
+"titleAr": "الأمس واليوم",
+"curriculumTopics": "Alltägliche Aktivitäten und Tagesablauf in der Vergangenheit, Smalltalk im Büro, Universitäten und Hochschulen, Die eigene Ausbildung, Verben: Perfekt (haben vs. sein, Partizip II regelmäßig, unregelmäßig, trennbar, untrennbar), Präteritum von haben (hatte) und sein (war), Satzverbindungen: Konjunktion und (identische vs. verschiedene Subjekte), nebenordnende Konjunktionen (aber, oder, denn, sondern), Konjunktionaladverbien (deshalb, deswegen, danach), Zahlwörter (einmal, zweimal)",
+"introAr": "في الدرس السادس (Kapitel 6: Gestern und heute) من مستوى A1+ يتعلم الطالب كيفية التحدث عن الأنشطة اليومية وأحداث الروتين اليومي في الماضي، وفهم الدردشة القصيرة (Smalltalk) في المكتب، والتحدث عن الجامعات والتعليم العالي ومراحل الدراسة والتدريب المهني الخاص به (Ausbildung / Studium)، بالإضافة إلى صياغة زمن الماضي المركب (Perfekt) باحترافية، واستخدام ماضي haben و sein، وربط الجمل باستخدام أداة العطف und والروابط المرافقة.",
+"rules": [
+{
+"num": 1,
+"titleDe": "Perfekt: Bildung und Satzbau (Hilfsverb haben/sein + Partizip II)",
+"titleAr": "زمن الماضي المركب (Perfekt): التركيب وموقع الفعل المساعد واسم المفعول",
+"deExplanation": "Das Perfekt ist die wichtigste Zeitform für die Vergangenheit in der gesprochenen Sprache. Es wird aus zwei Teilen gebildet: dem konjugierten Hilfsverb „haben“ oder „sein“ im Präsens auf Position 2 und dem Partizip II am Satzende (Satzklammer).",
+"arExplanation": "زمن الماضي المركب (Das Perfekt) هو الزمن الأساسي والأكثر استخداماً في المحادثة اليومية واللغة المحكية للتعبير عن أحداث وقعت وانتهت في الماضي. يتكون من شقين يشكلان معاً ما يُسمى بالقوس اللغوي (Satzklammer): 1) فعل مساعد مصرف في زمن المضارع (haben أو sein) ويحتل الموقع الثاني في الجملة الخبرية (Position 2). 2) اسم المفعول الثاني (Partizip II) للفعل الأساسي ويأتي دائماً في نهاية الجملة تماماً (Satzende).",
+"satzbau": "Subjekt + haben / sein (konjugiert, Pos. 2) + Mittelfeld + Partizip II (Satzende)",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Ich", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "habe", "labelAr": "الفعل المساعد haben مصرف في Pos. 2" },
+{ "role": "rest", "de": "für die Prüfung", "labelAr": "شبه الجملة / المفعول (Mittelfeld)" },
+{ "role": "extra", "de": "gelernt.", "labelAr": "اسم المفعول (Partizip II) في نهاية الجملة" }
+],
+"ar": "لقد ذاكرتُ من أجل الامتحان."
+},
+"table": {
+"headers": ["الضمير", "تصريف haben كفعل مساعد", "تصريف sein كفعل مساعد", "نموذج في نهاية الجملة (Partizip II)"],
+"rows": [
+["ich", "habe", "bin", "gelernt / aufgestanden"],
+["du", "hast", "bist", "gelernt / aufgestanden"],
+["er / sie / es", "hat", "ist", "gelernt / aufgestanden"],
+["wir", "haben", "sind", "gelernt / aufgestanden"],
+["ihr", "habt", "seid", "gelernt / aufgestanden"],
+["sie / Sie", "haben", "sind", "gelernt / aufgestanden"]
+]
+},
+"shortcut": "الفعل المساعد (haben/sein) دائماً في الموضع الثاني (Pos. 2)، واسم المفعول (Partizip II) يرمى دائماً في آخر كلمة في الجملة.",
+"examples": [
+{
+"de": "Ich habe für die Prüfung gelernt.",
+"ar": "لقد ذاكرتُ من أجل الامتحان."
+},
+{
+"de": "Martina ist um 7.00 Uhr aufgestanden.",
+"ar": "استيقظت مارتينا في الساعة 7:00."
+},
+{
+"de": "Gestern habe ich viele E-Mails geschrieben.",
+"ar": "بالأمس كتبتُ رسائل بريد إلكتروني كثيرة."
+}
+]
+},
+{
+"num": 2,
+"titleDe": "Perfekt: haben oder sein?",
+"titleAr": "اختيار الفعل المساعد في الماضي: متى نستخدم haben ومتى sein؟",
+"deExplanation": "Das Hilfsverb „sein“ verwendet man bei Verben der Ortsveränderung (gehen, fahren, fliegen, laufen, wandern), Verben der Zustandsveränderung (aufstehen, einschlafen, aufwachen, sterben, wachsen, werden, passieren) sowie bei sein (gewesen) und bleiben (geblieben). Das Hilfsverb „haben“ verwendet man bei den meisten anderen Verben (insbesondere bei Verben mit Akkusativobjekt und reflexiven Verben).",
+"arExplanation": "تحديد الفعل المساعد ليس عشوائياً: نستخدم الفعل المساعد sein مع مجموعات محددة وصريحة: 1) أفعال الحركة والانتقال المكاني من نقطة لأخرى (مثل: gehen, fahren, fliegen, laufen, wandern). 2) أفعال تغير الحالة من وضع إلى آخر (مثل: aufstehen الاستيقاظ، einschlafen النوم، aufwachen الصحو، sterben الموت، wachsen النمو، werden التحول/الصيرورة، passieren الحدوث). 3) فعلين ثابتين كاستثناء: sein (ist gewesen كان) و bleiben (ist geblieben بقي/ظل). بينما نستخدم الفعل المساعد haben مع الأغلبية الساحقة من باقي الأفعال في الألمانية، وخاصة جميع الأفعال المتعدية التي تأخذ مفعولاً به منصوباً (Akkusativ) والأفعال الساكنة التي لا تتضمن حركة أو تغير حالة.",
+"satzbau": "Subjekt + haben (bei den meisten) / sein (bei Bewegung/Zustand) + ... + Partizip II",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Max", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "ist", "labelAr": "الفعل المساعد sein لحركة الانتقال (Pos. 2)" },
+{ "role": "rest", "de": "zum Arzt", "labelAr": "جهة الحركة (Mittelfeld)" },
+{ "role": "extra", "de": "gegangen.", "labelAr": "اسم المفعول للفعل الحركي (Satzende)" }
+],
+"ar": "ذهب ماكس إلى الطبيب."
+},
+"table": {
+"headers": ["الفعل المساعد", "نوع الأفعال المحددة", "أمثلة أفعال شهيرة من الدرس", "أمثلة جمل كاملة"],
+"rows": [
+[
+"sein (+ Partizip II)",
+"أفعال الحركة والانتقال المكاني",
+"gehen, fahren, fliegen, laufen, wandern",
+"Der Astronaut ist zum Mond geflogen. / Ich bin mit dem Bus gefahren."
+],
+[
+"sein (+ Partizip II)",
+"أفعال تغير الحالة الجسدية أو الذهنية",
+"aufstehen, einschlafen, aufwachen, sterben, werden, passieren",
+"Ich bin schnell eingeschlafen. / Was ist passiert?"
+],
+[
+"sein (+ Partizip II)",
+"استثناءات البقاء والكينونة بدون حركة",
+"bleiben (geblieben), sein (gewesen)",
+"Sie ist zu Hause geblieben. / Ich bin in Berlin gewesen."
+],
+[
+"haben (+ Partizip II)",
+"معظم الأفعال الأخرى والمفعول الصريح",
+"lernen, kochen, lesen, trinken, schreiben, machen, schlafen",
+"Otto hat einen Bericht gelesen. / Ich habe Kaffee gekocht."
+]
+]
+},
+"shortcut": "حركة من أ إلى ب (gehen/fahren) أو تغير في الحالة (aufstehen/einschlafen) أو bleiben/sein = خذ sein؛ غير ذلك = خذ haben.",
+"examples": [
+{
+"de": "Jonas ist in die Universität gegangen und danach ist er ausgegangen.",
+"ar": "ذهب يوناس إلى الجامعة وبعد ذلك خرج للتنزه."
+},
+{
+"de": "Um 8.00 Uhr ist Martina ins Büro gefahren.",
+"ar": "في الساعة 8:00 ذهبت مارتينا بالسيارة إلى المكتب."
+},
+{
+"de": "Paul hat Kaffee gekocht und einen Krimi gelesen.",
+"ar": "باول أعد القهوة وقرأ رواية بوليسية."
+}
+]
+},
+{
+"num": 3,
+"titleDe": "Partizip II: Bildung (Regelmäßig, Unregelmäßig, Trennbar, Untrennbar)",
+"titleAr": "صياغة اسم المفعول (Partizip II): الأفعال المنتظمة، الشاذة، المنفصلة وغير المنفصلة",
+"deExplanation": "Das Partizip II wird je nach Verbgruppe unterschiedlich gebildet: 1. Regelmäßig: ge- + Stamm + -t (gehört, gemacht); Verben auf -d/-t erhalten -et (gelandet); Verben auf -ieren bilden das Partizip ohne ge-: Stamm + -t (studiert, kopiert). 2. Unregelmäßig: meist ge- + veränderter/gleicher Stamm + -en (getrunken, gefahren, gelesen). 3. Trennbare Verben: fügen -ge- zwischen Präfix und Stamm ein (eingekauft, aufgestanden). 4. Untrennbare Verben (be-, ver-, ent-, er-, etc.): erhalten KEIN ge- (besucht, bekommen, erklärt).",
+"arExplanation": "يُصاغ اسم المفعول Partizip II في الألمانية وفق أربعة نماذج أساسية يجب ضبطها: 1) الأفعال المنتظمة: تبدأ بـ ge وتنتهي بـ t حول أصل الفعل (ge-hör-t, ge-mach-t)، وإذا كان الجذر ينتهي بـ t أو d نضيف -et لتسهيل النطق (ge-land-et)، أما الأفعال المنتهية بـ -ieren فلا تأخذ ge أبداً بل تنتهي بـ t فقط (studier-t, kopier-t, diskutier-t). 2) الأفعال الشاذة/غير المنتظمة: تبدأ بـ ge وغالباً تنتهي بـ -en مع تغير في حرف العلة الداخلي أحياناً (ge-trunk-en, ge-fahr-en, ge-les-en, ge-schrieb-en). 3) الأفعال المنفصلة (trennbare Verben): يدخل مقطع -ge- حاشراً نفسه بين البادئة وأصل الفعل (ein-ge-kauf-t, auf-ge-stand-en, aus-ge-gang-en, fern-ge-seh-en). 4) الأفعال غير المنفصلة (untrennbare Verben مثل بادئات be-, ver-, ent-, er-): لا تأخذ المقطع ge- نهائياً وتكتفي بالنهاية t للمنتظم أو en للشاذ (be-such-t, be-komm-en, er-klär-t).",
+"satzbau": "ge- + Stamm + -(e)t | Präfix + -ge- + Stamm + -(e)t/-en | Untrennbar (ohne ge-)",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Bettina", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "hat", "labelAr": "الفعل المساعد haben (Pos. 2)" },
+{ "role": "rest", "de": "mit dem Studium", "labelAr": "شبه الجملة" },
+{ "role": "extra", "de": "aufgehört.", "labelAr": "Partizip II لفعل منفصل بـ -ge- بين البادئة والجذر" }
+],
+"ar": "توقفت بيتينا عن الدراسة الجامعية."
+},
+"table": {
+"headers": ["نوع الفعل النحوي", "القاعدة والتركيب النحوي", "المصدر (Infinitiv)", "اسم المفعول (Partizip II) في الماضي"],
+"rows": [
+["منتظم قياسي", "ge + Stamm + t", "hören / machen", "hat gehört / hat gemacht"],
+["منتظم ينتهي بـ -d/-t", "ge + Stamm + et", "landen / beenden", "ist gelandet / hat beendet (ohne ge)"],
+["أفعال تنتهي بـ -ieren", "Stamm + t (بدون ge)", "studieren / kopieren", "hat studiert / hat kopiert"],
+["منتظم ببادئة منفصلة", "Präfix + ge + Stamm + t", "einkaufen / aufhören", "hat eingekauft / hat aufgehört"],
+["غير منفصل (untrennbar)", "بدون ge نهائياً + t / en", "besuchen / bekommen", "hat besucht / hat bekommen"],
+["شاذ بسيط", "ge + Stamm (verändert) + en", "trinken / fahren / lesen", "hat getrunken / ist gefahren / hat gelesen"],
+["شاذ ببادئة منفصلة", "Präfix + ge + Stamm + en", "aufstehen / ausgehen", "ist aufgestanden / ist ausgegangen"]
+]
+},
+"shortcut": "كلمة سر Partizip II: أفعال -ieren لا تأخذ ge؛ البادئة المنفصلة تضع ge في بطنها (eingekauft)؛ البادئة غير المنفصلة تطرد ge تماماً (besucht).",
+"examples": [
+{
+"de": "Ich habe mein Studium abgeschlossen und eine gute Note bekommen.",
+"ar": "لقد أتممت دراستي الجامعية وحصلت على علامة جيدة."
+},
+{
+"de": "In der Bibliothek haben die Studenten Bücher ausgeliehen.",
+"ar": "استعار الطلاب كتباً في المكتبة."
+},
+{
+"de": "Elvira hat die Schule beendet und Max hat ein Dokument kopiert.",
+"ar": "أنهت إلفيرا المدرسة وماكس نسخ وثيقة."
+}
+]
+},
+{
+"num": 4,
+"titleDe": "Präteritum von haben und sein (Vergangenheit im Alltag)",
+"titleAr": "صيغة الماضي البسيط (Präteritum) لفعلي الملكية والكينونة haben و sein",
+"deExplanation": "Obwohl das Perfekt die Hauptzeitform der Vergangenheit im Alltag ist, verwendet man bei den Verben „haben“ und „sein“ fast immer das Präteritum (hatte / war) anstelle des Perfekts (hat gehabt / ist gewesen).",
+"arExplanation": "على الرغم من أن الماضي المركب (Perfekt) هو الملك المتوج في الحديث اليومي عن الماضي، إلا أن هناك استثناءً شبه قطعي في الاستخدام الواقعي للغة الألمانية: مع فعلي haben و sein لا يفضل الألمان تركيب Perfekt الطويل (hat gehabt أو ist gewesen)، بل يفضلون ويعتمدون بشكل شبه دائم صيغة الماضي البسيط (Präteritum) لسهولتها ورشاقتها: فبدلاً من صياغة جمل معقدة نقول ببساطة: Ich hatte keinen Hunger (لم أكن جائعاً) و Du warst gestern nicht im Büro (لم تكن أمس في المكتب).",
+"satzbau": "Subjekt + hatte / war (konjugiert auf Pos. 2) + Rest",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Du", "labelAr": "الفاعل" },
+{ "role": "verb", "de": "warst", "labelAr": "الماضي البسيط لفعل sein في Pos. 2" },
+{ "role": "rest", "de": "gestern nicht im Büro.", "labelAr": "بقية الجملة والظرف المكاني" }
+],
+"ar": "أنت لم تكن بالأمس في المكتب."
+},
+"table": {
+"headers": ["الضمير الشخصي", "haben في الماضي (hatte)", "sein في الماضي (war)", "مثال من واقع محادثات الدرس"],
+"rows": [
+["ich", "hatte", "war", "Ich hatte keinen Hunger. / Ich war oft in der Bibliothek."],
+["du", "hattest", "warst", "Hattest du gute Noten? / Du warst nicht im Büro."],
+["er / sie / es", "hatte", "war", "Sie hatte eine Besprechung. / Der Anfang war schwer."],
+["wir", "hatten", "waren", "Wir hatten viele Projekte. / Wir waren 15 Lehrlinge."],
+["ihr", "hattet", "wart", "Hattet ihr gestern frei? / Ihr wart pünktlich."],
+["sie / Sie", "hatten", "waren", "Sie hatten viele Vorlesungen. / Sie waren im Lehrjahr."]
+]
+},
+"shortcut": "في الحديث اليومي: تحدث عن كل الأفعال بـ Perfekt، لكن مع haben و sein استخدم فوراً: hatte و war.",
+"examples": [
+{
+"de": "Ich hatte keinen Hunger, denn ich hatte schon in der Kantine gegessen.",
+"ar": "لم أكن جائعاً، لأنني كنت قد أكلت بالفعل في مقصف الكانتين."
+},
+{
+"de": "Mein Studium war sehr interessant und wir hatten praktische Projekte.",
+"ar": "كانت دراستي الجامعية ممتعة للغاية وكان لدينا مشاريع عملية."
+},
+{
+"de": "Wir waren 60 Studenten im Studienjahr.",
+"ar": "كنا 60 طالباً في السنة الدراسية."
+}
+]
+},
+{
+"num": 5,
+"titleDe": "Satzverbindungen: Konjunktionen (und, aber, oder, denn, sondern)",
+"titleAr": "روابط عطف الجمل الرئيسية (und, aber, oder, denn, sondern) والموقع الصفري",
+"deExplanation": "Nebenordnende Konjunktionen verbinden zwei Hauptsätze oder gleichrangige Satzglieder. Nach den Konjunktionen und, aber, oder, denn, sondern bleibt die reguläre Hauptsatz-Wortstellung unverändert (Position 0). Bei der Konjunktion „und“ kann bei gleichem Subjekt das Subjekt im zweiten Satz weggelassen werden.",
+"arExplanation": "تُستخدم حروف العطف المنسقة لربط جملتين رئيسيتين مستقلتين أو كلمتين متكافئتين دون أي تغيير في بنية الجملة أو ترتيب كلماتها؛ وتُعتبر هذه الروابط في الموقع النحوي (Position 0)، فيأتي بعدها الفاعل في (Position 1) والفعل المصرف في (Position 2): 1) und (و): تربط جملتين بمعلومات متوافقة، وإذا كان الفاعل متطابقاً في الجملتين جاز حذفه في الجملة الثانية (Ich höre auf und [ich] suche ein Studienfach). 2) aber (لكن): تفيد التناقض أو التعارض (Ich spreche gut Deutsch, aber ich mache Fehler). 3) oder (أو): تفيد التخيير والبدائل. 4) denn (لأن): تعطي السبب مع بقاء الجملة رئيسية دون تأخير الفعل (Ich bleibe zu Hause, denn ich bin krank). 5) sondern (بل): تأتي لتصحيح النفي السابق بعد nicht أو kein (Ich trinke nicht Kaffee, sondern Tee).",
+"satzbau": "Hauptsatz 1 + Konjunktion (Pos. 0) + Subjekt (Pos. 1) + Verb (Pos. 2) + Rest",
+"satzbauDemo": {
+"parts": [
+{ "role": "subjekt", "de": "Ich", "labelAr": "فاعل الجملة 1" },
+{ "role": "verb", "de": "suche", "labelAr": "فعل الجملة 1 (Pos. 2)" },
+{ "role": "rest", "de": "ein neues Studienfach", "labelAr": "بقية الجملة 1" },
+{ "role": "extra", "de": "und", "labelAr": "حرف العطف (Position 0)" },
+{ "role": "subjekt", "de": "du", "labelAr": "فاعل الجملة 2 (Pos. 1)" },
+{ "role": "verb", "de": "studierst", "labelAr": "فعل الجملة 2 (Pos. 2)" },
+{ "role": "rest", "de": "weiter in Dortmund.", "labelAr": "بقية الجملة 2" }
+],
+"ar": "أنا أبحث عن تخصص دراسي جديد وأنت تواصل الدراسة في دورتموند."
+},
+"table": {
+"headers": ["الرابط (Position 0)", "الوظيفة الدلالية", "مثال توضيحي من شروحات الدرس", "ملاحظة نحوية هامة"],
+"rows": [
+["und", "عطف ومطابقة معلومات", "Ich höre wieder auf und suche ein neues Studienfach.", "يجوز حذف الفاعل المكرر بعد und"],
+["aber", "إظهار تضاد وتناقض", "Ich spreche gut Deutsch, aber ich mache viele Fehler.", "تسبقها فاصلة إجبارية"],
+["oder", "تخيير بين بدائل", "Möchtest du Kaffee oder Tee?", "تربط جملاً أو كلمات مفردة"],
+["denn", "بيان العلة والسبب", "Ich bleibe zu Hause, denn ich bin krank.", "تعطي معنى weil لكن يتبعها فاعل ثم فعل"],
+["sondern", "تصحيح واستدراك بعد نفي", "Ich trinke nicht Kaffee, sondern Tee.", "تأتي دائماً بعد نفي صريح بـ nicht أو kein"]
+]
+},
+"shortcut": "روابط الموقع صفر (ADUSO: aber, denn, und, sondern, oder) لا تغير الترتيب إطلاقاً: الرابط + الفاعل (1) + الفعل (2).",
+"examples": [
+{
+"de": "Ich suche ein neues Studienfach und du studierst weiter in Dortmund.",
+"ar": "أنا أبحث عن تخصص دراسي جديد وأنت تواصل دراستك في دورتموند."
+},
+{
+"de": "Ich bleibe zu Hause, denn ich bin krank.",
+"ar": "أنا أبقى في المنزل لأنني مريض."
+},
+{
+"de": "Er ist nicht Lehrer, sondern Student.",
+"ar": "هو ليس معلماً، بل طالب جامعي."
+}
+]
+},
+{
+"num": 6,
+"titleDe": "Konjunktionaladverbien (deshalb, deswegen, danach) und Zahlwörter",
+"titleAr": "الظروف الرابطة للنتيجة والترتيب (deshalb, deswegen, danach) وكلمات التكرار العددي",
+"deExplanation": "Konjunktionaladverbien wie „deshalb“ / „deswegen“ (Folge/Konsequenz) und „danach“ (zeitliche Reihenfolge) besetzen Position 1 im Hauptsatz. Daher folgt direkt auf Position 2 das konjugierte Verb (Inversion). Zahlwörter wie „einmal“, „zweimal“ geben die Häufigkeit einer Handlung an.",
+"arExplanation": "تختلف الظروف الرابطة عن حروف العطف في أنها تعامل كعنصر مستقل يحتل الموقع الأول في الجملة (Position 1)، وبالتالي يحدث تقديم وتأخير إجباري (Inversion) فيأتي الفعل المصرف مباشرة بعدها في الموقع الثاني (Position 2) ثم يليه الفاعل: 1) deshalb و deswegen: تفيدان النتيجة والسببية وتعنيان «لهذا السبب / لذلك / وبناءً عليه» (مثال: Es regnet. Deshalb nehme ich einen Regenschirm mit). 2) danach: تفيد الترتيب والتعاقب الزمني وتعني «بعد ذلك» (مثال: Ich stehe um 7 Uhr auf. Danach frühstücke ich). كما يتضمن الدرس كلمات التكرار العددي (Zahlwörter) مثل einmal (مرة واحدة) و zweimal (مرتين) لتحديد تكرار النشاط أو التدريب الرياضي.",
+"satzbau": "Deshalb / Deswegen / Danach (Pos. 1) + Verb (Pos. 2) + Subjekt + Rest",
+"satzbauDemo": {
+"parts": [
+{ "role": "extra", "de": "Danach", "labelAr": "الظرف الرابط للتعاقب الزمني في Position 1" },
+{ "role": "verb", "de": "habe", "labelAr": "الفعل المساعد المصرف في Position 2 (تقديم)" },
+{ "role": "subjekt", "de": "ich", "labelAr": "الفاعل المتأخر في Position 3" },
+{ "role": "rest", "de": "in der Küche ein kleines Frühstück", "labelAr": "بقية الجملة في الوسط" },
+{ "role": "extra", "de": "vorbereitet.", "labelAr": "اسم المفعول في نهاية الجملة" }
+],
+"ar": "بعد ذلك أعددتُ في المطبخ فطوراً صغيراً."
+},
+"table": {
+"headers": ["الظرف / الكلمة", "المعنى النحوي والدلالي", "الموقع النحوي والتأثير", "مثال من نصوص الدرس"],
+"rows": [
+["deshalb", "لذلك / لهذا السبب (نتيجة حتمية)", "يشغل Pos. 1 ويليه الفعل المصرف فوراً", "Ich habe morgen eine Prüfung. Deshalb lerne ich viel."],
+["deswegen", "لذلك (صيغة أكثر شيوعاً في اليوميات)", "يشغل Pos. 1 ويليه الفعل المصرف فوراً", "Er ist krank. Deswegen geht er nicht zur Arbeit."],
+["danach", "بعد ذلك (تسلسل وتعاقب زمني)", "يشغل Pos. 1 ويليه الفعل المصرف فوراً", "Danach hat sie Gymnastik gemacht."],
+["einmal / zweimal", "مرة واحدة / مرتين (تحديد التكرار)", "ظرف تكرار عددي داخل الجملة", "Ich habe zweimal Gymnastik gemacht."]
+]
+},
+"shortcut": "انتبه للفرق القاتل: denn تأخذ بعدها (فاعل + فعل)، أما deshalb / deswegen / danach فيأتي بعدها مباشرة (فعل + فاعل).",
+"examples": [
+{
+"de": "Ich habe morgen eine Prüfung. Deshalb lerne ich heute den ganzen Tag.",
+"ar": "لديّ امتحان غداً، ولهذا السبب أذاكر اليوم طوال النهار."
+},
+{
+"de": "Er ist krank. Deswegen geht er nicht ins Büro.",
+"ar": "هو مريض، ولذلك لا يذهب إلى المكتب."
+},
+{
+"de": "Ich habe zweimal Gymnastik gemacht und danach habe ich geduscht.",
+"ar": "مارستُ التمارين الرياضية مرتين وبعد ذلك استحممت."
+}
+]
+}
+],
+"structures": [
+{
+"de": "Was hast du gestern / am Wochenende gemacht? – Gestern habe ich ...",
+"ar": "ماذا فعلتَ بالأمس / في عطلة نهاية الأسبوع؟ – بالأمس قمتُ بـ ... — يُستخدم لافتتاح المحادثات الودية والسؤال عن الأحداث والأنشطة الماضية.",
+"ex": "Was hast du gestern gemacht? – Gestern habe ich lange gearbeitet und Freunde getroffen."
+},
+{
+"de": "Ich habe in (Jena) (Medienwissenschaften) studiert. / Ich bin (Koch) und habe meine Ausbildung in (Berlin) gemacht.",
+"ar": "درستُ في (يينا) تخصص (علوم الإعلام). / أنا (طباخ) وتلقيت تدريبي المهني في (برلين). — يُستخدم للتعريف بالمسار الأكاديمي والمهني للشخص.",
+"ex": "Ich bin Köchin und habe meine Ausbildung in Paris gemacht."
+},
+{
+"de": "Mein Studium / Meine Ausbildung war schwierig / interessant / sehr praktisch / sehr theoretisch.",
+"ar": "كانت دراستي / تدريبي المهني صعباً / ممتعاً / عملياً جداً / نظرياً جداً. — يُستخدم لوصف وتقييم جودة وتجربة الدراسة والتدريب.",
+"ex": "Die Ausbildung war interessant und sehr praktisch."
+},
+{
+"de": "Wir waren (60) Studenten im Studienjahr / (15) Lehrlinge im Lehrjahr. / Der Anfang war (nicht so) schwer.",
+"ar": "كنا (60) طالباً في السنة الجامعية / (15) متدرباً في سنة التدريب. / البداية كانت (غير) صعبة. — يُستخدم لوصف بيئة التدريب والعدد والانطباع الأول.",
+"ex": "Wir waren 15 Lehrlinge im Lehrjahr und der Anfang war schwer."
+},
+{
+"de": "Ich habe ein Praktikum bei (BMW / in einem Restaurant) gemacht. / Ich habe (keine / 2 000 Euro) Studiengebühren bezahlt.",
+"ar": "قمت بتدريب عملي لدى شركة (BMW / في مطعم). / لم أدفع أي رسوم دراسية / دفعت (2000 يورو) رسوماً دراسية. — يُستخدم لذكر التدريبات والرسوم الجامعية.",
+"ex": "Ich habe ein Praktikum bei einem Restaurant gemacht und keine Studiengebühren bezahlt."
+},
+{
+"de": "Es gibt staatliche und private Universitäten. / Die Universitäten bieten internationale Abschlüsse an.",
+"ar": "توجد جامعات حكومية وجامعات خاصة. / تقدم الجامعات شهادات وتخصصات تخرج دولية معترفاً بها. — يُستخدم لتقديم معلومات عامة عن النظام الجامعي.",
+"ex": "Einige Universitäten haben eine lange Tradition und bieten internationale Abschlüsse an."
+},
+{
+"de": "In der Bibliothek Bücher ausleihen / in der Mensa essen / im Studentenwohnheim wohnen / im Sekretariat Informationen bekommen",
+"ar": "استعارة الكتب من المكتبة / تناول الطعام في مطعم الجامعة (المنزا) / السكن في السكن الجامعي للطلاب / الحصول على معلومات من السكرتارية. — حزمة تعبيرات أساسية للحياة الجامعية اليومية.",
+"ex": "In der Bibliothek haben die Studenten Bücher ausgeliehen und mittags in der Mensa gegessen."
+},
+{
+"de": "Ich höre vielleicht wieder auf und suche ein neues Studienfach.",
+"ar": "ربما أتوقف مجدداً عن هذه الدراسة وأبحث عن تخصص دراسي جديد. — يُستخدم للتعبير عن التراجع أو تغيير مسار التخصص الدراسي.",
+"ex": "Bettina hört mit dem Studium auf und sucht ein neues Studienfach."
+}
+],
+"dialogues": [
+{
+"title": "Was hast du gestern gemacht? – Tagesablauf in der Vergangenheit (Smalltalk im Büro)",
+"de": "Kollege A: Guten Morgen, Jonas! Wie war dein gestriger Tag? Was hast du gestern alles gemacht?\nKollege B: Guten Morgen! Gestern war ein ganz normaler, aber voller Tag. Ich bin um halb sieben aufgestanden, habe mein Bett gemacht und dann habe ich geduscht. Danach habe ich in der Küche ein kleines Frühstück vorbereitet: Ich habe ein Brot mit Käse gegessen und eine Tasse Tee getrunken.\nKollege A: Und wann bist du ins Büro gefahren?\nKollege B: Um acht Uhr habe ich das Haus verlassen, denn ich bin mit dem Bus zur Arbeit gefahren. Am Vormittag habe ich viele E-Mails geschrieben, Daten analysiert und mit Kollegen gesprochen. Um zwölf Uhr habe ich eine Pause gemacht und in der Kantine ein Sandwich gegessen.\nKollege A: Und was hast du am Nachmittag und am Abend gemacht?\nKollege B: Nach dem Mittagessen habe ich weitergearbeitet, um fünf Uhr habe ich aufgehört und bin nach Hause gefahren. Danach habe ich im Supermarkt eingekauft und für die Familie gekocht. Später habe ich das Geschirr gespült, ein bisschen ferngesehen und ein Buch gelesen. Um zehn Uhr war ich müde, habe kurz telefoniert, bin ins Bett gegangen und schnell eingeschlafen.",
+"ar": "الزميل أ: صباح الخير يا يوناس! كيف كان يومك بالأمس؟ ماذا فعلت طوال الأمس؟\nالزميل ب: صباح الخير! كان الأمس يوماً عادياً تماماً ولكنه كان حافلاً. استيقظت في السادسة والنصف، ورتبت سريري ثم استحممت. بعد ذلك أعددت فطوراً صغيراً في المطبخ: أكلت خبزاً بالجبن وشربت فنجان شاي.\nالزميل أ: ومتى ذهبت إلى المكتب؟\nالزميل ب: في الساعة الثامنة غادرت المنزل، لأنني ذهبت إلى العمل بالحافلة. في فترة قبل الظهر كتبت الكثير من رسائل البريد الإلكتروني، وحللت البيانات وتحدثت مع الزملاء. وفي الساعة الثانية عشرة أخذت استراحة وأكلت شطيرة في المقصف.\nالزميل أ: وماذا فعلت بعد الظهر وفي المساء؟\nالزميل ب: بعد الغداء واصلت العمل، وفي الساعة الخامسة أنهيت عملي ورجعت إلى المنزل. بعد ذلك تسوقت في السوبرماركت وطبخت للعائلة. ولاحقاً غسلت الصحون، وشاهدت التلفاز قليلاً وقرأت كتاباً. وفي الساعة العاشرة شعرت بالتعب، وتحدثت هاتفياً لدقائق وجيزة، ثم ذهبت إلى الفراش ونمت سريعاً."
+},
+{
+"title": "Über die eigene Ausbildung und das Studium berichten – استعراض المسار الأكاديمي والمهني",
+"de": "Ich bin Köchin und habe meine Ausbildung in Paris gemacht. Meine Ausbildung war sehr interessant und außerordentlich praktisch. Wir waren 15 Lehrlinge im Lehrjahr, und der Anfang war ziemlich schwer. Ich habe viele Fachbücher gelesen, und einige Bücher waren wirklich kompliziert. Aber wir hatten sehr viele praktische Projekte, und ich habe auch ein langes Praktikum bei einem renommierten Restaurant absolviert. Ich war oft in der Bibliothek, habe intensiv mit den Lehrern diskutiert und habe unheimlich viel gelernt. Am Ende hatte ich sehr gute Noten und ich habe keine Studiengebühren bezahlt. Ein Freund von mir hat dagegen in Jena Medienwissenschaften an der Universität studiert. Sein Studium war theoretischer, es gab über 60 Studenten im Studienjahr, und er hat Studiengebühren bezahlt.",
+"ar": "أنا طاهية وقد تلقيت تدريبي المهني في باريس. كان تدريبي المهني ممتعاً للغاية وعملياً بصورة استثنائية. كنا 15 متدرباً في سنة التدريب، وكانت البداية صعبة إلى حد ما. قرأت الكثير من الكتب التخصصية، وكان بعضها معقداً بالفعل. لكن كان لدينا الكثير من المشاريع التطبيقية العملية، وأجريت أيضاً تدريباً عملياً طويلاً في مطعم مرموق. كنت أتردد كثيراً على المكتبة، وتناقشت بعمق مع المعلمين وتعلمت قدراً هائلاً. وفي النهاية حصلت على علامات ممتازة للغاية ولم أدفع أي رسوم دراسية. وعلى العكس من ذلك، درس صديق لي علوم الإعلام في جامعة يينا؛ حيث كانت دراسته أكثر ميلاً للجانب النظري، وكان هناك أكثر من 60 طالباً في الدفعة الدراسية، وقد دفع رسوماً دراسية."
+},
+{
+"title": "Universitäten und Hochschulen – نظرة على الحياة والدراسة الجامعية في ألمانيا",
+"de": "In Deutschland gibt es sowohl staatliche als auch private Universitäten, und insgesamt stehen Studieninteressierten über 18 000 verschiedene Studiengänge zur Auswahl. Einige traditionsreiche Universitäten haben eine sehr lange Geschichte und bieten heute moderne, internationale Abschlüsse an. Das studentische Leben spielt sich an ganz unterschiedlichen Orten ab: Die Studierenden beginnen ihr Studium mit großen Hoffnungen, leihen in der Universitätsbibliothek Fachliteratur und Bücher aus, essen mittags günstig in der Mensa und wohnen oft in einem Zimmer im Studentenwohnheim. Im Sekretariat holen sie wichtige Bescheinigungen ab, in der Hochschulverwaltung bezahlen sie anfallende Beiträge, und im Sprachenzentrum lernen internationale Studenten Deutsch für ihren akademischen Alltag.",
+"ar": "توجد في ألمانيا جامعات حكومية وأخرى خاصة، وإجمالاً يتاح أمام الراغبين في الدراسة أكثر من 18,000 تخصص دراسي متنوع للاختيار من بينها. وتتمتع بعض الجامعات العريقة بتاريخ طويل للغاية وتقدم اليوم شهادات وتخصصات تخرج دولية حديثة. وتتوزع حياة الطلاب الجامعيين في أماكن مختلفة تماماً: حيث يبدأ الطلاب دراستهم بتطلعات كبيرة، ويستعيرون المراجع والكتب التخصصية من مكتبة الجامعة، ويتناولون طعام الغداء بأسعار مناسبة في مطعم الجامعة (المنزا)، وغالباً ما يسكنون في غرف داخل السكن الجامعي للطلاب. ومن مبنى السكرتارية يحصلون على الإفادات المهمة، وفي إدارة الجامعة يدفعون الرسوم المقررة، وفي مركز اللغات يتعلم الطلاب الدوليون اللغة الألمانية لتسيير حياتهم الجامعية اليومية."
+}
+],
+"questions": [],
+"shortcuts": []
+}
