@@ -1053,6 +1053,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       book: {},
       bookArrayPath: null,
       quiz: {},
+      quizAllPath: null,
       shortcuts: {},
       shortcutsAllPath: null,
       shas: {},
@@ -1229,7 +1230,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
           GH_META.originals[GH_META.bookArrayPath] = JSON.stringify(bookData.map(ghFormatChapterPayload), null, 2);
         }
 
-        // 2. الأسئلة (quiz)
+       // 2. الأسئلة (quiz)
         quizFiles.forEach(({ name, path, data }) => {
           const fileChapId = extractChapId(name);
           if (Array.isArray(data)) {
@@ -1249,6 +1250,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
               GH_META.originals[path] = JSON.stringify(ghFormatQuizPayload(targetId), null, 2);
             } else {
               const keys = Object.keys(data).filter(k => Array.isArray(data[k]));
+              if (keys.length > 1) GH_META.quizAllPath = path;
               keys.forEach(k => {
                 const keyLower = k.toLowerCase();
                 if (!quizBank[keyLower]) quizBank[keyLower] = [];
@@ -1261,7 +1263,9 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
             }
           }
         });
-
+        if (GH_META.quizAllPath) {
+          GH_META.originals[GH_META.quizAllPath] = JSON.stringify(quizBank, null, 2);
+        }
         // 3. الاختصارات (shortcuts)
         scFiles.forEach(({ name, path, data }) => {
           const fileChapId = extractChapId(name) || 'general';
@@ -1436,23 +1440,29 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
           });
         }
 
-        // 2. فحص تعديلات الأسئلة (quiz)
-        const allQuizIds = new Set([...Object.keys(quizBank), ...Object.keys(GH_META.quiz)]);
-        allQuizIds.forEach(chId => {
-          const list = quizBank[chId];
-          if ((!list || list.length === 0) && GH_META.quiz[chId] && !bookData.some(c => c.id === chId)) {
-            toDelete.push(GH_META.quiz[chId].path);
-            return;
+       // 2. فحص تعديلات الأسئلة (quiz)
+        if (GH_META.quizAllPath) {
+          const str = JSON.stringify(quizBank, null, 2);
+          if (GH_META.originals[GH_META.quizAllPath] !== str) {
+            toUpload.push({ path: GH_META.quizAllPath, content: str });
           }
-          if (!Array.isArray(list)) return;
-          const path = (GH_META.quiz[chId] && GH_META.quiz[chId].path) || `data/quiz/${chId}.json`;
-          const str = JSON.stringify(ghFormatQuizPayload(chId), null, 2);
-          if (GH_META.originals[path] !== str) {
-            if (!GH_META.quiz[chId]) GH_META.quiz[chId] = { path, format: 'array' };
-            toUpload.push({ path, content: str });
-          }
-        });
-
+        } else {
+          const allQuizIds = new Set([...Object.keys(quizBank), ...Object.keys(GH_META.quiz)]);
+          allQuizIds.forEach(chId => {
+            const list = quizBank[chId];
+            if ((!list || list.length === 0) && GH_META.quiz[chId] && !bookData.some(c => c.id === chId)) {
+              toDelete.push(GH_META.quiz[chId].path);
+              return;
+            }
+            if (!Array.isArray(list)) return;
+            const path = (GH_META.quiz[chId] && GH_META.quiz[chId].path) || `data/quiz/${chId}.json`;
+            const str = JSON.stringify(ghFormatQuizPayload(chId), null, 2);
+            if (GH_META.originals[path] !== str) {
+              if (!GH_META.quiz[chId]) GH_META.quiz[chId] = { path, format: 'array' };
+              toUpload.push({ path, content: str });
+            }
+          });
+        }
         // 3. فحص تعديلات الاختصارات (shortcuts)
         if (GH_META.shortcutsAllPath) {
           const str = JSON.stringify(shortcutsBank, null, 2);
