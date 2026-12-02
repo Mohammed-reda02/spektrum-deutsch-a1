@@ -1100,15 +1100,6 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
     }
 
     async function loadBookData() {
-      let cachedFiles = {};
-      try {
-        const raw = localStorage.getItem(GH_CACHE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (parsed && parsed.files) cachedFiles = parsed.files;
-        }
-      } catch (e) { }
-
       const encodePath = (p) => p.split('/').map(encodeURIComponent).join('/');
       const extractChapId = (filename) => {
         const m = filename.match(/k\s*(\d+)/i);
@@ -1122,224 +1113,177 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         });
       };
 
-      try {
-        // طلب واحد بس بيجيب كل الملفات اللي جوه data مرة واحدة
-        const treeUrl = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/git/trees/${GH_CONFIG.BRANCH}?recursive=1`;
-        const res = await fetch(treeUrl);
-        if (!res.ok) return false;
-        const treeData = await res.json();
-        if (!treeData || !Array.isArray(treeData.tree)) return false;
-
-        const targetFiles = treeData.tree.filter(item =>
-          item.type === 'blob' &&
-          item.path.toLowerCase().endsWith('.json') &&
-          (item.path.startsWith('data/book/') || item.path.startsWith('data/quiz/') || item.path.startsWith('data/shortcuts/'))
-        );
-
-        let anyChanged = Object.keys(cachedFiles).length !== targetFiles.length;
-        const newCachedFiles = {};
-
-        const loadedList = await Promise.all(targetFiles.map(async (f) => {
-          const name = f.path.split('/').pop();
-          const folder = f.path.split('/')[1];
-
-          // لو الملف ماتعدلش على GitHub هاته من الكاش فوراً من غير تحميل
-          if (cachedFiles[f.path] && cachedFiles[f.path].sha === f.sha) {
-            newCachedFiles[f.path] = cachedFiles[f.path];
-            return { folder, name, path: f.path, sha: f.sha, data: cachedFiles[f.path].data };
-          }
-
-          anyChanged = true;
+      async function fetchDirectJson(path) {
+        const cb = Date.now();
+        const urls = [
+          `./${encodePath(path)}?t=${cb}`,
+          `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}?t=${cb}`
+        ];
+        for (const u of urls) {
           try {
-            const relUrl = `./${encodePath(f.path)}?v=${f.sha}`;
-            let r = await fetch(relUrl);
-            if (!r.ok) {
-              const rawUrl = `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(f.path)}`;
-              r = await fetch(rawUrl);
-            }
-            if (!r.ok) return null;
-            const data = await r.json();
-            newCachedFiles[f.path] = { sha: f.sha, data };
-            return { folder, name, path: f.path, sha: f.sha, data };
+            const r = await fetch(u);
+            if (!r.ok) continue;
+            return await r.json();
           } catch (e) {
-            console.error('Error loading file:', f.path, e);
-            return null;
+            console.error('Error loading/parsing', path, e);
           }
-        }));
+        }
+        return null;
+      }
 
-        const validFiles = loadedList.filter(Boolean);
-        const bookFiles = validFiles.filter(x => x.folder === 'book');
-        const quizFiles = validFiles.filter(x => x.folder === 'quiz');
-        const scFiles = validFiles.filter(x => x.folder === 'shortcuts');
+      bookData = [];
+      quizBank = {};
+      shortcutsBank = { general: [] };
+      customChapterHTML = {};
+      GH_META.book = {};
+      GH_META.bookArrayPath = null;
+      GH_META.quiz = {};
+      GH_META.quizAllPath = null;
+      GH_META.shortcuts = {};
+      GH_META.shortcutsAllPath = null;
+      GH_META.shas = {};
+      GH_META.originals = {};
 
-        bookData = [];
-        quizBank = {};
-        shortcutsBank = { general: [] };
-        customChapterHTML = {};
-        GH_META.book = {};
-        GH_META.bookArrayPath = null;
-        GH_META.quiz = {};
-        GH_META.shortcuts = {};
-        GH_META.shortcutsAllPath = null;
-        GH_META.shas = {};
-        GH_META.originals = {};
+      // 1. تحميل الدروس مباشرةً من data/book/Kapitel.json
+      const bookPath = 'data/book/Kapitel.json';
+      const bookJson = await fetchDirectJson(bookPath);
+      if (bookJson) {
+        const isArr = Array.isArray(bookJson);
+        if (isArr) GH_META.bookArrayPath = bookPath;
+        const items = isArr ? bookJson : [bookJson];
+        items.forEach((item, idx) => {
+          if (!item || typeof item !== 'object') return;
+          const chapId = (item.id || `k${idx + 1}`).toLowerCase();
+          const chapNum = parseInt(chapId.replace(/\D/g, ''), 10) || (idx + 1);
+          const newChap = {
+            id: chapId,
+            code: item.code || `K${chapNum}`,
+            titleDe: item.titleDe || `Kapitel ${chapNum}`,
+            titleAr: item.titleAr || '',
+            curriculumTopics: item.curriculumTopics || '',
+            introAr: item.introAr || '',
+            rules: Array.isArray(item.rules) ? item.rules : [],
+            dialogues: Array.isArray(item.dialogues) ? item.dialogues : [],
+            structures: Array.isArray(item.structures) ? item.structures : []
+          };
+          if (item.customHtml) customChapterHTML[chapId] = item.customHtml;
+          const existingIdx = bookData.findIndex(c => c.id === chapId);
+          if (existingIdx > -1) bookData[existingIdx] = newChap;
+          else bookData.push(newChap);
 
-        validFiles.forEach(f => { GH_META.shas[f.path] = f.sha; });
-
-        // 1. الدروس (book)
-        bookFiles.forEach(({ name, path, data }) => {
-          const isArr = Array.isArray(data);
-          if (isArr) GH_META.bookArrayPath = path;
-          const items = isArr ? data : [data];
-          items.forEach((item, idx) => {
-            if (!item || typeof item !== 'object') return;
-            const fallbackId = extractChapId(name) || `k${bookData.length + 1}`;
-            const chapId = (item.id || fallbackId).toLowerCase();
-            const chapNum = parseInt(chapId.replace(/\D/g, ''), 10) || (idx + 1);
-            const newChap = {
-              id: chapId,
-              code: item.code || `K${chapNum}`,
-              titleDe: item.titleDe || `Kapitel ${chapNum}`,
-              titleAr: item.titleAr || '',
-              curriculumTopics: item.curriculumTopics || '',
-              introAr: item.introAr || '',
-              rules: Array.isArray(item.rules) ? item.rules : [],
-              dialogues: Array.isArray(item.dialogues) ? item.dialogues : [],
-              structures: Array.isArray(item.structures) ? item.structures : []
-            };
-            if (item.customHtml) customChapterHTML[chapId] = item.customHtml;
-
-            const existingIdx = bookData.findIndex(c => c.id === chapId);
-            if (existingIdx > -1) bookData[existingIdx] = newChap;
-            else bookData.push(newChap);
-
-            if (!isArr) {
-              GH_META.book[chapId] = { path };
-              GH_META.originals[path] = JSON.stringify(ghFormatChapterPayload(newChap), null, 2);
-            }
-
-            const incomingQ = item.questions || item.quiz || [];
-            if (Array.isArray(incomingQ) && incomingQ.length > 0) {
-              if (!quizBank[chapId]) quizBank[chapId] = [];
-              quizBank[chapId].push(...incomingQ);
-            }
-          });
+          const incomingQ = item.questions || item.quiz || [];
+          if (Array.isArray(incomingQ) && incomingQ.length > 0) {
+            if (!quizBank[chapId]) quizBank[chapId] = [];
+            quizBank[chapId].push(...incomingQ);
+          }
         });
         sortChapters(bookData);
         if (GH_META.bookArrayPath) {
           GH_META.originals[GH_META.bookArrayPath] = JSON.stringify(bookData.map(ghFormatChapterPayload), null, 2);
         }
+      }
 
-    // 2. الأسئلة (quiz)
-        quizFiles.forEach(({ name, path, data }) => {
-          const fileChapId = extractChapId(name);
-
-          const ingestQuizObj = (obj) => {
-            if (!obj || typeof obj !== 'object') return;
-            if (Array.isArray(obj.questions)) {
-              const targetId = (obj.id || obj.code || fileChapId || 'k1').toString().toLowerCase();
-              if (!quizBank[targetId]) quizBank[targetId] = [];
-              quizBank[targetId].push(...obj.questions);
-              return;
+      // 2. تحميل الأسئلة مباشرةً من data/quiz/Fragen.json
+      const quizPath = 'data/quiz/Fragen.json';
+      const quizJson = await fetchDirectJson(quizPath);
+      if (quizJson) {
+        GH_META.quizAllPath = quizPath;
+        const ingestQuizObj = (obj) => {
+          if (!obj || typeof obj !== 'object') return;
+          if (Array.isArray(obj.questions)) {
+            const targetId = (obj.id || obj.code || 'k1').toString().toLowerCase();
+            if (!quizBank[targetId]) quizBank[targetId] = [];
+            quizBank[targetId].push(...obj.questions);
+            return;
+          }
+          Object.keys(obj).forEach(k => {
+            if (Array.isArray(obj[k])) {
+              const keyLower = k.toLowerCase();
+              if (!quizBank[keyLower]) quizBank[keyLower] = [];
+              quizBank[keyLower].push(...obj[k]);
             }
-            Object.keys(obj).forEach(k => {
-              if (Array.isArray(obj[k])) {
-                const keyLower = k.toLowerCase();
-                if (!quizBank[keyLower]) quizBank[keyLower] = [];
-                quizBank[keyLower].push(...obj[k]);
-              }
-            });
-          };
+          });
+        };
+        if (Array.isArray(quizJson)) {
+          quizJson.forEach(ingestQuizObj);
+        } else if (typeof quizJson === 'object') {
+          ingestQuizObj(quizJson);
+        }
+        GH_META.originals[quizPath] = JSON.stringify(quizBank, null, 2);
+      }
 
-          if (Array.isArray(data)) {
-            const first = data[0];
-            const isDirectQuestions = first && typeof first === 'object' && ('q' in first || 'question' in first || Array.isArray(first.options));
-            if (isDirectQuestions) {
-              if (fileChapId) {
-                if (!quizBank[fileChapId]) quizBank[fileChapId] = [];
-                quizBank[fileChapId].push(...data);
-                GH_META.quiz[fileChapId] = { path, format: 'array' };
-                GH_META.originals[path] = JSON.stringify(ghFormatQuizPayload(fileChapId), null, 2);
-              }
-            } else {
-              GH_META.quizAllPath = path;
-              data.forEach(ingestQuizObj);
+      // 3. تحميل الاختصارات (مباشر + أي ملفات إضافية في data/shortcuts إن أمكن)
+      const directSc = await fetchDirectJson('data/shortcuts/shortcuts.json');
+      if (directSc && typeof directSc === 'object') {
+        GH_META.shortcutsAllPath = 'data/shortcuts/shortcuts.json';
+        if (Array.isArray(directSc)) {
+          shortcutsBank.general.push(...directSc);
+        } else {
+          Object.keys(directSc).forEach(k => {
+            if (Array.isArray(directSc[k])) {
+              const kl = k.toLowerCase();
+              if (!Array.isArray(shortcutsBank[kl])) shortcutsBank[kl] = [];
+              shortcutsBank[kl].push(...directSc[k]);
             }
-          } else if (data && typeof data === 'object') {
-            if (Array.isArray(data.questions)) {
-              const targetId = (data.id || data.code || fileChapId || 'k1').toString().toLowerCase();
-              if (!quizBank[targetId]) quizBank[targetId] = [];
-              quizBank[targetId].push(...data.questions);
-              const { questions, ...extra } = data;
-              GH_META.quiz[targetId] = { path, format: 'object_questions', origId: data.id || targetId, extra };
-              GH_META.originals[path] = JSON.stringify(ghFormatQuizPayload(targetId), null, 2);
-            } else {
-              const keys = Object.keys(data).filter(k => Array.isArray(data[k]));
-              if (keys.length > 1) GH_META.quizAllPath = path;
-              keys.forEach(k => {
-                const keyLower = k.toLowerCase();
-                if (!quizBank[keyLower]) quizBank[keyLower] = [];
-                quizBank[keyLower].push(...data[k]);
-                if (keys.length === 1) {
-                  GH_META.quiz[keyLower] = { path, format: 'map', origKey: k };
-                  GH_META.originals[path] = JSON.stringify(ghFormatQuizPayload(keyLower), null, 2);
+          });
+        }
+        GH_META.originals[GH_META.shortcutsAllPath] = JSON.stringify(shortcutsBank, null, 2);
+      } else {
+        try {
+          const scRes = await fetch(`https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/data/shortcuts?ref=${GH_CONFIG.BRANCH}`);
+          if (scRes.ok) {
+            const files = await scRes.json();
+            if (Array.isArray(files)) {
+              const jsonFiles = files.filter(f => f.type === 'file' && f.name.toLowerCase().endsWith('.json'));
+              for (const f of jsonFiles) {
+                const scData = await fetchDirectJson(f.path);
+                if (!scData) continue;
+                GH_META.shas[f.path] = f.sha;
+                const fileChapId = extractChapId(f.name) || 'general';
+                if (Array.isArray(scData)) {
+                  if (!Array.isArray(shortcutsBank[fileChapId])) shortcutsBank[fileChapId] = [];
+                  shortcutsBank[fileChapId].push(...scData);
+                  GH_META.shortcuts[fileChapId] = { path: f.path };
+                  GH_META.originals[f.path] = JSON.stringify(shortcutsBank[fileChapId], null, 2);
+                } else if (scData && typeof scData === 'object') {
+                  if (scData.title && scData.body) {
+                    if (!Array.isArray(shortcutsBank[fileChapId])) shortcutsBank[fileChapId] = [];
+                    shortcutsBank[fileChapId].push(scData);
+                    GH_META.shortcuts[fileChapId] = { path: f.path };
+                    GH_META.originals[f.path] = JSON.stringify(shortcutsBank[fileChapId], null, 2);
+                  } else {
+                    GH_META.shortcutsAllPath = f.path;
+                    Object.keys(scData).forEach(k => {
+                      if (Array.isArray(scData[k])) {
+                        const kl = k.toLowerCase();
+                        if (!Array.isArray(shortcutsBank[kl])) shortcutsBank[kl] = [];
+                        shortcutsBank[kl].push(...scData[k]);
+                      }
+                    });
+                    GH_META.originals[f.path] = JSON.stringify(shortcutsBank, null, 2);
+                  }
                 }
-              });
+              }
             }
           }
-        });
-        if (GH_META.quizAllPath) {
-          GH_META.originals[GH_META.quizAllPath] = JSON.stringify(quizBank, null, 2);
-        }
-        // 3. الاختصارات (shortcuts)
-        scFiles.forEach(({ name, path, data }) => {
-          const fileChapId = extractChapId(name) || 'general';
-          if (Array.isArray(data)) {
-            if (!Array.isArray(shortcutsBank[fileChapId])) shortcutsBank[fileChapId] = [];
-            shortcutsBank[fileChapId].push(...data);
-            GH_META.shortcuts[fileChapId] = { path };
-            GH_META.originals[path] = JSON.stringify(shortcutsBank[fileChapId], null, 2);
-          } else if (data && typeof data === 'object') {
-            if (data.title && data.body) {
-              if (!Array.isArray(shortcutsBank[fileChapId])) shortcutsBank[fileChapId] = [];
-              shortcutsBank[fileChapId].push(data);
-              GH_META.shortcuts[fileChapId] = { path };
-              GH_META.originals[path] = JSON.stringify(shortcutsBank[fileChapId], null, 2);
-            } else {
-              GH_META.shortcutsAllPath = path;
-              Object.keys(data).forEach(k => {
-                if (Array.isArray(data[k])) {
-                  const keyLower = k.toLowerCase();
-                  if (!Array.isArray(shortcutsBank[keyLower])) shortcutsBank[keyLower] = [];
-                  shortcutsBank[keyLower].push(...data[k]);
-                }
-              });
-            }
-          }
-        });
-        if (GH_META.shortcutsAllPath) {
-          GH_META.originals[GH_META.shortcutsAllPath] = JSON.stringify(shortcutsBank, null, 2);
-        }
+        } catch (e) { }
+      }
 
-        // حفظ الكاش السريع للمرات الجاية
+      // حفظ الكاش السريع
+      if (bookData.length > 0) {
         try {
           localStorage.setItem(GH_CACHE_KEY, JSON.stringify({
             bookData,
             quizBank,
             shortcutsBank,
             customChapterHTML,
-            meta: GH_META,
-            files: newCachedFiles
+            meta: GH_META
           }));
         } catch (e) { }
-
-        return anyChanged;
-      } catch (e) {
-        console.error('Failed to load JSON data from GitHub:', e);
-        return false;
+        return true;
       }
+      return false;
     }
-
     // ==================== GITHUB DIRECT SAVE (GH_SYNC) ====================
     const GH_SYNC = (function () {
       const TOKEN_KEY = SITE_CONFIG.ID + '_GH_TOKEN';
@@ -1381,6 +1325,17 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
 
       async function putFile(path, contentStr, token) {
         const url = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/${encodePath(path)}`;
+        if (!GH_META.shas[path]) {
+          try {
+            const metaRes = await fetch(`${url}?ref=${GH_CONFIG.BRANCH}`, {
+              headers: { 'Authorization': 'Bearer ' + token, 'Accept': 'application/vnd.github+json' }
+            });
+            if (metaRes.ok) {
+              const metaJson = await metaRes.json();
+              if (metaJson && metaJson.sha) GH_META.shas[path] = metaJson.sha;
+            }
+          } catch (e) { }
+        }
         const body = {
           message: `Update ${path}`,
           content: utf8ToBase64(contentStr),
