@@ -1078,49 +1078,41 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       return list;
     }
 
-    async function loadBookData() {
-      bookData = [];
-      quizBank = {};
-      shortcutsBank = { general: [] };
-      customChapterHTML = {};
-      GH_META.book = {};
-      GH_META.bookArrayPath = null;
-      GH_META.quiz = {};
-      GH_META.shortcuts = {};
-      GH_META.shortcutsAllPath = null;
-      GH_META.shas = {};
-      GH_META.originals = {};
+    const GH_CACHE_KEY = SITE_CONFIG.ID + '_GH_FAST_CACHE';
 
-      async function fetchJsonFolder(folder) {
-        const apiUrl = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/data/${folder}?ref=${GH_CONFIG.BRANCH}`;
-        const res = await fetch(apiUrl);
-        if (!res.ok) return [];
-        const files = await res.json();
-        if (!Array.isArray(files)) return [];
-
-        const jsonFiles = files.filter(f => f.type === 'file' && f.name.toLowerCase().endsWith('.json'));
-        const results = await Promise.all(jsonFiles.map(async (f) => {
-          try {
-            const url = `./data/${folder}/${encodeURIComponent(f.name)}?v=${f.sha}`;
-            let r = await fetch(url);
-            if (!r.ok && f.download_url) r = await fetch(f.download_url);
-            if (!r.ok) return null;
-            const data = await r.json();
-            GH_META.shas[f.path] = f.sha;
-            return { name: f.name, path: f.path, sha: f.sha, data };
-          } catch (e) {
-            console.error('Error loading file:', f.name, e);
-            return null;
-          }
-        }));
-        return results.filter(Boolean);
+    function hydrateFromCache() {
+      try {
+        const raw = localStorage.getItem(GH_CACHE_KEY);
+        if (!raw) return false;
+        const cache = JSON.parse(raw);
+        if (!cache || !Array.isArray(cache.bookData) || cache.bookData.length === 0) return false;
+        bookData = cache.bookData;
+        quizBank = cache.quizBank || {};
+        shortcutsBank = cache.shortcutsBank || { general: [] };
+        if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+        customChapterHTML = cache.customChapterHTML || {};
+        if (cache.meta) Object.assign(GH_META, cache.meta);
+        return true;
+      } catch (e) {
+        return false;
       }
+    }
 
+    async function loadBookData() {
+      let cachedFiles = {};
+      try {
+        const raw = localStorage.getItem(GH_CACHE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.files) cachedFiles = parsed.files;
+        }
+      } catch (e) { }
+
+      const encodePath = (p) => p.split('/').map(encodeURIComponent).join('/');
       const extractChapId = (filename) => {
         const m = filename.match(/k\s*(\d+)/i);
         return m ? ('k' + parseInt(m[1], 10)) : null;
       };
-
       const sortChapters = (arr) => {
         arr.sort((a, b) => {
           const na = parseInt((a.id || '').replace(/\D/g, ''), 10) || 999;
@@ -1130,13 +1122,70 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       };
 
       try {
-        const [bookFiles, quizFiles, scFiles] = await Promise.all([
-          fetchJsonFolder('book'),
-          fetchJsonFolder('quiz'),
-          fetchJsonFolder('shortcuts')
-        ]);
+        // طلب واحد بس بيجيب كل الملفات اللي جوه data مرة واحدة
+        const treeUrl = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/git/trees/${GH_CONFIG.BRANCH}?recursive=1`;
+        const res = await fetch(treeUrl);
+        if (!res.ok) return false;
+        const treeData = await res.json();
+        if (!treeData || !Array.isArray(treeData.tree)) return false;
 
-        // 1. تحميل الدروس (book)
+        const targetFiles = treeData.tree.filter(item =>
+          item.type === 'blob' &&
+          item.path.toLowerCase().endsWith('.json') &&
+          (item.path.startsWith('data/book/') || item.path.startsWith('data/quiz/') || item.path.startsWith('data/shortcuts/'))
+        );
+
+        let anyChanged = Object.keys(cachedFiles).length !== targetFiles.length;
+        const newCachedFiles = {};
+
+        const loadedList = await Promise.all(targetFiles.map(async (f) => {
+          const name = f.path.split('/').pop();
+          const folder = f.path.split('/')[1];
+
+          // لو الملف ماتعدلش على GitHub هاته من الكاش فوراً من غير تحميل
+          if (cachedFiles[f.path] && cachedFiles[f.path].sha === f.sha) {
+            newCachedFiles[f.path] = cachedFiles[f.path];
+            return { folder, name, path: f.path, sha: f.sha, data: cachedFiles[f.path].data };
+          }
+
+          anyChanged = true;
+          try {
+            const relUrl = `./${encodePath(f.path)}?v=${f.sha}`;
+            let r = await fetch(relUrl);
+            if (!r.ok) {
+              const rawUrl = `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(f.path)}`;
+              r = await fetch(rawUrl);
+            }
+            if (!r.ok) return null;
+            const data = await r.json();
+            newCachedFiles[f.path] = { sha: f.sha, data };
+            return { folder, name, path: f.path, sha: f.sha, data };
+          } catch (e) {
+            console.error('Error loading file:', f.path, e);
+            return null;
+          }
+        }));
+
+        const validFiles = loadedList.filter(Boolean);
+        const bookFiles = validFiles.filter(x => x.folder === 'book');
+        const quizFiles = validFiles.filter(x => x.folder === 'quiz');
+        const scFiles = validFiles.filter(x => x.folder === 'shortcuts');
+
+        bookData = [];
+        quizBank = {};
+        shortcutsBank = { general: [] };
+        customChapterHTML = {};
+        GH_META.book = {};
+        GH_META.bookArrayPath = null;
+        GH_META.quiz = {};
+        GH_META.shortcuts = {};
+        GH_META.shortcutsAllPath = null;
+        GH_META.shas = {};
+        GH_META.originals = {};
+
+        validFiles.forEach(f => { GH_META.shas[f.path] = f.sha; });
+
+        // 1. الدروس (book)
         bookFiles.forEach(({ name, path, data }) => {
           const isArr = Array.isArray(data);
           if (isArr) GH_META.bookArrayPath = path;
@@ -1180,7 +1229,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
           GH_META.originals[GH_META.bookArrayPath] = JSON.stringify(bookData.map(ghFormatChapterPayload), null, 2);
         }
 
-        // 2. تحميل الأسئلة (quiz)
+        // 2. الأسئلة (quiz)
         quizFiles.forEach(({ name, path, data }) => {
           const fileChapId = extractChapId(name);
           if (Array.isArray(data)) {
@@ -1213,7 +1262,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
           }
         });
 
-        // 3. تحميل الاختصارات (shortcuts)
+        // 3. الاختصارات (shortcuts)
         scFiles.forEach(({ name, path, data }) => {
           const fileChapId = extractChapId(name) || 'general';
           if (Array.isArray(data)) {
@@ -1242,8 +1291,23 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         if (GH_META.shortcutsAllPath) {
           GH_META.originals[GH_META.shortcutsAllPath] = JSON.stringify(shortcutsBank, null, 2);
         }
+
+        // حفظ الكاش السريع للمرات الجاية
+        try {
+          localStorage.setItem(GH_CACHE_KEY, JSON.stringify({
+            bookData,
+            quizBank,
+            shortcutsBank,
+            customChapterHTML,
+            meta: GH_META,
+            files: newCachedFiles
+          }));
+        } catch (e) { }
+
+        return anyChanged;
       } catch (e) {
         console.error('Failed to load JSON data from GitHub:', e);
+        return false;
       }
     }
 
@@ -2001,10 +2065,10 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       } else if (mode === 'shortcuts') {
         renderShortcutsView();
       }
-    } else if (mode === 'progress') {
-      renderProgressView();
-    }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+      else if (mode === 'progress') {
+        renderProgressView();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function renderBookView() {
@@ -4964,14 +5028,33 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           document.documentElement.classList.add('dark');
         }
       } catch (e) { }
-      document.getElementById('contentViewport').innerHTML = '<div class="p-10 text-center font-bold text-slate-500">جاري تحميل الدروس والأسئلة...</div>';
-      await loadBookData();
-      if (bookData.length > 0) {
+
+      const hasCache = hydrateFromCache();
+      if (hasCache) {
+        // عرض فوري بدون انتظار
         currentChapterId = bookData[0].id;
         selectedQuizChapter = bookData[0].id;
+        refreshChapterSelectDropdowns();
+        switchViewMode('home');
+
+        // فحص التحديثات في الخلفية بهدوء
+        loadBookData().then((changed) => {
+          if (changed && !isEditMode) {
+            refreshChapterSelectDropdowns();
+            renderSidebarChapters();
+            if (currentViewMode === 'home') renderHomeView();
+          }
+        });
+      } else {
+        document.getElementById('contentViewport').innerHTML = '<div class="p-10 text-center font-bold text-slate-500">جاري تحميل الدروس والأسئلة...</div>';
+        await loadBookData();
+        if (bookData.length > 0) {
+          currentChapterId = bookData[0].id;
+          selectedQuizChapter = bookData[0].id;
+        }
+        refreshChapterSelectDropdowns();
+        switchViewMode('home');
       }
-      refreshChapterSelectDropdowns();
-      switchViewMode('home');
     }
 
     if (document.readyState === 'loading') {
