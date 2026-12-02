@@ -983,46 +983,142 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
     let userQuizAnswers = {};
     let quizFilterWrongOnly = false;
 
-    function loadBookData() {
-      try {
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved) {
-          const parsed = JSON.parse(saved);
-          bookData = (Array.isArray(parsed) && parsed.length >= 1) ? parsed : JSON.parse(JSON.stringify(INITIAL_BOOK_DATA));
-        } else {
-          bookData = JSON.parse(JSON.stringify(INITIAL_BOOK_DATA));
-        }
+async function loadBookData() {
+      const GH_OWNER = 'Mohammed-reda02';
+      const GH_REPO = 'spektrum-deutsch-a1.';
+      const GH_BRANCH = 'main';
 
-        const savedOverrides = localStorage.getItem(EDITED_HTML_CHAPS_KEY);
-        if (savedOverrides) customChapterHTML = JSON.parse(savedOverrides);
-      } catch (e) {
-        bookData = JSON.parse(JSON.stringify(INITIAL_BOOK_DATA));
+      bookData = [];
+      quizBank = {};
+      shortcutsBank = { general: [] };
+      customChapterHTML = {};
+
+      async function fetchJsonFolder(folder) {
+        const apiUrl = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/data/${folder}?ref=${GH_BRANCH}`;
+        const res = await fetch(apiUrl);
+        if (!res.ok) return [];
+        const files = await res.json();
+        if (!Array.isArray(files)) return [];
+
+        const jsonFiles = files.filter(f => f.type === 'file' && f.name.toLowerCase().endsWith('.json'));
+        const results = await Promise.all(jsonFiles.map(async (f) => {
+          try {
+            const url = `./data/${folder}/${encodeURIComponent(f.name)}?v=${f.sha}`;
+            let r = await fetch(url);
+            if (!r.ok && f.download_url) r = await fetch(f.download_url);
+            if (!r.ok) return null;
+            const data = await r.json();
+            return { name: f.name, data };
+          } catch (e) {
+            console.error('Error loading file:', f.name, e);
+            return null;
+          }
+        }));
+        return results.filter(Boolean);
       }
 
+      const extractChapId = (filename) => {
+        const m = filename.match(/k\s*(\d+)/i);
+        return m ? ('k' + parseInt(m[1], 10)) : null;
+      };
+
+      const sortChapters = (arr) => {
+        arr.sort((a, b) => {
+          const na = parseInt((a.id || '').replace(/\D/g, ''), 10) || 999;
+          const nb = parseInt((b.id || '').replace(/\D/g, ''), 10) || 999;
+          return na - nb;
+        });
+      };
+
       try {
-        const savedQuiz = localStorage.getItem(QUIZ_STORAGE_KEY);
-        if (savedQuiz) {
-          const parsedQuiz = JSON.parse(savedQuiz);
-          quizBank = JSON.parse(JSON.stringify(INITIAL_QUIZ_BANK));
-          Object.keys(parsedQuiz).forEach(k => {
-            if (Array.isArray(parsedQuiz[k])) quizBank[k] = parsedQuiz[k];
+        const [bookFiles, quizFiles, scFiles] = await Promise.all([
+          fetchJsonFolder('book'),
+          fetchJsonFolder('quiz'),
+          fetchJsonFolder('shortcuts')
+        ]);
+
+        // 1. تحميل الدروس (book)
+        bookFiles.forEach(({ name, data }) => {
+          const items = Array.isArray(data) ? data : [data];
+          items.forEach((item, idx) => {
+            if (!item || typeof item !== 'object') return;
+            const fallbackId = extractChapId(name) || `k${bookData.length + 1}`;
+            const chapId = (item.id || fallbackId).toLowerCase();
+            const chapNum = parseInt(chapId.replace(/\D/g, ''), 10) || (idx + 1);
+            const newChap = {
+              id: chapId,
+              code: item.code || `K${chapNum}`,
+              titleDe: item.titleDe || `Kapitel ${chapNum}`,
+              titleAr: item.titleAr || '',
+              curriculumTopics: item.curriculumTopics || '',
+              introAr: item.introAr || '',
+              rules: Array.isArray(item.rules) ? item.rules : [],
+              dialogues: Array.isArray(item.dialogues) ? item.dialogues : [],
+              structures: Array.isArray(item.structures) ? item.structures : []
+            };
+            const existingIdx = bookData.findIndex(c => c.id === chapId);
+            if (existingIdx > -1) bookData[existingIdx] = newChap;
+            else bookData.push(newChap);
+
+            const incomingQ = item.questions || item.quiz || [];
+            if (Array.isArray(incomingQ) && incomingQ.length > 0) {
+              if (!quizBank[chapId]) quizBank[chapId] = [];
+              quizBank[chapId].push(...incomingQ);
+            }
           });
-        } else {
-          quizBank = JSON.parse(JSON.stringify(INITIAL_QUIZ_BANK));
-        }
-      } catch (e) {
-        quizBank = JSON.parse(JSON.stringify(INITIAL_QUIZ_BANK));
-      }
+        });
+        sortChapters(bookData);
 
-      try {
-        const savedSc = localStorage.getItem(SHORTCUTS_STORAGE_KEY);
-        shortcutsBank = savedSc ? JSON.parse(savedSc) : JSON.parse(JSON.stringify(INITIAL_SHORTCUTS_BANK));
-        if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+        // 2. تحميل الأسئلة (quiz)
+        quizFiles.forEach(({ name, data }) => {
+          const fileChapId = extractChapId(name);
+          if (Array.isArray(data)) {
+            if (fileChapId) {
+              if (!quizBank[fileChapId]) quizBank[fileChapId] = [];
+              quizBank[fileChapId].push(...data);
+            }
+          } else if (data && typeof data === 'object') {
+            if (Array.isArray(data.questions)) {
+              const targetId = (data.id || data.code || fileChapId || 'k1').toString().toLowerCase();
+              if (!quizBank[targetId]) quizBank[targetId] = [];
+              quizBank[targetId].push(...data.questions);
+            } else {
+              Object.keys(data).forEach(k => {
+                if (Array.isArray(data[k])) {
+                  const keyLower = k.toLowerCase();
+                  if (!quizBank[keyLower]) quizBank[keyLower] = [];
+                  quizBank[keyLower].push(...data[k]);
+                }
+              });
+            }
+          }
+        });
+
+        // 3. تحميل الاختصارات (shortcuts)
+        scFiles.forEach(({ name, data }) => {
+          const fileChapId = extractChapId(name) || 'general';
+          if (Array.isArray(data)) {
+            if (!Array.isArray(shortcutsBank[fileChapId])) shortcutsBank[fileChapId] = [];
+            shortcutsBank[fileChapId].push(...data);
+          } else if (data && typeof data === 'object') {
+            if (data.title && data.body) {
+              if (!Array.isArray(shortcutsBank[fileChapId])) shortcutsBank[fileChapId] = [];
+              shortcutsBank[fileChapId].push(data);
+            } else {
+              Object.keys(data).forEach(k => {
+                if (Array.isArray(data[k])) {
+                  const keyLower = k.toLowerCase();
+                  if (!Array.isArray(shortcutsBank[keyLower])) shortcutsBank[keyLower] = [];
+                  shortcutsBank[keyLower].push(...data[k]);
+                }
+              });
+            }
+          }
+        });
       } catch (e) {
-        shortcutsBank = { general: [] };
+        console.error('Failed to load JSON data from GitHub:', e);
       }
     }
-
     function saveBookData() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(bookData));
@@ -4062,7 +4158,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
     function renderMainViewport() { switchViewMode(currentViewMode, true); }
 
-    function initApp() {
+    async function initApp() {
       document.title = SITE_CONFIG.TITLE;
       document.getElementById('siteTitle').textContent = SITE_CONFIG.TITLE;
       document.getElementById('siteBadge').textContent = SITE_CONFIG.BADGE;
@@ -4073,7 +4169,12 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           document.documentElement.classList.add('dark');
         }
       } catch (e) { }
-      loadBookData();
+      document.getElementById('contentViewport').innerHTML = '<div class="p-10 text-center font-bold text-slate-500">جاري تحميل الدروس والأسئلة...</div>';
+      await loadBookData();
+      if (bookData.length > 0) {
+        currentChapterId = bookData[0].id;
+        selectedQuizChapter = bookData[0].id;
+      }
       refreshChapterSelectDropdowns();
       switchViewMode('home');
     }
