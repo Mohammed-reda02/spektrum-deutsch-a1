@@ -1233,12 +1233,37 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
        // 2. الأسئلة (quiz)
         quizFiles.forEach(({ name, path, data }) => {
           const fileChapId = extractChapId(name);
+
+          const ingestQuizObj = (obj) => {
+            if (!obj || typeof obj !== 'object') return;
+            if (Array.isArray(obj.questions)) {
+              const targetId = (obj.id || obj.code || fileChapId || 'k1').toString().toLowerCase();
+              if (!quizBank[targetId]) quizBank[targetId] = [];
+              quizBank[targetId].push(...obj.questions);
+              return;
+            }
+            Object.keys(obj).forEach(k => {
+              if (Array.isArray(obj[k])) {
+                const keyLower = k.toLowerCase();
+                if (!quizBank[keyLower]) quizBank[keyLower] = [];
+                quizBank[keyLower].push(...obj[k]);
+              }
+            });
+          };
+
           if (Array.isArray(data)) {
-            if (fileChapId) {
-              if (!quizBank[fileChapId]) quizBank[fileChapId] = [];
-              quizBank[fileChapId].push(...data);
-              GH_META.quiz[fileChapId] = { path, format: 'array' };
-              GH_META.originals[path] = JSON.stringify(ghFormatQuizPayload(fileChapId), null, 2);
+            const first = data[0];
+            const isDirectQuestions = first && typeof first === 'object' && ('q' in first || 'question' in first || Array.isArray(first.options));
+            if (isDirectQuestions) {
+              if (fileChapId) {
+                if (!quizBank[fileChapId]) quizBank[fileChapId] = [];
+                quizBank[fileChapId].push(...data);
+                GH_META.quiz[fileChapId] = { path, format: 'array' };
+                GH_META.originals[path] = JSON.stringify(ghFormatQuizPayload(fileChapId), null, 2);
+              }
+            } else {
+              GH_META.quizAllPath = path;
+              data.forEach(ingestQuizObj);
             }
           } else if (data && typeof data === 'object') {
             if (Array.isArray(data.questions)) {
