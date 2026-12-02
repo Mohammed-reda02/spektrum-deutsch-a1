@@ -417,6 +417,10 @@
             class="col-span-2 py-2 px-2 rounded-lg bg-white dark:bg-brand-600 text-brand-800 dark:text-white shadow-sm transition flex items-center justify-center gap-1">
             <i class="fa-solid fa-circle-question text-amber-500"></i><span>Übungen</span>
           </button>
+          <button id="modeProgressBtn" onclick="switchViewMode('progress')"
+            class="col-span-2 py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-chart-line text-emerald-600"></i><span>Mein Fortschritt • تقدّمي</span>
+          </button>
         </div>
       </div>
 
@@ -1454,7 +1458,426 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         }
       };
     })();
+    // ==================== MEIN FORTSCHRITT & LESEZEICHEN ====================
+    window._BM_REGISTRY = {};
+    let progressBookmarkFilter = 'ALL';
 
+    const PROGRESS_APP = (function () {
+      const KEY = SITE_CONFIG.ID + '_STUDENT_PROGRESS';
+
+      function getDefault() {
+        return {
+          completedChapters: [],
+          lastChapter: null,
+          quizResults: {},
+          bookmarks: []
+        };
+      }
+
+      function load() {
+        try {
+          const raw = localStorage.getItem(KEY);
+          if (!raw) return getDefault();
+          const parsed = JSON.parse(raw);
+          return {
+            completedChapters: Array.isArray(parsed.completedChapters) ? parsed.completedChapters : [],
+            lastChapter: parsed.lastChapter || null,
+            quizResults: (parsed.quizResults && typeof parsed.quizResults === 'object') ? parsed.quizResults : {},
+            bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : []
+          };
+        } catch (e) {
+          return getDefault();
+        }
+      }
+
+      function save(data) {
+        try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) { }
+      }
+
+      function isChapterCompleted(chId) {
+        return load().completedChapters.includes(chId);
+      }
+
+      function toggleChapterCompleted(chId) {
+        const data = load();
+        const idx = data.completedChapters.indexOf(chId);
+        let done = false;
+        if (idx > -1) {
+          data.completedChapters.splice(idx, 1);
+        } else {
+          data.completedChapters.push(chId);
+          done = true;
+        }
+        save(data);
+        renderSidebarChapters();
+        renderMainViewport();
+        showToast(done
+          ? 'Kapitel als erledigt markiert ✓ | تم تحديد الفصل كمكتمل'
+          : 'Markierung entfernt | تم إلغاء اكتمال الفصل');
+      }
+
+      function setLastChapter(chId) {
+        const ch = bookData.find(c => c.id === chId);
+        if (!ch) return;
+        const data = load();
+        data.lastChapter = {
+          id: ch.id,
+          code: ch.code,
+          titleDe: ch.titleDe,
+          titleAr: ch.titleAr || '',
+          updatedAt: Date.now()
+        };
+        save(data);
+      }
+
+      function recordQuizProgress(quizKey, correct, answered, total) {
+        if (!total) return;
+        const data = load();
+        const percent = Math.round((correct / total) * 100);
+        const prev = data.quizResults[quizKey] || {};
+        data.quizResults[quizKey] = {
+          correct,
+          answered,
+          total,
+          lastPercent: percent,
+          bestPercent: Math.max(percent, prev.bestPercent || 0),
+          updatedAt: Date.now()
+        };
+        save(data);
+      }
+
+      function isBookmarked(key) {
+        return load().bookmarks.some(b => b.key === key);
+      }
+
+      function toggleBookmark(key) {
+        const data = load();
+        const idx = data.bookmarks.findIndex(b => b.key === key);
+        let added = false;
+        if (idx > -1) {
+          data.bookmarks.splice(idx, 1);
+        } else {
+          const item = window._BM_REGISTRY[key];
+          if (!item) return;
+          data.bookmarks.unshift({ ...item, key, savedAt: Date.now() });
+          added = true;
+        }
+        save(data);
+        renderMainViewport();
+        showToast(added
+          ? 'In Lesezeichen gespeichert 🔖 | تم الحفظ في المحفوظات'
+          : 'Aus Lesezeichen entfernt | تم الحذف من المحفوظات');
+      }
+
+      function removeBookmark(key) {
+        const data = load();
+        data.bookmarks = data.bookmarks.filter(b => b.key !== key);
+        save(data);
+        renderProgressView();
+        showToast('Aus Lesezeichen entfernt | تم الحذف من المحفوظات');
+      }
+
+      function openBookmark(key) {
+        const item = load().bookmarks.find(b => b.key === key);
+        if (!item) return;
+        if (item.type === 'shortcut') {
+          shortcutsTab = item.chapterId === 'general' ? 'general' : 'chapters';
+          if (item.chapterId !== 'general' && item.code) shortcutsChapterFilter = item.code;
+          switchViewMode('shortcuts');
+        } else if (item.chapterId) {
+          selectChapter(item.chapterId);
+        }
+      }
+
+      function renderBookmarkBtn(key, itemObj, compact = false) {
+        window._BM_REGISTRY[key] = itemObj;
+        const saved = isBookmarked(key);
+        return `
+          <button type="button" onclick="event.stopPropagation(); PROGRESS_APP.toggleBookmark('${escapeA2Attr(key)}')"
+            class="no-print ${compact ? 'px-2 py-1 text-xs' : 'px-2.5 py-1.5 text-xs'} rounded-xl font-bold flex items-center gap-1.5 transition border shrink-0 ${saved
+            ? 'bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-300 border-amber-400'
+            : 'bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600 hover:bg-amber-50 dark:hover:bg-amber-900/30'
+          }"
+            title="${saved ? 'Aus Lesezeichen entfernen / إزالة من المحفوظات' : 'In Lesezeichen speichern / حفظ في المحفوظات'}">
+            <i class="${saved ? 'fa-solid' : 'fa-regular'} fa-bookmark text-amber-500"></i>
+            ${compact ? '' : `<span>${saved ? 'Gespeichert' : 'Lesezeichen'}</span>`}
+          </button>
+        `;
+      }
+
+      function resetAll() {
+        if (!confirm('Möchtest du deinen gesamten Fortschritt wirklich zurücksetzen?\nهل تريد بالتأكيد مسح كل التقدم والنتائج والمحفوظات؟')) return;
+        save(getDefault());
+        renderSidebarChapters();
+        renderProgressView();
+        showToast('Fortschritt zurückgesetzt | تم إعادة تعيين التقدم');
+      }
+
+      return {
+        load,
+        isChapterCompleted,
+        toggleChapterCompleted,
+        setLastChapter,
+        recordQuizProgress,
+        isBookmarked,
+        toggleBookmark,
+        removeBookmark,
+        openBookmark,
+        renderBookmarkBtn,
+        resetAll
+      };
+    })();
+
+    function filterProgressBookmarks(type) {
+      progressBookmarkFilter = type;
+      renderProgressView();
+    }
+
+    function renderProgressView() {
+      const viewport = document.getElementById('contentViewport');
+      const state = PROGRESS_APP.load();
+      const totalChapters = bookData.length;
+      const validCompleted = state.completedChapters.filter(id => bookData.some(c => c.id === id));
+      const completedCount = validCompleted.length;
+      const percent = totalChapters > 0 ? Math.round((completedCount / totalChapters) * 100) : 0;
+
+      const quizKeys = Object.keys(state.quizResults || {});
+      const avgQuiz = quizKeys.length
+        ? Math.round(quizKeys.reduce((sum, k) => sum + (state.quizResults[k].bestPercent || 0), 0) / quizKeys.length)
+        : 0;
+
+      const lastCh = state.lastChapter && bookData.find(c => c.id === state.lastChapter.id);
+
+      const typeMeta = {
+        rule: { label: 'Regel • قاعدة', cls: 'bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-300', icon: 'fa-scale-balanced' },
+        structure: { label: 'Redemittel • تعبير', cls: 'bg-orange-100 text-orange-800 dark:bg-orange-900/50 dark:text-orange-300', icon: 'fa-star' },
+        shortcut: { label: 'Lerntipp • اختصار', cls: 'bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-300', icon: 'fa-bolt' }
+      };
+
+      const filteredBookmarks = (state.bookmarks || []).filter(b =>
+        progressBookmarkFilter === 'ALL' || b.type === progressBookmarkFilter
+      );
+
+      const quizLabel = (k) => {
+        if (k === 'ALL') return 'Alle Fragen • كل الأسئلة';
+        if (k.startsWith('MODEL_')) return `Modelltest ${k.split('_')[1]} • نموذج اختبار ${k.split('_')[1]}`;
+        const ch = bookData.find(c => c.id === k);
+        return ch ? `${ch.code} – ${ch.titleDe}` : k.toUpperCase();
+      };
+
+      viewport.innerHTML = `
+        <div class="space-y-6">
+          <!-- Header -->
+          <div class="book-page bg-gradient-to-r from-brand-800 via-emerald-700 to-teal-700 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs">Lernübersicht • متابعة التقدّم</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold mt-2">Mein Fortschritt <span class="ar-text text-amber-300 text-xl sm:text-2xl mr-2">• تقدّمي في الكورس</span></h1>
+                <p class="text-xs sm:text-sm text-emerald-100 mt-1">Verfolge deine erledigten Kapitel, Testergebnisse und Lesezeichen.</p>
+                <p class="ar-text text-xs sm:text-sm text-emerald-100 mt-0.5">تابع الفصول المكتملة، نسبة الإنجاز، درجات الاختبارات، والمحفوظات في مكان واحد.</p>
+              </div>
+              <button type="button" onclick="PROGRESS_APP.resetAll()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-red-600 text-white text-xs font-bold transition flex items-center gap-1.5">
+                <i class="fa-solid fa-rotate-left"></i>
+                <span>Zurücksetzen • تصفير التقدّم</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats & Progress Bar -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                <span>📊 Kursfortschritt</span>
+                <span class="ar-text">نسبة الإنجاز</span>
+              </div>
+              <div class="text-3xl font-extrabold text-brand-700 dark:text-amber-400">${percent}%</div>
+              <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-emerald-600 dark:bg-amber-400 rounded-full transition-all duration-500" style="width:${percent}%"></div>
+              </div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 flex justify-between">
+                <span>${completedCount} / ${totalChapters} Kapitel</span>
+                <span class="ar-text">${completedCount} من ${totalChapters} فصول</span>
+              </div>
+            </div>
+
+            <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                <span>📝 Quiz-Durchschnitt</span>
+                <span class="ar-text">متوسط الاختبارات</span>
+              </div>
+              <div class="text-3xl font-extrabold text-amber-600 dark:text-amber-400">${quizKeys.length ? avgQuiz + '%' : '—'}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 flex justify-between">
+                <span>${quizKeys.length} Tests bearbeitet</span>
+                <span class="ar-text">${quizKeys.length} اختبار تم حلّه</span>
+              </div>
+            </div>
+
+            <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                <span>🔖 Lesezeichen</span>
+                <span class="ar-text">المحفوظات</span>
+              </div>
+              <div class="text-3xl font-extrabold text-purple-700 dark:text-purple-400">${state.bookmarks.length}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 flex justify-between">
+                <span>Gespeicherte Einträge</span>
+                <span class="ar-text">عناصر محفوظة للمراجعة</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Last Visited Chapter -->
+          <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="text-xs font-extrabold text-brand-700 dark:text-amber-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Zuletzt gelernt • آخر مكان وصلت له</span>
+              </div>
+              ${lastCh ? `
+                <div class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white de-text">${lastCh.code} – ${escapeA2Html(lastCh.titleDe)}</div>
+                ${lastCh.titleAr ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400">${escapeA2Html(lastCh.titleAr)}</div>` : ''}
+              ` : `
+                <div class="text-sm text-slate-500 dark:text-slate-400">Noch kein Kapitel geöffnet • لم تفتح أي فصل بعد</div>
+              `}
+            </div>
+            ${lastCh ? `
+              <button type="button" onclick="selectChapter('${lastCh.id}')" class="px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs sm:text-sm font-extrabold shadow flex items-center gap-2 transition">
+                <i class="fa-solid fa-play"></i>
+                <span>Weiterlernen • متابعة الدراسة</span>
+              </button>
+            ` : `
+              <button type="button" onclick="switchViewMode('book')" class="px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs sm:text-sm font-extrabold shadow transition">
+                Kapitel öffnen • ابدأ الدراسة
+              </button>
+            `}
+          </div>
+
+          <!-- Chapters Completion List -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">✅ Abgeschlossene Kapitel • الفصول المكتملة</h2>
+              <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400">${completedCount} / ${totalChapters}</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${bookData.map(ch => {
+        const done = validCompleted.includes(ch.id);
+        return `
+                  <div class="p-3.5 rounded-xl border flex items-center justify-between gap-3 transition ${done
+            ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400 dark:border-emerald-700'
+            : 'bg-slate-50 dark:bg-slate-900/60 border-slate-200 dark:border-slate-700'
+          }">
+                    <button type="button" onclick="selectChapter('${ch.id}')" class="flex-1 min-w-0 text-left">
+                      <div class="flex items-center gap-2">
+                        <span class="px-2 py-0.5 rounded-lg text-xs font-extrabold ${done ? 'bg-emerald-600 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200'}">${ch.code}</span>
+                        <span class="de-text font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeA2Html(ch.titleDe.replace(/^Kapitel \d+:\s*/i, ''))}</span>
+                      </div>
+                      ${ch.titleAr ? `<div class="ar-text text-xs text-slate-500 dark:text-slate-400 truncate mt-1">${escapeA2Html(ch.titleAr)}</div>` : ''}
+                    </button>
+                    <button type="button" onclick="PROGRESS_APP.toggleChapterCompleted('${ch.id}')"
+                      class="px-3 py-1.5 rounded-xl text-xs font-extrabold shrink-0 transition ${done
+            ? 'bg-emerald-600 text-white hover:bg-emerald-700'
+            : 'bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-emerald-500'
+          }">
+                      ${done ? '<i class="fa-solid fa-check mr-1"></i>Erledigt • تم' : 'Offen • لم يكتمل'}
+                    </button>
+                  </div>
+                `;
+      }).join('')}
+            </div>
+          </section>
+
+          <!-- Quiz Results -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">📝 Testergebnisse • نتائج الاختبارات</h2>
+              <button type="button" onclick="switchViewMode('quiz')" class="text-xs font-bold text-brand-700 dark:text-amber-400 hover:underline">Zu den Übungen • الذهاب للاختبارات</button>
+            </div>
+            ${quizKeys.length === 0 ? `
+              <div class="p-6 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-semibold">
+                Noch keine Testergebnisse gespeichert. Starte eine Übung im Bereich „Übungen“.<br>
+                <span class="ar-text block mt-1">لا توجد نتائج اختبارات بعد. ابدأ بحل أي اختبار وستُحفظ درجتك هنا تلقائياً.</span>
+              </div>
+            ` : `
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                ${quizKeys.map(k => {
+        const r = state.quizResults[k];
+        const cls = r.bestPercent >= 80 ? 'text-emerald-600 dark:text-emerald-400' : r.bestPercent >= 50 ? 'text-amber-600 dark:text-amber-400' : 'text-red-600 dark:text-red-400';
+        return `
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3">
+                      <div class="min-w-0">
+                        <div class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeA2Html(quizLabel(k))}</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                          Richtig: <strong>${r.correct}/${r.total}</strong> • Letztes: <strong>${r.lastPercent}%</strong> • Bestes: <strong class="${cls}">${r.bestPercent}%</strong>
+                        </div>
+                      </div>
+                      <button type="button" onclick="openChapterQuizDirectly('${k}')" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold shrink-0">
+                        Üben • تدريب
+                      </button>
+                    </div>
+                  `;
+      }).join('')}
+              </div>
+            `}
+          </section>
+
+          <!-- Bookmarks (Lesezeichen) -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">🔖 Lesezeichen • المحفوظات (${state.bookmarks.length})</h2>
+              <div class="flex flex-wrap gap-1.5 text-xs font-bold">
+                ${[
+          { id: 'ALL', label: 'Alle • الكل' },
+          { id: 'rule', label: 'Regeln • القواعد' },
+          { id: 'structure', label: 'Redemittel • التعبيرات' },
+          { id: 'shortcut', label: 'Lerntipps • الاختصارات' }
+        ].map(t => `
+                  <button type="button" onclick="filterProgressBookmarks('${t.id}')" class="px-3 py-1.5 rounded-xl transition ${progressBookmarkFilter === t.id
+            ? 'bg-brand-700 text-white shadow'
+            : 'bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200'
+          }">${t.label}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            ${filteredBookmarks.length === 0 ? `
+              <div class="p-6 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-semibold">
+                Keine Lesezeichen in dieser Kategorie. Klicke auf das 🔖-Symbol neben Regeln, Redemitteln oder Lerntipps.<br>
+                <span class="ar-text block mt-1">لا توجد عناصر محفوظة هنا. اضغط على زر 🔖 بجانب أي قاعدة أو تعبير أو اختصار لحفظه.</span>
+              </div>
+            ` : `
+              <div class="space-y-2.5">
+                ${filteredBookmarks.map(bm => {
+            const meta = typeMeta[bm.type] || typeMeta.rule;
+            return `
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 flex items-start justify-between gap-3">
+                      <div class="min-w-0 flex-1 space-y-1">
+                        <div class="flex flex-wrap items-center gap-1.5">
+                          <span class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold ${meta.cls}"><i class="fa-solid ${meta.icon} mr-1"></i>${meta.label}</span>
+                          ${bm.code ? `<span class="px-2 py-0.5 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-[11px] font-extrabold">${escapeA2Html(bm.code)}</span>` : ''}
+                        </div>
+                        <div class="font-extrabold text-sm text-slate-900 dark:text-white" dir="auto">${escapeA2Html(bm.title || '')}</div>
+                        ${bm.subtitle ? `<div class="text-xs text-slate-600 dark:text-slate-300" dir="auto">${escapeA2Html(bm.subtitle)}</div>` : ''}
+                      </div>
+                      <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="PROGRESS_APP.openBookmark('${escapeA2Attr(bm.key)}')" class="px-3 py-1.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs font-bold">Öffnen • فتح</button>
+                        <button type="button" onclick="PROGRESS_APP.removeBookmark('${escapeA2Attr(bm.key)}')" class="p-2 rounded-xl bg-red-50 dark:bg-red-900/40 text-red-600 dark:text-red-300 hover:bg-red-600 hover:text-white text-xs transition" title="Entfernen / إزالة">
+                          <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                      </div>
+                    </div>
+                  `;
+          }).join('')}
+              </div>
+            `}
+          </section>
+
+          <!-- LocalStorage Notice -->
+          <div class="p-4 rounded-2xl bg-blue-50 dark:bg-slate-800/80 border border-blue-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1">
+            <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Dein Fortschritt wird lokal in diesem Browser (LocalStorage) ohne Konto gespeichert. Auf einem anderen Gerät ist er nicht automatisch verfügbar.</div>
+            <div class="ar-text"><strong>ملاحظة:</strong> يتم حفظ تقدّمك ودرجاتك ومحفوظاتك محلياً في هذا المتصفح فقط بدون الحاجة لتسجيل دخول، ولن يظهر تلقائياً عند فتح الموقع من جهاز آخر.</div>
+          </div>
+        </div>
+      `;
+    }
     function saveBookData() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(bookData));
@@ -1516,7 +1939,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
             ? 'bg-brand-700 dark:bg-amber-500 text-white dark:text-slate-950'
             : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200'
           }">
-              ${ch.code}
+              ${ch.code}${PROGRESS_APP.isChapterCompleted(ch.id) ? ' ✓' : ''}
             </span>
             <div class="flex-1 min-w-0">
               <div class="de-text font-bold text-xs text-slate-900 dark:text-white truncate">${ch.titleDe.replace(/^Kapitel \d+:\s*/i, '')}</div>
@@ -1546,6 +1969,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
 
     function selectChapter(chId) {
       currentChapterId = chId;
+      PROGRESS_APP.setLastChapter(chId);
       currentViewMode = 'book';
       isChapterIndexView = false;
       updateModeButtonsUI();
@@ -1577,7 +2001,10 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       } else if (mode === 'shortcuts') {
         renderShortcutsView();
       }
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else if (mode === 'progress') {
+      renderProgressView();
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function renderBookView() {
@@ -1684,11 +2111,12 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         appendix: document.getElementById('modeAppendixBtn'),
         dialogues: document.getElementById('modeDialoguesBtn'),
         quiz: document.getElementById('modeQuizBtn'),
-        shortcuts: document.getElementById('modeShortcutsBtn')
+        shortcuts: document.getElementById('modeShortcutsBtn'),
+        progress: document.getElementById('modeProgressBtn')
       };
       Object.keys(modes).forEach(k => {
         if (!modes[k]) return;
-        const span = (k === 'quiz') ? 'col-span-2 ' : '';
+        const span = (k === 'quiz' || k === 'progress') ? 'col-span-2 ' : '';
         if (k === currentViewMode) {
           modes[k].className = span + 'py-2 px-2 rounded-lg bg-white dark:bg-brand-600 text-brand-800 dark:text-white shadow-sm transition flex items-center justify-center gap-1';
         } else {
@@ -1712,7 +2140,8 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         { mode: 'appendix', icon: 'fa-star', color: 'orange', title: 'Redemittel', desc: 'Wichtige Strukturen und Wendungen im Überblick.', count: `${totalStructures} Redemittel` },
         { mode: 'dialogues', icon: 'fa-comments', color: 'emerald', title: 'Dialoge', desc: 'Alltagsdialoge zum Lesen und Üben.', count: `${totalDialogues} Dialoge` },
         { mode: 'shortcuts', icon: 'fa-bolt', color: 'purple', title: 'Lerntipps & Tricks', desc: 'Eselsbrücken und schnelle Merkhilfen.', count: `${totalShortcuts} Tipps` },
-        { mode: 'quiz', icon: 'fa-circle-question', color: 'amber', title: 'Übungen', desc: 'Interaktive Tests nach Kapitel oder Modelltests.', count: `${totalQuiz} Fragen`, wide: true }
+        { mode: 'quiz', icon: 'fa-circle-question', color: 'amber', title: 'Übungen', desc: 'Interaktive Tests nach Kapitel oder Modelltests.', count: `${totalQuiz} Fragen` },
+        { mode: 'progress', icon: 'fa-chart-line', color: 'emerald', title: 'Mein Fortschritt • تقدّمي', desc: 'Erledigte Kapitel, Quiz-Ergebnisse & Lesezeichen.', count: `${totalChapters ? Math.round((PROGRESS_APP.load().completedChapters.filter(id => bookData.some(c => c.id === id)).length / totalChapters) * 100) : 0}%` }
       ];
 
       const badgeCls = {
@@ -1757,7 +2186,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         return `<div id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ''}>${customChapterHTML[ch.id]}</div>`;
       }
 
-      const rulesHTML = (ch.rules || []).map((rule) => {
+      const rulesHTML = (ch.rules || []).map((rule, rIdx) => {
         const tableHTML = rule.table ? `
           <div class="my-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
             <table class="w-full text-xs sm:text-sm de-text border-collapse">
@@ -1794,6 +2223,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                   <div class="de-text text-xs sm:text-sm font-bold text-teal-700 dark:text-teal-400">${rule.titleDe}</div>
                 </div>
               </div>
+              ${PROGRESS_APP.renderBookmarkBtn(`rule:${ch.id}:${rIdx}`, { type: 'rule', chapterId: ch.id, code: ch.code, title: rule.titleDe || rule.titleAr, subtitle: rule.titleAr || '' })}
             </div>
 
             ${rule.deExplanation ? `
@@ -1910,9 +2340,12 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
             <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-orange-100 dark:bg-orange-950 text-orange-800 dark:text-orange-300">${ch.structures.length} Redemittel</span>
           </div>
           <div class="grid grid-cols-1 gap-3">
-            ${ch.structures.map(st => `
+            ${ch.structures.map((st, sIdx) => `
               <div class="p-3.5 rounded-xl bg-orange-50/40 dark:bg-slate-900/60 border border-orange-200/70 dark:border-slate-700">
-                <div class="struktur-highlight text-sm sm:text-base">${st.de}</div>
+                <div class="flex items-start justify-between gap-2">
+                  <div class="struktur-highlight text-sm sm:text-base">${st.de}</div>
+                  ${PROGRESS_APP.renderBookmarkBtn(`struct:${ch.id}:${sIdx}`, { type: 'structure', chapterId: ch.id, code: ch.code, title: st.de, subtitle: st.ar || '' }, true)}
+                </div>
                 <div class="text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200 mt-1">Übersetzung & Verwendung: <span class="font-normal">${st.ar}</span></div>
                 ${st.ex ? `<div class="mt-1.5 text-xs text-slate-500 dark:text-slate-400 border-r-2 border-orange-400 pr-2.5">${st.ex}</div>` : ''}
               </div>
@@ -1934,6 +2367,10 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                 <button onclick="openChapterQuizDirectly('${ch.id}')" class="no-print px-3.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-extrabold text-amber-300 flex items-center gap-1.5 transition">
                   <i class="fa-solid fa-circle-question"></i>
                   <span>Übungen zu ${ch.code} starten</span>
+                </button>
+                <button type="button" onclick="PROGRESS_APP.toggleChapterCompleted('${ch.id}')" class="no-print px-3.5 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1.5 transition ${PROGRESS_APP.isChapterCompleted(ch.id) ? 'bg-emerald-500 text-white shadow' : 'bg-white/15 hover:bg-white/25 text-white'}">
+                  <i class="fa-solid ${PROGRESS_APP.isChapterCompleted(ch.id) ? 'fa-circle-check' : 'fa-regular fa-circle'}"></i>
+                  <span>${PROGRESS_APP.isChapterCompleted(ch.id) ? 'Erledigt ✓ • مكتمل' : 'Als erledigt • إنهاء الفصل'}</span>
                 </button>
               </div>
             </div>
@@ -1995,9 +2432,9 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       const viewport = document.getElementById('contentViewport');
       let allItems = [];
       bookData.forEach(ch => {
-        (ch.structures || []).forEach(st => {
+        (ch.structures || []).forEach((st, sIdx) => {
           if (appendixFilter === 'ALL' || appendixFilter === ch.code) {
-            allItems.push({ code: ch.code, titleDe: ch.titleDe, ...st });
+            allItems.push({ chId: ch.id, sIdx, code: ch.code, titleDe: ch.titleDe, ...st });
           }
         });
       });
@@ -2035,7 +2472,12 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                   ${allItems.map((item, i) => `
                     <tr class="${i % 2 === 0 ? 'bg-white dark:bg-slate-800' : 'bg-slate-50 dark:bg-slate-800/50'}">
                       <td class="p-3 font-extrabold text-brand-700 dark:text-amber-400">${item.code}</td>
-                      <td class="p-3 struktur-highlight">${item.de}</td>
+                      <td class="p-3">
+                        <div class="flex items-start justify-between gap-2">
+                          <span class="struktur-highlight">${item.de}</span>
+                          ${PROGRESS_APP.renderBookmarkBtn(`struct:${item.chId}:${item.sIdx}`, { type: 'structure', chapterId: item.chId, code: item.code, title: item.de, subtitle: item.ar || '' }, true)}
+                        </div>
+                      </td>
                       <td class="p-3">
                         <div class="font-bold text-slate-800 dark:text-slate-100">${item.ar}</div>
                         ${item.ex ? `<div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${item.ex}</div>` : ''}
@@ -2318,6 +2760,14 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
 
     function answerQuizQuestion(qIndex, optIndex) {
       userQuizAnswers[qIndex] = optIndex;
+      const totalQ = activeQuizQuestions.length;
+      const answeredCount = Object.keys(userQuizAnswers).length;
+      let correctCount = 0;
+      Object.keys(userQuizAnswers).forEach(idx => {
+        const q = activeQuizQuestions[idx];
+        if (q && userQuizAnswers[idx] === q.correct) correctCount++;
+      });
+      PROGRESS_APP.recordQuizProgress(selectedQuizChapter, correctCount, answeredCount, totalQ);
       renderQuizView();
     }
 
