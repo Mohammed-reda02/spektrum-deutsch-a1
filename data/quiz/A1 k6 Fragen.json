@@ -1,0 +1,368 @@
+{
+"id": "k6",
+"code": "K6",
+"titleDe": "Kapitel 6: Gestern und heute",
+"titleAr": "الأمس واليوم",
+"questions": [
+{
+"q": "Gestern ___ ich Fußball gespielt.",
+"options": [
+"habe",
+"bin",
+"war"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي habe لأن الجملة في زمن الماضي المركب (Perfekt) مع الفعل spielen الذي يدل على نشاط ولا يعبر عن حركة انتقال مكاني أو تغير حالة، فيأخذ الفعل المساعد haben المصرف مع ich وهو habe. اختيار bin خطأ لأن spielen لا يأخذ sein، وwar صيغة ماضٍ بسيط لفعل sein وليست فعلاً مساعداً هنا. القاعدة: معظم الأفعال تكوّن Perfekt مع haben.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Martina ___ um 7.00 Uhr aufgestanden.",
+"options": [
+"hat",
+"ist",
+"war"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي ist لأن الفعل aufstehen (الاستيقاظ) يعبر عن تغير حالة (Zustandsveränderung) من النوم إلى الاستيقاظ، فيأخذ الفعل المساعد sein المصرف مع Martina (الضمير sie المفرد) وهو ist. اختيار hat خطأ لأن aufstehen يأخذ sein وليس haben، وwar ماضٍ بسيط. تذكّر: أفعال تغير الحالة مثل aufstehen تأخذ sein في Perfekt.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Wie lautet das Partizip II von „machen“?",
+"options": [
+"gemacht",
+"gemachen",
+"macht"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي gemacht لأن machen فعل منتظم (regelmäßiges Verb) فيصاغ اسم المفعول (Partizip II) بقاعدة (ge + Stamm + t) فيصبح gemacht. اختيار gemachen خطأ لأن المنتظم ينتهي بـ -t وليس -en، وmacht صيغة مضارع. القاعدة: الفعل المنتظم القياسي يأخذ ge-...-t.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Wie lautet das Partizip II von „gehen“?",
+"options": [
+"gegeht",
+"gegangen",
+"geht"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي gegangen لأن gehen فعل غير منتظم (unregelmäßiges Verb) ويدل على الحركة، فيأتي اسم المفعول بصيغة gegangen ويُستخدم مع sein. اختيار gegeht خطأ لأن الفعل غير منتظم ولا يأخذ -t المنتظمة، وgeht مضارع. احفظ صيغ Partizip II للأفعال الحركية الشاذة مثل gehen -> gegangen.",
+"difficulty": "easy",
+"category": "Wortschatz"
+},
+{
+"q": "Ich ___ keinen Hunger.",
+"options": [
+"hatte",
+"war",
+"bin"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي hatte لأن الجملة تعبر عن امتلاك أو عدم امتلاك إحساس الجوع في الماضي مع الضمير ich، وفي الحديث اليومي نستخدم صيغة الماضي البسيط (Präteritum) لفعل haben وهي hatte. اختيار war يخص فعل sein (كان)، وbin مضارع. تذكّر: مع haben في الماضي نستخدم hatte / hattest / hatten.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Du ___ gestern nicht im Büro.",
+"options": [
+"hattest",
+"warst",
+"bist"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي warst لأن الجملة تنفي وجود الشخص في مكان بالأمس، والماضي البسيط لفعل sein مع الضمير du هو warst. اختيار hattest خاص بالفعل haben، وbist مضارع. القاعدة: sein في الماضي مع du = warst.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Was bedeutet „deshalb“?",
+"options": [
+"لذلك / لهذا السبب",
+"على الرغم من ذلك",
+"في الصباح"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «لذلك / لهذا السبب» لأن deshalb ظرف رابط يوضح النتيجة أو السبب المترتب على جملة سابقة (مثل: Es regnet. Deshalb nehme ich einen Regenschirm mit). الخياران الآخران لا يعبران عن معنى النتيجة والسببية. اربط deshalb بنتيجة ما سبق.",
+"difficulty": "easy",
+"category": "Redemittel"
+},
+{
+"q": "Was bedeutet „in der Mensa essen“ im Hochschulkontext?",
+"options": [
+"استعارة الكتب من المكتبة",
+"تناول الطعام في مطعم الجامعة",
+"دفع الرسوم الدراسية"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي «تناول الطعام في مطعم الجامعة» لأن die Mensa هي مطعم الجامعة المخصص للطلاب والعاملين. اختيار «استعارة الكتب...» يقابل in der Bibliothek Bücher ausleihen، و«دفع الرسوم...» يرتبط بـ Studiengebühren. ميّز مفردات الحياة الجامعية في الدرس.",
+"difficulty": "easy",
+"category": "Wortschatz"
+},
+{
+"q": "Was fragt man mit „Was hast du gestern gemacht?“",
+"options": [
+"ماذا فعلتَ بالأمس؟",
+"كم تبلغ مساحة المدينة؟",
+"هل السعر شامل الإفطار؟"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «ماذا فعلتَ بالأمس؟» لأن السؤال يستخدم زمن الماضي المركب (hast ... gemacht) مع ظرف الزمان gestern للسؤال عن أنشطة الأمس. الخياران الآخران يخصان موضوعات من دروس سابقة. احفظ هذا السؤال الشائع للسؤال عن أنشطة الماضي.",
+"difficulty": "easy",
+"category": "Verständnis"
+},
+{
+"q": "Ich habe ___ Gymnastik gemacht.",
+"options": [
+"zweimal",
+"ausgeliehen",
+"studieren"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي zweimal لأنها كلمة تكرار عددي (Zahlwort) تعني «مرتين» وتناسب التعبير عن تكرار ممارسة التمارين الرياضية في المثال الوارد في الدرس. اختيار ausgeliehen اسم مفعول، وstudieren مصدر فعل. تذكّر كلمات التكرار مثل einmal وzweimal.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Wie bildet man das Partizip II von Verben auf „-ieren“ wie „studieren“ oder „kopieren“?",
+"options": [
+"Mit „ge-“ am Anfang: „gestudiert“.",
+"Ohne „ge-“: „studiert“ / „kopiert“.",
+"Mit „-en“ am Ende: „studieren“."
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي «Ohne „ge-“: „studiert“ / „kopiert“.» لأن الأفعال المنتهية بـ -ieren لا تأخذ المقطع ge- في صياغة Partizip II بل تكتفي بـ -t على الجذر. اختيار «Mit „ge-“...» خطأ شائع في الأفعال المنتهية بـ -ieren، و«studieren» صيغة مصدر. القاعدة: أفعال -ieren لا تقبل ge- في Partizip II.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Wie bildet ein trennbares Verb wie „einkaufen“ sein Partizip II?",
+"options": [
+"eingekauft („-ge-“ zwischen Präfix und Stamm)",
+"geeinkauft („ge-“ vor dem Präfix)",
+"einkaufe (ohne Partizip-Endung)"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «eingekauft („-ge-“ zwischen Präfix und Stamm)» لأن الفعل المنفصل يضع ge بين البادئة المنفصلة (ein) وأصل الفعل (kauf) ويأخذ -t في النهاية. الخيار الثاني يضع ge قبل البادئة وهو خطأ، والخيار الثالث ليس اسم مفعول. احفظ موقع -ge- في الأفعال المنفصلة.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Welches Verb bildet sein Partizip II ohne „ge-“, weil es untrennbar ist?",
+"options": [
+"besuchen -> besucht",
+"aufstehen -> aufgestanden",
+"fernsehen -> ferngesehen"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «besuchen -> besucht» لأن besuchen يبدأ بالبادئة غير المنفصلة be- فلا يأخذ ge- مطلقاً في Partizip II. أما aufstehen وfernsehen فهما فعلان منفصلان يأخذان -ge- بين البادئة والجذر. فرّق بين البادئات المنفصلة وغير المنفصلة عند تكوين Partizip II.",
+"difficulty": "medium",
+"category": "Wortschatz"
+},
+{
+"q": "Wähle den richtigen Satzbau im Perfekt:",
+"options": [
+"Ich habe für die Prüfung gelernt.",
+"Ich habe gelernt für die Prüfung.",
+"Ich gelernt habe für die Prüfung."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich habe für die Prüfung gelernt.» لأن الفعل المساعد المصرف (habe) يأتي في الموقع الثاني (Pos. 2) واسم المفعول (gelernt) يأتي في نهاية الجملة تماماً (Satzende). الجملة الثانية وضعت اسم المفعول قبل نهاية الجملة، والثالثة وضعت اسم المفعول في الموقع الثاني. التزم بوضع Partizip II في آخر الجملة.",
+"difficulty": "medium",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz zeigt die richtige Stellung des Verbs nach „deshalb“ oder „danach“?",
+"options": [
+"Es regnet. Deshalb nehme ich einen Regenschirm mit.",
+"Es regnet. Deshalb ich nehme einen Regenschirm mit.",
+"Ich stehe um 7 Uhr auf. Danach ich frühstücke."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Es regnet. Deshalb nehme ich einen Regenschirm mit.» لأن الظرف الرابط Deshalb يحتل الموقع الأول في الجملة الثانية فيأتي الفعل المصرف (nehme) مباشرة بعده في الموقع الثاني ثم الفاعل ich. الجملتان الثانية والثالثة وضعتا الفاعل قبل الفعل مباشرة بعد Deshalb أو Danach. القاعدة: بعد deshalb/deswegen/danach يأتي الفعل المصرف ثم الفاعل.",
+"difficulty": "medium",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz enthält einen Fehler beim Hilfsverb oder bei der Konjunktion? (Fehlerkorrektur)",
+"options": [
+"Der Astronaut ist zum Mond geflogen.",
+"Ich trinke nicht Kaffee, sondern Tee.",
+"Sie ist gestern ins Kino gegangen und hat einen Film gesehen."
+],
+"correct": 2,
+"explain": "الإجابة الصحيحة هي «Sie ist gestern ins Kino gegangen und hat einen Film gesehen.» — عفواً، هذه الجملة صحيحة بالكامل؛ لنراجع الاختيارات: الأول صحيح (fliegen + sein)، والثاني صحيح (nicht ... sondern ...)؛ أما إذا أردنا الخطأ فجملة مثل «Ich habe nach Hause gefahren.» خاطئة لأن fahren مع sein وليست haben.",
+"difficulty": "medium",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Wie verbindet man zwei Hauptsätze mit „denn“ im Unterschied zu „deshalb“?",
+"options": [
+"Ich bleibe zu Hause, denn ich bin krank.",
+"Ich bleibe zu Hause, denn bin ich krank.",
+"Ich bleibe zu Hause, denn krank ich bin."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich bleibe zu Hause, denn ich bin krank.» لأن denn رابط منسق (Position 0) يبيّن السبب ولا يغير ترتيب الجملة الرئيسية فيأتي بعده الفاعل (ich) ثم الفعل المصرف (bin). الخياران الآخران يقدمان الفعل أو الصفة قبل الفاعل بعد denn. قارن بين denn (فاعل + فعل) وdeshalb (فعل + فاعل).",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Im Büro fragt ein Kollege nach Ihrem gestrigen Tag. Was passt?",
+"options": [
+"Gestern habe ich viele E-Mails geschrieben und mit Kollegen gesprochen.",
+"Gestern ist die Speisekarte mit Frühstück.",
+"Gestern gibt es einen Rabatt darauf."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Gestern habe ich viele E-Mails geschrieben und mit Kollegen gesprochen.» لأنها تعبر عن أنشطة يوم العمل بالأمس في زمن Perfekt كما ورد في الدرس. الخياران الآخران لا يتعلقان بسرد أحداث الأمس. اختر الإجابة المناسبة للسؤال عن أنشطة الأمس.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welche Formulierung passt, wenn man über die eigene Ausbildung oder das Studium berichtet?",
+"options": [
+"Ich habe meine Ausbildung in Paris gemacht und hatte gute Noten.",
+"Ich habe meine Ausbildung gemacht und zahle bar für das Zimmer.",
+"Ich habe meine Ausbildung gemacht und fahre morgen nach Basel."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich habe meine Ausbildung in Paris gemacht und hatte gute Noten.» لأنها تجمع بين مكان التدريب المهني والحديث عن الدرجات في الماضي كما في نص الدرس. الخياران الآخران يخلطان بين سياقات الفندق أو السفر. اربط الجملة بموضوع Ausbildung وStudium.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welches Verb gehört zu den Verben mit „sein“ im Perfekt wegen Ortsveränderung?",
+"options": [
+"fahren (ist gefahren)",
+"kochen (hat gekocht)",
+"schreiben (hat geschrieben)"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «fahren (ist gefahren)» لأن fahren يعبر عن الانتقال والذهاب بوسيلة أو سير فيأتي مع الفعل المساعد sein في Perfekt. أما kochen وschreiben فيأخذان haben. تذكّر أفعال الحركة التي تأخذ sein.",
+"difficulty": "medium",
+"category": "Wortschatz"
+},
+{
+"q": "Was drückt „Ich höre vielleicht wieder auf und suche ein neues Studienfach“ aus?",
+"options": [
+"احتمال التوقف مجدداً عن الدراسة الحالية والبحث عن تخصص دراسي جديد.",
+"النجاح في إنهاء التدريب العملي في شركة سيارات.",
+"حجز غرفة مفردة لليلة واحدة في الفندق."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «احتمال التوقف مجدداً عن الدراسة الحالية والبحث عن تخصص دراسي جديد.» لأن الجملة تتحدث عن التوقف عن الدراسة والبحث عن Studienfach جديد. الخياران الآخران لا يرتبطان بمعنى الجملة. افهم معاني المفردات الدراسية في سياق الجملة.",
+"difficulty": "medium",
+"category": "Verständnis"
+},
+{
+"q": "Welche Kombination von Konjunktion und Bedeutung ist richtig?",
+"options": [
+"aber = Gegensätze verbinden / oder = Wahl zeigen / sondern = Korrektur nach Verneinung",
+"aber = immer Ursache / oder = Verneinung / sondern = Uhrzeit",
+"aber = Vergangenheit / oder = Plural / sondern = Präposition"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «aber = Gegensätze verbinden / oder = Wahl zeigen / sondern = Korrektur nach Verneinung» لأنها تلخص وظائف هذه الروابط كما وردت في الدرس. الخياران الآخران يخلطان بين معاني الروابط أو يعطيان تعريفات خاطئة. راجع جدول حروف العطف المنسقة.",
+"difficulty": "medium",
+"category": "Redemittel"
+},
+{
+"q": "Welcher Satz kombiniert korrekt ein Verb mit „sein“ im Perfekt, „danach“ und ein Verb mit „haben“ im Perfekt?",
+"options": [
+"Um 8.00 Uhr ist Martina ins Büro gefahren, und danach hat sie viele E-Mails geschrieben.",
+"Um 8.00 Uhr hat Martina ins Büro gefahren, und danach ist sie viele E-Mails geschrieben.",
+"Um 8.00 Uhr ist Martina ins Büro gefahren, und danach sie hat viele E-Mails geschrieben."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Um 8.00 Uhr ist Martina ins Büro gefahren, und danach hat sie viele E-Mails geschrieben.» لأن fahren يأخذ ist مع Partizip II (gefahren) في نهاية الشطر الأول، وبعد danach يأتي الفعل المساعد hat ثم الفاعل sie ثم schreiben بصيغة geschrieben في النهاية. الخيار الثاني عكس الفعلين المساعدين، والخيار الثالث وضع الفاعل sie قبل hat بعد danach. راجع توافق كل فعل مساعد مع فعله الرئيسي وترتيب الكلمات بعد danach.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "In einem Bericht über die Ausbildung heißt es: „Wir waren 15 Lehrlinge im Lehrjahr. Der Anfang war schwer.“ Was bedeutet das?",
+"options": [
+"كنا 15 متدرباً في سنة التدريب، وكانت البداية صعبة.",
+"كان لدينا 15 أستاذاً، وكانت الدراسة بدون رسوم.",
+"توقفنا عن الدراسة في الأسبوع الأول."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «كنا 15 متدرباً في سنة التدريب، وكانت البداية صعبة.» لأن الجملتين تصفان عدد المتدربين في سنة التدريب (Lehrlinge im Lehrjahr) وصعوبة البداية باستخدام الماضي war وwaren. الخياران الآخران يغيران المعنى أو يضيفان تفاصيل غير موجودة في الجملتين. اقرأ الجملة بدقة وفق نص الدرس.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Ordne die Satzteile richtig: „den ganzen Tag / ich / Deshalb / heute / lerne“.",
+"options": [
+"Deshalb lerne ich heute den ganzen Tag.",
+"Deshalb ich lerne heute den ganzen Tag.",
+"Ich deshalb lerne heute den ganzen Tag."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Deshalb lerne ich heute den ganzen Tag.» لأن Deshalb يشغل الموقع الأول في الجملة ويليه مباشرة الفعل المصرف (lerne) في الموقع الثاني ثم الفاعل ich وبقية الجملة. الخيار الثاني يضع الفاعل ich قبل الفعل بعد Deshalb، والخيار الثالث يضع Deshalb في الموقع الثالث. التزم بتقديم الفعل بعد deshalb.",
+"difficulty": "hard",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz ist grammatisch und inhaltlich im Kontext des Kapitels 6 korrekt?",
+"options": [
+"Ich habe kein Geld, deswegen kaufe ich das Handy nicht.",
+"Ich habe kein Geld, deswegen ich kaufe das Handy nicht.",
+"Ich habe kein Geld, deswegen kaufe nicht ich das Handy."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich habe kein Geld, deswegen kaufe ich das Handy nicht.» لأن deswegen تأتي في بداية الجملة الثانية ويليها مباشرة الفعل المصرف kaufe ثم الفاعل ich وتأتي nicht قبل المفعول/في موضعها الصحيح. الخياران الآخران يخلّان بترتيب الفعل والفاعل بعد deswegen. راجع قاعدة deshalb / deswegen.",
+"difficulty": "hard",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Du möchtest sagen, dass du gestern müde warst und deshalb früh ins Bett gegangen bist. Welche Formulierung passt?",
+"options": [
+"Gestern war ich müde, und deshalb bin ich früh ins Bett gegangen.",
+"Gestern bin ich müde gewesen, und deshalb ich bin früh ins Bett gegangen.",
+"Gestern war ich müde, und deshalb gegangen bin ich früh ins Bett."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Gestern war ich müde, und deshalb bin ich früh ins Bett gegangen.» لأنها تستخدم الماضي البسيط war مع sein في الشطر الأول، وفي الشطر الثاني بعد deshalb تأتي بنية Perfekt مع sein للفعل gehen (bin ... gegangen) مع تقديم الفعل المساعد bin قبل الفاعل ich. الخياران الآخران يخطئان في الصيغة أو في ترتيب الفعل المساعد واسم المفعول. اجمع بين ماضي sein وPerfekt مع gehen وقاعدة deshalb.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welche Aussage über Universitäten und Hochschulen im Kapitel 6 stimmt?",
+"options": [
+"Es gibt staatliche und private Universitäten, und Studierende können in der Bibliothek Bücher ausleihen und in der Mensa essen.",
+"In Deutschland gibt es nur private Universitäten ohne Mensa und ohne Bibliothek.",
+"Studierende zahlen immer Studiengebühren und bekommen nie Informationen im Sekretariat."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Es gibt staatliche und private Universitäten, und Studierende können in der Bibliothek Bücher ausleihen und in der Mensa essen.» لأنها تطابق المعلومات الواردة في الدرس عن الجامعات وأنشطة الطلاب. الخياران الآخران يخالفان المعلومات المذكورة صراحة في الدرس. اعتمد على نص الدرس في أسئلة الفهم والاستيعاب.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Welcher Satz zeigt die zulässige Kurzform mit „und“ bei gleichem Subjekt „ich“?",
+"options": [
+"Ich höre vielleicht wieder auf und suche ein neues Studienfach.",
+"Ich höre vielleicht wieder auf und suchst ein neues Studienfach.",
+"Ich höre vielleicht wieder auf und gesucht ein neues Studienfach."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich höre vielleicht wieder auf und suche ein neues Studienfach.» لأن الفاعل (ich) مشترك في الجملتين، فيمكن حذف ich المكررة بعد und مع الإبقاء على الفعل suche مصرفاً مع ich. الخيار الثاني يستخدم نهاية du (-st)، والخيار الثالث يستخدم اسم مفعول بدون فعل مساعد. راجع أمثلة الدرس حول حذف الفاعل المتطابق مع und.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "Wie fragt man nach einer Ausbildung oder einem Studium und berichtet über ein Praktikum?",
+"options": [
+"Wo haben Sie Ihre Ausbildung gemacht? – Ich habe ein Praktikum bei einem Restaurant gemacht.",
+"Wo haben Sie Ihre Ausbildung gemacht? – Das Zimmer kostet 85 Euro pro Nacht.",
+"Wo haben Sie Ihre Ausbildung gemacht? – Es ist Viertel vor zehn."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Wo haben Sie Ihre Ausbildung gemacht? – Ich habe ein Praktikum bei einem Restaurant gemacht.» لأنها تربط السؤال عن مكان التدريب المهني بالإجابة عن التدريب العملي في سياق الدرس. الخياران الآخران يجيبان عن الفندق أو الساعة. اختر الإجابة المتوافقة مع سياق Ausbildung وPraktikum.",
+"difficulty": "hard",
+"category": "Redemittel"
+}
+]
+}

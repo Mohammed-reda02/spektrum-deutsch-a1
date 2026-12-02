@@ -1,0 +1,368 @@
+{
+"id": "k12",
+"code": "K12",
+"titleDe": "Kapitel 12: Ein Wochenende in Berlin",
+"titleAr": "عطلة نهاية الأسبوع في برلين",
+"questions": [
+{
+"q": "Klaus ___ heute 35 Jahre alt.",
+"options": [
+"wird",
+"wirst",
+"werden"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي wird لأن الفاعل Klaus يعادل الضمير er المفرد، وتصريف الفعل werden للتعبير عن بلوغ عمر معين في المضارع مع er/sie/es هو wird. اختيار wirst خاص بالضمير du، وwerden خاص بالجمع wir/sie/Sie. القاعدة: er/sie/es + wird عند ذكر العمر في المضارع.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Klaus ist gestern 35 ___.",
+"options": [
+"geworden",
+"werden",
+"wird"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي geworden لأن الجملة في زمن الماضي المركب (Perfekt) مع الفعل المساعد ist (من sein)، واسم المفعول Partizip II لفعل werden هو geworden ويأتي في نهاية الجملة. اختيار werden صيغة مصدر، وwird صيغة مضارع. تذكّر: werden يأخذ sein في الماضي ويكون geworden.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Ich ___ an diesem Abend arbeiten.",
+"options": [
+"musste",
+"musstest",
+"mussten"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي musste لأن الفاعل هو ich، والماضي البسيط (Präteritum) لفعل müssen مع ich (وكذلك er/sie/es) هو musste بدون Umlaut، ويأتي المصدر arbeiten في نهاية الجملة. اختيار musstest خاص بالضمير du، وmussten للجمع. القاعدة: ich/er/sie/es + musste + ... + Infinitiv.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Montags ist das Museum ___.",
+"options": [
+"geöffnet",
+"geschlossen",
+"gestreikt"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي geschlossen لأن التعبير «geschlossen sein» يصف أن المتحف مغلق (مثل أيام الاثنين في جدول الدرس). اختيار geöffnet يعني مفتوح، وgestreikt يخص الإضراب وليس حالة إغلاق المتحف. احفظ: geöffnet sein (مفتوح) مقابل geschlossen sein (مغلق).",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Ich gratuliere dir ___ Geburtstag.",
+"options": [
+"zum",
+"gegen",
+"um"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي zum لأن حرف الجر zu يأخذ حالة Dativ ويندمج مع dem ليصبح zum في التعبير الثابت للتهنئة: gratulieren zu + Dativ (zum Geburtstag). اختيار gegen يأخذ Akkusativ ويعني ضد/مقابل، وum للساعات المحددة. تذكّر: gratulieren + zu + Dativ (zum Geburtstag).",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Die Piloten sind ___ die Veränderungen.",
+"options": [
+"zum",
+"gegen",
+"am"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي gegen لأنها تعني «ضد» وتأخذ حالة النصب Akkusativ في مثال الدرس: Die Piloten sind gegen die Veränderungen. اختيار zum يأخذ Dativ، وam يُستخدم مع الأيام والتواريخ. القاعدة: gegen + Akkusativ.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Was bedeutet „Herzlichen Glückwunsch zum Geburtstag!“?",
+"options": [
+"أطيب التهاني بمناسبة عيد الميلاد!",
+"هل توجد جولة إرشادية في المتحف؟",
+"كم تكلف تذكرة الدخول؟"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «أطيب التهاني بمناسبة عيد الميلاد!» لأنها صيغة تهنئة شائعة بعيد الميلاد ضمن قسم Gute Wünsche. الخياران الآخران يسألان عن جولة إرشادية أو سعر التذكرة. احفظ عبارات التهاني في الدرس.",
+"difficulty": "easy",
+"category": "Redemittel"
+},
+{
+"q": "Welche Sehenswürdigkeit gehört zu „Informationen über Berliner Sehenswürdigkeiten“?",
+"options": [
+"der Fernsehturm",
+"die Speisekarte",
+"die Waschmaschine"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي der Fernsehturm لأن برج التلفزيون من أبرز معالم برلين المذكورة في الدرس (إلى جانب East-Side-Gallery وDeutsches Technikmuseum وReichstagsgebäude وBundeskanzleramt). اختيار die Speisekarte يخص المطعم، وdie Waschmaschine يخص المنزل. صنّف معالم برلين في الدرس.",
+"difficulty": "easy",
+"category": "Wortschatz"
+},
+{
+"q": "Was bedeutet „Gute Besserung!“?",
+"options": [
+"تمنياتي بالشفاء العاجل!",
+"إلى اللقاء في الصيدلية.",
+"سعر المتر المربع مرتفع."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «تمنياتي بالشفاء العاجل!» لأنها عبارة تمنٍّ تقال للشخص المريض أو المتعافي. الخياران الآخران لا صلة لهما بالمعنى. احفظ تعبيرات التمنيات الطيبة في قسم Gute Wünsche.",
+"difficulty": "easy",
+"category": "Verständnis"
+},
+{
+"q": "Was fragt man an der Touristeninformation mit „Gibt es eine Führung im Museum?“",
+"options": [
+"هل توجد أيضاً جولة إرشادية في المتحف؟",
+"من اخترع كرات موزارت؟",
+"كيف تطبخ شوربة البطاطس؟"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «هل توجد أيضاً جولة إرشادية في المتحف؟» لأن die Führung تعني جولة إرشادية والسؤال يستفسر عن توفرها في المتحف. الخياران الآخران لا يرتبطان بالاستعلام السياحي. اربط Führung بجولة الإرشاد السياحي.",
+"difficulty": "easy",
+"category": "Redemittel"
+},
+{
+"q": "Wie lautet das Präteritum der Modalverben „können“, „dürfen“ und „wollen“ für „ich“ und „er/sie/es“?",
+"options": [
+"konnte / durfte / wollte",
+"könnt / dürft / wollt",
+"konnten / durften / wollten"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «konnte / durfte / wollte» لأن الأفعال الناقصة في الماضي البسيط (Präteritum) تفقد Umlaut وتأخذ نهاية -te مع ich وer/sie/es بدون حرف t إضافي. الخيار الثاني يخلط بصيغ المضارع/الجمع، والخيار الثالث خاص بالجمع wir/sie/Sie. احفظ صيغ ماضي الأفعال الناقصة في المفرد.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Wie konjugiert man „einladen“ und „teilnehmen“ im Präsens mit „du“ bzw. „er/sie/es“?",
+"options": [
+"lädst / lädt ein; nimmst / nimmt teil",
+"ladst / ladt ein; nehmst / nehmt teil",
+"einlädst / einlädt; teilnimmst / teilnimmt"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «lädst / lädt ein; nimmst / nimmt teil» لأن einladen تغير a إلى ä مع du وer/sie/es وتفصل ein إلى النهاية، وteilnehmen تغير e إلى i مع مضاعفة m وتفصل teil إلى النهاية. الخيار الثاني لا يطبق تغيرات الجذر، والخيار الثالث يبقي البادئة متصلة في الجملة المنفصلة. راجع تغير الجذر وفصل البادئة.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Wähle den richtigen Satzbau mit einem Modalverb im Präteritum und Infinitiv am Satzende:",
+"options": [
+"Ich musste an diesem Abend arbeiten.",
+"Ich an diesem Abend musste arbeiten.",
+"Ich musste arbeiten an diesem Abend."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich musste an diesem Abend arbeiten.» لأن الفعل الناقص في الماضي البسيط (musste) يأتي في الموقع الثاني (Pos. 2) بعد الفاعل Ich، وتأتي بقية الجملة في الوسط، ويأتي المصدر (arbeiten) في نهاية الجملة. الخيار الثاني يضع الفعل في الموقع الثالث، والخيار الثالث يضع المصدر قبل نهاية الجملة. التزم بوضع المصدر في آخر الجملة.",
+"difficulty": "medium",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz enthält einen Fehler bei „werden“, beim Perfekt oder bei „einladen/teilnehmen“? (Fehlerkorrektur)",
+"options": [
+"Das Museum ist von 10.00 bis 18.00 Uhr geöffnet.",
+"Am Rheinschwimmen haben rund 5 000 Menschen teilgenommen.",
+"Du wirst heute 35 geworden."
+],
+"correct": 2,
+"explain": "الإجابة الصحيحة هي «Du wirst heute 35 geworden.» لأنها الجملة الخاطئة؛ فـ wirst صيغة مضارع ولا تأتي مع اسم المفعول geworden (الصحيح في الماضي: du bist ... geworden، أو في المضارع: du wirst ...). الجملتان الأولى والثانية صحيحتان نحوياً. راجع توافق الفعل المساعد وصيغة الزمن.",
+"difficulty": "medium",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Du möchtest jemanden zu deiner Geburtstagsfeier am 12. Januar einladen. Welche Formulierung passt?",
+"options": [
+"Ich habe am 12. Januar Geburtstag. Wir möchten dich gerne zu einer kleinen Feier einladen.",
+"Ich habe am 12. Januar Geburtstag. Was kostet ein Stück Käsekuchen?",
+"Ich habe am 12. Januar Geburtstag. Der Bus fährt nicht weiter."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich habe am 12. Januar Geburtstag. Wir möchten dich gerne zu einer kleinen Feier einladen.» لأنها تجمع ذكر تاريخ عيد الميلاد مع الدعوة إلى الاحتفال كما في قسم Einladung und Reaktion. الخياران الآخران يخلطان بين سياقات أخرى. اختر الصياغة المناسبة لدعوة عيد الميلاد.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Du kannst zu einer Geburtstagsparty leider nicht kommen, weil du arbeiten musst. Wie reagierst du passend?",
+"options": [
+"Leider kann ich zu deiner Geburtstagsparty nicht kommen. Es tut mir leid, aber ich muss an diesem Abend arbeiten.",
+"Leider kann ich zu deiner Geburtstagsparty kommen. Ich zahle bar für das Zimmer.",
+"Leider kann ich zu deiner Geburtstagsparty kommen. Es schneit im Januar."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Leider kann ich zu deiner Geburtstagsparty nicht kommen. Es tut mir leid, aber ich muss an diesem Abend arbeiten.» لأنها تعبر بوضوح ولباقة عن الاعتذار عن الحضور وذكر السبب. الخياران الآخران لا يناسبان موقف الاعتذار عن الدعوة. احفظ عبارات الاعتذار عن الدعوات.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Wie lautet das Perfekt von „einladen“ und „teilnehmen“?",
+"options": [
+"hat eingeladen / hat teilgenommen",
+"hat eingela­det / hat teilgenohmt",
+"ist eingeladen / ist teilgenommen"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «hat eingeladen / hat teilgenommen» لأن كلا الفعلين يأخذ الفعل المساعد haben في Perfekt، ويأتي -ge- بين البادئة والجذر (eingeladen / teilgenommen). الخيارات الأخرى تخطئ في صيغة Partizip II أو الفعل المساعد. راجع جدول الأفعال في الدرس.",
+"difficulty": "medium",
+"category": "Wortschatz"
+},
+{
+"q": "Welche Fragen passen an die Touristeninformation über Öffnungszeiten und Karten?",
+"options": [
+"Wann ist das Museum geöffnet? / Haben Sie noch Karten für das Konzert? / Was kostet eine Eintrittskarte?",
+"Wie heißt dein Lieblingsrestaurant? / Magst du Fisch?",
+"Wo wohnst du? / Bist du ledig oder verheiratet?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Wann ist das Museum geöffnet? / Haben Sie noch Karten für das Konzert? / Was kostet eine Eintrittskarte?» لأنها من الأسئلة المباشرة في قسم Fragen an die Touristeninformation. الخياران الآخران يخصان موضوعات أخرى. اربط الأسئلة بموقف الاستعلام السياحي.",
+"difficulty": "medium",
+"category": "Redemittel"
+},
+{
+"q": "Was bedeutet „Die Grüne Woche findet seit 1926 in Berlin statt“?",
+"options": [
+"تُقام فعالية «الأسبوع الأخضر» في برلين منذ عام 1926.",
+"تُغلق «الأسبوع الأخضر» أبوابها كل يوم جمعة منذ عام 1926.",
+"تقع «الأسبوع الأخضر» في مدينة ميونخ فقط."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «تُقام فعالية «الأسبوع الأخضر» في برلين منذ عام 1926.» لأن stattfinden تعني يُقام/يحدث، وseit 1926 تعني منذ عام 1926 في مدينة برلين كما ورد في الدرس. الخياران الآخران يخالفان النص. افهم نصوص الفعاليات في الدرس بدقة.",
+"difficulty": "medium",
+"category": "Verständnis"
+},
+{
+"q": "Welche Ausdrücke gehören zu „Gute Wünsche“ im Kapitel 12?",
+"options": [
+"Alles Gute für euch! / Gut gemacht! / Viel Glück im neuen Jahr!",
+"Der Drucker ist kaputt. / Wir haben keine Internetverbindung.",
+"Gehen Sie geradeaus bis zur ersten Ampel."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Alles Gute für euch! / Gut gemacht! / Viel Glück im neuen Jahr!» لأنها من عبارات التهاني والتمنيات الواردة في الدرس. الخياران الآخران يمثلان أعطال المكتب أو وصف الطريق. صنّف التعبيرات حسب سياقها.",
+"difficulty": "medium",
+"category": "Wortschatz"
+},
+{
+"q": "Welcher Satz kombiniert korrekt „werden“ im Präsens, eine Ordnungszahl mit „am“ und den Wunsch mit „möchte“?",
+"options": [
+"Am 12. Januar werde ich wieder ein Jahr älter, und das möchte ich gerne feiern.",
+"Am 12. Januar wirst ich wieder ein Jahr älter, und das möchte ich gerne feiern.",
+"Am 12. Januar werde ich wieder ein Jahr älter, und das möchtet ich gerne feiern."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Am 12. Januar werde ich wieder ein Jahr älter, und das möchte ich gerne feiern.» لأن werde مصرف صحيح مع ich بعد الظرف الزمني Am 12. Januar، وmöchte مصرف صحيح مع ich في الشطر الثاني. الخيار الثاني استخدم wirst الخاصة بـ du، والخيار الثالث استخدم möchtet الخاصة بـ ihr. راجع تصريف الأفعال مع الضمير ich في الجملة المركبة.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "In einem Text über Berliner Sehenswürdigkeiten heißt es: „Der Fernsehturm ist mit 368 Metern das höchste Bauwerk in Deutschland. Die Plattform bietet einen fantastischen Ausblick.“ Was trifft zu?",
+"options": [
+"برج التلفزيون بارتفاع 368 متراً هو أعلى مبنى في ألمانيا، وتوفر المنصة إطلالة رائعة.",
+"برج التلفزيون يقع في مدينة هامبورغ وارتفاعه 100 متر فقط.",
+"لا يمكن زيارة برج التلفزيون أو مشاهدة الإطلالة منه."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «برج التلفزيون بارتفاع 368 متراً هو أعلى مبنى في ألمانيا، وتوفر المنصة إطلالة رائعة.» لأنها تطابق مباشرة ما ورد في قسم Berliner Sehenswürdigkeiten. الخياران الآخران يناقضان النص. اعتمد على معلومات النص بدقة.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Ordne die Satzteile richtig: „am 12. Januar / ich / werde / ein Jahr / wieder / älter“.",
+"options": [
+"Am 12. Januar werde ich wieder ein Jahr älter.",
+"Am 12. Januar ich werde wieder ein Jahr älter.",
+"Werde ich am 12. Januar wieder ein Jahr älter?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Am 12. Januar werde ich wieder ein Jahr älter.» لأنها جملة خبرية يبدأ فيها الظرف الزمني Am 12. Januar في الموقع الأول ويأتي الفعل المصرف werde في الموقع الثاني ثم الفاعل ich وبقية الجملة. الخيار الثاني يضع الفاعل ich قبل الفعل werde، والخيار الثالث صيغة سؤال. التزم بترتيب الجملة الخبرية عند البدء بظرف زمان.",
+"difficulty": "hard",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz ist grammatisch und inhaltlich im Kontext der Nachrichten aus Kapitel 12 korrekt?",
+"options": [
+"Heute streiken die Piloten der Lufthansa, denn sie sind gegen die Veränderungen, und Gespräche finden im Bundeskanzleramt statt.",
+"Heute streiken die Piloten der Lufthansa, denn sie sind für die Veränderungen und nie im Bundeskanzleramt.",
+"Heute streikt die Piloten der Lufthansa, denn sie ist gegen die Veränderungen."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Heute streiken die Piloten der Lufthansa, denn sie sind gegen die Veränderungen, und Gespräche finden im Bundeskanzleramt statt.» لأن streiken وsind وfinden جميعها في صيغة الجمع المتوافقة مع الفاعلين الجمع (die Piloten / sie / Gespräche)، والرابط denn يحافظ على ترتيب الجملة الرئيسية. الخيارات الأخرى تخلّ بالعدد أو بمعنى النص. راجع توافق الفعل الجمع مع الفاعل وقواعد الدرس.",
+"difficulty": "hard",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Du möchtest fragen, ob du vielleicht etwas zu einer Party mitbringen sollst und sagen, dass du dich auf die Einladung freust. Was passt?",
+"options": [
+"Vielen Dank für die Einladung! Ich freue mich auf dich. Soll ich vielleicht etwas mitbringen?",
+"Vielen Dank für die Einladung! Ich zahle bar am Schalter. Soll ich eine Fahrkarte kaufen?",
+"Vielen Dank für die Einladung! Es regnet im Januar. Soll ich ein Zimmer buchen?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Vielen Dank für die Einladung! Ich freue mich auf dich. Soll ich vielleicht etwas mitbringen?» لأنها تجمع شكر الدعوة، والتعبير عن الفرح، والسؤال عن إحضار شيء كما في الدرس. الخياران الآخران يخلطان بين سياقات أخرى. اختر العبارات المتجانسة مع موقف الدعوة للحفل.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welche Aussage über das Präteritum der Modalverben im Kapitel 12 stimmt?",
+"options": [
+"Modalverben verlieren im Präteritum oft den Umlaut und haben bei „ich“ und „er/sie/es“ dieselbe Form auf „-te“ (konnte, musste, durfte, sollte, wollte).",
+"Modalverben bekommen im Präteritum immer die Endung „-st“ bei „ich“ und „er/sie/es“.",
+"Im Präteritum der Modalverben steht das Hauptverb auf Position 2 vor dem Modalverb."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Modalverben verlieren im Präteritum oft den Umlaut und haben bei „ich“ und „er/sie/es“ dieselbe Form auf „-te“ (konnte, musste, durfte, sollte, wollte).» لأنها تلخص بدقة قاعدة الماضي البسيط للأفعال الناقصة في الدرس. الخياران الآخران يخالفان القاعدة. احفظ قاعدة ماضي الأفعال الناقصة وموقع المصدر في النهاية.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "In einem Bericht über das Deutsche Technikmuseum heißt es: „Das Museum präsentiert technische Entwicklungen und verfügt über historische Verkehrsmittel. Man kann einige Objekte anfassen.“ Was bedeutet das?",
+"options": [
+"يعرض المتحف تطورات تقنية ويضم وسائل مواصلات تاريخية، ويمكن للمرء لمس بعض المعروضات.",
+"يغلق المتحف أبوابه طوال العام ولا يضم أي وسائل مواصلات أو معروضات.",
+"يقتصر المتحف على بيع التذاكر لحفلات الموسيقى فقط."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «يعرض المتحف تطورات تقنية ويضم وسائل مواصلات تاريخية، ويمكن للمرء لمس بعض المعروضات.» لأنها تطابق مباشرة وصف المتحف التقني في الدرس. الخياران الآخران يخالفان النص. استخرج المعنى الدقيق من نص الدرس.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Welche Kombination von Präpositionen mit Kasus im Kapitel 12 ist korrekt?",
+"options": [
+"gegen + Akkusativ (gegen die Veränderungen) / zu + Dativ -> zum (zum Geburtstag / zum Museum)",
+"gegen + Dativ (gegen dem Veränderungen) / zu + Akkusativ -> zum (zum Geburtstag)",
+"gegen + ohne Kasus / zu + Nominativ"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «gegen + Akkusativ (gegen die Veränderungen) / zu + Dativ -> zum (zum Geburtstag / zum Museum)» لأن gegen تأخذ Akkusativ وzu تأخذ Dativ وتندمج مع dem إلى zum. الخياران الآخران يخلطان بين الحالتين الإعرابيتين. راجع جدول Präpositionen في الدرس.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "Du möchtest an der Touristeninformation fragen, wann die Veranstaltung beginnt, wo man Karten kaufen kann und ob in der Nähe ein Restaurant ist. Welche Formulierung passt?",
+"options": [
+"Wann beginnt die Veranstaltung, wo kann ich die Karten kaufen und gibt es in der Nähe ein Restaurant?",
+"Wann beginnt die Veranstaltung, wo kann ich die Karten kaufen und wie viel kostet ein Quadratmeter Miete?",
+"Wann beginnt die Veranstaltung, wo kann ich die Karten kaufen und wer hat den Vertrag unterschrieben?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Wann beginnt die Veranstaltung, wo kann ich die Karten kaufen und gibt es in der Nähe ein Restaurant?» لأنها تجمع الأسئلة الثلاثة المذكورة في قسم Fragen an die Touristeninformation. الخياران الآخران يخلطان بأسئلة خارج سياق الاستعلام السياحي في الدرس. اربط الأسئلة بسياق الاستعلام في الدرس.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+},
+{
+"q": "Was trifft laut dem Abschnitt „Über eine Veranstaltung berichten“ auf „Die Grüne Woche“ zu?",
+"options": [
+"تُقام في برلين منذ عام 1926، وهي فعالية مهمة للصناعات الغذائية ويشارك فيها 100,000 شخص وتضم منتجات عضوية.",
+"تُقام في مدينة سالزبورغ فقط وتختص بصناعة الساعات منذ عام 1890.",
+"هي برنامج تلفزيوني يُعرض كل مساء ولا يضم أي زوار أو منتجات."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «تُقام في برلين منذ عام 1926، وهي فعالية مهمة للصناعات الغذائية ويشارك فيها 100,000 شخص وتضم منتجات عضوية.» لأنها تجمع الحقائق الواردة في الدرس عن «الأسبوع الأخضر». الخياران الآخران يخلطان بمعلومات من دروس أو سياقات أخرى. اعتمد على نص الدرس بدقة.",
+"difficulty": "hard",
+"category": "Verständnis"
+}
+]
+}

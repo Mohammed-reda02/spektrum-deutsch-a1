@@ -1,0 +1,380 @@
+{
+"id": "k8",
+"code": "K8",
+"titleDe": "Kapitel 8: Was man so braucht",
+"titleAr": "ما يحتاجه المرء عادةً",
+"questions": [
+{
+"q": "Ich finde ___ schwarzen Anzug sehr schick.",
+"options": [
+"diesen",
+"dieser",
+"dieses"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي diesen لأن Anzug اسم مذكر مفرد (der Anzug) ويقع مفعولاً به منصوباً (Akkusativ) بعد الفعل finden، وفي حالة Akkusativ تتحول أداة الإشارة للمذكر من dieser إلى diesen. اختيار dieser خاص بحالة Nominativ للمذكر، وdieses خاص بالاسم المحايد (das). القاعدة: في حالة Akkusativ يصبح المذكر dieser -> diesen.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "___ Hemd möchtest du anprobieren?",
+"options": [
+"Welcher",
+"Welches",
+"Welche"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي Welches لأن Hemd اسم محايد مفرد (das Hemd)، وأداة الاستفهام welcher تأخذ في المحايد صيغة welches في حالتي Nominativ وAkkusativ. اختيار Welcher خاص بالمذكر، وWelche خاص بالمؤنث أو الجمع. تذكّر مطابقة أداة الاستفهام لجنس الاسم المحايد: welches Hemd.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Wir ___ morgen Vormittag in die Stadt gehen.",
+"options": [
+"muss",
+"müssen",
+"müsst"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي müssen لأن الفاعل هو wir، وتصريف الفعل الناقص müssen في المضارع مع wir (وكذلك sie/Sie) هو müssen، ويأتي الفعل الأساسي gehen في المصدر في نهاية الجملة. اختيار muss خاص بالمفرد ich/er/sie/es، وmüsst خاص بالضمير ihr. القاعدة: wir + müssen + ... + Infinitiv.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "Du ___ eine blaue Hose und sie ___ einen Rucksack.",
+"options": [
+"tragst / tragt",
+"trägst / trägt",
+"trage / trägt"
+],
+"correct": 1,
+"explain": "الإجابة الصحيحة هي «trägst / trägt» لأن الفعل tragen يغير حرف العلة من a إلى ä مع الضميرين du وer/sie/es في المضارع فتصبح du trägst و sie trägt. الخيار الأول يفتقد إلى Umlaut، والخيار الثالث يستخدم صيغة ich مع du. تذكّر قاعدة a -> ä مع du وer/sie/es.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Welcher Gegenstand gehört zu „Kleidung“ im Kapitel 8?",
+"options": [
+"der Pullover",
+"der Reisepass",
+"der Terminkalender"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي der Pullover لأنها من قطع الملابس المذكورة في الدرس إلى جانب der Anzug وder Rock وdie Hose. اختيار der Reisepass وder Terminkalender خطأ لأنهما من أغراض السفر والرحلات وليس من الملابس. صنّف المفردات حسب الموضوع.",
+"difficulty": "easy",
+"category": "Wortschatz"
+},
+{
+"q": "Welcher Gegenstand gehört zu „Wichtige Dinge für die Reise“?",
+"options": [
+"der Führerschein",
+"die Bluse",
+"die Mütze"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي der Führerschein لأنها من الأشياء المهمة للسفر والرحلة المذكورة في الدرس إلى جانب der Reisepass وder Koffer. اختيار die Bluse وdie Mütze خطأ لأنهما من الملابس. ميّز بين مفردات السفر ومفردات الملابس.",
+"difficulty": "easy",
+"category": "Wortschatz"
+},
+{
+"q": "Was bedeutet „Kann ich dieses Hemd einmal anprobieren?“",
+"options": [
+"هل يمكنني تجربة هذا القميص؟",
+"كم تبلغ مساحة المدينة؟",
+"هل السعر شامل الإفطار؟"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «هل يمكنني تجربة هذا القميص؟» لأن الفعل anprobieren يُستخدم في المتجر عند قياس أو تجربة قطعة ملابس قبل شرائها. الخياران الآخران يخصان سياقات أخرى من دروس سابقة. احفظ تعبيرات التسوق وقياس الملابس.",
+"difficulty": "easy",
+"category": "Redemittel"
+},
+{
+"q": "Was bedeutet „Die Bluse ist zu groß“?",
+"options": [
+"البلوزة كبيرة جداً.",
+"البلوزة محجوزة لليلتين.",
+"البلوزة مصنوعة من الخشب."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «البلوزة كبيرة جداً.» لأن zu groß تعني كبيرة أكثر من اللازم/كبيرة جداً عند الحديث عن المقاس. الخياران الآخران لا يتوافقان مع معنى المقاس في المتجر. اربط zu groß / zu klein بالتعليق على المقاس.",
+"difficulty": "easy",
+"category": "Verständnis"
+},
+{
+"q": "Wie lautet der Komparativ von „klein“ und „schön“?",
+"options": [
+"kleiner / schöner",
+"kleinest / schönst",
+"mehr klein / mehr schön"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «kleiner / schöner» لأن صيغة المقارنة (Komparativ) في معظم الصفات تتكون بإضافة النهاية -er إلى الصفة دون Umlaut في هاتين الصفتين. الخيار الثاني يخلط بصيغ أخرى، والخيار الثالث يستخدم mehr مع صفة عادية غير شاذة. القاعدة: الصفة + -er للمقارنة القياسية.",
+"difficulty": "easy",
+"category": "Grammatik"
+},
+{
+"q": "___ Sonnencreme fahre ich nicht in den Urlaub.",
+"options": [
+"Ohne",
+"Um",
+"Mit"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي Ohne لأنها تعني «بدون» وتأتي مع حالة Akkusativ في مثال الدرس: Ohne Sonnencreme fahre ich nicht in den Urlaub. اختيار Um للساعة المحددة، وMit يعني «مع/بواسطة». تذكّر: ohne + Akkusativ.",
+"difficulty": "easy",
+"category": "Lückentext"
+},
+{
+"q": "Wie lautet der Komparativ von „teuer“, „groß“ und „gut“?",
+"options": [
+"teurer / größer / besser",
+"teuerer / grossr / guter",
+"mehr teuer / gröer / bester"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «teurer / größer / besser» لأن teuer تحذف e قبل r فتصبح teurer، وgroß تأخذ Umlaut مع -er فتصبح größer، وgut لها صيغة خاصة في المقارنة وهي besser. الخيارات الأخرى تخطئ في حذف e أو في Umlaut أو في الصيغة الخاصة لـ gut. احفظ الحالات الخاصة في Komparativ.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Wie lautet der Komparativ von „gern“ und „viel“ im Kapitel 8?",
+"options": [
+"lieber / mehr",
+"gerner / vieler",
+"besser / weniger"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «lieber / mehr» لأن gern تتحول في المقارنة إلى lieber، وviel تتحول في المقارنة إلى mehr ضمن الصيغ الخاصة (Sonderformen) في الدرس. الخيارات الأخرى لا تطابق جدول المقارنة في الدرس. تذكّر: gern -> lieber، وviel -> mehr.",
+"difficulty": "medium",
+"category": "Grammatik"
+},
+{
+"q": "Ich nehme immer meinen Führerschein mit, ___ ich fahre mit dem Auto in den Urlaub.",
+"options": [
+"denn",
+"aber",
+"oder"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي denn لأنها رابط يبيّن السبب ويربط جملتين رئيسيتين مع بقاء ترتيب الجملة الثانية طبيعياً (فاعل ثم فعل في Pos. II: ich fahre). اختيار aber يفيد التناقض، وoder يفيد التخيير. احفظ وظيفة denn في بيان السبب مع ترتيب الجملة الرئيسية.",
+"difficulty": "medium",
+"category": "Lückentext"
+},
+{
+"q": "Wähle den richtigen Satzbau mit dem Verb „müssen“:",
+"options": [
+"Wir müssen morgen Vormittag in die Stadt gehen.",
+"Wir morgen Vormittag müssen in die Stadt gehen.",
+"Wir müssen gehen morgen Vormittag in die Stadt."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Wir müssen morgen Vormittag in die Stadt gehen.» لأن الفعل الناقص müssen يحتل الموقع الثاني (Pos. 2) بعد الفاعل Wir، وتأتي بقية الجملة في الوسط، ويأتي الفعل الأساسي في المصدر (gehen) في نهاية الجملة. الخيار الثاني يضع الفعل في الموقع الثالث، والخيار الثالث يضع المصدر قبل نهاية الجملة. التزم بوضع المصدر في آخر الجملة.",
+"difficulty": "medium",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz enthält einen Fehler bei der Adjektivdeklination im Akkusativ Maskulinum? (Fehlerkorrektur)",
+"options": [
+"Ich suche einen schwarzen Anzug.",
+"Ich finde diesen schwarzen Anzug sehr schick.",
+"Ich trage einen schwarz Anzug."
+],
+"correct": 2,
+"explain": "الإجابة الصحيحة هي «Ich trage einen schwarz Anzug.» لأنها الجملة الخاطئة؛ فمع الاسم المذكر في حالة Akkusativ بعد einen تأخذ الصفة نهاية -en (einen schwarzen Anzug) ولا تُترك مجردة. الجملتان الأولى والثانية صحيحتان. راجع نهاية الصفة مع المذكر في Akkusativ.",
+"difficulty": "medium",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Welcher Satz enthält einen Fehler bei der Konjugation eines Verbs mit „a -> ä“?",
+"options": [
+"Du trägst eine blaue Hose.",
+"Er schläft acht Stunden.",
+"Du fahrst mit dem Bus."
+],
+"correct": 2,
+"explain": "الإجابة الصحيحة هي «Du fahrst mit dem Bus.» لأنها الجملة الخاطئة؛ فالفعل fahren يغير a إلى ä مع du فيصبح fährst وليس fahrst. الجملتان الأولى والثانية صحيحتان في تغير a إلى ä مع du وer. تذكّر إضافة Umlaut مع du وer/sie/es في هذه الأفعال.",
+"difficulty": "medium",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Im Geschäft passt Ihnen die Bluse nicht in der Größe und Sie möchten eine andere Größe oder einen Umtausch. Was passt?",
+"options": [
+"Haben Sie die Bluse auch in einer anderen Größe? Kann ich das Kleid umtauschen?",
+"Was kostet ein Stück Käsekuchen? Ich zahle bar.",
+"Wann fährt der Zug am Gleis 7 ab?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Haben Sie die Bluse auch in einer anderen Größe? Kann ich das Kleid umtauschen?» لأنها الجمل المناسبة لموقف التسوق في المتجر لطلب مقاس آخر أو استبدال قطعة ملابس. الخياران الآخران يخصان المقهى أو المحطة. اختر العبارة المناسبة لموقف التسوق.",
+"difficulty": "medium",
+"category": "Alltagssituationen"
+},
+{
+"q": "Wie beschreibt man in einer Grafik den ersten und letzten Platz nach dem Kapitel?",
+"options": [
+"Auf Platz 1 liegt Kleidung. Auf dem letzten Platz liegen Lebensmittel.",
+"Auf Platz 1 liegt der Bahnhof. Auf dem letzten Platz liegt die Brücke.",
+"Auf Platz 1 liegt der Winter. Auf dem letzten Platz liegt der Mai."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Auf Platz 1 liegt Kleidung. Auf dem letzten Platz liegen Lebensmittel.» لأنها تطابق مباشرة أمثلة وصف الرسم البياني في الدرس. الخياران الآخران يخلطان بين موضوعات أخرى. راجع تعبيرات وصف الرسوم البيانية في الدرس.",
+"difficulty": "medium",
+"category": "Redemittel"
+},
+{
+"q": "Welche Produkte kauft man laut dem Kapitel häufig im Internet und welche eher im Geschäft?",
+"options": [
+"Im Internet kauft man oft Kleidung/Bücher/E-Books; Lebensmittel kauft man lieber im Geschäft.",
+"Im Internet kauft man nur Lebensmittel; Kleidung gibt es nie online.",
+"Im Geschäft kann man keine Kleidung sehen oder probieren."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Im Internet kauft man oft Kleidung/Bücher/E-Books; Lebensmittel kauft man lieber im Geschäft.» لأنها تتوافق مع ما ورد في الدرس عن الشراء عبر الإنترنت والشراء في المتجر. الخياران الآخران يناقضان نص الدرس. قارن بين مزايا الشراء عبر الإنترنت وفي المتجر وفق الدرس.",
+"difficulty": "medium",
+"category": "Verständnis"
+},
+{
+"q": "Welche Farbe gehört zu den Farben im Kapitel 8?",
+"options": [
+"blau / grün / gelb / schwarz / weiß",
+"morgens / mittags / abends / nachts",
+"die Fahrkarte / der Flugsteig / das Gleis"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «blau / grün / gelb / schwarz / weiß» لأنها من الألوان الواردة في الدرس. الخياران الآخران يمثلان أوقات اليوم أو مفردات السفر والمواصلات. صنّف الألوان ضمن مفردات الدرس.",
+"difficulty": "medium",
+"category": "Wortschatz"
+},
+{
+"q": "Was bedeutet „Ich finde das Ergebnis nicht überraschend“?",
+"options": [
+"أنا لا أجد النتيجة مفاجئة.",
+"أنا أشتري كل شيء نقداً في المطار.",
+"أنا أبدأ الدراسة في شهر مايو."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «أنا لا أجد النتيجة مفاجئة.» لأن das Ergebnis تعني النتيجة، وnicht überraschend تعني غير مفاجئة في سياق وصف الرسوم البيانية. الخياران الآخران لا صلة لهما بالجملة. افهم معنى التعبيرات الوصفية في سياقها.",
+"difficulty": "medium",
+"category": "Verständnis"
+},
+{
+"q": "Wie fragt man nach der Lieblingsfarbe oder nach dem, was jemand gern trägt?",
+"options": [
+"Welche Farbe magst du? / Was trägst du gern?",
+"Wie viel kostet das Zimmer pro Nacht?",
+"Warst du schon mal in München?"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Welche Farbe magst du? / Was trägst du gern?» لأنها الأسئلة المخصصة للسؤال عن اللون المفضل والملابس المفضلة في الدرس. الخياران الآخران يخصان الفندق أو السفر. اربط السؤال بالموضوع المناسب.",
+"difficulty": "medium",
+"category": "Redemittel"
+},
+{
+"q": "Welcher Satz kombiniert korrekt „dieser/welcher“, ein Adjektiv mit Endung und das Verb „tragen“ im Präsens?",
+"options": [
+"Welches Kleid trägst du heute? – Ich trage dieses rote Kleid.",
+"Welcher Kleid trägst du heute? – Ich trage dieser rote Kleid.",
+"Welches Kleid tragst du heute? – Ich trage dieses roten Kleid."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Welches Kleid trägst du heute? – Ich trage dieses rote Kleid.» لأن Kleid محايد (das Kleid) فيأخذ Welches وdieses والصفة rote في Akkusativ، والفعل tragen مع du يصبح trägst. الخيار الثاني أخطأ في جنس Kleid، والخيار الثالث أخطأ في تصريف tragen مع du وفي نهاية الصفة المحايدة. راجع جنس الاسم المحايد وتصريف الفعل مع du.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "In einem Text über den letzten Urlaub heißt es: „Für die Reise habe ich meinen Koffer gepackt. Ich habe eine Jacke mitgenommen, denn es war manchmal kalt.“ Warum hat die Person eine Jacke mitgenommen?",
+"options": [
+"لأن الجو كان بارداً أحياناً.",
+"لأنها نسيت جواز السفر في المتجر.",
+"لأنها لم تشترِ أي ملابس للسفر."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «لأن الجو كان بارداً أحياناً.» لأن الجملة توضح السبب بوضوح: denn es war manchmal kalt. الخياران الآخران لا يطابقان السبب المذكور في النص. استخرج السبب المباشر من جملة denn في النص.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Ordne die Satzteile richtig: „denn / ich / Kopfschmerzen / habe / oft / Ich / nehme / immer / Medikamente / mit“.",
+"options": [
+"Ich nehme immer Medikamente mit, denn ich habe oft Kopfschmerzen.",
+"Ich nehme immer Medikamente mit, denn habe ich oft Kopfschmerzen.",
+"Ich immer nehme Medikamente mit, denn ich oft habe Kopfschmerzen."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich nehme immer Medikamente mit, denn ich habe oft Kopfschmerzen.» لأن الفعل المصرف nehme في الجملة الأولى في الموقع الثاني والبادئة mit في النهاية، وبعد denn تأتي الجملة الثانية بترتيب عادي (ich habe oft Kopfschmerzen). الخيار الثاني قدم الفعل habe بعد denn، والخيار الثالث وضع الفعل nehme في الموقع الثالث. التزم بقاعدة denn وترتيب الفعل المنفصل.",
+"difficulty": "hard",
+"category": "Satzbau"
+},
+{
+"q": "Welcher Satz ist grammatisch und inhaltlich im Kontext des Kapitels 8 korrekt?",
+"options": [
+"Albert bucht seine Reisen online, aber ich kaufe Lebensmittel lieber im Geschäft.",
+"Albert bucht seine Reisen online, aber ich kaufe Lebensmittel gerner im Geschäft.",
+"Albert bucht seine Reisen online, aber ich kaufen Lebensmittel lieber im Geschäft."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Albert bucht seine Reisen online, aber ich kaufe Lebensmittel lieber im Geschäft.» لأن bucht مصرف صحيح مع Albert، وصيغة المقارنة لـ gern هي lieber، والفعل kaufe مصرف صحيح مع ich. الخيار الثاني استخدم gerner غير الصحيحة، والخيار الثالث استخدم kaufen للجمع مع ich. راجع صيغ المقارنة الخاصة وتصريف الفعل مع ich.",
+"difficulty": "hard",
+"category": "Fehlerkorrektur"
+},
+{
+"q": "Du möchtest im Geschäft sagen, dass du die Bluse eine Nummer größer brauchst und das Kleid vielleicht umtauschst. Was passt?",
+"options": [
+"Ich brauche die Bluse eine Nummer größer und tausche das Kleid vielleicht um.",
+"Ich brauche die Bluse eine Nummer größer und umtausche das Kleid vielleicht.",
+"Ich brauche die Bluse eine Nummer größer und das Kleid umtausche ich vielleicht."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich brauche die Bluse eine Nummer größer und tausche das Kleid vielleicht um.» لأن الفعل المنفصل umtauschen يُصرف في الموقع الثاني بعد und بصيغة tausche مع الفاعل المحذوف ich وتذهب البادئة um إلى نهاية الجملة. الخيار الثاني لم يفصل البادئة um، والخيار الثالث وضع المفعول به في الموقع الثاني بعد und. انتبه لفصل البادئة المنفصلة في نهاية الجملة.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+},
+{
+"q": "Welche Aussage über die Adjektivdeklination mit „ein/mein/kein“ im Nominativ und Akkusativ stimmt nach dem Kapitel?",
+"options": [
+"Im Nominativ Maskulinum steht „ein schwarzer Anzug“, und im Akkusativ Maskulinum ändert sich das Adjektiv zu „einen schwarzen Anzug“.",
+"Im Akkusativ Maskulinum bleibt das Adjektiv immer „ein schwarzer Anzug“ ohne „-en“.",
+"Im Neutrum steht im Nominativ und Akkusativ „ein schwarzer Kleid“ mit „-er“."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Im Nominativ Maskulinum steht „ein schwarzer Anzug“, und im Akkusativ Maskulinum ändert sich das Adjektiv zu „einen schwarzen Anzug“.» لأنها تطابق جدول تصريف الصفات في الدرس. الخياران الآخران يعكسان النهايات أو يخطئان في جنس المحايد. راجع جدول Adjektive: Deklination im Nominativ und Akkusativ.",
+"difficulty": "hard",
+"category": "Grammatik"
+},
+{
+"q": "In einem Gespräch über Kleidung sagt jemand: „Ich trage gern Jeans und T-Shirts, aber ich trage nicht so gern Röcke.“ Was drückt das aus?",
+"options": [
+"أنه يحب ارتداء الجينز والتيشيرتات، لكنه لا يحب ارتداء التنانير بنفس القدر.",
+"أنه يشتري التنانير فقط عبر الإنترنت ولا يرتدي أي ملابس أخرى.",
+"أنه يفضل السفر بالطائرة دائماً في فصل الشتاء."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «أنه يحب ارتداء الجينز والتيشيرتات، لكنه لا يحب ارتداء التنانير بنفس القدر.» لأن الجملة تقارن بين ما يحب ارتداءه (gern Jeans und T-Shirts) وما لا يفضله بنفس القدر (nicht so gern Röcke). الخياران الآخران لا علاقة لهما بمعنى الجملة. افهم المعنى الكلي لجملة المقارنة والتفضيل.",
+"difficulty": "hard",
+"category": "Verständnis"
+},
+{
+"q": "Welche Kombination von Komparativ-Formen ist nach dem Kapitel 8 korrekt?",
+"options": [
+"klein -> kleiner, alt -> älter, viel -> mehr",
+"klein -> kleinster, alt -> altester, viel -> meister",
+"klein -> mehr klein, alt -> mehr alt, viel -> mehrer"
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «klein -> kleiner, alt -> älter, viel -> mehr» لأنها تجمع بين الإضافة القياسية (-er)، وإضافة Umlaut مع -er في alt -> älter، والصيغة الخاصة viel -> mehr كما ورد في الدرس. الخيارات الأخرى تخلط بين الصيغ أو تخترع أشكالاً غير صحيحة. راجع جدول Adjektive: Komparativ.",
+"difficulty": "hard",
+"category": "Redemittel"
+},
+{
+"q": "Du möchtest sagen, dass du deinen Koffer packst, deinen Führerschein mitnimmst und ohne Sonnencreme in den Urlaub fährst. Welche Formulierung passt?",
+"options": [
+"Ich packe meinen Koffer, nehme meinen Führerschein mit und fahre ohne Sonnencreme in den Urlaub.",
+"Ich packe meinen Koffer, mitnehme meinen Führerschein und fahre ohne Sonnencreme in den Urlaub.",
+"Ich packe meinen Koffer, nehme meinen Führerschein mit und fahren ohne Sonnencreme in den Urlaub."
+],
+"correct": 0,
+"explain": "الإجابة الصحيحة هي «Ich packe meinen Koffer, nehme meinen Führerschein mit und fahre ohne Sonnencreme in den Urlaub.» لأنها تجمع ثلاثة أفعال مصرفّة مع ich (packe، nehme ... mit مع فصل البادئة mit في النهاية، وfahre) مع ohne في سياق السفر. الخيار الثاني لم يفصل البادئة mit، والخيار الثالث استخدم fahren للجمع مع ich. راجع تصريف الأفعال وفصل البادئة المنفصلة مع ich.",
+"difficulty": "hard",
+"category": "Alltagssituationen"
+}
+]
+}
