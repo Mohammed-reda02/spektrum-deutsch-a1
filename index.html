@@ -2654,7 +2654,8 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                 <h3 class="font-extrabold text-base text-purple-800 dark:text-purple-300" dir="auto"><i class="fa-solid fa-bolt text-amber-500 mr-1.5"></i>${sc.title}</h3>
                 <div class="flex items-center gap-1.5">
                   ${!isGeneral ? `<span class="px-2 py-0.5 rounded-lg bg-purple-100 dark:bg-slate-700 text-purple-800 dark:text-purple-300 text-xs font-extrabold">${sc.code}</span>` : ''}
-                  ${(isGeneral || sc.reorderable) ? `
+                  ${PROGRESS_APP.renderBookmarkBtn(`sc:${targetBucket || 'ch'}:${isGeneral ? i : (sc.code + '_' + i)}`, { type: 'shortcut', chapterId: isGeneral ? 'general' : (sc.bucket || ''), code: isGeneral ? 'Allgemein' : sc.code, title: sc.title || '', subtitle: (sc.body || '').slice(0, 120) }, true)}
+                  ${isEditMode && (isGeneral || sc.reorderable) ? `
                     <button type="button" onclick="moveShortcutItem('${targetBucket}', ${targetIdx}, -1)" ${!canMoveUp ? 'disabled' : ''} class="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 hover:bg-purple-100 dark:hover:bg-purple-900/50 text-slate-700 dark:text-slate-200 text-xs font-bold disabled:opacity-30 transition" title="Nach oben">
                       <i class="fa-solid fa-arrow-up"></i>
                     </button>
@@ -2662,7 +2663,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                       <i class="fa-solid fa-arrow-down"></i>
                     </button>
                   ` : ''}
-                  ${(isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ''}
+                  ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ''}
                 </div>
               </div>
               <p class="text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed" dir="auto">${sc.body}</p>
@@ -3445,6 +3446,8 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
         renderBookView();
       } else if (currentViewMode === 'quiz') {
         renderQuizView();
+      } else if (currentViewMode === 'shortcuts') {
+        renderShortcutsView();
       }
     }
 
