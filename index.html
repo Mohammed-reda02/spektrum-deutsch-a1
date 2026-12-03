@@ -91,6 +91,25 @@
       font-family: 'Cairo', sans-serif;
       direction: rtl;
       text-align: right;
+      unicode-bidi: isolate;
+    }
+
+    /* Mixed Arabic + German content: keep the paragraph RTL while the
+       browser isolates embedded Latin/German text as an LTR run. */
+    .mixed-content {
+      direction: rtl;
+      text-align: right;
+      unicode-bidi: isolate;
+      font-family: 'Cairo', sans-serif;
+      line-height: 1.9;
+    }
+
+    .mixed-content bdi,
+    bdi.de-text,
+    bdi[dir="ltr"] {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline;
     }
 
     .struktur-highlight {
@@ -2287,7 +2306,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
               </div>
             ` : ''}
 
-            <div class="text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line">
+            <div class="mixed-content text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line" dir="rtl" lang="ar">
               <strong class="text-teal-700 dark:text-teal-400 block mb-1"><i class="fa-solid fa-lightbulb mr-1"></i>Erklärung:</strong>
               ${rule.arExplanation}
             </div>
@@ -2347,7 +2366,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                   <i class="fa-solid fa-wand-magic-sparkles"></i>
                   <span>Shortcut / Merktipp (Merkhilfe für Prüfungen):</span>
                 </div>
-                <div class="text-slate-700 dark:text-slate-200 leading-relaxed">${rule.shortcut}</div>
+                <div class="mixed-content text-slate-700 dark:text-slate-200 leading-relaxed" dir="rtl" lang="ar">${rule.shortcut}</div>
               </div>
             ` : ''}
 
@@ -2720,8 +2739,8 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                   ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ''}
                 </div>
               </div>
-              <p class="text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed" dir="auto">${sc.body}</p>
-              ${sc.ex ? `<div class="text-xs text-slate-500 dark:text-slate-400 border-l-2 border-purple-400 pl-2.5 pt-1" dir="auto">${sc.ex}</div>` : ''}
+              <p class="mixed-content text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed" dir="rtl" lang="ar">${sc.body}</p>
+              ${sc.ex ? `<div class="mixed-content text-xs text-slate-500 dark:text-slate-400 border-r-2 border-purple-400 pr-2.5 pt-1" dir="rtl" lang="ar">${sc.ex}</div>` : ''}
             </div>
           `;
         }).join('');
