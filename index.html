@@ -65,10 +65,19 @@
       font-display: swap;
     }
 
-    body {
-      font-family: 'Inter', 'Cairo', sans-serif;
-      background-color: #faf7f6;
-    }
+    /* Main Page Background */
+body {
+    font-family: 'Inter', 'Cairo', sans-serif;
+    background-color: #faf7f6;
+    color: #1e293b;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode Background */
+.dark body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
 
     .book-page {
       background: #ffffff;
@@ -2264,7 +2273,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       const textNodes = [];
       while (walker.nextNode()) textNodes.push(walker.currentNode);
 
-      const latinRun = /\(?[\p{Script=Latin}\p{N}]+(?:[ \t]+[\p{Script=Latin}\p{N}]+)*(?:[.,;:!?\/-][\p{Script=Latin}\p{N}]+)*\)?/gu;
+      const latinRun = /\(?[\p{Script=Latin}\p{N}]+(?:[ \t]+[\p{Script=Latin}\p{N}]+)*(?:[.,;:!?\/+-][\p{Script=Latin}\p{N}]+)*(?:\+)?\)?/gu;
       textNodes.forEach(node => {
         const parent = node.parentElement;
         if (!parent || parent.closest('bdi, .de-text, code, pre, script, style')) return;
@@ -2487,10 +2496,10 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
               </div>
             </div>
             <h1 class="de-text text-2xl sm:text-3xl font-extrabold tracking-tight">${ch.titleDe}</h1>
-            <h2 class="text-lg sm:text-xl font-bold text-amber-300 mt-1">${ch.titleAr}</h2>
-            <p class="text-xs sm:text-sm text-blue-100 mt-3 leading-relaxed">${ch.introAr}</p>
-            <div class="mt-4 pt-3 border-t border-white/15 de-text text-xs text-blue-200">
-              <strong>Grammatik-Übersicht:</strong> ${ch.curriculumTopics}
+            <h2 class="ar-text text-lg sm:text-xl font-bold text-amber-300 mt-1" lang="ar" dir="rtl">${ch.titleAr || ''}</h2>
+            <p class="mixed-content text-xs sm:text-sm text-blue-100 mt-3 leading-relaxed" lang="ar" dir="rtl">${renderMixedDirection(ch.introAr || '')}</p>
+            <div class="mt-4 pt-3 border-t border-white/15 de-text text-xs text-blue-200" lang="de" dir="ltr">
+              <strong>Grammatik-Übersicht:</strong> ${ch.curriculumTopics || ''}
             </div>
           </div>
 
