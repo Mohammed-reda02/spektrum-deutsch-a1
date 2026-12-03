@@ -106,10 +106,12 @@
 
     .mixed-content bdi,
     bdi.de-text,
-    bdi[dir="ltr"] {
+    bdi[dir="ltr"],
+    .mixed-ltr {
       direction: ltr;
       unicode-bidi: isolate;
       display: inline;
+      font-family: 'Inter', 'Cairo', sans-serif;
     }
 
     .struktur-highlight {
@@ -2253,6 +2255,43 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
       `;
     }
 
+    // Convert Latin/German runs inside Arabic HTML into isolated LTR runs.
+    // This fixes mixed-direction text without changing the stored lesson data.
+    function renderMixedDirection(rawHtml) {
+      const template = document.createElement('template');
+      template.innerHTML = String(rawHtml ?? '');
+      const walker = document.createTreeWalker(template.content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+      const latinRun = /\(?[\p{Script=Latin}\p{N}]+(?:[ \t]+[\p{Script=Latin}\p{N}]+)*(?:[.,;:!?\/-][\p{Script=Latin}\p{N}]+)*\)?/gu;
+      textNodes.forEach(node => {
+        const parent = node.parentElement;
+        if (!parent || parent.closest('bdi, .de-text, code, pre, script, style')) return;
+        const value = node.nodeValue;
+        latinRun.lastIndex = 0;
+        let match;
+        let lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let changed = false;
+        while ((match = latinRun.exec(value)) !== null) {
+          if (match.index > lastIndex) fragment.appendChild(document.createTextNode(value.slice(lastIndex, match.index)));
+          const bdi = document.createElement('bdi');
+          bdi.setAttribute('dir', 'ltr');
+          bdi.className = 'mixed-ltr';
+          bdi.textContent = match[0];
+          fragment.appendChild(bdi);
+          lastIndex = match.index + match[0].length;
+          changed = true;
+        }
+        if (changed) {
+          if (lastIndex < value.length) fragment.appendChild(document.createTextNode(value.slice(lastIndex)));
+          node.parentNode.replaceChild(fragment, node);
+        }
+      });
+      return template.innerHTML;
+    }
+
     // ==================== CHAPTER RENDERER ====================
     function buildChapterHTML(ch, includePageBreak = false) {
       if (customChapterHTML[ch.id] && !includePageBreak) {
@@ -2308,7 +2347,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
 
             <div class="mixed-content text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line" dir="rtl" lang="ar">
               <strong class="text-teal-700 dark:text-teal-400 block mb-1"><i class="fa-solid fa-lightbulb mr-1"></i>Erklärung:</strong>
-              ${rule.arExplanation}
+              ${renderMixedDirection(rule.arExplanation)}
             </div>
 
             ${rule.satzbau ? (() => {
@@ -2366,7 +2405,7 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                   <i class="fa-solid fa-wand-magic-sparkles"></i>
                   <span>Shortcut / Merktipp (Merkhilfe für Prüfungen):</span>
                 </div>
-                <div class="mixed-content text-slate-700 dark:text-slate-200 leading-relaxed" dir="rtl" lang="ar">${rule.shortcut}</div>
+                <div class="mixed-content text-slate-700 dark:text-slate-200 leading-relaxed" dir="rtl" lang="ar">${renderMixedDirection(rule.shortcut)}</div>
               </div>
             ` : ''}
 
@@ -2739,8 +2778,8 @@ Antwort: A" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border bo
                   ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ''}
                 </div>
               </div>
-              <p class="mixed-content text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed" dir="rtl" lang="ar">${sc.body}</p>
-              ${sc.ex ? `<div class="mixed-content text-xs text-slate-500 dark:text-slate-400 border-r-2 border-purple-400 pr-2.5 pt-1" dir="rtl" lang="ar">${sc.ex}</div>` : ''}
+              <p class="mixed-content text-sm text-slate-700 dark:text-slate-200 whitespace-pre-line leading-relaxed" dir="rtl" lang="ar">${renderMixedDirection(sc.body)}</p>
+              ${sc.ex ? `<div class="mixed-content text-xs text-slate-500 dark:text-slate-400 border-r-2 border-purple-400 pr-2.5 pt-1" dir="rtl" lang="ar">${renderMixedDirection(sc.ex)}</div>` : ''}
             </div>
           `;
         }).join('');
