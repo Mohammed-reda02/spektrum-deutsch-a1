@@ -350,14 +350,13 @@
       }
 
       @media (min-width: 1024px) {
-        #sidebarNav:not(.sidebar-shifted) {
-          top: 72px;
-          height: calc(100vh - 72px);
-        }
-
+        /* Desktop workspace spans the full viewport; keep the sidebar flush
+           with the left edge of the workspace below the collapsible header. */
+        #sidebarNav,
+        #sidebarNav:not(.sidebar-shifted),
         #sidebarNav.sidebar-shifted {
           top: 0;
-          height: 100vh;
+          height: 100%;
         }
       }
 
@@ -783,7 +782,7 @@
     </header>
 
     <!-- MAIN WORKSPACE -->
-    <div id="mainWorkspace" class="flex-1 min-h-0 max-w-7xl w-full mx-auto flex relative overflow-hidden">
+    <div id="mainWorkspace" class="flex-1 min-h-0 w-full max-w-none mx-0 flex relative overflow-hidden">
       <!-- SIDEBAR NAVIGATION -->
       <aside
         id="sidebarNav"
@@ -966,19 +965,18 @@
         </div>
 
         <div id="contentViewport"></div>
+        <footer
+          class="no-print mt-8 py-4 text-center text-sm text-slate-600 dark:text-slate-400 border-t border-slate-200/80 dark:border-slate-800"
+        >
+          Designed by,
+          <span
+            style="font-family: &quot;ADLaM Display&quot;, cursive"
+            class="text-brand-800 dark:text-amber-400 text-base"
+            >Dr: Mohammed Reda</span
+          >
+        </footer>
       </main>
     </div>
-
-    <footer
-      class="no-print py-4 text-center text-sm text-slate-600 dark:text-slate-400 border-t border-slate-200/80 dark:border-slate-800"
-    >
-      Designed by,
-      <span
-        style="font-family: &quot;ADLaM Display&quot;, cursive"
-        class="text-brand-800 dark:text-amber-400 text-base"
-        >Dr: Mohammed Reda</span
-      >
-    </footer>
 
     <!-- MODAL: ADD / IMPORT QUESTIONS -->
     <div
