@@ -4872,7 +4872,7 @@ Antwort: A"
             '"': "&quot;",
           })[ch]);
 
-        const printDocument = \`<!doctype html>
+        const printDocument = `<!doctype html>
 <html lang="de" dir="ltr">
 <head>
   <meta charset="UTF-8">
@@ -5020,7 +5020,7 @@ Antwort: A"
     window.addEventListener("afterprint", function () { window.close(); });
   <\/script>
 </body>
-</html>\`;
+</html>`;
 
         try {
           printWindow.document.open();
