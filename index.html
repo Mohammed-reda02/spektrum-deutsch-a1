@@ -3451,8 +3451,8 @@ Antwort: A"
               .join("");
 
             return `
-          <section class="book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+          <section class="grammar-rule-card book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="grammar-rule-heading flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
               <div class="flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
                 <div>
@@ -5031,6 +5031,16 @@ Antwort: A"
         break-inside: avoid !important;
         page-break-inside: avoid !important;
       }
+      .grammar-rule-heading {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+        break-after: avoid-page !important;
+        page-break-after: avoid !important;
+      }
+      .grammar-rule-card.print-rule-next-page {
+        break-before: page !important;
+        page-break-before: always !important;
+      }
       .print-table-compact th,
       .print-table-compact td {
         padding: 5px !important;
@@ -5050,6 +5060,23 @@ Antwort: A"
 <body>
   <main class="w-full max-w-5xl mx-auto space-y-6">${chapterHTML}</main>
   <script>
+    function prepareRuleHeadingPagination() {
+      const pageContentHeight = ((297 - 28) * 96) / 25.4;
+      const lastQuarterStart = pageContentHeight * 0.75;
+      const root = document.querySelector("main");
+      if (!root) return;
+      const rootTop = root.getBoundingClientRect().top + window.scrollY;
+      const ruleCards = Array.from(root.querySelectorAll(".grammar-rule-card"));
+      ruleCards.forEach((card) => {
+        card.classList.remove("print-rule-next-page");
+        const heading = card.querySelector(".grammar-rule-heading");
+        if (!heading) return;
+        const headingTop = heading.getBoundingClientRect().top + window.scrollY - rootTop;
+        const positionOnPage = ((headingTop % pageContentHeight) + pageContentHeight) % pageContentHeight;
+        if (positionOnPage >= lastQuarterStart) card.classList.add("print-rule-next-page");
+      });
+    }
+
     function preparePrintTables() {
       const maxTableHeight = (250 * 96) / 25.4;
       document.querySelectorAll("main table").forEach((table) => {
@@ -5090,6 +5117,7 @@ Antwort: A"
         : Promise.resolve();
       ready.then(function () {
         preparePrintTables();
+        prepareRuleHeadingPagination();
         window.setTimeout(function () {
           window.focus();
           window.print();
