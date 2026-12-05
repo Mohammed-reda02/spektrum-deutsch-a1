@@ -401,10 +401,22 @@
         -webkit-tap-highlight-color: transparent;
       }
 
+      html, body {
+        height: 100%;
+        overflow: hidden;
+      }
       body {
         margin: 0;
+        height: 100dvh;
+        display: flex;
+        flex-direction: column;
         line-height: inherit;
       }
+      body > header { flex: 0 0 auto; }
+      #mainWorkspace { flex: 1 1 auto; min-height: 0; }
+      #sidebarNav { min-height: 0; }
+      #mainContentArea { min-height: 0; }
+      body > footer { flex: 0 0 auto; }
 
       ::-webkit-search-decoration {
         -webkit-appearance: none;
@@ -730,11 +742,11 @@
     </header>
 
     <!-- MAIN WORKSPACE -->
-    <div class="flex-1 max-w-7xl w-full mx-auto flex relative">
+    <div id="mainWorkspace" class="flex-1 min-h-0 max-w-7xl w-full mx-auto flex relative overflow-hidden">
       <!-- SIDEBAR NAVIGATION -->
       <aside
         id="sidebarNav"
-        class="no-print fixed lg:sticky top-0 lg:top-0 left-0 z-50 lg:z-30 w-80 h-full lg:h-screen bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 flex flex-col transform -translate-x-full lg:translate-x-0 transition-[transform,top,height] duration-300 shadow-xl lg:shadow-none"
+        class="no-print fixed lg:sticky top-0 lg:top-0 left-0 z-50 lg:z-30 w-80 h-[100dvh] lg:h-full bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 flex flex-col transform -translate-x-full lg:translate-x-0 transition-[transform,top,height] duration-300 shadow-xl lg:shadow-none"
       >
         <div
           class="lg:hidden flex items-center justify-between px-4 py-3 bg-brand-800 text-white"
@@ -863,7 +875,7 @@
       <!-- MAIN CONTENT AREA -->
       <main
         id="mainContentArea"
-        class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 overflow-y-auto"
+        class="flex-1 min-w-0 min-h-0 h-full p-4 sm:p-6 lg:p-8 overflow-y-auto overscroll-contain"
       >
         <div
           id="editModeBanner"
@@ -3388,9 +3400,7 @@ Antwort: A"
             color: "emerald",
             title: "Mein Fortschritt • تقدّمي",
             desc: "Erledigte Kapitel, Quiz-Ergebnisse & Lesezeichen.",
-            count: window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT"
-              ? "تسجيل الدخول لعرض تقدّمك"
-              : `${totalChapters ? Math.round((PROGRESS_APP.load().completedChapters.filter((id) => bookData.some((c) => c.id === id)).length / totalChapters) * 100) : 0}%`,
+            count: `${totalChapters ? Math.round((PROGRESS_APP.load().completedChapters.filter((id) => bookData.some((c) => c.id === id)).length / totalChapters) * 100) : 0}%`,
           },
         ];
 
