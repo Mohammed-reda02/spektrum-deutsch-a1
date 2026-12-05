@@ -3076,7 +3076,16 @@ Antwort: A"
 
       function selectChapter(chId) {
         if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
-          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
+          const firstPublicChapter = bookData[0]?.id;
+          if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && chId === firstPublicChapter) {
+            currentChapterId = chId;
+            currentViewMode = "book";
+            isChapterIndexView = false;
+            renderSingleChapter(chId);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            return;
+          }
+          renderPublicRestrictedNotice();
           return;
         }
         currentChapterId = chId;
@@ -3098,7 +3107,25 @@ Antwort: A"
 
       function switchViewMode(mode, preserveBookLesson = false) {
         if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
-          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
+          if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && publicContentLoaded) {
+            if (mode === "home") {
+              currentViewMode = "home";
+              renderHomeView();
+              return;
+            }
+            if (mode === "progress") {
+              currentViewMode = "progress";
+              renderPublicProgressView();
+              return;
+            }
+            if (mode === "book") {
+              currentViewMode = "book";
+              isChapterIndexView = true;
+              renderChapterIndexPage();
+              return;
+            }
+          }
+          renderPublicRestrictedNotice();
           return;
         }
         currentViewMode = mode;
@@ -3122,6 +3149,21 @@ Antwort: A"
           renderProgressView();
         }
         window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderPublicRestrictedNotice() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.innerHTML = `
+          <div class="space-y-5">
+            ${renderPublicNav()}
+            <section class="max-w-2xl mx-auto my-8 book-page rounded-3xl p-7 border border-slate-200 dark:border-slate-700 text-center">
+              <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 text-amber-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-lock"></i></div>
+              <h2 class="font-extrabold text-xl mb-2">المحتوى ده متاح للطلاب المسجلين</h2>
+              <p class="text-sm leading-7 text-slate-500 dark:text-slate-300 mb-5">كزائر تقدر تتصفح الصفحة الرئيسية وMein Fortschritt والفهرس الكامل، وتشوف معاينة Kapitel 1. باقي الدروس والاختبارات متاحة بعد تسجيل الدخول والتفعيل.</p>
+              <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-5 py-3 rounded-xl bg-brand-800 text-white font-extrabold"><i class="fa-brands fa-google mr-1"></i> تسجيل الدخول بحساب Google</button>
+            </section>
+          </div>`;
       }
 
       function renderBookView() {
@@ -3192,8 +3234,8 @@ Antwort: A"
               </div>
               <button type="button" onclick="openChapterFromA2Index('${escapeA2Attr(ch.id)}')"
                 class="text-xs font-bold text-brand-700 hover:text-brand-900 dark:text-amber-400 dark:hover:text-amber-300 flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-50 dark:bg-slate-900 transition shrink-0 cursor-pointer">
-                <span>فتح الدرس</span>
-                <i class="fa-solid fa-arrow-left text-[11px]"></i>
+                <span>${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && ch.id !== bookData[0]?.id ? "محتوى مقفول" : "فتح الدرس"}</span>
+                <i class="fa-solid ${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && ch.id !== bookData[0]?.id ? "fa-lock" : "fa-arrow-left"} text-[11px]"></i>
               </button>
             </div>
 
@@ -3210,6 +3252,7 @@ Antwort: A"
 
         container.innerHTML = `
         <section class="space-y-5">
+          ${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" ? renderPublicNav() : ""}
           <div class="rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 class="font-extrabold text-xl sm:text-2xl text-slate-900 dark:text-white">Kapitel- und Grammatikübersicht – A1+</h2>
@@ -3358,6 +3401,7 @@ Antwort: A"
 
         viewport.innerHTML = `
         <div class="space-y-6">
+          ${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" ? renderPublicNav() : ""}
           <div class="book-page bg-gradient-to-r from-brand-800 via-brand-700 to-emerald-600 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
             <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider">${SITE_CONFIG.HERO_LABEL}</span>
             <h1 class="de-text text-2xl sm:text-3xl font-extrabold mt-3">${SITE_CONFIG.TITLE}</h1>
@@ -3746,6 +3790,10 @@ Antwort: A"
       }
 
       function renderSingleChapter(chId) {
+        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && bookData.length && chId !== bookData[0].id) {
+          renderPublicRestrictedNotice();
+          return;
+        }
         if (!bookData.length) {
           document.getElementById("contentViewport").innerHTML =
             '<div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700"><p class="font-bold">Keine Kapitel vorhanden. Öffnen Sie das Bearbeitungsmenü und fügen Sie ein neues Kapitel hinzu.</p></div>';
@@ -7318,6 +7366,89 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       let spektrumAppInitialized = false;
       let authenticatedContentLoading = false;
       let authenticatedContentLoaded = false;
+      let publicContentLoading = false;
+      let publicContentLoaded = false;
+
+      function renderPublicNav() {
+        return `
+          <nav class="book-page flex flex-wrap items-center justify-between gap-2 rounded-2xl p-3 border border-slate-200 dark:border-slate-700">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="switchViewMode('home')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">الرئيسية</button>
+              <button type="button" onclick="switchViewMode('progress')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">Mein Fortschritt</button>
+              <button type="button" onclick="switchViewMode('book')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">Kapitel والفهرس</button>
+            </div>
+            <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-4 py-2 rounded-xl bg-brand-800 hover:bg-brand-700 text-white text-xs font-extrabold">
+              <i class="fa-brands fa-google mr-1"></i> تسجيل الدخول
+            </button>
+          </nav>`;
+      }
+
+      async function loadPublicVisitorContent() {
+        if (publicContentLoading || publicContentLoaded) return;
+        publicContentLoading = true;
+        try {
+          const path = "data/book/Kapitel.json";
+          const urls = [
+            "./" + path,
+            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${path}`,
+          ];
+          let source = null;
+          for (const url of urls) {
+            try {
+              const response = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now());
+              if (response.ok) {
+                source = await response.json();
+                break;
+              }
+            } catch (error) {
+              console.warn("Public chapter index load failed:", error);
+            }
+          }
+          if (!Array.isArray(source) || !source.length) {
+            throw new Error("Public chapter index is empty or unavailable.");
+          }
+
+          const sorted = source.filter(Boolean).slice().sort((a, b) => {
+            const na = parseInt(String(a.id || "").replace(/\\D/g, ""), 10) || 999;
+            const nb = parseInt(String(b.id || "").replace(/\\D/g, ""), 10) || 999;
+            return na - nb;
+          });
+          bookData = sorted.map((chapter, index) => {
+            const indexOnly = {
+              id: String(chapter.id || `k${index + 1}`).toLowerCase(),
+              code: chapter.code || `K${index + 1}`,
+              titleDe: chapter.titleDe || `Kapitel ${index + 1}`,
+              titleAr: chapter.titleAr || "",
+              curriculumTopics: chapter.curriculumTopics || "",
+              rules: (Array.isArray(chapter.rules) ? chapter.rules : []).map((rule, ruleIndex) => ({
+                num: rule.num ?? ruleIndex + 1,
+                titleDe: rule.titleDe || "",
+                titleAr: rule.titleAr || "",
+              })),
+              dialogues: [],
+              structures: [],
+            };
+            return index === 0 ? { ...chapter, ...indexOnly, rules: chapter.rules || [] } : indexOnly;
+          });
+          quizBank = {};
+          shortcutsBank = { general: [] };
+          customChapterHTML = {};
+          currentChapterId = bookData[0]?.id || null;
+          selectedQuizChapter = null;
+          publicContentLoaded = true;
+        } catch (error) {
+          console.error("Public visitor content failed to load:", error);
+          const viewport = document.getElementById("contentViewport");
+          if (viewport) viewport.innerHTML = `
+            <section class="max-w-3xl mx-auto my-10 p-6 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+              <h2 class="font-extrabold text-lg mb-2">تعذر تحميل الفهرس</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mb-4">تأكد من اتصال الإنترنت ثم أعد تحميل الصفحة.</p>
+              <button onclick="renderPublicAuthGate('SIGNED_OUT')" class="px-4 py-2 rounded-xl bg-brand-800 text-white text-sm font-bold">إعادة المحاولة</button>
+            </section>`;
+        } finally {
+          publicContentLoading = false;
+        }
+      }
 
       function renderPublicAuthGate(state = "SIGNED_OUT") {
         const sidebar = document.getElementById("sidebarNav");
@@ -7327,19 +7458,42 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        const checking = state === "AUTH_CHECKING";
+        if (state === "AUTH_CHECKING") {
+          viewport.innerHTML = `
+            <section class="max-w-3xl mx-auto my-10 p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
+              <i class="fa-solid fa-spinner fa-spin text-3xl text-brand-700 mb-4"></i>
+              <h1 class="text-xl font-extrabold mb-2">SPEKTRUM DEUTSCH A1+</h1>
+              <p class="text-sm text-slate-500">جاري التحقق من تسجيل الدخول...</p>
+            </section>`;
+          return;
+        }
+        viewport.innerHTML = '<div class="p-8 text-center font-bold text-slate-500">جاري تحميل معاينة الموقع والفهرس...</div>';
+        loadPublicVisitorContent().then(() => {
+          if (window.SPEKTRUM_AUTH_STATE !== "SIGNED_OUT" || !publicContentLoaded) return;
+          currentViewMode = "home";
+          renderHomeView();
+        });
+      }
+
+      function renderPublicProgressView() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
         viewport.innerHTML = `
-          <section class="max-w-3xl mx-auto my-10 sm:my-16 p-6 sm:p-10 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-xl text-center">
-            <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-800 dark:text-emerald-300 flex items-center justify-center text-3xl">
-              <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-3">SPEKTRUM DEUTSCH A1+</h1>
-            <p class="text-slate-600 dark:text-slate-300 leading-8 mb-6">مرحبًا بك في منصة Spektrum Deutsch A1+. سجّل الدخول بحساب Google للوصول إلى الدروس والشروحات والحوارات والاختبارات.</p>
-            <div class="text-sm font-bold text-slate-500 dark:text-slate-400 mb-5">${checking ? "جاري التحقق من حالة تسجيل الدخول..." : "المحتوى التعليمي متاح بعد تسجيل الدخول."}</div>
-            <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-6 py-3 rounded-xl bg-brand-800 hover:bg-brand-700 text-white font-extrabold shadow-lg">
-              <i class="fa-brands fa-google mr-2"></i> تسجيل الدخول بحساب Google
-            </button>
-          </section>`;
+          <div class="space-y-5">
+            ${renderPublicNav()}
+            <section class="book-page bg-gradient-to-r from-brand-800 via-emerald-700 to-teal-700 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+              <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs">Lernübersicht • متابعة التقدّم</span>
+              <h1 class="text-2xl sm:text-3xl font-extrabold mt-2">Mein Fortschritt <span class="ar-text text-amber-300 text-xl sm:text-2xl mr-2">• تقدّمي في الكورس</span></h1>
+              <p class="text-sm text-emerald-100 mt-2">Verfolge deine erledigten Kapitel, Testergebnisse und Lesezeichen.</p>
+              <p class="ar-text text-sm text-emerald-100 mt-1">تابع الفصول المكتملة ونتائج الاختبارات والمحفوظات من حسابك الشخصي.</p>
+            </section>
+            <section class="book-page rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 text-center space-y-4">
+              <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-lock"></i></div>
+              <h2 class="font-extrabold text-lg text-slate-900 dark:text-white">سجّل الدخول لمتابعة تقدّمك</h2>
+              <p class="text-sm leading-7 text-slate-600 dark:text-slate-300">صفحة Mein Fortschritt مخصصة لعرض إنجازاتك ودرجاتك ومحفوظاتك الشخصية. تقدر تشوف شكل الصفحة كزائر، لكن بيانات التقدّم الشخصية بتظهر بعد تسجيل الدخول بحسابك.</p>
+              <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-5 py-3 rounded-xl bg-brand-800 hover:bg-brand-700 text-white font-extrabold"><i class="fa-brands fa-google mr-1"></i> تسجيل الدخول بحساب Google</button>
+            </section>
+          </div>`;
       }
 
       async function loadAuthenticatedAppContent() {
