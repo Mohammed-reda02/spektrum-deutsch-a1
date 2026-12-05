@@ -266,21 +266,55 @@
         }
       }
 
-      /* Keep the mobile sidebar within the visible screen.
-         The chapter list scrolls independently while the statistics/PDF area stays visible. */
+      /* Sidebar account controls are placed above the Kapitel selector. */
+      #sidebarAccountActions #loginBtn {
+        display: inline-flex;
+        color: #0f172a;
+        white-space: nowrap;
+      }
+      #sidebarAccountActions #loginBtn span { display: inline !important; }
+      #sidebarAccountActions #userBox { color: #475569; }
+      .dark #sidebarAccountActions #userBox { color: #e2e8f0; }
+      #sidebarAccountActions #syncStatus { color: #64748b; }
+      .dark #sidebarAccountActions #syncStatus { color: #cbd5e1; }
+      #sidebarAccountActions #adminPasscodeBox,
+      #sidebarAccountActions #adminDropdownMenu {
+        left: 0;
+        right: auto;
+        top: 100%;
+        margin-top: .5rem;
+      }
+
+      /* Keep the mobile sidebar fixed to the visible viewport.
+         Only the chapter list scrolls; the footer and PDF action never scroll away. */
       @media (max-width: 1023px) {
         #sidebarNav {
-          top: 0;
-          bottom: 0;
+          position: fixed;
+          inset: 0 auto 0 0;
+          width: min(20rem, 88vw);
           height: 100vh;
           height: 100dvh;
           max-height: 100vh;
           max-height: 100dvh;
+          display: flex;
+          flex-direction: column;
+          overflow: hidden;
+          overscroll-behavior: none;
+        }
+
+        #sidebarNav > .lg\\:hidden,
+        #sidebarNav > #sidebarAccountActions,
+        #sidebarNav > div:has(#modeBookBtn),
+        #sidebarNav > div:last-child {
+          flex-shrink: 0;
         }
 
         #chapterListContainer {
+          display: block;
           min-height: 0;
-          flex: 1 1 auto;
+          height: 0;
+          flex: 1 1 0%;
+          overflow-x: hidden;
           overflow-y: auto;
           -webkit-overflow-scrolling: touch;
           overscroll-behavior: contain;
@@ -670,6 +704,10 @@
             <i class="fa-solid fa-xmark"></i>
           </button>
         </div>
+        <div
+          id="sidebarAccountActions"
+          class="no-print flex items-center justify-between gap-2 px-3 py-2 border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"
+        ></div>
         <div
           class="p-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60"
         >
@@ -4823,39 +4861,78 @@ Antwort: A"
           return;
         }
 
-        const existingPrintRoot = document.getElementById(
-          "singleChapterPrintRoot",
-        );
-        if (existingPrintRoot) existingPrintRoot.remove();
+        // Google Sites embeds this app in a sandboxed iframe. Printing that
+        // iframe directly can be silently blocked, so open a standalone page
+        // synchronously from the user's click and print only the selected chapter.
+        let printWindow = null;
+        try {
+          printWindow = window.open("", "_blank");
+        } catch (error) {
+          console.error("Unable to open chapter print window:", error);
+        }
 
-        const printRoot = document.createElement("div");
-        printRoot.id = "singleChapterPrintRoot";
-        printRoot.className = "w-full space-y-6";
-        printRoot.innerHTML = buildChapterHTML(chapter, false);
-        document.body.appendChild(printRoot);
+        if (!printWindow) {
+          showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");
+          return;
+        }
 
-        const wasDarkMode = document.documentElement.classList.contains("dark");
-        document.documentElement.classList.remove("dark");
-        document.body.classList.add("print-single-chapter");
+        const chapterHTML = buildChapterHTML(chapter, false);
+        const safeTitle = String(chapter.title || chapter.code || "Kapitel")
+          .replace(/[&<>"]/g, (ch) => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+          })[ch]);
 
-        let cleanedUp = false;
-        const cleanup = () => {
-          if (cleanedUp) return;
-          cleanedUp = true;
-          document.body.classList.remove("print-single-chapter");
-          document.documentElement.classList.toggle("dark", wasDarkMode);
-          printRoot.remove();
-          window.removeEventListener("afterprint", cleanup);
-        };
-
-        window.addEventListener("afterprint", cleanup);
-        window.scrollTo({ top: 0, behavior: "instant" });
+        const printDocument = `<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${safeTitle} – SPEKTRUM DEUTSCH A1+</title>
+  <script src="https://cdn.tailwindcss.com"><\/script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; padding: 24px; color: #0f172a; background: #fff; font-family: Inter, Cairo, sans-serif; }
+    .book-page { background: #fff; border-left: 6px solid #007a3d; box-shadow: 0 4px 16px rgba(0,0,0,.06); }
+    .de-text { font-family: Inter, sans-serif; direction: ltr; text-align: left; }
+    .ar-text, .mixed-content { font-family: Cairo, sans-serif; direction: rtl; text-align: right; }
+    .mixed-content { line-height: 1.9; unicode-bidi: isolate; }
+    .struktur-highlight { font-family: Inter, sans-serif; direction: ltr; text-align: left; font-weight: 800; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #cbd5e1 !important; }
+    img { max-width: 100%; }
+    @media print {
+      @page { margin: 14mm; }
+      body { padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .no-print { display: none !important; }
+      .print-page-break { break-before: page; page-break-before: always; }
+      .print-rule-break { break-inside: avoid; page-break-inside: avoid; }
+      .book-page { box-shadow: none; }
+      table, tr, img { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="w-full max-w-5xl mx-auto space-y-6">${chapterHTML}</main>
+  <script>
+    window.addEventListener("load", function () {
+      window.setTimeout(function () { window.focus(); window.print(); }, 1200);
+    });
+    window.addEventListener("afterprint", function () { window.close(); });
+  <\/script>
+</body>
+</html>`;
 
         try {
-          window.print();
-        } finally {
-          // Fallback for browsers that do not fire afterprint reliably.
-          window.setTimeout(cleanup, 1500);
+          printWindow.document.open();
+          printWindow.document.write(printDocument);
+          printWindow.document.close();
+        } catch (error) {
+          console.error("Unable to prepare chapter print page:", error);
+          printWindow.close();
+          showToast("تعذر تجهيز صفحة الطباعة. حاول مرة أخرى.");
         }
       }
 
@@ -7052,7 +7129,17 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         loadAuthenticatedAppContent();
       };
 
+      function moveAccountActionsIntoSidebar() {
+        const target = document.getElementById("sidebarAccountActions");
+        if (!target) return;
+        ["loginBtn", "userBox", "adminMenuContainer"].forEach((id) => {
+          const element = document.getElementById(id);
+          if (element && element.parentElement !== target) target.appendChild(element);
+        });
+      }
+
       async function initApp() {
+        moveAccountActionsIntoSidebar();
         document.title = SITE_CONFIG.TITLE;
         document.getElementById("siteTitle").textContent = SITE_CONFIG.TITLE;
         document.getElementById("siteBadge").textContent = SITE_CONFIG.BADGE;
