@@ -299,13 +299,39 @@
         }
       }
 
+      /* Facebook-style scroll chrome: hide the full top bar while moving down,
+         then restore it immediately when the reader scrolls upward. */
       header.no-print {
-        transition: transform 0.25s ease;
+        transition: transform 0.28s ease;
         will-change: transform;
       }
 
       header.no-print.header-hidden {
-        transform: translateY(-100%);
+        transform: translateY(-110%);
+      }
+
+      /* Sidebar footer (stats + PDF) collapses so the chapter list gains space. */
+      #sidebarFooter {
+        flex: 0 0 auto;
+        max-height: 180px;
+        opacity: 1;
+        transform: translateY(0);
+        overflow: hidden;
+        transition:
+          max-height 0.28s ease,
+          padding 0.28s ease,
+          opacity 0.2s ease,
+          transform 0.28s ease;
+      }
+
+      #sidebarFooter.sidebar-footer-hidden {
+        max-height: 0;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        border-top-width: 0 !important;
+        opacity: 0;
+        transform: translateY(100%);
+        pointer-events: none;
       }
 
       @media (min-width: 1024px) {
@@ -825,6 +851,7 @@
         ></div>
 
         <div
+          id="sidebarFooter"
           class="p-3 border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 space-y-2 text-xs"
         >
           <div
@@ -7641,42 +7668,46 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       (function () {
         const headerEl = document.querySelector("header.no-print");
         const sidebarEl = document.getElementById("sidebarNav");
-        if (!headerEl) return;
+        const sidebarFooterEl = document.getElementById("sidebarFooter");
+        const contentScroller = document.getElementById("mainContentArea");
+        if (!headerEl || !contentScroller) return;
 
-        let lastScrollY = window.scrollY || window.pageYOffset || 0;
+        let lastScrollY = contentScroller.scrollTop || 0;
         let ticking = false;
 
-        function hideHeaderAndShiftSidebar() {
+        function hideChrome() {
           headerEl.classList.add("header-hidden");
           if (sidebarEl) sidebarEl.classList.add("sidebar-shifted");
+          if (sidebarFooterEl) sidebarFooterEl.classList.add("sidebar-footer-hidden");
         }
 
-        function showHeaderAndResetSidebar() {
+        function showChrome() {
           headerEl.classList.remove("header-hidden");
           if (sidebarEl) sidebarEl.classList.remove("sidebar-shifted");
+          if (sidebarFooterEl) sidebarFooterEl.classList.remove("sidebar-footer-hidden");
         }
 
-        function updateHeaderOnScroll() {
-          const currentY = window.scrollY || window.pageYOffset || 0;
+        function updateChromeOnScroll() {
+          const currentY = contentScroller.scrollTop || 0;
           const diff = currentY - lastScrollY;
 
           if (currentY <= 20) {
-            showHeaderAndResetSidebar();
+            showChrome();
           } else if (diff > 8 && currentY > 80) {
-            hideHeaderAndShiftSidebar();
+            hideChrome();
           } else if (diff < -8) {
-            showHeaderAndResetSidebar();
+            showChrome();
           }
 
           lastScrollY = currentY;
           ticking = false;
         }
 
-        window.addEventListener(
+        contentScroller.addEventListener(
           "scroll",
           function () {
             if (!ticking) {
-              window.requestAnimationFrame(updateHeaderOnScroll);
+              window.requestAnimationFrame(updateChromeOnScroll);
               ticking = true;
             }
           },
