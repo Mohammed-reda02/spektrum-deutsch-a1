@@ -4850,9 +4850,7 @@ Antwort: A"
           return;
         }
 
-        // Google Sites embeds this app in a sandboxed iframe. Printing that
-        // iframe directly can be silently blocked, so open a standalone page
-        // synchronously from the user's click and print only the selected chapter.
+        // Keep the synchronous popup flow required by Google Sites.
         let printWindow = null;
         try {
           printWindow = window.open("", "_blank");
@@ -4874,45 +4872,155 @@ Antwort: A"
             '"': "&quot;",
           })[ch]);
 
-        const printDocument = `<!doctype html>
+        const printDocument = \`<!doctype html>
 <html lang="de" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${safeTitle} – SPEKTRUM DEUTSCH A1+</title>
-  <script src="https://cdn.tailwindcss.com"><\/script>
+  <script>
+    function applyTailwindConfig() {
+      if (!window.tailwind) return;
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              ar: ["Cairo", "Segoe UI", "Tahoma", "sans-serif"],
+              de: ["Inter", "Segoe UI", "Arial", "sans-serif"]
+            },
+            colors: {
+              brand: {
+                50: "#ecfdf5",
+                100: "#d1fae5",
+                600: "#059669",
+                700: "#047857",
+                800: "#007a3d",
+                900: "#064e3b"
+              },
+              tealAccent: {
+                50: "#fff7ed",
+                600: "#ea580c",
+                700: "#c2410c"
+              }
+            }
+          }
+        }
+      };
+    }
+  <\/script>
+  <script src="https://cdn.tailwindcss.com" onload="applyTailwindConfig()"><\/script>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { margin: 0; padding: 24px; color: #0f172a; background: #fff; font-family: Inter, Cairo, sans-serif; }
-    .book-page { background: #fff; border-left: 6px solid #007a3d; box-shadow: 0 4px 16px rgba(0,0,0,.06); }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      padding: 24px;
+      color: #0f172a;
+      background: #fff;
+      font-family: Inter, Cairo, sans-serif;
+    }
+    .book-page {
+      background: #fff;
+      border-left: 6px solid #007a3d;
+      box-shadow: 0 4px 16px rgba(0,0,0,.06);
+    }
     .de-text { font-family: Inter, sans-serif; direction: ltr; text-align: left; }
     .ar-text, .mixed-content { font-family: Cairo, sans-serif; direction: rtl; text-align: right; }
     .mixed-content { line-height: 1.9; unicode-bidi: isolate; }
     .struktur-highlight { font-family: Inter, sans-serif; direction: ltr; text-align: left; font-weight: 800; }
     table { width: 100%; border-collapse: collapse; }
-    th, td { border: 1px solid #cbd5e1 !important; }
+    th, td { border: 1px solid #cbd5e1; }
     img { max-width: 100%; }
+
     @media print {
       @page { margin: 14mm; }
-      body { padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      html, body { background: #fff !important; }
+      body { padding: 0; }
+      *, *::before, *::after {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
       .no-print { display: none !important; }
       .print-page-break { break-before: page; page-break-before: always; }
       .print-rule-break { break-inside: avoid; page-break-inside: avoid; }
-      .book-page { box-shadow: none; }
-      table, tr, img { break-inside: avoid; }
+      .book-page { box-shadow: none !important; }
+      main { width: 100% !important; max-width: 100% !important; }
+      main table,
+      main table thead,
+      main table tbody,
+      main table tr,
+      main table th,
+      main table td {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      main table thead { display: table-header-group; }
+      main table tr { page-break-after: auto; }
+      .print-table-wrap {
+        overflow: visible !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .print-table-compact th,
+      .print-table-compact td {
+        padding: 5px !important;
+        font-size: 10px !important;
+        line-height: 1.25 !important;
+      }
+      .print-table-ultra-compact th,
+      .print-table-ultra-compact td {
+        padding: 3px !important;
+        font-size: 8px !important;
+        line-height: 1.15 !important;
+      }
+      img { break-inside: avoid; page-break-inside: avoid; }
     }
   </style>
 </head>
 <body>
   <main class="w-full max-w-5xl mx-auto space-y-6">${chapterHTML}</main>
   <script>
+    function preparePrintTables() {
+      const maxTableHeight = (250 * 96) / 25.4;
+      document.querySelectorAll("main table").forEach((table) => {
+        const wrapper = table.parentElement;
+        if (wrapper) wrapper.classList.add("print-table-wrap");
+
+        const height = table.getBoundingClientRect().height;
+        if (height > maxTableHeight * 0.88) {
+          table.classList.add("print-table-compact");
+        }
+
+        const compactHeight = table.getBoundingClientRect().height;
+        if (compactHeight > maxTableHeight) {
+          table.classList.add("print-table-ultra-compact");
+        }
+
+        const finalHeight = table.getBoundingClientRect().height;
+        if (finalHeight > maxTableHeight) {
+          const scale = Math.max(0.55, maxTableHeight / finalHeight);
+          table.style.zoom = scale.toFixed(3);
+        }
+      });
+    }
+
     window.addEventListener("load", function () {
-      window.setTimeout(function () { window.focus(); window.print(); }, 1200);
+      const ready = document.fonts && document.fonts.ready
+        ? document.fonts.ready
+        : Promise.resolve();
+      ready.then(function () {
+        preparePrintTables();
+        window.setTimeout(function () {
+          window.focus();
+          window.print();
+        }, 500);
+      });
     });
     window.addEventListener("afterprint", function () { window.close(); });
   <\/script>
 </body>
-</html>`;
+</html>\`;
 
         try {
           printWindow.document.open();
