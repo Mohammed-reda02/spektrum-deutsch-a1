@@ -397,7 +397,7 @@
         </div>
 
         <!-- Search Bar -->
-        <div class="relative flex-1 max-w-md mx-2">
+        <div id="globalSearchContainer" class="relative flex-1 max-w-md mx-2">
           <i
             class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm"
           ></i>
@@ -2994,6 +2994,10 @@ Antwort: A"
       }
 
       function selectChapter(chId) {
+        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
+          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
+          return;
+        }
         currentChapterId = chId;
         PROGRESS_APP.setLastChapter(chId);
         currentViewMode = "book";
@@ -3012,6 +3016,10 @@ Antwort: A"
       }
 
       function switchViewMode(mode, preserveBookLesson = false) {
+        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
+          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
+          return;
+        }
         currentViewMode = mode;
         updateModeButtonsUI();
         renderSidebarChapters();
@@ -4657,6 +4665,10 @@ Antwort: A"
 
       // ==================== GLOBAL SEARCH ====================
       function handleGlobalSearch(query) {
+        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
+          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
+          return;
+        }
         const clearBtn = document.getElementById("clearSearchBtn");
         const q = (query || "").trim().toLowerCase();
         if (!q) {
@@ -6947,45 +6959,115 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         switchViewMode(currentViewMode, true);
       }
 
+      let spektrumAppInitialized = false;
+      let authenticatedContentLoading = false;
+      let authenticatedContentLoaded = false;
+
+      function renderPublicAuthGate(state = "SIGNED_OUT") {
+        const sidebar = document.getElementById("sidebarNav");
+        const search = document.getElementById("globalSearchInput");
+        if (sidebar) sidebar.style.display = "none";
+        if (search && search.parentElement) search.parentElement.style.display = "none";
+
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        const checking = state === "AUTH_CHECKING";
+        viewport.innerHTML = `
+          <section class="max-w-3xl mx-auto my-10 sm:my-16 p-6 sm:p-10 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-xl text-center">
+            <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-brand-100 dark:bg-brand-900/40 text-brand-800 dark:text-emerald-300 flex items-center justify-center text-3xl">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-3">SPEKTRUM DEUTSCH A1+</h1>
+            <p class="text-slate-600 dark:text-slate-300 leading-8 mb-6">مرحبًا بك في منصة Spektrum Deutsch A1+. سجّل الدخول بحساب Google للوصول إلى الدروس والشروحات والحوارات والاختبارات.</p>
+            <div class="text-sm font-bold text-slate-500 dark:text-slate-400 mb-5">${checking ? "جاري التحقق من حالة تسجيل الدخول..." : "المحتوى التعليمي متاح بعد تسجيل الدخول."}</div>
+            <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-6 py-3 rounded-xl bg-brand-800 hover:bg-brand-700 text-white font-extrabold shadow-lg">
+              <i class="fa-brands fa-google mr-2"></i> تسجيل الدخول بحساب Google
+            </button>
+          </section>`;
+      }
+
+      async function loadAuthenticatedAppContent() {
+        if (!spektrumAppInitialized || window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED" || authenticatedContentLoading || authenticatedContentLoaded) return;
+        authenticatedContentLoading = true;
+        const sidebar = document.getElementById("sidebarNav");
+        const search = document.getElementById("globalSearchInput");
+        if (sidebar) sidebar.style.display = "";
+        if (search && search.parentElement) search.parentElement.style.display = "";
+        document.getElementById("contentViewport").innerHTML =
+          '<div class="p-10 text-center font-bold text-slate-500">جاري تحميل الدروس والأسئلة...</div>';
+
+        try {
+          const hasCache = hydrateFromCache();
+          if (hasCache && bookData.length > 0) {
+            currentChapterId = bookData[0].id;
+            selectedQuizChapter = bookData[0].id;
+            refreshChapterSelectDropdowns();
+            switchViewMode("home");
+            loadBookData().then((changed) => {
+              if (changed && !isEditMode && window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+                refreshChapterSelectDropdowns();
+                renderSidebarChapters();
+                if (currentViewMode === "home") renderHomeView();
+              }
+            });
+          } else {
+            await loadBookData();
+            if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") return;
+            if (bookData.length > 0) {
+              currentChapterId = bookData[0].id;
+              selectedQuizChapter = bookData[0].id;
+            }
+            refreshChapterSelectDropdowns();
+            switchViewMode("home");
+          }
+          authenticatedContentLoaded = true;
+        } catch (error) {
+          console.error("Authenticated content loading failed:", error);
+          document.getElementById("contentViewport").innerHTML =
+            '<div class="p-8 text-center font-bold text-red-600">تعذر تحميل المحتوى. حاول تحديث الصفحة بعد التأكد من اتصال الإنترنت.</div>';
+        } finally {
+          authenticatedContentLoading = false;
+        }
+      }
+
+      window.SPEKTRUM_AUTH_STATE = window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING";
+      window.SPEKTRUM_HANDLE_AUTH_CHANGE = function (isAuthenticated) {
+        window.SPEKTRUM_AUTH_STATE = isAuthenticated ? "AUTHENTICATED" : "SIGNED_OUT";
+        if (!isAuthenticated) {
+          authenticatedContentLoaded = false;
+          authenticatedContentLoading = false;
+          bookData = [];
+          quizBank = {};
+          shortcutsBank = { general: [] };
+          customChapterHTML = {};
+          currentChapterId = null;
+          selectedQuizChapter = null;
+          const sidebar = document.getElementById("sidebarNav");
+          const search = document.getElementById("globalSearchInput");
+          if (sidebar) sidebar.style.display = "none";
+          if (search && search.parentElement) search.parentElement.style.display = "none";
+          renderPublicAuthGate("SIGNED_OUT");
+          return;
+        }
+        loadAuthenticatedAppContent();
+      };
+
       async function initApp() {
         document.title = SITE_CONFIG.TITLE;
         document.getElementById("siteTitle").textContent = SITE_CONFIG.TITLE;
         document.getElementById("siteBadge").textContent = SITE_CONFIG.BADGE;
         document.getElementById("siteLogo").textContent = SITE_CONFIG.LOGO;
-        document.getElementById("siteSubtitle").textContent =
-          SITE_CONFIG.SUBTITLE;
+        document.getElementById("siteSubtitle").textContent = SITE_CONFIG.SUBTITLE;
         try {
           if (localStorage.getItem(SITE_CONFIG.ID + "_THEME") === "dark") {
             document.documentElement.classList.add("dark");
           }
         } catch (e) {}
-
-        const hasCache = hydrateFromCache();
-        if (hasCache) {
-          // عرض فوري بدون انتظار
-          currentChapterId = bookData[0].id;
-          selectedQuizChapter = bookData[0].id;
-          refreshChapterSelectDropdowns();
-          switchViewMode("home");
-
-          // فحص التحديثات في الخلفية بهدوء
-          loadBookData().then((changed) => {
-            if (changed && !isEditMode) {
-              refreshChapterSelectDropdowns();
-              renderSidebarChapters();
-              if (currentViewMode === "home") renderHomeView();
-            }
-          });
+        spektrumAppInitialized = true;
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+          await loadAuthenticatedAppContent();
         } else {
-          document.getElementById("contentViewport").innerHTML =
-            '<div class="p-10 text-center font-bold text-slate-500">جاري تحميل الدروس والأسئلة...</div>';
-          await loadBookData();
-          if (bookData.length > 0) {
-            currentChapterId = bookData[0].id;
-            selectedQuizChapter = bookData[0].id;
-          }
-          refreshChapterSelectDropdowns();
-          switchViewMode("home");
+          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
         }
       }
 
@@ -7162,7 +7244,16 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         ready = false;
         $("loginBtn").style.display = u ? "none" : "";
         $("userBox").style.display = u ? "flex" : "none";
-        if (!u) return;
+
+        // Lock the application immediately on sign-out; only Firebase Auth can unlock it.
+        if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
+          window.SPEKTRUM_HANDLE_AUTH_CHANGE(!!u);
+        }
+        if (!u) {
+          setStatus("");
+          return;
+        }
+
         $("userPhoto").src = u.photoURL || "";
         try {
           setStatus("جاري المزامنة...");
