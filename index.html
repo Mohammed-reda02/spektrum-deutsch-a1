@@ -226,6 +226,27 @@
           height: 100vh;
         }
       }
+
+      /* Keep the mobile sidebar within the visible screen.
+         The chapter list scrolls independently while the statistics/PDF area stays visible. */
+      @media (max-width: 1023px) {
+        #sidebarNav {
+          top: 0;
+          bottom: 0;
+          height: 100vh;
+          height: 100dvh;
+          max-height: 100vh;
+          max-height: 100dvh;
+        }
+
+        #chapterListContainer {
+          min-height: 0;
+          flex: 1 1 auto;
+          overflow-y: auto;
+          -webkit-overflow-scrolling: touch;
+          overscroll-behavior: contain;
+        }
+      }
     </style>
     <style>
       *,
@@ -669,7 +690,7 @@
         </div>
 
         <div
-          class="flex-1 overflow-y-auto p-3 space-y-1.5"
+          class="flex-1 min-h-0 overflow-y-auto p-3 space-y-1.5"
           id="chapterListContainer"
         ></div>
 
