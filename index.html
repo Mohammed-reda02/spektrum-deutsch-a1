@@ -299,23 +299,6 @@
         }
       }
 
-      function prepareAppendixAndDialoguePrint() {
-        const viewport = document.getElementById("contentViewport");
-        if (!viewport) return;
-        viewport.querySelectorAll(".redemittel-print-row > td").forEach((cell) => {
-          cell.style.overflowWrap = "anywhere";
-        });
-        viewport.querySelectorAll("table").forEach((table) => {
-          table.style.width = "100%";
-          table.style.tableLayout = "fixed";
-          table.querySelectorAll("th, td").forEach((cell) => {
-            cell.style.whiteSpace = "normal";
-          });
-        });
-      }
-
-      window.addEventListener("beforeprint", prepareAppendixAndDialoguePrint);
-
       header.no-print {
         transition: transform 0.25s ease;
         will-change: transform;
@@ -5190,6 +5173,23 @@ Antwort: A"
           showToast("تعذر تجهيز صفحة الطباعة. حاول مرة أخرى.");
         }
       }
+
+      function prepareAppendixAndDialoguePrint() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.querySelectorAll(".redemittel-print-row > td").forEach((cell) => {
+          cell.style.overflowWrap = "anywhere";
+        });
+        viewport.querySelectorAll("table").forEach((table) => {
+          table.style.width = "100%";
+          table.style.tableLayout = "fixed";
+          table.querySelectorAll("th, td").forEach((cell) => {
+            cell.style.whiteSpace = "normal";
+          });
+        });
+      }
+
+      window.addEventListener("beforeprint", prepareAppendixAndDialoguePrint);
 
       // ==================== FULL BOOK PRINT VIEW ====================
       function printFullBookView() {
