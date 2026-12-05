@@ -84,3 +84,38 @@ The repository inspection cannot reveal the live Firestore Security Rules. Befor
 - HTML loader changes: not started.
 - Public JSON removal: not started.
 - Tests: no migration tests run because no migration has been applied.
+
+
+## Firestore Security Rules review (owner-provided rules)
+
+The owner provided the currently configured rules:
+
+```javascript
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /users/{uid}/data/progress {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+```
+
+Findings:
+- The existing progress document is readable/writable only by the authenticated owner UID. This matches the intended per-student progress isolation.
+- There is no matching rule for `protectedContent`. Firestore's default is deny, so client reads/writes to that collection are currently denied unless another matching rule exists elsewhere in the deployed ruleset.
+- This is a safe starting position for protected content: it is not yet exposed by these rules.
+- The current rules do not yet enable authenticated students to read protected lesson content.
+
+Proposed rule to add after confirming the exact collection/document model:
+
+```javascript
+match /protectedContent/{contentId} {
+  allow read: if request.auth != null;
+  allow write: if false;
+}
+```
+
+This would allow any signed-in Google/Firebase user to read protected content, consistent with the currently approved no-activation-key access model. It would not allow client-side writes. Content publishing would need a separate trusted/admin-only path.
+
+Do not deploy this proposed rule until the final content schema and admin publishing workflow are reviewed. Also confirm that the Firebase Console rules shown by the owner are the complete deployed ruleset, not a partial excerpt.
