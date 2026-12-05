@@ -2032,7 +2032,7 @@ Antwort: A"
 
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
-        REPO: "spektrum-deutsch-a1.",
+        REPO: "spektrum-deutsch-a1",
         BRANCH: "test",
       };
 
@@ -3235,6 +3235,13 @@ Antwort: A"
       function switchViewMode(mode, preserveBookLesson = false) {
         if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
           if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && publicContentLoaded) {
+            if (mode === "quiz" && Array.isArray(quizBank.k1) && quizBank.k1.length) {
+              currentViewMode = "quiz";
+              selectedQuizChapter = "k1";
+              initQuizSession("k1");
+              renderQuizView();
+              return;
+            }
             if (mode === "home") {
               currentViewMode = "home";
               renderHomeView();
@@ -4277,6 +4284,10 @@ Antwort: A"
 
       // ==================== QUIZ & EXAM ENGINE ====================
       function selectQuizChapter(chId) {
+        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && chId !== "k1") {
+          renderPublicRestrictedNotice();
+          return;
+        }
         selectedQuizChapter = chId;
         initQuizSession(chId);
         renderSidebarChapters();
@@ -4354,12 +4365,14 @@ Antwort: A"
           const q = activeQuizQuestions[idx];
           if (q && userQuizAnswers[idx] === q.correct) correctCount++;
         });
-        PROGRESS_APP.recordQuizProgress(
-          selectedQuizChapter,
-          correctCount,
-          answeredCount,
-          totalQ,
-        );
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+          PROGRESS_APP.recordQuizProgress(
+            selectedQuizChapter,
+            correctCount,
+            answeredCount,
+            totalQ,
+          );
+        }
         renderQuizView();
       }
 
@@ -4425,7 +4438,13 @@ Antwort: A"
           })
           .join("");
 
-        const chapterButtonsHtml = [
+        const chapterButtonsHtml =
+          window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT"
+            ? `<button type="button" disabled class="px-3 py-2 rounded-xl text-xs font-extrabold border bg-brand-700 text-white border-brand-700 shadow">
+                <span>Kapitel 1</span>
+                <span class="px-1.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950">${(quizBank.k1 || []).length}</span>
+              </button>`
+            : [
           ...bookData.map((ch) => {
             const cnt = (quizBank[ch.id] || []).length;
             const active = selectedQuizChapter === ch.id;
@@ -4436,7 +4455,9 @@ Antwort: A"
                 : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-100"
             }">
               <span>${ch.code}</span>
-              <span class="px-1.5 py-0.5 rounded-full text-[10px] ${active ? "bg-amber-400 text-slate-950" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"}">${cnt}</span>
+              <span class="px-1.5 py-0.5 rounded-full text-[10px] ${
+                active ? "bg-amber-400 text-slate-950" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"
+              }">${cnt}</span>
             </button>
           `;
           }),
@@ -4450,35 +4471,7 @@ Antwort: A"
           <span>Alle Fragen (K1–K12)</span>
           <span class="px-1.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950">${getTotalQuizCount()}</span>
         </button>`,
-        ].join("");
-
-        const activeChObj = bookData.find((c) => c.id === selectedQuizChapter);
-        let currentHeaderTitle = "";
-        if (selectedQuizChapter === "ALL") {
-          currentHeaderTitle = "Gesamtfragenbank aller Kapitel (K1 bis K12)";
-        } else if (selectedQuizChapter.startsWith("MODEL_")) {
-          const mNum = selectedQuizChapter.split("_")[1];
-          currentHeaderTitle = `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
-        } else {
-          currentHeaderTitle = `${activeChObj ? activeChObj.titleDe + (activeChObj.titleAr ? " — " + activeChObj.titleAr : "") : selectedQuizChapter}`;
-        }
-
-        const questionsToDisplay = activeQuizQuestions
-          .map((q, idx) => ({ ...q, displayIndex: idx }))
-          .filter((item) => {
-            if (!quizFilterWrongOnly) return true;
-            const uAns = userQuizAnswers[item.displayIndex];
-            return uAns !== undefined && uAns !== item.correct;
-          });
-
-        viewport.innerHTML = `
-        <div class="space-y-6">
-          <div class="bg-gradient-to-l from-brand-900 via-brand-800 to-teal-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-visible">
-            <div class="relative z-20 flex flex-wrap items-center justify-between gap-4">
-              <div>
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs font-bold mb-2">
-                  <i class="fa-solid fa-graduation-cap"></i>
-                  <span>Interaktiver Übungs- und Fragenbereich (A1+ Grammatik & Strukturen)</span>
+        ].join("");ereich (A1+ Grammatik & Strukturen)</span>
                 </div>
                 <h2 class="text-xl sm:text-2xl font-extrabold">${currentHeaderTitle}</h2>
                 <p class="text-blue-100 text-xs sm:text-sm mt-1">Wählen Sie ein Kapitel oder einen Modelltest (1–5), oder geben Sie Ihre eigenen Fragen per Text oder JSON ein.</p>
@@ -4641,6 +4634,9 @@ Antwort: A"
           </div>
         </div>
       `;
+        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT") {
+          viewport.insertAdjacentHTML("afterbegin", renderPublicNav());
+        }
       }
 
       // ==================== QUIZ MODAL & SMART TEXT IMPORTER ====================
@@ -7507,6 +7503,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               <button type="button" onclick="switchViewMode('home')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">الرئيسية</button>
               <button type="button" onclick="switchViewMode('progress')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">Mein Fortschritt</button>
               <button type="button" onclick="switchViewMode('book')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">Kapitel والفهرس</button>
+              <button type="button" onclick="switchViewMode('quiz')" class="px-3 py-2 rounded-xl bg-amber-100 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-xs font-extrabold"><i class="fa-solid fa-circle-question mr-1"></i>تجربة اختبار Kapitel 1</button>
             </div>
             <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-4 py-2 rounded-xl bg-brand-800 hover:bg-brand-700 text-white text-xs font-extrabold">
               <i class="fa-brands fa-google mr-1"></i> تسجيل الدخول
@@ -7569,11 +7566,31 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
                 }
               : indexOnly;
           });
-          quizBank = {};
+          const previewPath = "data/quiz/guest-preview-k1.json";
+          const previewUrls = [
+            "./" + previewPath,
+            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${previewPath}`,
+          ];
+          let previewQuestions = [];
+          for (const url of previewUrls) {
+            try {
+              const response = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now());
+              if (!response.ok) continue;
+              const previewData = await response.json();
+              if (previewData && Array.isArray(previewData.k1)) {
+                previewQuestions = previewData.k1;
+                break;
+              }
+            } catch (error) {
+              console.warn("Guest Kapitel 1 preview load failed:", error);
+            }
+          }
+          // Guests receive only the dedicated K1 preview bank, never the full quiz bank.
+          quizBank = { k1: previewQuestions };
           shortcutsBank = { general: [] };
           customChapterHTML = {};
           currentChapterId = bookData[0]?.id || null;
-          selectedQuizChapter = null;
+          selectedQuizChapter = "k1";
           publicContentLoaded = true;
         } catch (error) {
           console.error("Public visitor content failed to load:", error);
