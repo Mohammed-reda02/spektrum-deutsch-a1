@@ -391,6 +391,14 @@
             <span id="visitCounterValue" class="de-text tabular-nums">38</span>
           </div>
           <button
+            type="button"
+            onclick="toggleDarkMode()"
+            class="w-10 h-10 rounded-xl bg-brand-700 hover:bg-brand-600 text-amber-300 flex items-center justify-center shadow transition"
+            title="Dunkelmodus umschalten"
+          >
+            <i id="themeIcon" class="fa-solid fa-moon"></i>
+          </button>
+          <button
             id="loginBtn"
             type="button"
             onclick="window.CLOUD_SYNC?.login()"
@@ -419,16 +427,6 @@
               خروج
             </button>
           </div>
-
-          <button
-            type="button"
-            onclick="toggleDarkMode()"
-            class="w-10 h-10 rounded-xl bg-brand-700 hover:bg-brand-600 text-amber-300 flex items-center justify-center shadow transition"
-            title="Dunkelmodus umschalten"
-          >
-            <i id="themeIcon" class="fa-solid fa-moon"></i>
-          </button>
-
           <div class="relative" id="adminMenuContainer">
             <button
               type="button"
