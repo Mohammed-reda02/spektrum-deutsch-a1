@@ -277,14 +277,6 @@
       .dark #sidebarAccountActions #userBox { color: #e2e8f0; }
       #sidebarAccountActions #syncStatus { color: #64748b; }
       .dark #sidebarAccountActions #syncStatus { color: #cbd5e1; }
-      #sidebarAccountActions #adminPasscodeBox,
-      #sidebarAccountActions #adminDropdownMenu {
-        left: 0;
-        right: auto;
-        top: 100%;
-        margin-top: .5rem;
-      }
-
       /* Keep the mobile sidebar fixed to the visible viewport.
          Only the chapter list scrolls; the footer and PDF action never scroll away. */
       @media (max-width: 1023px) {
@@ -302,10 +294,7 @@
           overscroll-behavior: none;
         }
 
-        #sidebarNav > .lg\\:hidden,
-        #sidebarNav > #sidebarAccountActions,
-        #sidebarNav > div:has(#modeBookBtn),
-        #sidebarNav > div:last-child {
+        #sidebarNav > div:not(#chapterListContainer) {
           flex-shrink: 0;
         }
 
