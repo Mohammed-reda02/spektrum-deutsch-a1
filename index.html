@@ -213,12 +213,45 @@
         }
 
         /* Keep each dialogue card, including its German and Arabic sections, intact. */
-        #mainContentArea .dialogue-print-card {
-          display: block;
-          break-inside: avoid !important;
+        /* Print the Redemittel table without horizontal-scroll clipping. */
+        #mainContentArea .overflow-x-auto,
+        #mainContentArea .overflow-hidden {
+          overflow: visible !important;
+          max-height: none !important;
+        }
+        #mainContentArea table {
+          width: 100% !important;
+          table-layout: fixed !important;
+          border-collapse: collapse !important;
+        }
+        #mainContentArea thead {
+          display: table-header-group !important;
+        }
+        #mainContentArea tbody {
+          display: table-row-group !important;
+        }
+        #mainContentArea .redemittel-print-row {
+          break-inside: avoid-page !important;
+          page-break-inside: avoid !important;
+        }
+        #mainContentArea .redemittel-print-row > td {
+          vertical-align: top !important;
+          overflow-wrap: anywhere !important;
+          break-inside: avoid-page !important;
           page-break-inside: avoid !important;
         }
 
+        /* Keep each dialogue intact when it fits; long dialogues may split. */
+        #mainContentArea .dialogue-print-card {
+          display: block !important;
+          overflow: visible !important;
+          break-inside: avoid-page !important;
+          page-break-inside: avoid !important;
+        }
+        #mainContentArea .dialogue-print-card > div {
+          break-inside: avoid-page !important;
+          page-break-inside: avoid !important;
+        }
         #mainContentArea {
           width: 100% !important;
           max-width: 100% !important;
@@ -265,6 +298,23 @@
           page-break-inside: avoid;
         }
       }
+
+      function prepareAppendixAndDialoguePrint() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.querySelectorAll(".redemittel-print-row > td").forEach((cell) => {
+          cell.style.overflowWrap = "anywhere";
+        });
+        viewport.querySelectorAll("table").forEach((table) => {
+          table.style.width = "100%";
+          table.style.tableLayout = "fixed";
+          table.querySelectorAll("th, td").forEach((cell) => {
+            cell.style.whiteSpace = "normal";
+          });
+        });
+      }
+
+      window.addEventListener("beforeprint", prepareAppendixAndDialoguePrint);
 
       header.no-print {
         transition: transform 0.25s ease;
