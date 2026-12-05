@@ -4990,11 +4990,21 @@ Antwort: A"
         const height = table.getBoundingClientRect().height;
         if (height > maxTableHeight * 0.88) {
           table.classList.add("print-table-compact");
+          table.querySelectorAll("th, td").forEach((cell) => {
+            cell.style.padding = "5px";
+            cell.style.fontSize = "10px";
+            cell.style.lineHeight = "1.25";
+          });
         }
 
         const compactHeight = table.getBoundingClientRect().height;
         if (compactHeight > maxTableHeight) {
           table.classList.add("print-table-ultra-compact");
+          table.querySelectorAll("th, td").forEach((cell) => {
+            cell.style.padding = "3px";
+            cell.style.fontSize = "8px";
+            cell.style.lineHeight = "1.15";
+          });
         }
 
         const finalHeight = table.getBoundingClientRect().height;
