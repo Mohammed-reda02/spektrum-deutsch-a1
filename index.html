@@ -302,12 +302,27 @@
       /* Facebook-style scroll chrome: hide the full top bar while moving down,
          then restore it immediately when the reader scrolls upward. */
       header.no-print {
-        transition: transform 0.28s ease;
-        will-change: transform;
+        /* The header is a flex item above the independently scrolling content.
+           Collapse its layout space as well as moving it out of view, otherwise
+           mobile browsers leave a blank white strip over the content. */
+        flex: 0 0 auto;
+        max-height: 200px;
+        min-height: 0;
+        overflow: hidden;
+        transition:
+          transform 0.28s ease,
+          max-height 0.28s ease,
+          border-width 0.28s ease,
+          box-shadow 0.28s ease;
+        will-change: transform, max-height;
       }
 
       header.no-print.header-hidden {
-        transform: translateY(-110%);
+        max-height: 0;
+        border-bottom-width: 0;
+        box-shadow: none;
+        transform: translateY(-100%);
+        pointer-events: none;
       }
 
       /* Sidebar footer (stats + PDF) collapses so the chapter list gains space. */
