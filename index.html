@@ -3421,7 +3421,7 @@ Antwort: A"
             const examplesHTML = (rule.examples || [])
               .map(
                 (ex) => `
-          <div class="my-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 p-3.5 border border-slate-200/80 dark:border-slate-700/80">
+          <div class="print-keep-together my-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 p-3.5 border border-slate-200/80 dark:border-slate-700/80">
             <div class="de-text font-bold text-slate-900 dark:text-white text-sm sm:text-base border-l-4 border-brand-600 pl-3 py-0.5">${ex.de}</div>
             <div class="ar-text text-slate-600 dark:text-slate-300 text-xs sm:text-sm border-r-2 border-teal-500 pr-3 mt-2">${ex.ar}</div>
           </div>
@@ -3430,7 +3430,7 @@ Antwort: A"
               .join("");
 
             return `
-          <section class="print-rule-break book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
+          <section class="book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
               <div class="flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
@@ -3445,7 +3445,7 @@ Antwort: A"
             ${
               rule.deExplanation
                 ? `
-              <div class="p-3.5 rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border-l-4 border-brand-700 de-text text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-medium">
+              <div class="print-keep-together p-3.5 rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border-l-4 border-brand-700 de-text text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-medium">
                 <span class="font-extrabold text-brand-800 dark:text-blue-400 block mb-1"><i class="fa-solid fa-circle-info mr-1"></i>Grammatikregel (Deutsch):</span>
                 ${rule.deExplanation}
               </div>
@@ -3453,7 +3453,7 @@ Antwort: A"
                 : ""
             }
 
-            <div class="mixed-content text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line" dir="rtl" lang="ar">
+            <div class="print-keep-together mixed-content text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line" dir="rtl" lang="ar">
               <strong class="text-teal-700 dark:text-teal-400 block mb-1"><i class="fa-solid fa-lightbulb mr-1"></i>Erklärung:</strong>
               ${renderMixedDirection(rule.arExplanation)}
             </div>
@@ -3511,7 +3511,7 @@ Antwort: A"
                         : defaultDemo;
 
                     return `
-    <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 space-y-3">
+    <div class="print-keep-together p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 space-y-3">
       <div class="de-text text-xs sm:text-sm">
         <span class="font-extrabold text-brand-700 dark:text-amber-400 uppercase tracking-wider"><i class="fa-solid fa-sitemap mr-1.5"></i>Satzbau (Satzstruktur): </span>
         <span class="font-mono font-bold text-slate-900 dark:text-white">${rule.satzbau}</span>
@@ -3546,7 +3546,7 @@ Antwort: A"
             ${
               rule.shortcut
                 ? `
-              <div class="p-4 rounded-xl bg-teal-50 dark:bg-teal-950/40 border border-teal-500/40 border-l-4 border-l-teal-600 text-xs sm:text-sm whitespace-pre-line">
+              <div class="print-keep-together p-4 rounded-xl bg-teal-50 dark:bg-teal-950/40 border border-teal-500/40 border-l-4 border-l-teal-600 text-xs sm:text-sm whitespace-pre-line">
                 <div class="font-extrabold text-teal-800 dark:text-teal-300 mb-1 flex items-center gap-1.5">
                   <i class="fa-solid fa-wand-magic-sparkles"></i>
                   <span>Shortcut / Merktipp (Merkhilfe für Prüfungen):</span>
@@ -4863,7 +4863,49 @@ Antwort: A"
           return;
         }
 
-        const chapterHTML = buildChapterHTML(chapter, false);
+        // Render the chapter in the live page first, then inline its resolved
+        // colors so the standalone print window does not depend on Tailwind
+        // generating the custom brand classes again.
+        const chapterMarkup = buildChapterHTML(chapter, false);
+        const colorStage = document.createElement("div");
+        colorStage.style.cssText =
+          "position:fixed;left:-100000px;top:0;width:1000px;visibility:hidden;pointer-events:none;z-index:-1;";
+        colorStage.innerHTML = chapterMarkup;
+        document.body.appendChild(colorStage);
+
+        const sourceNodes = [colorStage, ...colorStage.querySelectorAll("*")];
+        const colorClone = colorStage.cloneNode(true);
+        const cloneNodes = [colorClone, ...colorClone.querySelectorAll("*")];
+        const colorProperties = [
+          "color",
+          "background-color",
+          "background-image",
+          "border-top-color",
+          "border-right-color",
+          "border-bottom-color",
+          "border-left-color",
+          "text-decoration-color",
+          "outline-color",
+          "fill",
+          "stroke",
+        ];
+
+        sourceNodes.forEach((sourceNode, index) => {
+          const computed = window.getComputedStyle(sourceNode);
+          const targetNode = cloneNodes[index];
+          colorProperties.forEach((property) => {
+            const value = computed.getPropertyValue(property);
+            if (!value || value === "none") return;
+            if (
+              property === "background-color" &&
+              (value === "rgba(0, 0, 0, 0)" || value === "transparent")
+            ) return;
+            targetNode.style.setProperty(property, value, "important");
+          });
+        });
+
+        const chapterHTML = colorClone.innerHTML;
+        colorStage.remove();
         const safeTitle = String(chapter.title || chapter.code || "Kapitel")
           .replace(/[&<>"]/g, (ch) => ({
             "&": "&amp;",
@@ -4943,7 +4985,13 @@ Antwort: A"
       }
       .no-print { display: none !important; }
       .print-page-break { break-before: page; page-break-before: always; }
-      .print-rule-break { break-inside: avoid; page-break-inside: avoid; }
+      /* Keep individual content fields intact, but allow grammar rules to flow
+         consecutively instead of moving every whole rule to a fresh page. */
+      .print-rule-break,
+      .print-keep-together {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
       .book-page { box-shadow: none !important; }
       main { width: 100% !important; max-width: 100% !important; }
       main table,
