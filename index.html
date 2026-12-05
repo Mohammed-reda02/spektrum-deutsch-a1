@@ -3388,7 +3388,9 @@ Antwort: A"
             color: "emerald",
             title: "Mein Fortschritt • تقدّمي",
             desc: "Erledigte Kapitel, Quiz-Ergebnisse & Lesezeichen.",
-            count: `${totalChapters ? Math.round((PROGRESS_APP.load().completedChapters.filter((id) => bookData.some((c) => c.id === id)).length / totalChapters) * 100) : 0}%`,
+            count: window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT"
+              ? "تسجيل الدخول لعرض تقدّمك"
+              : `${totalChapters ? Math.round((PROGRESS_APP.load().completedChapters.filter((id) => bookData.some((c) => c.id === id)).length / totalChapters) * 100) : 0}%`,
           },
         ];
 
@@ -3806,10 +3808,11 @@ Antwort: A"
           return;
         }
         const ch = bookData.find((c) => c.id === chId) || bookData[0];
-        document.getElementById("contentViewport").innerHTML = buildChapterHTML(
-          ch,
-          false,
-        );
+        const chapterViewport = document.getElementById("contentViewport");
+        chapterViewport.innerHTML = buildChapterHTML(ch, false);
+        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT") {
+          chapterViewport.insertAdjacentHTML("afterbegin", renderPublicNav());
+        }
       }
 
       function openChapterQuizDirectly(chId) {
@@ -7415,8 +7418,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           }
 
           const sorted = source.filter(Boolean).slice().sort((a, b) => {
-            const na = parseInt(String(a.id || "").replace(/\\D/g, ""), 10) || 999;
-            const nb = parseInt(String(b.id || "").replace(/\\D/g, ""), 10) || 999;
+            const na = parseInt(String(a.id || "").replace(/\D/g, ""), 10) || 999;
+            const nb = parseInt(String(b.id || "").replace(/\D/g, ""), 10) || 999;
             return na - nb;
           });
           bookData = sorted.map((chapter, index) => {
@@ -7560,6 +7563,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (!isAuthenticated) {
           authenticatedContentLoaded = false;
           authenticatedContentLoading = false;
+          publicContentLoaded = false;
+          publicContentLoading = false;
           bookData = [];
           quizBank = {};
           shortcutsBank = { general: [] };
