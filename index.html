@@ -915,9 +915,13 @@
 
       <!-- MAIN CONTENT AREA -->
       <main
-        id="mainContentArea"
-        class="flex-1 min-w-0 min-h-0 h-full p-4 sm:p-6 lg:p-8 overflow-y-auto overscroll-contain"
+        id="mainContentShell"
+        class="flex-1 min-w-0 min-h-0 h-full overflow-hidden"
       >
+        <div
+          id="mainContentArea"
+          class="w-full h-full min-h-0 p-4 sm:p-6 lg:p-8 overflow-y-auto overscroll-contain"
+        >
         <div
           id="editModeBanner"
           class="no-print hidden mb-6 p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/70 border-2 border-amber-400 text-amber-950 dark:text-amber-100 flex flex-wrap items-center justify-between gap-4 shadow-md"
@@ -975,6 +979,7 @@
             >Dr: Mohammed Reda</span
           >
         </footer>
+        </div>
       </main>
     </div>
 
