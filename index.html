@@ -204,6 +204,46 @@
           margin: 0 !important;
           padding: 0 !important;
         }
+
+        body.print-single-chapter > *:not(#singleChapterPrintRoot) {
+          display: none !important;
+        }
+
+        #singleChapterPrintRoot {
+          display: block !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+          color: #0f172a !important;
+          background: #ffffff !important;
+        }
+
+        #singleChapterPrintRoot .book-page,
+        #singleChapterPrintRoot .bg-white,
+        #singleChapterPrintRoot .bg-slate-50,
+        #singleChapterPrintRoot .bg-blue-50\\/70 {
+          background: #ffffff !important;
+          color: #0f172a !important;
+        }
+
+        #singleChapterPrintRoot table {
+          width: 100% !important;
+          border-collapse: collapse !important;
+        }
+
+        #singleChapterPrintRoot th,
+        #singleChapterPrintRoot td {
+          border: 1px solid #cbd5e1 !important;
+          color: #0f172a !important;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+
+        #singleChapterPrintRoot .print-rule-break {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
       }
 
       header.no-print {
@@ -725,10 +765,10 @@
           </div>
           <div class="grid grid-cols-1 gap-2">
             <button
-              onclick="printFullBookView()"
+              onclick="printCurrentChapter()"
               class="py-1.5 px-2 rounded-lg bg-brand-100 dark:bg-brand-900/50 hover:bg-brand-200 text-brand-800 dark:text-blue-200 font-semibold flex items-center justify-center gap-1 transition"
             >
-              <i class="fa-solid fa-file-pdf"></i> Gesamtes Buch drucken (PDF)
+              <i class="fa-solid fa-file-pdf"></i> Aktuelles Kapitel als PDF speichern
             </button>
           </div>
         </div>
@@ -4753,6 +4793,59 @@ Antwort: A"
         if (input) input.value = "";
         document.getElementById("clearSearchBtn").classList.add("hidden");
         switchViewMode(currentViewMode, true);
+      }
+
+      // ==================== SINGLE CHAPTER PDF PRINT ====================
+      function printCurrentChapter() {
+        if (
+          currentViewMode !== "book" ||
+          isChapterIndexView ||
+          !currentChapterId
+        ) {
+          showToast("Bitte öffnen Sie zuerst ein einzelnes Kapitel.");
+          return;
+        }
+
+        const chapter = bookData.find((ch) => ch.id === currentChapterId);
+        if (!chapter) {
+          showToast("Das aktuelle Kapitel konnte nicht gefunden werden.");
+          return;
+        }
+
+        const existingPrintRoot = document.getElementById(
+          "singleChapterPrintRoot",
+        );
+        if (existingPrintRoot) existingPrintRoot.remove();
+
+        const printRoot = document.createElement("div");
+        printRoot.id = "singleChapterPrintRoot";
+        printRoot.className = "w-full space-y-6";
+        printRoot.innerHTML = buildChapterHTML(chapter, false);
+        document.body.appendChild(printRoot);
+
+        const wasDarkMode = document.documentElement.classList.contains("dark");
+        document.documentElement.classList.remove("dark");
+        document.body.classList.add("print-single-chapter");
+
+        let cleanedUp = false;
+        const cleanup = () => {
+          if (cleanedUp) return;
+          cleanedUp = true;
+          document.body.classList.remove("print-single-chapter");
+          document.documentElement.classList.toggle("dark", wasDarkMode);
+          printRoot.remove();
+          window.removeEventListener("afterprint", cleanup);
+        };
+
+        window.addEventListener("afterprint", cleanup);
+        window.scrollTo({ top: 0, behavior: "instant" });
+
+        try {
+          window.print();
+        } finally {
+          // Fallback for browsers that do not fire afterprint reliably.
+          window.setTimeout(cleanup, 1500);
+        }
       }
 
       // ==================== FULL BOOK PRINT VIEW ====================
