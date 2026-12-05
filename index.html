@@ -5055,8 +5055,17 @@ Antwort: A"
       }
       .chapter-dialogue-item,
       .chapter-redemittel-item {
-        break-inside: avoid-page !important;
+        display: flow-root !important;
+        break-inside: avoid !important;
         page-break-inside: avoid !important;
+      }
+      /* CSS Grid can fragment individual cards in Chromium print layout.
+         Use normal block flow so each Redemittel entry can move as one unit. */
+      .chapter-redemittel-section .grid {
+        display: block !important;
+      }
+      .chapter-redemittel-item {
+        margin-bottom: 12px !important;
       }
       .book-page { box-shadow: none !important; }
       main { width: 100% !important; max-width: 100% !important; }
@@ -5082,10 +5091,6 @@ Antwort: A"
         break-after: avoid-page !important;
         page-break-after: avoid !important;
       }
-      .grammar-rule-card.print-rule-next-page {
-        break-before: page !important;
-        page-break-before: always !important;
-      }
       .print-table-compact th,
       .print-table-compact td {
         padding: 5px !important;
@@ -5105,23 +5110,6 @@ Antwort: A"
 <body>
   <main class="w-full max-w-5xl mx-auto space-y-6">${chapterHTML}</main>
   <script>
-    function prepareRuleHeadingPagination() {
-      const pageContentHeight = ((297 - 28) * 96) / 25.4;
-      const lastQuarterStart = pageContentHeight * 0.75;
-      const root = document.querySelector("main");
-      if (!root) return;
-      const rootTop = root.getBoundingClientRect().top + window.scrollY;
-      const ruleCards = Array.from(root.querySelectorAll(".grammar-rule-card"));
-      ruleCards.forEach((card) => {
-        card.classList.remove("print-rule-next-page");
-        const heading = card.querySelector(".grammar-rule-heading");
-        if (!heading) return;
-        const headingTop = heading.getBoundingClientRect().top + window.scrollY - rootTop;
-        const positionOnPage = ((headingTop % pageContentHeight) + pageContentHeight) % pageContentHeight;
-        if (positionOnPage >= lastQuarterStart) card.classList.add("print-rule-next-page");
-      });
-    }
-
     function preparePrintTables() {
       const maxTableHeight = (250 * 96) / 25.4;
       document.querySelectorAll("main table").forEach((table) => {
@@ -5155,8 +5143,6 @@ Antwort: A"
         }
       });
     }
-
-    window.addEventListener("beforeprint", prepareRuleHeadingPagination);
 
     window.addEventListener("load", function () {
       const ready = document.fonts && document.fonts.ready
