@@ -3626,7 +3626,7 @@ Antwort: A"
         const dialoguesHTML =
           ch.dialogues && ch.dialogues.length > 0
             ? `
-        <section class="print-rule-break book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
+        <section class="chapter-dialogues-section book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
           <div class="flex items-center gap-2.5 border-b border-slate-200 dark:border-slate-700 pb-3">
             <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center"><i class="fa-solid fa-comments"></i></span>
             <div>
@@ -3637,7 +3637,7 @@ Antwort: A"
             ${ch.dialogues
               .map(
                 (dlg) => `
-              <div class="p-4 rounded-xl bg-indigo-50/40 dark:bg-slate-900/60 border border-indigo-200/60 dark:border-slate-700 space-y-3">
+              <div class="chapter-dialogue-item print-keep-together p-4 rounded-xl bg-indigo-50/40 dark:bg-slate-900/60 border border-indigo-200/60 dark:border-slate-700 space-y-3">
                 <h4 class="font-extrabold text-sm text-indigo-800 dark:text-indigo-300">${dlg.title}</h4>
                 <div class="de-text text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-indigo-600 pl-3 leading-relaxed">${dlg.de}</div>
                 <div class="ar-text text-xs sm:text-sm text-slate-600 dark:text-slate-300 whitespace-pre-line border-r-2 border-indigo-400 pr-3 leading-relaxed">${dlg.ar}</div>
@@ -3653,7 +3653,7 @@ Antwort: A"
         const structuresHTML =
           ch.structures && ch.structures.length > 0
             ? `
-        <section class="print-rule-break book-page rounded-2xl p-5 sm:p-6 shadow-sm border-2 border-orange-500/30 space-y-4">
+        <section class="chapter-redemittel-section book-page rounded-2xl p-5 sm:p-6 shadow-sm border-2 border-orange-500/30 space-y-4">
           <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-700 pb-3">
             <div class="flex items-center gap-2.5">
               <span class="w-8 h-8 rounded-xl bg-orange-600 text-white flex items-center justify-center"><i class="fa-solid fa-star"></i></span>
@@ -3667,7 +3667,7 @@ Antwort: A"
             ${ch.structures
               .map(
                 (st, sIdx) => `
-              <div class="p-3.5 rounded-xl bg-orange-50/40 dark:bg-slate-900/60 border border-orange-200/70 dark:border-slate-700">
+              <div class="chapter-redemittel-item print-keep-together p-3.5 rounded-xl bg-orange-50/40 dark:bg-slate-900/60 border border-orange-200/70 dark:border-slate-700">
                 <div class="flex items-start justify-between gap-2">
                   <div class="struktur-highlight text-sm sm:text-base">${st.de}</div>
                   ${PROGRESS_APP.renderBookmarkBtn(`struct:${ch.id}:${sIdx}`, { type: "structure", chapterId: ch.id, code: ch.code, title: st.de, subtitle: st.ar || "" }, true)}
@@ -5044,6 +5044,18 @@ Antwort: A"
       .print-rule-break,
       .print-keep-together {
         break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      /* Keep each dialogue and each Redemittel entry together when it fits.
+         Their parent sections must remain fragmentable across pages. */
+      .chapter-dialogues-section,
+      .chapter-redemittel-section {
+        break-inside: auto !important;
+        page-break-inside: auto !important;
+      }
+      .chapter-dialogue-item,
+      .chapter-redemittel-item {
+        break-inside: avoid-page !important;
         page-break-inside: avoid !important;
       }
       .book-page { box-shadow: none !important; }
