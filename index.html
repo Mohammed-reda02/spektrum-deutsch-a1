@@ -7495,22 +7495,36 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       function renderPublicProgressView() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        viewport.innerHTML = `
-          <div class="space-y-5">
-            ${renderPublicNav()}
-            <section class="book-page bg-gradient-to-r from-brand-800 via-emerald-700 to-teal-700 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
-              <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs">Lernübersicht • متابعة التقدّم</span>
-              <h1 class="text-2xl sm:text-3xl font-extrabold mt-2">Mein Fortschritt <span class="ar-text text-amber-300 text-xl sm:text-2xl mr-2">• تقدّمي في الكورس</span></h1>
-              <p class="text-sm text-emerald-100 mt-2">Verfolge deine erledigten Kapitel, Testergebnisse und Lesezeichen.</p>
-              <p class="ar-text text-sm text-emerald-100 mt-1">تابع الفصول المكتملة ونتائج الاختبارات والمحفوظات من حسابك الشخصي.</p>
-            </section>
-            <section class="book-page rounded-2xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 text-center space-y-4">
-              <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-lock"></i></div>
-              <h2 class="font-extrabold text-lg text-slate-900 dark:text-white">سجّل الدخول لمتابعة تقدّمك</h2>
-              <p class="text-sm leading-7 text-slate-600 dark:text-slate-300">صفحة Mein Fortschritt مخصصة لعرض إنجازاتك ودرجاتك ومحفوظاتك الشخصية. تقدر تشوف شكل الصفحة كزائر، لكن بيانات التقدّم الشخصية بتظهر بعد تسجيل الدخول بحسابك.</p>
-              <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-5 py-3 rounded-xl bg-brand-800 hover:bg-brand-700 text-white font-extrabold"><i class="fa-brands fa-google mr-1"></i> تسجيل الدخول بحساب Google</button>
-            </section>
-          </div>`;
+
+        // Reuse the full progress dashboard, but make all data-changing controls
+        // unavailable to signed-out visitors. Read-only data remains visible.
+        renderProgressView();
+        viewport.insertAdjacentHTML("afterbegin", renderPublicNav());
+
+        const editOnlySelectors = [
+          'button[onclick*="PROGRESS_APP.resetAll"]',
+          'button[onclick*="PROGRESS_APP.toggleChapterCompleted"]',
+          'button[onclick*="filterProgressBookmarks"]',
+          'button[onclick*="PROGRESS_APP.removeBookmark"]',
+        ];
+        viewport.querySelectorAll(editOnlySelectors.join(",")).forEach((button) => {
+          button.disabled = true;
+          button.removeAttribute("onclick");
+          button.setAttribute("aria-disabled", "true");
+          button.title = "وضع العرض فقط — سجّل الدخول لتعديل بيانات التقدّم";
+          button.classList.add("opacity-50", "cursor-not-allowed");
+        });
+
+        const header = viewport.querySelector(".book-page .flex.flex-wrap.items-center.justify-between");
+        if (header) {
+          const resetButton = header.querySelector('button[disabled][aria-disabled="true"]');
+          if (resetButton) resetButton.innerHTML = '<i class="fa-solid fa-eye"></i><span>Ansicht • عرض فقط</span>';
+        }
+
+        const notice = document.createElement("div");
+        notice.className = "p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-xs text-amber-900 dark:text-amber-200";
+        notice.innerHTML = '<i class="fa-solid fa-eye mr-1"></i><strong> وضع العرض فقط:</strong> يمكنك مشاهدة التقدّم والنتائج والمحفوّظات، لكن تعديلها أو حذفها متاح بعد تسجيل الدخول.';
+        viewport.querySelector(":scope > div")?.prepend(notice);
       }
 
       async function loadAuthenticatedAppContent() {
