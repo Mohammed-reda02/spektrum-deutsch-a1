@@ -1953,6 +1953,73 @@ Antwort: A"
       let currentChapterId = "k1";
       let isChapterIndexView = true;
       let appendixFilter = "ALL";
+
+      // Persist the authenticated student's current page and reading position.
+      const NAV_STATE_KEY = SITE_CONFIG.ID + "_NAVIGATION_STATE";
+
+      function saveNavigationState() {
+        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") return;
+        const scroller = document.getElementById("mainContentArea");
+        try {
+          localStorage.setItem(
+            NAV_STATE_KEY,
+            JSON.stringify({
+              view: currentViewMode,
+              chapter: currentChapterId,
+              chapterIndex: !!isChapterIndexView,
+              quizChapter: selectedQuizChapter,
+              scrollTop: scroller ? scroller.scrollTop : 0,
+            }),
+          );
+        } catch (e) {}
+      }
+
+      function restoreNavigationState() {
+        let saved = null;
+        try {
+          saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+        } catch (e) {}
+
+        const allowedViews = [
+          "home",
+          "book",
+          "appendix",
+          "dialogues",
+          "quiz",
+          "shortcuts",
+          "progress",
+        ];
+        if (!saved || !allowedViews.includes(saved.view)) {
+          switchViewMode("home");
+          return;
+        }
+
+        const chapterExists = (id) =>
+          Array.isArray(bookData) &&
+          bookData.some((chapter) => String(chapter.id) === String(id));
+
+        currentChapterId = chapterExists(saved.chapter)
+          ? saved.chapter
+          : bookData[0]?.id || "k1";
+        selectedQuizChapter = chapterExists(saved.quizChapter)
+          ? saved.quizChapter
+          : currentChapterId;
+        isChapterIndexView = saved.chapterIndex !== false;
+
+        switchViewMode(
+          saved.view,
+          saved.view === "book" && !isChapterIndexView,
+        );
+
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            const scroller = document.getElementById("mainContentArea");
+            if (scroller) {
+              scroller.scrollTop = Math.max(0, Number(saved.scrollTop) || 0);
+            }
+          });
+        });
+      }
       let isEditMode = false;
 
       let selectedQuizChapter = "k1";
@@ -3149,7 +3216,10 @@ Antwort: A"
         updateModeButtonsUI();
         renderSidebarChapters();
         renderSingleChapter(chId);
+        const mainScroller = document.getElementById("mainContentArea");
+        if (mainScroller) mainScroller.scrollTop = 0;
         window.scrollTo({ top: 0, behavior: "smooth" });
+        saveNavigationState();
         const sidebar = document.getElementById("sidebarNav");
         if (
           window.innerWidth < 1024 &&
@@ -3202,7 +3272,10 @@ Antwort: A"
         } else if (mode === "progress") {
           renderProgressView();
         }
+        const mainScroller = document.getElementById("mainContentArea");
+        if (mainScroller) mainScroller.scrollTop = 0;
         window.scrollTo({ top: 0, behavior: "smooth" });
+        saveNavigationState();
       }
 
       function renderPublicRestrictedNotice() {
@@ -5624,21 +5697,15 @@ Antwort: A"
           document.getElementById("ownerMsg").textContent = t;
         }
 
-        var counted = false;
-        try {
-          counted = sessionStorage.getItem(SITE_CONFIG.ID + "_VISITED") === "1";
-        } catch (e) {}
-        var op = counted || getKey() ? "get" : "hit";
-        fetch(BASE + op + "/" + NS + "/" + KEY)
+        // A page view is counted on every full app load, including reloads.
+        // The admin key and admin actions below remain independent and unchanged.
+        fetch(BASE + "hit/" + NS + "/" + KEY)
           .then(function (r) {
             if (!r.ok) throw new Error(r.status);
             return r.json();
           })
           .then(function (d) {
             show(d.value);
-            try {
-              sessionStorage.setItem(SITE_CONFIG.ID + "_VISITED", "1");
-            } catch (e) {}
           })
           .catch(function () {
             el.textContent = "—";
@@ -7594,7 +7661,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             currentChapterId = bookData[0].id;
             selectedQuizChapter = bookData[0].id;
             refreshChapterSelectDropdowns();
-            switchViewMode("home");
+            restoreNavigationState();
             loadBookData().then((changed) => {
               if (changed && !isEditMode && window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
                 refreshChapterSelectDropdowns();
@@ -7610,7 +7677,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               selectedQuizChapter = bookData[0].id;
             }
             refreshChapterSelectDropdowns();
-            switchViewMode("home");
+            restoreNavigationState();
           }
           authenticatedContentLoaded = true;
         } catch (error) {
@@ -7689,6 +7756,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         let lastScrollY = contentScroller.scrollTop || 0;
         let ticking = false;
+        let navSaveTimer = null;
 
         function hideChrome() {
           headerEl.classList.add("header-hidden");
@@ -7724,6 +7792,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             if (!ticking) {
               window.requestAnimationFrame(updateChromeOnScroll);
               ticking = true;
+            }
+            if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+              clearTimeout(navSaveTimer);
+              navSaveTimer = setTimeout(saveNavigationState, 250);
             }
           },
           { passive: true },
