@@ -368,8 +368,39 @@
       .dark #sidebarAccountActions #userBox { color: #e2e8f0; }
       #sidebarAccountActions #syncStatus { color: #64748b; }
       .dark #sidebarAccountActions #syncStatus { color: #cbd5e1; }
-      /* Keep the mobile sidebar fixed to the visible viewport.
-         Only the chapter list scrolls; the footer and PDF action never scroll away. */
+      /* Keep the sidebar bounded at every viewport size.
+         The chapter list gets the remaining height and scrolls internally;
+         account controls, mode buttons, counters and PDF action stay in place. */
+      #sidebarNav {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+        overscroll-behavior: none;
+      }
+
+      #sidebarNav > div:not(#chapterListContainer) {
+        flex: 0 0 auto;
+      }
+
+      #chapterListContainer {
+        display: block;
+        flex: 1 1 0%;
+        height: 0;
+        min-height: 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+        scrollbar-gutter: stable;
+      }
+
+      #sidebarFooter {
+        flex: 0 0 auto;
+      }
+
+      /* On phones the sidebar fills the visible viewport; its lesson list
+         remains the only vertically scrolling section. */
       @media (max-width: 1023px) {
         #sidebarNav {
           position: fixed;
@@ -379,25 +410,6 @@
           height: 100dvh;
           max-height: 100vh;
           max-height: 100dvh;
-          display: flex;
-          flex-direction: column;
-          overflow: hidden;
-          overscroll-behavior: none;
-        }
-
-        #sidebarNav > div:not(#chapterListContainer) {
-          flex-shrink: 0;
-        }
-
-        #chapterListContainer {
-          display: block;
-          min-height: 0;
-          height: 0;
-          flex: 1 1 0%;
-          overflow-x: hidden;
-          overflow-y: auto;
-          -webkit-overflow-scrolling: touch;
-          overscroll-behavior: contain;
         }
       }
     </style>
