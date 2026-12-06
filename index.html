@@ -7838,8 +7838,13 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         // This prevents max-height from clipping the lower part on mobile/iframe views.
         const headerContent = headerEl.firstElementChild;
         function syncHeaderHeight() {
+          // scrollHeight remains the full natural content height even while the
+          // header's max-height is collapsed, unlike a clipped visual rectangle.
           const measuredHeight = headerContent
-            ? headerContent.getBoundingClientRect().height
+            ? Math.max(
+                headerContent.scrollHeight,
+                headerContent.getBoundingClientRect().height,
+              )
             : headerEl.scrollHeight;
           if (measuredHeight > 0) {
             headerEl.style.setProperty(
@@ -7852,8 +7857,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (headerContent && "ResizeObserver" in window) {
           const headerResizeObserver = new ResizeObserver(syncHeaderHeight);
           headerResizeObserver.observe(headerContent);
-        } else {
-          window.addEventListener("resize", syncHeaderHeight, { passive: true });
+        }
+        window.addEventListener("resize", syncHeaderHeight, { passive: true });
+        window.addEventListener("orientationchange", syncHeaderHeight, { passive: true });
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(syncHeaderHeight).catch(() => {});
         }
 
         function hideChrome() {
@@ -7865,11 +7873,14 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
 
         function showChrome() {
-          if (!chromeHidden) return;
           chromeHidden = false;
           headerEl.classList.remove("header-hidden");
           if (sidebarEl) sidebarEl.classList.remove("sidebar-shifted");
           if (sidebarFooterEl) sidebarFooterEl.classList.remove("sidebar-footer-hidden");
+          // Re-measure after the collapsed state is removed so the green bar
+          // cannot remain partially clipped after returning to the page.
+          syncHeaderHeight();
+          window.requestAnimationFrame(syncHeaderHeight);
         }
 
         function updateChromeOnScroll() {
@@ -7926,6 +7937,95 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           },
           { passive: true },
         );
+
+        // Mobile pull-to-refresh for the app's internal scrolling area.
+        // It only activates when the content is already at its very top.
+        const pullIndicator = document.createElement("div");
+        pullIndicator.textContent = "اسحب للتحديث";
+        pullIndicator.setAttribute("aria-live", "polite");
+        Object.assign(pullIndicator.style, {
+          position: "fixed",
+          top: "8px",
+          left: "50%",
+          zIndex: "100",
+          transform: "translate(-50%, -64px)",
+          opacity: "0",
+          padding: "8px 14px",
+          borderRadius: "999px",
+          background: "#14532d",
+          color: "#ffffff",
+          fontSize: "13px",
+          fontWeight: "700",
+          boxShadow: "0 4px 14px rgba(0,0,0,.2)",
+          pointerEvents: "none",
+          transition: "transform .12s ease, opacity .12s ease",
+        });
+        document.body.appendChild(pullIndicator);
+
+        let pullStartY = 0;
+        let pullDistance = 0;
+        let pullTracking = false;
+        const pullThreshold = 105;
+
+        contentScroller.addEventListener("touchstart", function (event) {
+          if (
+            window.matchMedia("(min-width: 1024px)").matches ||
+            contentScroller.scrollTop > 1 ||
+            event.touches.length !== 1 ||
+            event.target.closest("input, textarea, select, button, a, [contenteditable='true']")
+          ) {
+            pullTracking = false;
+            return;
+          }
+          pullStartY = event.touches[0].clientY;
+          pullDistance = 0;
+          pullTracking = true;
+        }, { passive: true });
+
+        contentScroller.addEventListener("touchmove", function (event) {
+          if (!pullTracking || event.touches.length !== 1) return;
+          if (contentScroller.scrollTop > 1) {
+            pullTracking = false;
+            pullIndicator.style.opacity = "0";
+            return;
+          }
+          const deltaY = event.touches[0].clientY - pullStartY;
+          if (deltaY <= 0) {
+            pullDistance = 0;
+            pullIndicator.style.opacity = "0";
+            return;
+          }
+          pullDistance = Math.min(deltaY, 135);
+          pullIndicator.textContent = pullDistance >= pullThreshold
+            ? "اترك للتحديث"
+            : "اسحب للتحديث";
+          pullIndicator.style.transform =
+            "translate(-50%, " + Math.min(pullDistance - 58, 42) + "px)";
+          pullIndicator.style.opacity = String(Math.min(pullDistance / 65, 1));
+        }, { passive: true });
+
+        contentScroller.addEventListener("touchend", function () {
+          if (!pullTracking) return;
+          pullTracking = false;
+          const shouldReload = pullDistance >= pullThreshold;
+          pullDistance = 0;
+          if (shouldReload) {
+            pullIndicator.textContent = "جاري التحديث...";
+            pullIndicator.style.transform = "translate(-50%, 12px)";
+            pullIndicator.style.opacity = "1";
+            window.location.reload();
+            return;
+          }
+          pullIndicator.style.opacity = "0";
+          pullIndicator.style.transform = "translate(-50%, -64px)";
+        }, { passive: true });
+
+        contentScroller.addEventListener("touchcancel", function () {
+          pullTracking = false;
+          pullDistance = 0;
+          pullIndicator.style.opacity = "0";
+          pullIndicator.style.transform = "translate(-50%, -64px)";
+        }, { passive: true });
       })();
     </script>
     <script type="module">
