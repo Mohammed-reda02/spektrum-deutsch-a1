@@ -7969,10 +7969,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         contentScroller.addEventListener("touchstart", function (event) {
           if (
-            window.matchMedia("(min-width: 1024px)").matches ||
             contentScroller.scrollTop > 1 ||
             event.touches.length !== 1 ||
-            event.target.closest("input, textarea, select, button, a, [contenteditable='true']")
+            (event.target.closest &&
+              event.target.closest("input, textarea, select, button, a, [contenteditable='true']"))
           ) {
             pullTracking = false;
             return;
