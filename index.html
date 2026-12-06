@@ -302,26 +302,23 @@
       /* Facebook-style scroll chrome: hide the full top bar while moving down,
          then restore it immediately when the reader scrolls upward. */
       header.no-print {
-        /* The header is a flex item above the independently scrolling content.
-           Collapse its layout space as well as moving it out of view, otherwise
-           mobile browsers leave a blank white strip over the content. */
+        /* Measure the real content height instead of assuming a fixed value:
+           the header can wrap onto extra rows on narrow/mobile viewports. */
         flex: 0 0 auto;
-        max-height: 200px;
+        max-height: var(--header-expanded-height, 500px);
         min-height: 0;
         overflow: hidden;
         transition:
-          transform 0.28s ease,
           max-height 0.28s ease,
           border-width 0.28s ease,
           box-shadow 0.28s ease;
-        will-change: transform, max-height;
+        will-change: max-height;
       }
 
       header.no-print.header-hidden {
         max-height: 0;
         border-bottom-width: 0;
         box-shadow: none;
-        transform: translateY(-100%);
         pointer-events: none;
       }
 
@@ -7810,6 +7807,28 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         let ticking = false;
         let navSaveTimer = null;
         let chromeHidden = false;
+
+        // Keep the expanded height synchronized with the actual wrapped header.
+        // This prevents max-height from clipping the lower part on mobile/iframe views.
+        const headerContent = headerEl.firstElementChild;
+        function syncHeaderHeight() {
+          const measuredHeight = headerContent
+            ? headerContent.getBoundingClientRect().height
+            : headerEl.scrollHeight;
+          if (measuredHeight > 0) {
+            headerEl.style.setProperty(
+              "--header-expanded-height",
+              Math.ceil(measuredHeight) + "px",
+            );
+          }
+        }
+        syncHeaderHeight();
+        if (headerContent && "ResizeObserver" in window) {
+          const headerResizeObserver = new ResizeObserver(syncHeaderHeight);
+          headerResizeObserver.observe(headerContent);
+        } else {
+          window.addEventListener("resize", syncHeaderHeight, { passive: true });
+        }
 
         function hideChrome() {
           if (chromeHidden) return;
