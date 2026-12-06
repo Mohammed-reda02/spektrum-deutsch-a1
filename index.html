@@ -425,6 +425,26 @@
           max-height: 100dvh;
         }
 
+        /* Google Sites can scroll the embedded document instead of the
+           chapter-list element. Pin the drawer title to the iframe viewport
+           while the drawer is open, and reserve its space above account actions. */
+        body.sidebar-open #sidebarNav > div:first-child {
+          display: flex !important;
+          position: fixed !important;
+          top: 0 !important;
+          left: 0 !important;
+          width: min(20rem, 88vw) !important;
+          height: 3.5rem;
+          min-height: 3.5rem;
+          z-index: 60 !important;
+          flex: 0 0 3.5rem !important;
+          transform: translateZ(0);
+        }
+
+        body.sidebar-open #sidebarAccountActions {
+          margin-top: 3.5rem !important;
+        }
+
         /* Google Sites may scroll the embedded page differently from Vercel.
            Keep the app header and the drawer's stats/PDF footer available
            whenever the mobile navigation drawer is open. */
