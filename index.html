@@ -411,6 +411,32 @@
           max-height: 100vh;
           max-height: 100dvh;
         }
+
+        /* Google Sites may scroll the embedded page differently from Vercel.
+           Keep the app header and the drawer's stats/PDF footer available
+           whenever the mobile navigation drawer is open. */
+        body.sidebar-open header.no-print,
+        body.sidebar-open header.no-print.header-hidden {
+          max-height: none !important;
+          min-height: 0;
+          overflow: visible !important;
+          border-bottom-width: 1px;
+          box-shadow: inherit;
+          pointer-events: auto !important;
+        }
+
+        body.sidebar-open #sidebarFooter,
+        body.sidebar-open #sidebarFooter.sidebar-footer-hidden {
+          flex: 0 0 auto !important;
+          max-height: none !important;
+          padding-top: 0.75rem !important;
+          padding-bottom: 0.75rem !important;
+          border-top-width: 1px !important;
+          opacity: 1 !important;
+          transform: none !important;
+          overflow: visible !important;
+          pointer-events: auto !important;
+        }
       }
     </style>
     <style>
@@ -5761,6 +5787,7 @@ Antwort: A"
         if (window.matchMedia("(min-width: 1024px)").matches) {
           sidebar.classList.remove("-translate-x-full", "sidebar-shifted");
           backdrop.classList.add("hidden");
+          document.body.classList.remove("sidebar-open");
           if (header) header.classList.remove("header-hidden");
           if (sidebarFooter) sidebarFooter.classList.remove("sidebar-footer-hidden");
           return;
@@ -5777,6 +5804,7 @@ Antwort: A"
 
         sidebar.classList.toggle("-translate-x-full");
         backdrop.classList.toggle("hidden");
+        document.body.classList.toggle("sidebar-open", isOpening);
       }
 
       function toggleDarkMode() {
