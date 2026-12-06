@@ -916,7 +916,7 @@
               onclick="printCurrentChapter()"
               class="py-1.5 px-2 rounded-lg bg-brand-100 dark:bg-brand-900/50 hover:bg-brand-200 text-brand-800 dark:text-blue-200 font-semibold flex items-center justify-center gap-1 transition"
             >
-              <i class="fa-solid fa-file-pdf"></i> Aktuelles Kapitel als PDF speichern
+              <i class="fa-solid fa-file-pdf"></i> Aktuellen Bereich als PDF speichern
             </button>
           </div>
         </div>
@@ -5111,84 +5111,132 @@ Antwort: A"
 
       // ==================== SINGLE CHAPTER PDF PRINT ====================
       function printCurrentChapter() {
-        if (
-          currentViewMode !== "book" ||
-          isChapterIndexView ||
-          !currentChapterId
-        ) {
-          showToast("Bitte öffnen Sie zuerst ein einzelnes Kapitel.");
+        // Select the complete content for the currently open section. Never
+        // print only the filtered/visible subset.
+        let printMarkup = "";
+        let printTitle = "SPEKTRUM DEUTSCH A1+";
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) {
+          showToast("Der Druckbereich konnte nicht gefunden werden.");
           return;
         }
 
-        const chapter = bookData.find((ch) => ch.id === currentChapterId);
-        if (!chapter) {
-          showToast("Das aktuelle Kapitel konnte nicht gefunden werden.");
+        if (currentViewMode === "book") {
+          if (isChapterIndexView) {
+            printTitle = "Gesamtes Buch – SPEKTRUM DEUTSCH A1+";
+            printMarkup = bookData
+              .map((chapter, index) => buildChapterHTML(chapter, index > 0))
+              .join("");
+          } else {
+            const chapter = bookData.find((ch) => ch.id === currentChapterId);
+            if (!chapter) {
+              showToast("Das aktuelle Kapitel konnte nicht gefunden werden.");
+              return;
+            }
+            printTitle = (chapter.titleDe || chapter.code || "Kapitel") + " – SPEKTRUM DEUTSCH A1+";
+            printMarkup = buildChapterHTML(chapter, false);
+          }
+        } else if (currentViewMode === "appendix") {
+          const previousFilter = appendixFilter;
+          appendixFilter = "ALL";
+          renderAppendixView();
+          printMarkup = viewport.innerHTML;
+          appendixFilter = previousFilter;
+          renderAppendixView();
+          printTitle = "Gesamte Redemittel – SPEKTRUM DEUTSCH A1+";
+        } else if (currentViewMode === "dialogues") {
+          const previousFilter = dialoguesFilter;
+          dialoguesFilter = "ALL";
+          renderDialoguesView();
+          printMarkup = viewport.innerHTML;
+          dialoguesFilter = previousFilter;
+          renderDialoguesView();
+          printTitle = "Alle Dialoge – SPEKTRUM DEUTSCH A1+";
+        } else if (currentViewMode === "shortcuts") {
+          const previousTab = shortcutsTab;
+          const previousFilter = shortcutsChapterFilter;
+          shortcutsChapterFilter = "ALL";
+
+          shortcutsTab = "general";
+          renderShortcutsView();
+          const generalMarkup = viewport.innerHTML;
+
+          shortcutsTab = "chapters";
+          renderShortcutsView();
+          const chapterMarkup = viewport.innerHTML;
+
+          shortcutsTab = previousTab;
+          shortcutsChapterFilter = previousFilter;
+          renderShortcutsView();
+
+          printMarkup = `
+            <section class="space-y-5">
+              <h1 class="text-2xl font-extrabold text-purple-800">Allgemeine Lerntipps</h1>
+              ${generalMarkup}
+            </section>
+            <div class="print-page-break"></div>
+            <section class="space-y-5">
+              <h1 class="text-2xl font-extrabold text-purple-800">Kapitel-Lerntipps</h1>
+              ${chapterMarkup}
+            </section>
+          `;
+          printTitle = "Alle Lerntipps & Shortcuts – SPEKTRUM DEUTSCH A1+";
+        } else {
+          showToast("Bitte öffnen Sie zuerst das Buch, Redemittel, Dialoge oder Shortcuts.");
           return;
         }
 
-        // Keep the synchronous popup flow required by Google Sites.
+        if (!printMarkup || !printMarkup.trim()) {
+          showToast("In diesem Bereich sind keine Inhalte zum Drucken vorhanden.");
+          return;
+        }
+
+        // Open synchronously from the click to avoid popup blockers.
         let printWindow = null;
         try {
           printWindow = window.open("", "_blank");
         } catch (error) {
-          console.error("Unable to open chapter print window:", error);
+          console.error("Unable to open print window:", error);
         }
-
         if (!printWindow) {
           showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");
           return;
         }
 
-        // Render the chapter in the live page first, then inline its resolved
-        // colors so the standalone print window does not depend on Tailwind
-        // generating the custom brand classes again.
-        const chapterMarkup = buildChapterHTML(chapter, false);
+        // Resolve the current theme colors before moving the markup to the
+        // standalone print document (Tailwind may not regenerate every class).
         const colorStage = document.createElement("div");
         colorStage.style.cssText =
           "position:fixed;left:-100000px;top:0;width:1000px;visibility:hidden;pointer-events:none;z-index:-1;";
-        colorStage.innerHTML = chapterMarkup;
+        colorStage.innerHTML = printMarkup;
         document.body.appendChild(colorStage);
 
         const sourceNodes = [colorStage, ...colorStage.querySelectorAll("*")];
         const colorClone = colorStage.cloneNode(true);
         const cloneNodes = [colorClone, ...colorClone.querySelectorAll("*")];
         const colorProperties = [
-          "color",
-          "background-color",
-          "background-image",
-          "border-top-color",
-          "border-right-color",
-          "border-bottom-color",
-          "border-left-color",
-          "text-decoration-color",
-          "outline-color",
-          "fill",
-          "stroke",
+          "color", "background-color", "background-image",
+          "border-top-color", "border-right-color", "border-bottom-color",
+          "border-left-color", "text-decoration-color", "outline-color",
+          "fill", "stroke"
         ];
-
         sourceNodes.forEach((sourceNode, index) => {
           const computed = window.getComputedStyle(sourceNode);
           const targetNode = cloneNodes[index];
           colorProperties.forEach((property) => {
             const value = computed.getPropertyValue(property);
             if (!value || value === "none") return;
-            if (
-              property === "background-color" &&
-              (value === "rgba(0, 0, 0, 0)" || value === "transparent")
-            ) return;
+            if (property === "background-color" &&
+                (value === "rgba(0, 0, 0, 0)" || value === "transparent")) return;
             targetNode.style.setProperty(property, value, "important");
           });
         });
 
         const chapterHTML = colorClone.innerHTML;
         colorStage.remove();
-        const safeTitle = String(chapter.title || chapter.code || "Kapitel")
-          .replace(/[&<>"]/g, (ch) => ({
-            "&": "&amp;",
-            "<": "&lt;",
-            ">": "&gt;",
-            '"': "&quot;",
-          })[ch]);
+        const safeTitle = String(printTitle).replace(/[&<>"]/g, (ch) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
+        })[ch]);
 
         const printDocument = `<!doctype html>
 <html lang="de" dir="ltr">
@@ -5252,14 +5300,14 @@ Antwort: A"
     img { max-width: 100%; }
 
     @media print {
-      @page { margin: 14mm; }
+      @page { size: A4; margin: 14mm; }
       html, body { background: #fff !important; }
       body { padding: 0; }
       *, *::before, *::after {
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
       }
-      .no-print { display: none !important; }
+      .no-print, button { display: none !important; }
       .print-page-break { break-before: page; page-break-before: always; }
       /* Keep individual content fields intact, but allow grammar rules to flow
          consecutively instead of moving every whole rule to a fresh page. */
