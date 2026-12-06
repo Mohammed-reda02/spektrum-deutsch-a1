@@ -5619,6 +5619,15 @@ Antwort: A"
           return;
         }
 
+        // When opening the mobile drawer, restore the header and footer first.
+        // They may have been collapsed by the reader's previous scroll position.
+        const isOpening = sidebar.classList.contains("-translate-x-full");
+        if (isOpening) {
+          if (header) header.classList.remove("header-hidden");
+          if (sidebarFooter) sidebarFooter.classList.remove("sidebar-footer-hidden");
+          sidebar.classList.remove("sidebar-shifted");
+        }
+
         sidebar.classList.toggle("-translate-x-full");
         backdrop.classList.toggle("hidden");
       }
@@ -7887,6 +7896,20 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const currentY = Math.max(0, contentScroller.scrollTop || 0);
           const maxScrollY = contentScroller.scrollHeight - contentScroller.clientHeight;
           const diff = currentY - lastScrollY;
+
+          // Keep the full chrome visible while the mobile drawer is open.
+          // Otherwise a background content scroll can collapse the footer while
+          // the student is trying to use the chapter list or PDF controls.
+          if (
+            sidebarEl &&
+            !sidebarEl.classList.contains("-translate-x-full") &&
+            !window.matchMedia("(min-width: 1024px)").matches
+          ) {
+            showChrome();
+            lastScrollY = currentY;
+            ticking = false;
+            return;
+          }
 
           // Desktop mode on phones can switch the CSS viewport to >=1024px.
           // Keep the green header permanently visible in desktop layout so it
