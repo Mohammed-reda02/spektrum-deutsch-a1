@@ -4455,9 +4455,7 @@ Antwort: A"
                 : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-100"
             }">
               <span>${ch.code}</span>
-              <span class="px-1.5 py-0.5 rounded-full text-[10px] ${
-                active ? "bg-amber-400 text-slate-950" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"
-              }">${cnt}</span>
+              <span class="px-1.5 py-0.5 rounded-full text-[10px] ${active ? "bg-amber-400 text-slate-950" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"}">${cnt}</span>
             </button>
           `;
           }),
@@ -4471,7 +4469,35 @@ Antwort: A"
           <span>Alle Fragen (K1–K12)</span>
           <span class="px-1.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950">${getTotalQuizCount()}</span>
         </button>`,
-        ].join("");ereich (A1+ Grammatik & Strukturen)</span>
+        ].join("");
+
+        const activeChObj = bookData.find((c) => c.id === selectedQuizChapter);
+        let currentHeaderTitle = "";
+        if (selectedQuizChapter === "ALL") {
+          currentHeaderTitle = "Gesamtfragenbank aller Kapitel (K1 bis K12)";
+        } else if (selectedQuizChapter.startsWith("MODEL_")) {
+          const mNum = selectedQuizChapter.split("_")[1];
+          currentHeaderTitle = `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
+        } else {
+          currentHeaderTitle = `${activeChObj ? activeChObj.titleDe + (activeChObj.titleAr ? " — " + activeChObj.titleAr : "") : selectedQuizChapter}`;
+        }
+
+        const questionsToDisplay = activeQuizQuestions
+          .map((q, idx) => ({ ...q, displayIndex: idx }))
+          .filter((item) => {
+            if (!quizFilterWrongOnly) return true;
+            const uAns = userQuizAnswers[item.displayIndex];
+            return uAns !== undefined && uAns !== item.correct;
+          });
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-gradient-to-l from-brand-900 via-brand-800 to-teal-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-visible">
+            <div class="relative z-20 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs font-bold mb-2">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <span>Interaktiver Übungs- und Fragenbereich (A1+ Grammatik & Strukturen)</span>
                 </div>
                 <h2 class="text-xl sm:text-2xl font-extrabold">${currentHeaderTitle}</h2>
                 <p class="text-blue-100 text-xs sm:text-sm mt-1">Wählen Sie ein Kapitel oder einen Modelltest (1–5), oder geben Sie Ihre eigenen Fragen per Text oder JSON ein.</p>
