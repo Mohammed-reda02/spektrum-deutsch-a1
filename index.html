@@ -7863,6 +7863,16 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const maxScrollY = contentScroller.scrollHeight - contentScroller.clientHeight;
           const diff = currentY - lastScrollY;
 
+          // Desktop mode on phones can switch the CSS viewport to >=1024px.
+          // Keep the green header permanently visible in desktop layout so it
+          // cannot disappear without an accessible mobile menu/restore control.
+          if (window.matchMedia("(min-width: 1024px)").matches) {
+            showChrome();
+            lastScrollY = currentY;
+            ticking = false;
+            return;
+          }
+
           // Keep the bar visible on a page with no scroll range. Once hidden,
           // do not let the temporary range change caused by collapsing the header
           // force it to reopen and create a hide/show loop.
@@ -7878,6 +7888,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           lastScrollY = currentY;
           ticking = false;
         }
+
+        // If the browser switches between mobile and desktop view, restore
+        // the full chrome immediately when entering desktop layout.
+        window.addEventListener("resize", function () {
+          if (window.matchMedia("(min-width: 1024px)").matches) {
+            showChrome();
+            lastScrollY = Math.max(0, contentScroller.scrollTop || 0);
+          }
+        }, { passive: true });
 
         contentScroller.addEventListener(
           "scroll",
