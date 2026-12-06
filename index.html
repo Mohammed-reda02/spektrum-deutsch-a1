@@ -7832,8 +7832,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const maxScrollY = contentScroller.scrollHeight - contentScroller.clientHeight;
           const diff = currentY - lastScrollY;
 
-          // Do not hide navigation when the content cannot actually scroll.
-          if (maxScrollY <= 2 || currentY <= 20) {
+          // Keep the bar visible on a page with no scroll range. Once hidden,
+          // do not let the temporary range change caused by collapsing the header
+          // force it to reopen and create a hide/show loop.
+          if (currentY <= 20 || (maxScrollY <= 2 && !chromeHidden)) {
             showChrome();
           } else if (diff > 8 && currentY > 80) {
             hideChrome();
