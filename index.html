@@ -381,6 +381,18 @@
 
       #sidebarNav > div:not(#chapterListContainer) {
         flex: 0 0 auto;
+        flex-shrink: 0;
+      }
+
+      /* Keep the mobile drawer's green title bar pinned at the top.
+         Google Sites can scroll the embedded drawer differently from Vercel,
+         so make the header sticky even if the sidebar itself becomes the scroller. */
+      #sidebarNav > div:first-child {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        flex: 0 0 auto;
+        flex-shrink: 0;
       }
 
       #chapterListContainer {
@@ -393,6 +405,7 @@
         -webkit-overflow-scrolling: touch;
         overscroll-behavior: contain;
         scrollbar-gutter: stable;
+        position: relative;
       }
 
       #sidebarFooter {
