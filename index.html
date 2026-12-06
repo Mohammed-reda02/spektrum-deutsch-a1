@@ -444,6 +444,7 @@
       html, body {
         height: 100%;
         overflow: hidden;
+        overscroll-behavior-y: none;
       }
       body {
         margin: 0;
@@ -451,11 +452,16 @@
         display: flex;
         flex-direction: column;
         line-height: inherit;
+        overscroll-behavior-y: none;
       }
       body > header { flex: 0 0 auto; }
       #mainWorkspace { flex: 1 1 auto; min-height: 0; }
       #sidebarNav { min-height: 0; }
-      #mainContentArea { min-height: 0; }
+      #mainContentArea {
+        min-height: 0;
+        overscroll-behavior-y: none !important;
+        overflow-anchor: none;
+      }
       body > footer { flex: 0 0 auto; }
 
       ::-webkit-search-decoration {
@@ -7803,28 +7809,36 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         let lastScrollY = contentScroller.scrollTop || 0;
         let ticking = false;
         let navSaveTimer = null;
+        let chromeHidden = false;
 
         function hideChrome() {
+          if (chromeHidden) return;
+          chromeHidden = true;
           headerEl.classList.add("header-hidden");
           if (sidebarEl) sidebarEl.classList.add("sidebar-shifted");
           if (sidebarFooterEl) sidebarFooterEl.classList.add("sidebar-footer-hidden");
         }
 
         function showChrome() {
+          if (!chromeHidden) return;
+          chromeHidden = false;
           headerEl.classList.remove("header-hidden");
           if (sidebarEl) sidebarEl.classList.remove("sidebar-shifted");
           if (sidebarFooterEl) sidebarFooterEl.classList.remove("sidebar-footer-hidden");
         }
 
         function updateChromeOnScroll() {
-          const currentY = contentScroller.scrollTop || 0;
+          const currentY = Math.max(0, contentScroller.scrollTop || 0);
+          const maxScrollY = contentScroller.scrollHeight - contentScroller.clientHeight;
           const diff = currentY - lastScrollY;
 
-          if (currentY <= 20) {
+          // Do not hide navigation when the content cannot actually scroll.
+          if (maxScrollY <= 2 || currentY <= 20) {
             showChrome();
           } else if (diff > 8 && currentY > 80) {
             hideChrome();
-          } else if (diff < -8) {
+          } else if (diff < -3) {
+            // Reveal as soon as the user starts moving back toward the top.
             showChrome();
           }
 
