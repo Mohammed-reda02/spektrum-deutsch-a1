@@ -5605,6 +5605,20 @@ Antwort: A"
       function toggleSidebar() {
         const sidebar = document.getElementById("sidebarNav");
         const backdrop = document.getElementById("sidebarBackdrop");
+        const header = document.querySelector("header.no-print");
+        const sidebarFooter = document.getElementById("sidebarFooter");
+
+        // In desktop layout (including a phone's browser Desktop view), the
+        // sidebar is part of the page layout, not a dismissible drawer.
+        // Keep it visible and restore the green header if either was hidden.
+        if (window.matchMedia("(min-width: 1024px)").matches) {
+          sidebar.classList.remove("-translate-x-full", "sidebar-shifted");
+          backdrop.classList.add("hidden");
+          if (header) header.classList.remove("header-hidden");
+          if (sidebarFooter) sidebarFooter.classList.remove("sidebar-footer-hidden");
+          return;
+        }
+
         sidebar.classList.toggle("-translate-x-full");
         backdrop.classList.toggle("hidden");
       }
