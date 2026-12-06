@@ -3470,6 +3470,99 @@ Antwort: A"
         });
       }
 
+      // ==================== PRIVACY POLICY ====================
+      function renderPrivacyPolicyContent() {
+        return `
+          <div class="space-y-5 text-sm leading-8 text-slate-700 dark:text-slate-200 ar-text">
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">1. البيانات التي قد نجمعها</h2>
+              <p>قد يجمع موقع Spektrum Deutsch A1 بيانات الحساب الأساسية عند تسجيل الدخول، مثل الاسم والبريد الإلكتروني والصورة الشخصية ومعرّف الحساب المرتبط بخدمة Google.</p>
+              <p class="mt-2">وقد نعالج بيانات التعلم التي تنشئها أثناء استخدام الموقع، مثل الدروس المكتملة، وآخر درس وصلت إليه، ونتائج الاختبارات، والإجابات اللازمة لتصحيحها، والقواعد المحفوظة في المفضلة أو الإشارات المرجعية.</p>
+              <p class="mt-2">وقد تُعالج بعض المعلومات التقنية الأساسية المتعلقة بالجهاز والمتصفح وتشغيل الموقع وحمايته عند توفرها.</p>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">2. كيفية استخدام البيانات</h2>
+              <ul class="list-disc pr-6 space-y-1">
+                <li>إنشاء حسابك والتحقق من هويتك عند استخدام تسجيل الدخول.</li>
+                <li>حفظ تقدمك الدراسي ومزامنته بين أجهزتك.</li>
+                <li>حفظ نتائج الاختبارات والإشارات المرجعية والتفضيلات التعليمية.</li>
+                <li>إدارة صلاحيات الوصول ومفاتيح الدخول إذا كانت مفعّلة في الموقع.</li>
+                <li>تحسين تجربة التعلم وتشخيص المشكلات التقنية وحماية المنصة.</li>
+              </ul>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">3. تخزين البيانات وحمايتها</h2>
+              <p>يستخدم الموقع خدمات Google Firebase للمصادقة وتسجيل الدخول وحفظ بيانات التقدم الدراسي. وتُخزّن البيانات المرتبطة بحسابك في خدمات Firebase المرتبطة بالمشروع. تُتخذ إجراءات تقنية معقولة لحماية البيانات من الوصول أو التعديل غير المصرح بهما، ومع ذلك لا يمكن ضمان أمان أي خدمة إلكترونية بنسبة 100%.</p>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">4. الخدمات الخارجية</h2>
+              <p>قد يعتمد الموقع على خدمات خارجية لتشغيل وظائفه، ومنها Google Authentication وFirebase Authentication وCloud Firestore، وVercel للاستضافة إذا كان النشر يتم من خلالها. وتخضع معالجة البيانات لدى هذه الجهات لسياساتها وشروطها الخاصة:</p>
+              <ul class="list-disc pr-6 space-y-1 mt-2 de-text">
+                <li><a class="text-brand-700 dark:text-amber-400 underline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+                <li><a class="text-brand-700 dark:text-amber-400 underline" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+                <li><a class="text-brand-700 dark:text-amber-400 underline" href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel Privacy Policy</a></li>
+              </ul>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">5. مشاركة البيانات</h2>
+              <p>لا نبيع البيانات الشخصية للمستخدمين ولا نتاجر بها. ولا تتم مشاركة البيانات إلا بالقدر اللازم لتشغيل الموقع وتقديم خدماته عبر مزودي الخدمات المذكورين، أو عند وجود التزام قانوني يستوجب ذلك.</p>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">6. الاحتفاظ بالبيانات وحذفها</h2>
+              <p>نحتفظ بالبيانات ما دامت هناك حاجة إليها لتقديم خدمات الموقع وتحقيق الأغراض الموضحة في هذه السياسة، مع مراعاة الالتزامات القانونية المعمول بها. لطلب حذف الحساب أو البيانات الشخصية، يُرجى التواصل مع إدارة الموقع من خلال وسيلة التواصل الرسمية المتاحة عند توفيرها. وقد يتطلب الحذف اتخاذ إجراءات منفصلة في خدمات Google أو Firebase بحسب مكان تخزين البيانات.</p>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">7. مسؤولية المستخدم</h2>
+              <ul class="list-disc pr-6 space-y-1">
+                <li>الحفاظ على أمان حساب Google وعدم مشاركة بيانات الدخول.</li>
+                <li>استخدام الموقع للأغراض التعليمية المشروعة.</li>
+                <li>عدم محاولة الوصول إلى حسابات أو بيانات مستخدمين آخرين.</li>
+              </ul>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">8. خصوصية الطلاب</h2>
+              <p>تُستخدم البيانات المرتبطة بالتعلم في الحدود التعليمية والتشغيلية الموضحة في هذه السياسة. وإذا كان المستخدم دون السن القانوني المعمول به، فيجب مراعاة متطلبات موافقة ولي الأمر والضوابط القانونية ذات الصلة.</p>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">9. تحديث سياسة الخصوصية</h2>
+              <p>قد نحدّث هذه السياسة عند تطوير الموقع أو تغيير الخدمات المستخدمة أو المتطلبات القانونية. وسيظهر تاريخ آخر تحديث في هذه الصفحة.</p>
+              <p class="mt-2 font-bold">رقم إصدار السياسة: <bdi dir="ltr">1.0</bdi></p>
+              <p class="font-bold">تاريخ آخر تحديث: 6 ديسمبر 2026</p>
+            </section>
+            <section>
+              <h2 class="font-extrabold text-lg mb-2">10. التواصل معنا</h2>
+              <p>إذا كانت لديك أسئلة أو طلبات متعلقة ببياناتك الشخصية أو بهذه السياسة، يمكنك التواصل مع إدارة Spektrum Deutsch A1 من خلال وسيلة التواصل الرسمية التي ستُضاف إلى الموقع لاحقًا.</p>
+            </section>
+          </div>`;
+      }
+
+      function renderPrivacyPolicyPage() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.innerHTML = `
+          <div class="space-y-5">
+            <nav class="book-page rounded-2xl p-3 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3">
+              <button type="button" onclick="renderHomeView()" class="px-4 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">
+                <i class="fa-solid fa-arrow-right ml-1"></i> العودة للرئيسية
+              </button>
+              <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Privacy Policy • v1.0</span>
+            </nav>
+            <section class="max-w-4xl mx-auto book-page rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700">
+              <div class="mb-6 text-center">
+                <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-700 dark:text-amber-300 flex items-center justify-center text-2xl">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h1 class="text-2xl font-extrabold">سياسة الخصوصية</h1>
+                <p class="text-sm text-slate-500 mt-1">Spektrum Deutsch A1</p>
+                <p class="text-xs text-slate-400 mt-2">آخر تحديث: 6 ديسمبر 2026 • الإصدار 1.0</p>
+              </div>
+              ${renderPrivacyPolicyContent()}
+            </section>
+          </div>`;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      window.renderPrivacyPolicyPage = renderPrivacyPolicyPage;
+
       // ==================== HOME VIEW ====================
       function renderHomeView() {
         const viewport = document.getElementById("contentViewport");
@@ -3586,6 +3679,12 @@ Antwort: A"
               )
               .join("")}
           </div>
+          <footer class="book-page rounded-2xl border border-slate-200 dark:border-slate-700 p-5 text-center space-y-2">
+            <button type="button" onclick="renderPrivacyPolicyPage()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 hover:bg-brand-100 dark:hover:bg-slate-700 text-sm font-extrabold transition">
+              <i class="fa-solid fa-shield-halved"></i> سياسة الخصوصية
+            </button>
+            <p class="text-[11px] text-slate-400">Spektrum Deutsch A1 • Privacy Policy v1.0</p>
+          </footer>
         </div>
       `;
       }
