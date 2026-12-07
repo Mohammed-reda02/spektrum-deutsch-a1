@@ -2677,6 +2677,60 @@ html.dark #contentViewport .bg-slate-900,
 html.dark #contentViewport .bg-slate-950 {
   background: var(--bg-sidebar) !important;
 }
+
+
+/* Tailwind dark: variants use escaped class names; map neutral slate surfaces
+   to Midnight Slate while leaving semantic amber/red/green/blue states intact. */
+html.dark #contentViewport .dark\:bg-slate-700,
+html.dark #contentViewport .dark\:bg-slate-700\/70 {
+  background: #1C2735 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-slate-800,
+html.dark #contentViewport .dark\:bg-slate-800\/40,
+html.dark #contentViewport .dark\:bg-slate-800\/50,
+html.dark #contentViewport .dark\:bg-slate-800\/60,
+html.dark #contentViewport .dark\:bg-slate-800\/80 {
+  background: #141A22 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-slate-900,
+html.dark #contentViewport .dark\:bg-slate-900\/40,
+html.dark #contentViewport .dark\:bg-slate-900\/50,
+html.dark #contentViewport .dark\:bg-slate-900\/60,
+html.dark #contentViewport .dark\:bg-slate-900\/70,
+html.dark #contentViewport .dark\:bg-slate-900\/80,
+html.dark #contentViewport .dark\:bg-slate-900\/90,
+html.dark #contentViewport .dark\:bg-slate-950 {
+  background: #0E1319 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-brand-600 {
+  background: #1C355E !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-brand-900\/40,
+html.dark #contentViewport .dark\:bg-brand-900\/50 {
+  background: #1C2735 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:border-slate-600,
+html.dark #contentViewport .dark\:border-slate-700,
+html.dark #contentViewport .dark\:border-slate-700\/60,
+html.dark #contentViewport .dark\:border-slate-700\/70,
+html.dark #contentViewport .dark\:border-slate-700\/80,
+html.dark #contentViewport .dark\:border-slate-800 {
+  border-color: #212933 !important;
+}
+html.dark #contentViewport .dark\:text-slate-100,
+html.dark #contentViewport .dark\:text-slate-200,
+html.dark #contentViewport .dark\:text-slate-300 {
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:text-slate-400,
+html.dark #contentViewport .dark\:text-slate-500 {
+  color: #8A9CAE !important;
+}
 html.dark #contentViewport .text-slate-900,
 html.dark #contentViewport .text-slate-800,
 html.dark #contentViewport .text-slate-700,
