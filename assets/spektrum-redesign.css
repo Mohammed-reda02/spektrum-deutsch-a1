@@ -2980,3 +2980,39 @@ html.dark ::-webkit-scrollbar-thumb { background: var(--banner-end); }
 /* Keep the supplied highlight and accent treatment in dark mode only. */
 html.dark .dark-mode-accent,
 html.dark .highlight-tag { color: var(--brand-accent) !important; }
+
+/* Redemittel — preserve its original orange identity in LIGHT mode.
+   Scoped to this component so generic book-page/theme overrides cannot recolor it. */
+html:not(.dark) #contentViewport .chapter-redemittel-section {
+  background: var(--sp-surface, #F8F6EE) !important;
+  border-color: rgba(249, 115, 22, .30) !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-section-heading {
+  border-color: #E2E8F0 !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-section-heading > div > span {
+  background: #EA580C !important;
+  color: #FFFFFF !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-section-heading h3 {
+  color: #7C2D12 !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-section-heading > span {
+  background: #FFEDD5 !important;
+  color: #9A3412 !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-item {
+  background: rgba(255, 247, 237, .40) !important;
+  border-color: rgba(253, 186, 116, .70) !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-title,
+html:not(.dark) #contentViewport .chapter-redemittel-title.struktur-highlight {
+  color: #9A3412 !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-translation {
+  color: #334155 !important;
+}
+html:not(.dark) #contentViewport .chapter-redemittel-example {
+  color: #64748B !important;
+  border-color: #FB923C !important;
+}
