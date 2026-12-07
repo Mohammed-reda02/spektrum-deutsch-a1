@@ -39,8 +39,10 @@ html.sp-theme-changing * {
   border-color: #15803d !important;
   color: #fff !important;
   transform: scale(1.035);
-  box-shadow: 0 7px 18px rgba(21,128,61,.2);
-  z-index: 1;
+  transform-origin: center;
+  animation: a1-answer-correct-pop 280ms cubic-bezier(.2,.8,.2,1) both;
+  box-shadow: 0 7px 22px rgba(21,128,61,.3);
+  z-index: 2;
 }
 
 .quiz-option-wrong {
@@ -105,6 +107,12 @@ html.sp-theme-changing * {
 .dark .quiz-feedback-wrong { color: #fca5a5; }
 .dark .quiz-answer-feedback p { color: #cbd5e1; }
 
+@keyframes a1-answer-correct-pop {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(21,128,61,0); }
+  58% { transform: scale(1.065); box-shadow: 0 8px 24px rgba(21,128,61,.34); }
+  100% { transform: scale(1.035); box-shadow: 0 7px 22px rgba(21,128,61,.3); }
+}
+
 @keyframes a1-answer-shake {
   0%, 100% { transform: translateX(0); }
   22% { transform: translateX(-3px); }
@@ -120,6 +128,7 @@ html.sp-theme-changing * {
 
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-new(root),
+  .quiz-option-correct,
   .quiz-option-wrong,
   .quiz-answer-feedback {
     animation: none !important;
