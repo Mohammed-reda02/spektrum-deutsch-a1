@@ -1,15 +1,15 @@
 
 /* Spektrum Deutsch A2 — Editorial redesign layer */
 :root {
-  --sp-wine: #351016;
-  --sp-crimson: #A52E36;
-  --sp-coral: #E25454;
-  --sp-bright: #FF806A;
-  --sp-light: #FFB29D;
-  --sp-pink: #FFE5DE;
-  --sp-paper: #FFFAF8;
+  --sp-wine: #2E3A2F;
+  --sp-crimson: #6B7F5B;
+  --sp-coral: #C96F4F;
+  --sp-bright: #D98A6D;
+  --sp-light: #D9C9B2;
+  --sp-pink: #EEE7D9;
+  --sp-paper: #F8F6EE;
   --sp-ink: #28191B;
-  --sp-dark-bg: #1D0C11;
+  --sp-dark-bg: #172019;
   --sp-dark-surface: #2B151B;
 }
 html { scroll-behavior: smooth; }
@@ -31,7 +31,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
   width: 17.5rem !important;
   flex: 0 0 17.5rem !important;
   background: #fffdfc !important;
-  border-color: #f0dfdc !important;
+  border-color: #E8DFD1 !important;
   box-shadow: 8px 0 30px rgba(53,16,22,.045) !important;
   transition: width .28s cubic-bezier(.22,.8,.25,1), flex-basis .28s cubic-bezier(.22,.8,.25,1), transform .28s cubic-bezier(.22,.8,.25,1) !important;
 }
@@ -48,10 +48,10 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
   color:#594448; background:transparent; text-align:left; font-size:13px;
   font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
 }
-.redesign-nav-btn i { width:19px; text-align:center; color:#A52E36; font-size:15px; }
-.redesign-nav-btn:hover { background:#FFF0EC; color:var(--sp-wine); transform:translateX(2px); }
+.redesign-nav-btn i { width:19px; text-align:center; color:#6B7F5B; font-size:15px; }
+.redesign-nav-btn:hover { background:#EEE7D9; color:var(--sp-wine); transform:translateX(2px); }
 .redesign-nav-btn:focus-visible { outline:3px solid rgba(226,84,84,.35); outline-offset:2px; }
-.redesign-nav-btn.is-active { background:#FFE5DE; color:var(--sp-wine); border-color:#f4c9bd; }
+.redesign-nav-btn.is-active { background:#EEE7D9; color:var(--sp-wine); border-color:#D9C9B2; }
 .redesign-nav-btn.is-active i { color:var(--sp-crimson); }
 .redesign-nav-btn .nav-chevron { margin-left:auto; width:auto; font-size:11px; color:#a98a89; transition:transform .2s ease; }
 .redesign-nav-btn[aria-expanded="true"] .nav-chevron { transform:rotate(180deg); }
@@ -61,8 +61,8 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 .redesign-submenu .redesign-nav-btn i { font-size:13px; }
 #sidebarAccountActions {
   order: 4; margin-top:auto; padding:12px 14px !important;
-  border-top:1px solid #f0dfdc !important; border-bottom:0 !important;
-  background:#fffaf8 !important; justify-content:space-between !important;
+  border-top:1px solid #E8DFD1 !important; border-bottom:0 !important;
+  background:#F8F6EE !important; justify-content:space-between !important;
 }
 #sidebarAccountActions #loginBtn {
   background:var(--sp-wine) !important; color:#fff !important; border-radius:12px !important;
@@ -75,7 +75,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 }
 #sidebarFooter {
   order:5; max-height:110px !important; padding:12px 14px 16px !important;
-  background:#fffaf8 !important; border-color:#f0dfdc !important;
+  background:#F8F6EE !important; border-color:#E8DFD1 !important;
 }
 #sidebarFooter > div:first-child { display:none !important; }
 #sidebarFooter button {
@@ -85,7 +85,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 #sidebarFooter button:hover { background:var(--sp-crimson) !important; }
 #desktopSidebarToggle {
   width:38px; height:38px; flex:0 0 38px; display:inline-flex; align-items:center; justify-content:center;
-  border:1px solid rgba(255,178,157,.22); border-radius:12px; color:#FFE5DE;
+  border:1px solid rgba(255,178,157,.22); border-radius:12px; color:#EEE7D9;
   background:rgba(255,255,255,.08); transition:background .18s ease,transform .18s ease;
 }
 #desktopSidebarToggle:hover { background:rgba(255,255,255,.16); transform:translateY(-1px); }
@@ -111,36 +111,36 @@ body.redesign-sidebar-collapsed #sidebarNav {
 .exam-index-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px; }
 .exam-index-card {
   display:flex; align-items:center; justify-content:space-between; gap:14px;
-  width:100%; padding:18px; border:1px solid #f0dfdc; border-radius:18px;
-  background:#fffdfc; text-align:left; color:#351016;
+  width:100%; padding:18px; border:1px solid #E8DFD1; border-radius:18px;
+  background:#fffdfc; text-align:left; color:#2E3A2F;
   transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
 }
-.exam-index-card:hover { transform:translateY(-2px); border-color:#E25454; box-shadow:0 12px 28px rgba(53,16,22,.08); }
-.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px; background:#FFE5DE; color:#351016; font-size:11px; font-weight:800; }
+.exam-index-card:hover { transform:translateY(-2px); border-color:#C96F4F; box-shadow:0 12px 28px rgba(53,16,22,.08); }
+.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px; background:#EEE7D9; color:#2E3A2F; font-size:11px; font-weight:800; }
 
-.dark body { background:var(--sp-dark-bg) !important; color:#F9EDEA !important; }
-.dark header.no-print { background:#1D0C11 !important; border-color:#4B222B !important; }
+.dark body { background:var(--sp-dark-bg) !important; color:#EEE7D9 !important; }
+.dark header.no-print { background:#172019 !important; border-color:#4B222B !important; }
 .dark #sidebarNav { background:#241117 !important; border-color:#4B222B !important; }
 .dark #sidebarAccountActions, .dark #sidebarFooter { background:#241117 !important; border-color:#4B222B !important; }
 .dark .redesign-nav-btn { color:#EAD8D7; }
-.dark .redesign-nav-btn i { color:#FF806A; }
+.dark .redesign-nav-btn i { color:#D98A6D; }
 .dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active { background:#49212A; color:#fff4f0; border-color:#71313D; }
-.dark .redesign-nav-btn.is-active i { color:#FFB29D; }
-.dark #sidebarAccountActions #loginBtn { background:#A52E36 !important; color:#fff !important; }
-.dark #sidebarAccountActions #penAdminBtn { background:#49212A !important; color:#FFE5DE !important; border-color:#71313D; }
-.dark #sidebarFooter button { background:#A52E36 !important; color:white !important; }
+.dark .redesign-nav-btn.is-active i { color:#D9C9B2; }
+.dark #sidebarAccountActions #loginBtn { background:#6B7F5B !important; color:#fff !important; }
+.dark #sidebarAccountActions #penAdminBtn { background:#49212A !important; color:#EEE7D9 !important; border-color:#71313D; }
+.dark #sidebarFooter button { background:#6B7F5B !important; color:white !important; }
 .dark #contentViewport .book-page,
-.dark .book-page { background:var(--sp-dark-surface) !important; border-color:#4B222B !important; color:#F9EDEA; }
+.dark .book-page { background:var(--sp-dark-surface) !important; border-color:#4B222B !important; color:#EEE7D9; }
 .dark .bg-white, .dark .bg-slate-800 { background-color:var(--sp-dark-surface) !important; }
-.dark .bg-slate-900 { background-color:#1D0C11 !important; }
+.dark .bg-slate-900 { background-color:#172019 !important; }
 .dark .border-slate-200, .dark .border-slate-700 { border-color:#4B222B !important; }
 .dark .text-slate-900, .dark .text-slate-800 { color:#FFF2EE !important; }
 .dark .text-slate-700 { color:#EAD8D7 !important; }
 .dark .text-slate-600, .dark .text-slate-500 { color:#C6ACAA !important; }
-.dark .bg-brand-800 { background-color:#351016 !important; }
-.dark .bg-brand-700 { background-color:#A52E36 !important; }
-.dark .text-brand-800, .dark .text-brand-700 { color:#FFB29D !important; }
-.dark .border-brand-700 { border-color:#A52E36 !important; }
+.dark .bg-brand-800 { background-color:#2E3A2F !important; }
+.dark .bg-brand-700 { background-color:#6B7F5B !important; }
+.dark .text-brand-800, .dark .text-brand-700 { color:#D9C9B2 !important; }
+.dark .border-brand-700 { border-color:#6B7F5B !important; }
 
 @media (max-width:767px) {
   header.no-print button[onclick="toggleDarkMode()"] { display:none !important; }
@@ -156,7 +156,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
     transform:translateX(-50%); display:flex; align-items:center; justify-content:space-around;
     width:min(480px,calc(100vw - 24px)); min-height:64px; padding:7px;
     border:1px solid rgba(255,229,222,.18); border-radius:22px;
-    background:rgba(53,16,22,.96); color:#FFE5DE;
+    background:rgba(53,16,22,.96); color:#EEE7D9;
     box-shadow:0 14px 42px rgba(29,12,17,.28),inset 0 1px rgba(255,255,255,.08);
     backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
     transition:transform .26s cubic-bezier(.22,.8,.25,1),opacity .2s ease;
@@ -164,12 +164,12 @@ body.redesign-sidebar-collapsed #sidebarNav {
   #redesignMobileDock.dock-hidden { transform:translate(-50%,120%); opacity:0; pointer-events:none; }
   .dock-action {
     width:48px; height:48px; flex:0 0 48px; display:flex; align-items:center; justify-content:center;
-    border-radius:16px; border:0; color:#FFE5DE; background:transparent;
+    border-radius:16px; border:0; color:#EEE7D9; background:transparent;
     font-size:18px; transition:background .18s ease,color .18s ease,transform .18s ease;
   }
   .dock-action:active { transform:scale(.92); }
-  .dock-action:hover, .dock-action[aria-expanded="true"] { background:#A52E36; color:white; }
-  .dock-action.dock-active { background:#E25454; color:white; box-shadow:0 4px 12px rgba(226,84,84,.25); }
+  .dock-action:hover, .dock-action[aria-expanded="true"] { background:#6B7F5B; color:white; }
+  .dock-action.dock-active { background:#C96F4F; color:white; box-shadow:0 4px 12px rgba(226,84,84,.25); }
   #redesignMobileMenu {
     position:fixed; z-index:9989; left:50%; bottom:calc(84px + env(safe-area-inset-bottom));
     transform:translate(-50%,10px) scale(.98); width:min(340px,calc(100vw - 30px));
@@ -194,10 +194,10 @@ body.redesign-sidebar-collapsed #sidebarNav {
 
 
 /* Smooth, in-place theme transition. The page background, header, sidebar and
-   mobile dock retain the existing wine palette; reading surfaces become navy. */
+   mobile dock retain the existing Earthy Minimal palette; reading surfaces become navy. */
 :root {
-  --sp-dark-surface: #17243A;
-  --sp-dark-surface-raised: #1D2D47;
+  --sp-dark-surface: #172019;
+  --sp-dark-surface-raised: #263629;
 }
 html, body, #mainContentArea, #contentViewport,
 #contentViewport .book-page, #contentViewport .bg-white,
@@ -219,7 +219,7 @@ html, body, #mainContentArea, #contentViewport,
 .dark #contentViewport .overflow-hidden.bg-white {
   background-color: var(--sp-dark-surface) !important;
   color: #F8FAFC !important;
-  border-color: #344762 !important;
+  border-color: #405642 !important;
 }
 .dark #contentViewport .bg-slate-900,
 .dark #contentViewport .bg-slate-800\/60 {
@@ -242,12 +242,12 @@ html, body, #mainContentArea, #contentViewport,
 }
 .dark .exam-index-card {
   background: var(--sp-dark-surface);
-  border-color: #344762;
+  border-color: #405642;
   color: #F8FAFC;
 }
 .dark .exam-index-count {
   background: #2A3B58;
-  color: #FFE5DE;
+  color: #EEE7D9;
 }
 
 /* Keep the admin action in the sidebar, but show its popovers as focused,
@@ -322,7 +322,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
   --sp-bright: #C98A7F;
   --sp-light: #DDB4A8;
   --sp-pink: #E9D8D0;
-  --sp-dark-bg: #211719;
+  --sp-dark-bg: #202B22;
   --sp-dark-surface: #302528;
   --sp-dark-surface-raised: #3A2D30;
 }
@@ -334,11 +334,11 @@ body { background: #F4EFEA !important; color: #403331 !important; }
 .redesign-nav-btn:hover, .redesign-nav-btn.is-active { background: #EDE1DA; color: #3A2023; border-color: #DCC7BE; }
 .exam-index-card { background: #FAF7F3; border-color: #E5DAD2; color: #403331; }
 .exam-index-count { background: #EDE1DA; color: #56363A; }
-.dark body { background: #211719 !important; color: #F0E7E1 !important; }
+.dark body { background: #202B22 !important; color: #F0E7E1 !important; }
 .dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter { background: #291D20 !important; border-color: #49363A !important; }
 .dark .redesign-nav-btn { color: #E9DDD7; }
 .dark .redesign-nav-btn i { color: #C98A7F; }
-.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active { background: #493438; color: #FFF7F1; border-color: #65464A; }
+.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active { background: #493438; color: #F8F6EE; border-color: #65464A; }
 .dark #sidebarAccountActions #penAdminBtn { background: #493438 !important; color: #F1DFD7 !important; border-color: #65464A; }
 .dark .exam-index-card { background: #302528; border-color: #49363A; color: #F1E8E2; }
 .dark .exam-index-count { background: #493438; color: #F1DFD7; }
@@ -392,14 +392,14 @@ body { background: #F4EFEA !important; color: #403331 !important; }
 #redesignMobileMenu .redesign-section-main { color:#FFF3EE; }
 #redesignMobileMenu .redesign-nav-arrow { background:rgba(255,255,255,.08); border-color:rgba(255,230,220,.16); color:#F0DCD4; }
 #redesignMobileMenu .redesign-index-link { color:#F3E7E1; }
-#redesignMobileMenu .redesign-index-link:hover { background:#493438; border-color:#65464A; color:#FFF7F1; }
+#redesignMobileMenu .redesign-index-link:hover { background:#493438; border-color:#65464A; color:#F8F6EE; }
 #redesignMobileMenu .redesign-chapter-group:hover { border-color:#65464A; }
 #redesignMobileMenu .redesign-index-link-meta { color:#C9AAA0; }
-.dark .redesign-nav-arrow { background:#352629; border-color:#584247; color:#E8CFC7; }
+.dark .redesign-nav-arrow { background:#352629; border-color:#584247; color:#D9C9B2; }
 .dark .redesign-nav-arrow:hover, .dark .redesign-nav-arrow[aria-expanded="true"] { background:#493438; color:#FFF4EE; }
 .dark .redesign-section-submenu { border-color:#65464A; }
 .dark .redesign-index-link { color:#E9DDD7; }
-.dark .redesign-index-link:hover { background:#493438; border-color:#65464A; color:#FFF7F1; }
+.dark .redesign-index-link:hover { background:#493438; border-color:#65464A; color:#F8F6EE; }
 .dark .redesign-exam-link { background:#382A2D; border-color:#584247; color:#F4E9E3; }
 .dark .redesign-index-link-meta, .dark .redesign-index-empty { color:#C7AAA1; }
 @media (max-width:767px) {
@@ -461,7 +461,7 @@ body { background: #F4EFEA !important; color: #403331 !important; }
 #contentViewport .grammar-rule-title-ar { direction:rtl; text-align:left; unicode-bidi:plaintext; color:#171717 !important; font-weight:850; font-size:clamp(1rem,2.2vw,1.15rem); line-height:1.65; overflow-wrap:anywhere; }
 #contentViewport .grammar-rule-title-de { direction:ltr; text-align:left; unicode-bidi:isolate; color:#171717 !important; font-size:.82rem; font-weight:750; line-height:1.55; margin-top:2px; overflow-wrap:anywhere; }
 #contentViewport .grammar-rule-card .mixed-content { color:#171717 !important; }
-#contentViewport .grammar-rule-card .bg-blue-50\/70 { background-color:#FBF8F1 !important; color:#171717 !important; border-left-color:#A52E36 !important; }
+#contentViewport .grammar-rule-card .bg-blue-50\/70 { background-color:#FBF8F1 !important; color:#171717 !important; border-left-color:#6B7F5B !important; }
 #contentViewport .grammar-rule-card .text-brand-800, #contentViewport .grammar-rule-card .text-teal-700 { color:#171717 !important; }
 .dark #contentViewport .book-page, .dark #contentViewport .grammar-rule-card, .dark #contentViewport .bg-white, .dark #contentViewport .bg-slate-50 { background-color:#302528 !important; color:#F4F0ED !important; border-color:#514044 !important; }
 .dark #contentViewport .grammar-rule-title-ar, .dark #contentViewport .grammar-rule-title-de, .dark #contentViewport .grammar-rule-card .mixed-content, .dark #contentViewport .grammar-rule-card .text-slate-900, .dark #contentViewport .grammar-rule-card .text-slate-800, .dark #contentViewport .grammar-rule-card .text-slate-700, .dark #contentViewport .grammar-rule-card .text-slate-600 { color:#F4F0ED !important; }
@@ -484,14 +484,14 @@ body { background: #F4EFEA !important; color: #403331 !important; }
 #redesignMobileMenu .redesign-chapter-group {
   background:rgba(255,255,255,.07); border-color:rgba(255,230,220,.14);
 }
-#redesignMobileMenu .redesign-chapter-title { color:#FFF7F1; }
+#redesignMobileMenu .redesign-chapter-title { color:#F8F6EE; }
 #redesignMobileMenu .redesign-chapter-metric { color:#F3E7E1; }
 #redesignMobileMenu .redesign-chapter-metric i,
 #redesignMobileMenu .redesign-chapter-metric strong { color:#F0C9BC; }
 .dark .redesign-chapter-group { background:#382A2D; border-color:#584247; }
 .dark .redesign-chapter-title { color:#F4E9E3; }
 .dark .redesign-chapter-metric { color:#E9DDD7; }
-.dark .redesign-chapter-metric i, .dark .redesign-chapter-metric strong { color:#E8CFC7; }
+.dark .redesign-chapter-metric i, .dark .redesign-chapter-metric strong { color:#D9C9B2; }
 
 /* Restore reliable vertical scrolling in the content viewport, including touch devices. */
 #mainWorkspace { min-height:0 !important; }
@@ -512,34 +512,34 @@ body { background: #F4EFEA !important; color: #403331 !important; }
 
 /* Restore the original high-contrast Spektrum identity and near-black reading text. */
 :root {
-  --sp-wine:#351016;
-  --sp-crimson:#A52E36;
-  --sp-coral:#E25454;
-  --sp-bright:#FF806A;
-  --sp-light:#FFB29D;
-  --sp-pink:#FFE5DE;
+  --sp-wine:#2E3A2F;
+  --sp-crimson:#6B7F5B;
+  --sp-coral:#C96F4F;
+  --sp-bright:#D98A6D;
+  --sp-light:#D9C9B2;
+  --sp-pink:#EEE7D9;
   --sp-paper:#FFFFFF;
   --sp-ink:#171717;
-  --sp-dark-bg:#101010;
-  --sp-dark-surface:#1B1B1B;
-  --sp-dark-surface-raised:#242424;
+  --sp-dark-bg:#172019;
+  --sp-dark-surface:#202B22;
+  --sp-dark-surface-raised:#263629;
 }
 #siteLogo, #siteBadge {
   background:#FFFFFF !important;
-  color:#351016 !important;
+  color:#2E3A2F !important;
   border:1px solid rgba(53,16,22,.12) !important;
 }
-header.no-print { background:#351016 !important; border-color:#A52E36 !important; }
+header.no-print { background:#2E3A2F !important; border-color:#6B7F5B !important; }
 body { background:#FFFFFF !important; color:#171717 !important; }
 #sidebarNav { background:#FFFFFF !important; border-color:#E5E7EB !important; }
 #sidebarAccountActions, #sidebarFooter { background:#FFFFFF !important; border-color:#E5E7EB !important; }
-.redesign-nav-btn { color:#202020 !important; }
-.redesign-nav-btn i { color:#A52E36 !important; }
+.redesign-nav-btn { color:#202B22 !important; }
+.redesign-nav-btn i { color:#6B7F5B !important; }
 .redesign-nav-btn:hover, .redesign-nav-btn.is-active {
-  background:#FFE5DE !important; color:#351016 !important; border-color:#F1C9C1 !important;
+  background:#EEE7D9 !important; color:#2E3A2F !important; border-color:#D9C9B2 !important;
 }
-.redesign-index-link { color:#202020 !important; }
-.redesign-index-link:hover { background:#FFF0EC !important; color:#351016 !important; }
+.redesign-index-link { color:#202B22 !important; }
+.redesign-index-link:hover { background:#EEE7D9 !important; color:#2E3A2F !important; }
 .redesign-chapter-title, .exam-index-card { color:#171717 !important; }
 #contentViewport .book-page,
 #contentViewport .grammar-rule-card,
@@ -559,27 +559,27 @@ body { background:#FFFFFF !important; color:#171717 !important; }
 #contentViewport .text-brand-800 { color:#8F2630; }
 
 /* Dark mode stays genuinely dark, with the original wine/red accents. */
-.dark body { background:#101010 !important; color:#F5F5F5 !important; }
-.dark header.no-print { background:#171012 !important; border-color:#492027 !important; }
-.dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:#351016 !important; }
+.dark body { background:#172019 !important; color:#F5F5F5 !important; }
+.dark header.no-print { background:#172019 !important; border-color:#492027 !important; }
+.dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:#2E3A2F !important; }
 .dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
-  background:#181818 !important; border-color:#333333 !important;
+  background:#172019 !important; border-color:#333333 !important;
 }
 .dark .redesign-nav-btn { color:#F0F0F0 !important; }
-.dark .redesign-nav-btn i { color:#FF806A !important; }
+.dark .redesign-nav-btn i { color:#D98A6D !important; }
 .dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
-  background:#3A171D !important; color:#FFFFFF !important; border-color:#64232D !important;
+  background:#3A171D !important; color:#FFFFFF !important; border-color:#2E3A2F !important;
 }
 .dark .redesign-index-link { color:#F0F0F0 !important; }
 .dark .redesign-index-link:hover,
-.dark .redesign-chapter-title { background:#3A171D !important; color:#FFFFFF !important; border-color:#64232D !important; }
+.dark .redesign-chapter-title { background:#3A171D !important; color:#FFFFFF !important; border-color:#2E3A2F !important; }
 .dark #contentViewport .book-page,
 .dark #contentViewport .grammar-rule-card,
 .dark #contentViewport .bg-white,
 .dark #contentViewport .bg-slate-50,
 .dark #contentViewport .bg-slate-100,
 .dark #contentViewport .bg-slate-800 {
-  background:#1B1B1B !important; color:#F5F5F5 !important; border-color:#383838 !important;
+  background:#202B22 !important; color:#F5F5F5 !important; border-color:#383838 !important;
 }
 .dark #contentViewport .text-slate-900,
 .dark #contentViewport .text-slate-800,
@@ -589,7 +589,7 @@ body { background:#FFFFFF !important; color:#171717 !important; }
 .dark #contentViewport .grammar-rule-title-de {
   color:#F5F5F5 !important;
 }
-.dark .exam-index-card { background:#1B1B1B !important; color:#F5F5F5 !important; border-color:#383838 !important; }
+.dark .exam-index-card { background:#202B22 !important; color:#F5F5F5 !important; border-color:#383838 !important; }
 
 
 /* Restore scrolling for the redesigned lesson/exam navigation lists.
@@ -647,8 +647,8 @@ body { background:#FFFFFF !important; color:#171717 !important; }
    Keep the panel backgrounds intact instead of turning them into pale cards. */
 #redesignSidebarNav .redesign-chapter-title,
 #redesignMobileMenu .redesign-chapter-title {
-  background:#351016 !important;
-  border-color:#A52E36 !important;
+  background:#2E3A2F !important;
+  border-color:#6B7F5B !important;
   color:#FFFFFF !important;
 }
 #redesignSidebarNav .redesign-chapter-title .redesign-index-link-title,
@@ -659,16 +659,16 @@ body { background:#FFFFFF !important; color:#171717 !important; }
 }
 #redesignSidebarNav .redesign-chapter-title:hover,
 #redesignMobileMenu .redesign-chapter-title:hover {
-  background:#A52E36 !important;
-  border-color:#E25454 !important;
+  background:#6B7F5B !important;
+  border-color:#C96F4F !important;
   color:#FFFFFF !important;
 }
 
-/* The home/dashboard hero keeps its original dark wine-to-red gradient.
+/* The home/dashboard hero keeps its original dark forest-to-sage gradient.
    White text is applied without recoloring the surrounding lesson cards. */
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:linear-gradient(105deg,#351016 0%,#A52E36 58%,#E25454 100%) !important;
-  border-color:#A52E36 !important;
+  background:linear-gradient(105deg,#2E3A2F 0%,#6B7F5B 58%,#C96F4F 100%) !important;
+  border-color:#6B7F5B !important;
   color:#FFFFFF !important;
 }
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
@@ -683,18 +683,18 @@ body { background:#FFFFFF !important; color:#171717 !important; }
    One coherent palette for navigation, cards and reading UI.
    ========================================================= */
 :root {
-  --sp-wine: #351016;
-  --sp-crimson: #A52E36;
-  --sp-coral: #E25454;
-  --sp-bright: #FF806A;
-  --sp-light: #FFB29D;
-  --sp-pink: #FFE5DE;
-  --sp-paper: #FFFAF8;
+  --sp-wine: #2E3A2F;
+  --sp-crimson: #6B7F5B;
+  --sp-coral: #C96F4F;
+  --sp-bright: #D98A6D;
+  --sp-light: #D9C9B2;
+  --sp-pink: #EEE7D9;
+  --sp-paper: #F8F6EE;
   --sp-ink: #171717;
-  --sp-dark-bg: #101010;
-  --sp-dark-surface: #1B1B1B;
-  --sp-dark-surface-raised: #242424;
-  --sp-border: #F0DFDC;
+  --sp-dark-bg: #172019;
+  --sp-dark-surface: #202B22;
+  --sp-dark-surface-raised: #263629;
+  --sp-border: #E8DFD1;
   --sp-muted: #725B5D;
 }
 
@@ -727,7 +727,7 @@ header.no-print {
 .redesign-nav-btn:hover, .redesign-nav-btn.is-active {
   background:var(--sp-pink) !important;
   color:var(--sp-wine) !important;
-  border-color:#F1C9C1 !important;
+  border-color:#D9C9B2 !important;
 }
 .redesign-nav-btn.is-active i { color:var(--sp-crimson) !important; }
 .redesign-nav-arrow {
@@ -742,8 +742,8 @@ header.no-print {
 .redesign-section-submenu { border-color:#E8B9AD !important; }
 .redesign-index-link { color:#292020 !important; }
 .redesign-index-link:hover {
-  background:#FFF0EC !important;
-  border-color:#F1C9C1 !important;
+  background:#EEE7D9 !important;
+  border-color:#D9C9B2 !important;
   color:var(--sp-wine) !important;
 }
 .redesign-index-link-main > i { color:var(--sp-crimson) !important; }
@@ -767,7 +767,7 @@ header.no-print {
   border-color:var(--sp-crimson) !important;
 }
 
-/* Home hero: a single, consistent dark-wine surface. */
+/* Home hero: a single, consistent deep-forest surface. */
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
   background:var(--sp-wine) !important;
   background-image:none !important;
@@ -780,7 +780,7 @@ header.no-print {
   color:#FFFFFF !important;
 }
 
-/* Dashboard cards and exam cards: neutral surfaces, wine/coral accents only. */
+/* Dashboard cards and exam cards: neutral surfaces, forest/terracotta accents only. */
 #contentViewport .book-page,
 #contentViewport .bg-white,
 #contentViewport .bg-slate-50,
@@ -807,13 +807,13 @@ header.no-print {
 }
 .redesign-chapter-metric {
   background:#FFFFFF !important;
-  border-color:#F0DFDC !important;
+  border-color:#E8DFD1 !important;
   color:#514143 !important;
 }
 .redesign-chapter-metric i,
 .redesign-chapter-metric strong { color:var(--sp-crimson) !important; }
 
-/* Mobile navigation uses the same dark-wine identity. */
+/* Mobile navigation uses the same deep-forest identity. */
 #redesignMobileDock {
   background:rgba(53,16,22,.97) !important;
   border-color:rgba(255,229,222,.2) !important;
@@ -842,25 +842,25 @@ header.no-print {
   color:#FFFFFF !important;
 }
 
-/* Dark mode: true charcoal surfaces with the same wine/coral accents. */
-.dark body { background:#101010 !important; color:#F5F5F5 !important; }
-.dark header.no-print { background:#171012 !important; border-color:#492027 !important; }
+/* Dark mode: true charcoal surfaces with the same forest/terracotta accents. */
+.dark body { background:#172019 !important; color:#F5F5F5 !important; }
+.dark header.no-print { background:#172019 !important; border-color:#492027 !important; }
 .dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:var(--sp-wine) !important; }
 .dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
-  background:#181818 !important; border-color:#333333 !important;
+  background:#172019 !important; border-color:#333333 !important;
 }
 .dark .redesign-nav-btn { color:#F2EEEE !important; }
 .dark .redesign-nav-btn i { color:var(--sp-bright) !important; }
 .dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
-  background:#3A171D !important; color:#FFFFFF !important; border-color:#64232D !important;
+  background:#3A171D !important; color:#FFFFFF !important; border-color:#2E3A2F !important;
 }
 .dark .redesign-nav-arrow {
-  background:#211719 !important; border-color:#492027 !important; color:var(--sp-light) !important;
+  background:#202B22 !important; border-color:#492027 !important; color:var(--sp-light) !important;
 }
 .dark .redesign-nav-arrow:hover, .dark .redesign-nav-arrow[aria-expanded="true"] {
   background:#3A171D !important; color:#FFFFFF !important;
 }
-.dark .redesign-section-submenu { border-color:#64232D !important; }
+.dark .redesign-section-submenu { border-color:#2E3A2F !important; }
 .dark .redesign-index-link { color:#F2EEEE !important; }
 .dark .redesign-index-link:hover { background:#3A171D !important; color:#FFFFFF !important; }
 .dark #redesignSidebarNav .redesign-chapter-title,
@@ -876,7 +876,7 @@ header.no-print {
 .dark #contentViewport .bg-slate-100,
 .dark #contentViewport .bg-slate-800,
 .dark .exam-index-card {
-  background:#1B1B1B !important;
+  background:#202B22 !important;
   color:#F5F5F5 !important;
   border-color:#383838 !important;
 }
@@ -888,7 +888,7 @@ header.no-print {
 .dark #contentViewport .text-slate-400 { color:#EAEAEA !important; }
 .dark .exam-index-count,
 .dark .redesign-chapter-metric {
-  background:#2A171B !important;
+  background:#263629 !important;
   border-color:#54232B !important;
   color:#FFFFFF !important;
 }
@@ -961,7 +961,7 @@ header.no-print {
 #contentViewport .text-orange-800,
 #contentViewport .text-purple-800 { color:var(--sp-wine) !important; }
 .dark #contentViewport .bg-orange-100,
-.dark #contentViewport .bg-purple-100 { background:#2A171B !important; }
+.dark #contentViewport .bg-purple-100 { background:#263629 !important; }
 .dark #contentViewport .text-orange-800,
 .dark #contentViewport .text-purple-800 { color:var(--sp-light) !important; }
 #contentViewport.sp-search-enter > :first-child {
@@ -1085,14 +1085,14 @@ header.no-print {
     gap:9px !important;
     margin:8px 2px 2px !important;
     padding:8px 10px 5px !important;
-    color:#FFB29D !important;
+    color:#D9C9B2 !important;
     font-size:11px !important;
     font-weight:900 !important;
     letter-spacing:.04em !important;
     border-bottom:1px solid rgba(255,229,222,.18) !important;
   }
   #redesignMobileMenu .redesign-mobile-group-title i {
-    color:#FF806A !important;
+    color:#D98A6D !important;
     width:16px !important;
     text-align:center !important;
   }
@@ -1125,47 +1125,47 @@ header.no-print {
     font-weight:800 !important;
   }
   #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-meta {
-    color:#FFB29D !important;
+    color:#D9C9B2 !important;
     font-size:10px !important;
   }
   #redesignMobileMenu .redesign-mobile-direct-link:active,
   #redesignMobileMenu .redesign-mobile-direct-link:hover {
     background:#542027 !important;
-    border-color:#A52E36 !important;
+    border-color:#6B7F5B !important;
   }
 }
 
 
 /* Original Spektrum A2 palette restored from the original main branch. */
 :root {
-  --sp-wine: #73332A;
-  --sp-crimson: #8F4338;
-  --sp-coral: #A85548;
+  --sp-wine: #465B45;
+  --sp-crimson: #465B45;
+  --sp-coral: #6B7F5B;
   --sp-bright: #B96B5B;
   --sp-light: #F0C7A5;
-  --sp-pink: #F5E6E3;
+  --sp-pink: #EEE7D9;
   --sp-paper: #FAF7F6;
   --sp-ink: #1E293B;
   --sp-dark-bg: #0F172A;
   --sp-dark-surface: #1E293B;
-  --sp-dark-surface-raised: #27364B;
+  --sp-dark-surface-raised: #263629;
 }
 body { background:#FAF7F6 !important; color:#1E293B !important; }
 header.no-print {
-  background:#73332A !important;
-  border-color:#8F4338 !important;
+  background:#465B45 !important;
+  border-color:#465B45 !important;
   box-shadow:0 8px 28px rgba(84,35,28,.14) !important;
 }
-#siteLogo { background:#F59E0B !important; color:#0F172A !important; }
-#siteBadge { background:#0D9488 !important; }
+#siteLogo { background:#C96F4F !important; color:#0F172A !important; }
+#siteBadge { background:#6B7F5B !important; }
 #globalSearchInput {
   background:rgba(84,35,28,.78) !important;
-  border-color:#A85548 !important;
+  border-color:#6B7F5B !important;
 }
-header #themeIcon { color:#FCD34D !important; }
+header #themeIcon { color:#D9C9B2 !important; }
 #desktopSidebarToggle {
   border-color:rgba(255,255,255,.22) !important;
-  color:#FCD34D !important;
+  color:#D9C9B2 !important;
   background:rgba(255,255,255,.08) !important;
 }
 #desktopSidebarToggle:hover { background:rgba(255,255,255,.16) !important; }
@@ -1179,46 +1179,46 @@ header #themeIcon { color:#FCD34D !important; }
   border-color:#E2E8F0 !important;
 }
 .redesign-nav-btn { color:#334155 !important; }
-.redesign-nav-btn i { color:#8F4338 !important; }
+.redesign-nav-btn i { color:#465B45 !important; }
 .redesign-nav-btn:hover,
 .redesign-nav-btn.is-active {
-  background:#F5E6E3 !important;
+  background:#EEE7D9 !important;
   color:#54231C !important;
-  border-color:#E8C9C3 !important;
+  border-color:#D9C9B2 !important;
 }
-.redesign-nav-btn.is-active i { color:#007A3D !important; }
+.redesign-nav-btn.is-active i { color:#465B45 !important; }
 .redesign-nav-arrow {
-  background:#F5E6E3 !important;
-  border-color:#E8C9C3 !important;
-  color:#73332A !important;
+  background:#EEE7D9 !important;
+  border-color:#D9C9B2 !important;
+  color:#465B45 !important;
 }
-.redesign-section-submenu { border-left-color:#A85548 !important; }
+.redesign-section-submenu { border-left-color:#6B7F5B !important; }
 .redesign-index-link { color:#334155 !important; }
 .redesign-index-link:hover {
-  background:#F5E6E3 !important;
-  border-color:#E8C9C3 !important;
+  background:#EEE7D9 !important;
+  border-color:#D9C9B2 !important;
   color:#54231C !important;
 }
-.redesign-index-link-main > i { color:#007A3D !important; }
+.redesign-index-link-main > i { color:#465B45 !important; }
 .redesign-index-link-meta { color:#64748B !important; }
 .redesign-chapter-title {
-  background:#73332A !important;
-  border-color:#8F4338 !important;
+  background:#465B45 !important;
+  border-color:#465B45 !important;
   color:#FFFFFF !important;
 }
 .redesign-chapter-title .redesign-index-link-title,
 .redesign-chapter-title .redesign-index-link-main > i { color:#FFFFFF !important; }
 .redesign-chapter-title:hover {
-  background:#8F4338 !important;
-  border-color:#A85548 !important;
+  background:#465B45 !important;
+  border-color:#6B7F5B !important;
 }
 .redesign-chapter-metric {
   background:#ECFDF5 !important;
   border-color:#A7F3D0 !important;
-  color:#065F46 !important;
+  color:#465B45 !important;
 }
-.redesign-chapter-metric i { color:#007A3D !important; }
-.redesign-chapter-metric strong { color:#065F46 !important; }
+.redesign-chapter-metric i { color:#465B45 !important; }
+.redesign-chapter-metric strong { color:#465B45 !important; }
 #contentViewport .book-page {
   background:#FFFFFF !important;
   border-color:#E2E8F0 !important;
@@ -1245,7 +1245,7 @@ header #themeIcon { color:#FCD34D !important; }
 }
 .dark .redesign-nav-btn.is-active i { color:#34D399 !important; }
 .dark .redesign-nav-arrow {
-  background:#27364B !important;
+  background:#263629 !important;
   border-color:#475569 !important;
   color:#E2E8F0 !important;
 }
@@ -1260,7 +1260,7 @@ header #themeIcon { color:#FCD34D !important; }
 .dark .redesign-index-link-meta { color:#94A3B8 !important; }
 .dark .redesign-chapter-title {
   background:#54231C !important;
-  border-color:#8F4338 !important;
+  border-color:#465B45 !important;
   color:#FFFFFF !important;
 }
 .dark .redesign-chapter-metric {
@@ -1316,26 +1316,26 @@ header #themeIcon { color:#FCD34D !important; }
 }
 
 /* Restore the original grammar heading colors from the main branch.
-   Arabic rule title: brand-800 (#73332A).
-   German rule title: Tailwind teal-700 (#0F766E).
+   Arabic rule title: brand-800 (#465B45).
+   German rule title: Tailwind teal-700 (#6B7F5B).
    Keep the original dark-mode amber/teal colors as well. */
 #contentViewport .grammar-rule-card .grammar-rule-title-ar {
-  color: #73332A !important;
+  color: #465B45 !important;
 }
 #contentViewport .grammar-rule-card .grammar-rule-title-de {
-  color: #0F766E !important;
+  color: #6B7F5B !important;
 }
 #contentViewport .grammar-rule-card .grammar-rule-title-group > span {
-  background-color: #0D9488 !important;
+  background-color: #6B7F5B !important;
 }
 .dark #contentViewport .grammar-rule-card .grammar-rule-title-ar {
-  color: #FBBF24 !important;
+  color: #C96F4F !important;
 }
 .dark #contentViewport .grammar-rule-card .grammar-rule-title-de {
   color: #2DD4BF !important;
 }
 .dark #contentViewport .grammar-rule-card .grammar-rule-title-group > span {
-  background-color: #0D9488 !important;
+  background-color: #6B7F5B !important;
 }
 
 
@@ -1343,20 +1343,20 @@ header #themeIcon { color:#FCD34D !important; }
    Keep body copy dark/readable, but do not flatten semantic heading colors. */
 #contentViewport .grammar-rule-card .grammar-rule-title-ar,
 #contentViewport .grammar-rule-card .text-brand-800 {
-  color: #73332A !important;
+  color: #465B45 !important;
 }
 #contentViewport .grammar-rule-card .grammar-rule-title-de,
 #contentViewport .grammar-rule-card .text-teal-700 {
-  color: #0F766E !important;
+  color: #6B7F5B !important;
 }
 #contentViewport .grammar-rule-card .text-brand-700 {
-  color: #8F4338 !important;
+  color: #465B45 !important;
 }
 #contentViewport .grammar-rule-card .text-teal-800 {
   color: #115E59 !important;
 }
 #contentViewport .grammar-rule-card .grammar-explanation-label {
-  color: #0F766E !important;
+  color: #6B7F5B !important;
 }
 #contentViewport .grammar-rule-card .grammar-rule-title-ar {
   direction: rtl;
@@ -1383,12 +1383,12 @@ header #themeIcon { color:#FCD34D !important; }
   unicode-bidi: isolate;
   font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif !important;
 }
-#contentViewport .grammar-rule-card .sb-tok-1 { color: #8F4338 !important; font-weight: 800; }
-#contentViewport .grammar-rule-card .sb-tok-2 { color: #0F766E !important; font-weight: 800; }
+#contentViewport .grammar-rule-card .sb-tok-1 { color: #465B45 !important; font-weight: 800; }
+#contentViewport .grammar-rule-card .sb-tok-2 { color: #6B7F5B !important; font-weight: 800; }
 #contentViewport .grammar-rule-card .sb-tok-3 { color: #2563EB !important; font-weight: 800; }
 #contentViewport .grammar-rule-card .sb-tok-4 { color: #7C3AED !important; font-weight: 800; }
 .dark #contentViewport .grammar-rule-card .grammar-rule-title-ar,
-.dark #contentViewport .grammar-rule-card .text-brand-800 { color: #FBBF24 !important; }
+.dark #contentViewport .grammar-rule-card .text-brand-800 { color: #C96F4F !important; }
 .dark #contentViewport .grammar-rule-card .grammar-rule-title-de,
 .dark #contentViewport .grammar-rule-card .text-teal-700,
 .dark #contentViewport .grammar-rule-card .grammar-explanation-label { color: #2DD4BF !important; }
@@ -1402,20 +1402,20 @@ header #themeIcon { color:#FCD34D !important; }
 
 /* Balanced identity palette: wine remains primary; muted green is a restrained accent. */
 :root {
-  --sp-accent-green: #397565;
+  --sp-accent-green: #6B7F5B;
   --sp-accent-green-soft: #E8F1ED;
   --sp-accent-green-border: #B9D2C8;
 }
 
 /* Header brand blocks: remove the amber/teal clash and use a crisp wine treatment. */
 header.no-print #siteLogo {
-  background: #73332A !important;
+  background: #465B45 !important;
   color: #FFFFFF !important;
   border: 1.5px solid rgba(255,255,255,.92) !important;
   box-shadow: 0 0 0 1px rgba(255,255,255,.10), 0 3px 10px rgba(0,0,0,.16) !important;
 }
 header.no-print #siteBadge {
-  background: #73332A !important;
+  background: #465B45 !important;
   color: #FFFFFF !important;
   border: 1px solid rgba(255,255,255,.88) !important;
   border-radius: 7px !important;
@@ -1435,7 +1435,7 @@ header.no-print #siteBadge {
 .redesign-nav-btn.is-active {
   background: var(--sp-accent-green-soft) !important;
   border-color: var(--sp-accent-green-border) !important;
-  color: #294E44 !important;
+  color: #465B45 !important;
 }
 .redesign-nav-btn:hover i,
 .redesign-nav-btn.is-active i {
@@ -1443,7 +1443,7 @@ header.no-print #siteBadge {
 }
 .redesign-index-link:hover {
   background: var(--sp-accent-green-soft) !important;
-  color: #294E44 !important;
+  color: #465B45 !important;
 }
 .redesign-nav-arrow:hover,
 .redesign-nav-arrow[aria-expanded="true"] {
@@ -1466,14 +1466,14 @@ header.no-print #siteBadge {
   color: #FFFFFF !important;
 }
 .dock-action.dock-active {
-  background: #2F6657 !important;
+  background: #465B45 !important;
   color: #FFFFFF !important;
 }
 
 /* Dark mode: retain readable white lettering and soften the green accent. */
 .dark header.no-print #siteLogo,
 .dark header.no-print #siteBadge {
-  background: #73332A !important;
+  background: #465B45 !important;
   color: #FFFFFF !important;
   border-color: rgba(255,255,255,.92) !important;
 }
@@ -1501,7 +1501,7 @@ header.no-print #siteBadge {
 .dark .dock-action:hover,
 .dark .dock-action[aria-expanded="true"],
 .dark .dock-action.dock-active {
-  background: #397565 !important;
+  background: #6B7F5B !important;
   color: #FFFFFF !important;
 }
 
@@ -1565,29 +1565,29 @@ header.no-print #siteBadge {
 
 /* ==========================================================
    SPEKTRUM PREMIUM PALETTE — unified desktop + mobile
-   Light: burgundy / forest emerald / warm ivory
-   Dark: soft burgundy / sage emerald / wine charcoal
+   Light: forest green / forest emerald / warm ivory
+   Dark: soft forest green / sage emerald / wine charcoal
    ========================================================== */
 :root {
-  /* Light mode: warm ivory, premium burgundy, olive and sage. */
-  --sp-primary: #5E1D24;
-  --sp-secondary: #3D4A3E;
-  --sp-accent: #6B8E7B;
-  --sp-premium: #C5A059;
+  /* Light mode: warm ivory, premium forest green, olive and sage. */
+  --sp-primary: #2E3A2F;
+  --sp-secondary: #465B45;
+  --sp-accent: #6B7F5B;
+  --sp-premium: #D9C9B2;
   --sp-page: #FDFBF7;
   --sp-surface: #F5F0EB;
   --sp-text: #1C241E;
-  --sp-primary-soft: #F1E5E3;
+  --sp-primary-soft: #EEE7D9;
   --sp-secondary-soft: #E9EEE9;
   --sp-accent-soft: #EAF0EC;
   --sp-border: #D9DED8;
 
-  /* Dark mode: deep wine-charcoal with softened burgundy and sage. */
+  /* Dark mode: deep deep forest with softened forest green and sage. */
   --sp-dark-primary: #A84854;
-  --sp-dark-secondary: #7AA38E;
-  --sp-dark-accent: #7AA38E;
-  --sp-dark-premium: #C5A059;
-  --sp-dark-page: #140A0C;
+  --sp-dark-secondary: #6B7F5B;
+  --sp-dark-accent: #6B7F5B;
+  --sp-dark-premium: #D9C9B2;
+  --sp-dark-page: #172019;
   --sp-dark-surface: #221216;
   --sp-dark-text: #F5F0EB;
   --sp-dark-primary-soft: #3B2025;
@@ -1595,15 +1595,15 @@ header.no-print #siteBadge {
   --sp-dark-accent-soft: #293D33;
   --sp-dark-border: #493238;
 
-  --sp-wine: #5E1D24;
-  --sp-crimson: #5E1D24;
+  --sp-wine: #2E3A2F;
+  --sp-crimson: #2E3A2F;
   --sp-coral: #A84854;
   --sp-bright: #A84854;
   --sp-light: #E6C9C7;
-  --sp-pink: #F1E5E3;
+  --sp-pink: #EEE7D9;
   --sp-paper: #FDFBF7;
   --sp-ink: #1C241E;
-  --sp-dark-bg: #140A0C;
+  --sp-dark-bg: #172019;
 }
 html, body { background:var(--sp-page) !important; color:var(--sp-text) !important; }
 body { background-color:var(--sp-page) !important; color:var(--sp-text) !important; }
@@ -1989,7 +1989,7 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
   }
 }
 
-/* Heading gradient follows the active theme instead of remaining wine-red. */
+/* Heading gradient follows the active theme instead of remaining forest-green. */
 #contentViewport .sp-gradient-heading {
   display: inline-block;
   background-image: linear-gradient(105deg, var(--sp-primary), var(--sp-secondary));
@@ -2053,7 +2053,7 @@ header.no-print button[onclick="toggleSidebar()"] {
   color:#F4EDEB !important;
 }
 
-/* Lesson title card: vivid wine-red to fresh green gradient. */
+/* Lesson title card: vivid forest-green to fresh green gradient. */
 #contentViewport .book-page.lesson-hero {
   background-color:#B82F3B !important;
   background-image:linear-gradient(
@@ -2074,9 +2074,9 @@ header.no-print button[onclick="toggleSidebar()"] {
   padding:.35rem .8rem;
 }
 #contentViewport .lesson-hero .lesson-title-de {
-  color:#FFF8F0 !important;
+  color:#F8F6EE !important;
   background:none !important;
-  -webkit-text-fill-color:#FFF8F0 !important;
+  -webkit-text-fill-color:#F8F6EE !important;
 }
 #contentViewport .lesson-hero .lesson-title-ar {
   color:#FFE9DF !important;
@@ -2096,8 +2096,8 @@ header.no-print button[onclick="toggleSidebar()"] {
   border-color:rgba(255,255,255,.2);
 }
 .dark #contentViewport .lesson-hero .lesson-title-de {
-  color:#FFF8F0 !important;
-  -webkit-text-fill-color:#FFF8F0 !important;
+  color:#F8F6EE !important;
+  -webkit-text-fill-color:#F8F6EE !important;
 }
 .dark #contentViewport .lesson-hero .lesson-title-ar {
   color:#FFE9DF !important;
@@ -2120,7 +2120,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 .dark .redesign-chapter-group { background:transparent !important; }
 
 
-/* Premium palette refinement: sage for interaction, champagne gold for
+/* Premium palette refinement: sage for interaction, sand for
    exceptional highlights, and the specified ivory/wine surfaces in both modes. */
 .redesign-nav-btn:hover,
 .redesign-nav-btn.is-active,
@@ -2257,7 +2257,7 @@ header.no-print #visitCounterBadge i {
   color: #FFFFFF !important;
 }
 
-/* The header menu control is highlighted with the selected champagne gold. */
+/* The header menu control is highlighted with the selected sand. */
 header.no-print button[onclick="toggleSidebar()"] {
   background: var(--sp-premium) !important;
   border-color: var(--sp-premium) !important;
@@ -2269,14 +2269,14 @@ header.no-print button[onclick="toggleSidebar()"] i {
 .dark header.no-print button[onclick="toggleSidebar()"] {
   background: var(--sp-dark-premium) !important;
   border-color: var(--sp-dark-premium) !important;
-  color: #211719 !important;
+  color: #202B22 !important;
 }
 .dark header.no-print button[onclick="toggleSidebar()"] i {
-  color: #211719 !important;
+  color: #202B22 !important;
 }
 
 
-/* Header brand mark and course badge: champagne gold with burgundy text. */
+/* Header brand mark and course badge: sand with forest green text. */
 header.no-print #siteLogo {
   background: var(--sp-premium) !important;
   color: var(--sp-primary) !important;
@@ -2291,7 +2291,7 @@ header.no-print #siteBadge {
 .dark header.no-print #siteLogo,
 .dark header.no-print #siteBadge {
   background: var(--sp-dark-premium) !important;
-  color: #211719 !important;
+  color: #202B22 !important;
   border-color: var(--sp-dark-premium) !important;
 }
 
@@ -2347,7 +2347,7 @@ header.no-print #siteBadge {
   box-shadow: none !important;
 }
 
-/* Softer burgundy chapter-title chips in light mode only. */
+/* Softer forest green chapter-title chips in light mode only. */
 #redesignSidebarNav .redesign-chapter-title,
 #redesignMobileMenu .redesign-chapter-title,
 .redesign-chapter-title {
@@ -2393,17 +2393,17 @@ header.no-print #siteBadge {
 /* User-requested finishing touches: use the site's champagne-gold palette
    for the edit action and keep the visit counter visible on small screens. */
 #sidebarAccountActions #penAdminBtn {
-  background: var(--sp-premium, #C5A059) !important;
-  color: var(--sp-primary, #5E1D24) !important;
-  border: 1px solid var(--sp-premium, #C5A059) !important;
+  background: var(--sp-premium, #D9C9B2) !important;
+  color: var(--sp-primary, #2E3A2F) !important;
+  border: 1px solid var(--sp-premium, #D9C9B2) !important;
 }
 #sidebarAccountActions #penAdminBtn:hover {
   filter: brightness(1.07);
 }
 .dark #sidebarAccountActions #penAdminBtn {
-  background: var(--sp-dark-premium, #C5A059) !important;
-  color: #211719 !important;
-  border-color: var(--sp-dark-premium, #C5A059) !important;
+  background: var(--sp-dark-premium, #D9C9B2) !important;
+  color: #202B22 !important;
+  border-color: var(--sp-dark-premium, #D9C9B2) !important;
 }
 @media (max-width: 767px) {
   #visitCounterBadge { display: flex !important; }
@@ -2437,7 +2437,7 @@ header.no-print #siteBadge {
   min-width: 0;
   padding: .9rem 1rem;
   border: 1px solid #E8E0D5;
-  border-right: 4px solid #A52E36;
+  border-right: 4px solid #6B7F5B;
   border-radius: .85rem;
   background: #FBF8F1;
   color: #171717;
@@ -2452,7 +2452,7 @@ header.no-print #siteBadge {
 .dark #contentViewport .grammar-explanation-card {
   background: #302528 !important;
   border-color: #514044 !important;
-  border-right-color: #C5A059 !important;
+  border-right-color: #D9C9B2 !important;
   color: #F4F0ED !important;
 }
 .dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
@@ -2525,7 +2525,7 @@ header.no-print #siteBadge {
   .grammar-explanation-card {
     background: #FBF8F1 !important;
     border: 1px solid #E8E0D5 !important;
-    border-right: 4px solid #A52E36 !important;
+    border-right: 4px solid #6B7F5B !important;
     color: #171717 !important;
   }
   .book-page,
@@ -2594,18 +2594,18 @@ header.no-print #siteBadge {
 /* Explanation: its own muted-green surface, clearly different from Grammatikregel. */
 #contentViewport .grammar-explanation-card {
   background: #EAF3EF !important;
-  color: #203A32 !important;
+  color: #465B45 !important;
   border: 1px solid #B9D2C8 !important;
-  border-right: 5px solid #397565 !important;
+  border-right: 5px solid #6B7F5B !important;
 }
 #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  color: #286251 !important;
+  color: #465B45 !important;
 }
 .dark #contentViewport .grammar-explanation-card {
   background: #202F2B !important;
   color: #E5F1EC !important;
-  border-color: #45685D !important;
-  border-right-color: #78A996 !important;
+  border-color: #6B7F5B !important;
+  border-right-color: #6B7F5B !important;
 }
 .dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
   color: #A9D5C4 !important;
@@ -2615,7 +2615,7 @@ header.no-print #siteBadge {
 #contentViewport .satzbau-card {
   background: #EEF2FA !important;
   border-color: #C8D3E6 !important;
-  color: #26364D !important;
+  color: #263629 !important;
 }
 .dark #contentViewport .satzbau-card {
   background: #252E3D !important;
@@ -2634,14 +2634,14 @@ header.no-print #siteBadge {
   white-space: nowrap;
 }
 #contentViewport .satzbau-card .satzbau-example-token.sb-tok-1 {
-  color: #8F4338 !important;
-  background: #F8EAE7;
-  border-color: #8F4338;
+  color: #465B45 !important;
+  background: #EEE7D9;
+  border-color: #465B45;
 }
 #contentViewport .satzbau-card .satzbau-example-token.sb-tok-2 {
-  color: #0F766E !important;
+  color: #6B7F5B !important;
   background: #E5F2EE;
-  border-color: #0F766E;
+  border-color: #6B7F5B;
 }
 #contentViewport .satzbau-card .satzbau-example-token.sb-tok-3 {
   color: #2563EB !important;
