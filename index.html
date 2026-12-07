@@ -3838,7 +3838,7 @@ Antwort: A"
                 (ex) => `
           <div class="print-keep-together my-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 p-3.5 border border-slate-200/80 dark:border-slate-700/80">
             <div class="de-text font-bold text-slate-900 dark:text-white text-sm sm:text-base border-l-4 border-brand-600 pl-3 py-0.5">${ex.de}</div>
-            <div class="ar-text text-slate-600 dark:text-slate-300 text-xs sm:text-sm border-r-2 border-teal-500 pr-3 mt-2">${ex.ar}</div>
+            <div class="mixed-content text-slate-600 dark:text-slate-300 text-xs sm:text-sm border-r-2 border-teal-500 pr-3 mt-2" dir="rtl" lang="ar">${renderMixedDirection(ex.ar || "")}</div>
           </div>
         `,
               )
@@ -4033,8 +4033,8 @@ Antwort: A"
                   <div class="chapter-redemittel-title struktur-highlight text-sm sm:text-base">${st.de}</div>
                   ${PROGRESS_APP.renderBookmarkBtn(`struct:${ch.id}:${sIdx}`, { type: "structure", chapterId: ch.id, code: ch.code, title: st.de, subtitle: st.ar || "" }, true)}
                 </div>
-                <div class="chapter-redemittel-translation text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200 mt-1">Übersetzung & Verwendung: <span class="font-normal">${st.ar}</span></div>
-                ${st.ex ? `<div class="chapter-redemittel-example mt-1.5 text-xs text-slate-500 dark:text-slate-400 border-r-2 border-orange-400 pr-2.5">${st.ex}</div>` : ""}
+                <div class="chapter-redemittel-translation text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200 mt-1"><span dir="ltr">Übersetzung & Verwendung:</span> <span class="font-normal mixed-content inline-block" dir="rtl" lang="ar">${renderMixedDirection(st.ar || "")}</span></div>
+                ${st.ex ? `<div class="chapter-redemittel-example mixed-content mt-1.5 text-xs text-slate-500 dark:text-slate-400 border-r-2 border-orange-400 pr-2.5" dir="rtl" lang="ar">${renderMixedDirection(st.ex)}</div>` : ""}
               </div>
             `,
               )
