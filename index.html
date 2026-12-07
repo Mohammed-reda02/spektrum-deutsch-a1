@@ -4983,7 +4983,13 @@ Antwort: A"
         }
       }
 
-      function answerQuizQuestion(qIndex, optIndex) {
+      function answerQuizQuestion(qIndex, optIndex, event) {
+        // Keep answer clicks local to the option; do not let parent click handlers
+        // trigger navigation or replay the full-page entrance transition.
+        if (event) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
         const question = activeQuizQuestions[qIndex];
         if (!question || userQuizAnswers[qIndex] !== undefined) return;
 
@@ -5378,7 +5384,7 @@ Antwort: A"
                         return `
                         <button
                           data-quiz-option="${oIdx}" data-quiz-question="${qIdx}"
-                          onclick="answerQuizQuestion(${qIdx}, ${oIdx})"
+                          onclick="answerQuizQuestion(${qIdx}, ${oIdx}, event)"
                           class="p-3 rounded-xl border-2 text-left transition flex items-center gap-2.5 text-sm font-semibold ${btnStyle}"
                         >
                           ${iconHtml}
