@@ -3608,3 +3608,85 @@ header #themeIcon { color: #D9C9B2 !important; }
   color: var(--sp-hero-title) !important;
 }
 
+
+
+/* =========================================================
+   DARK MODE — final banner override (A1+)
+   Explicitly outranks legacy hard-coded banner gradients.
+   Covers Home Hero (chapter-hero), Kapitel Banner and Lesson Banner.
+   ========================================================= */
+html.dark {
+  --sp-hero-start: #172019;
+  --sp-hero-mid: #263629;
+  --sp-hero-end: #405642;
+  --sp-hero-title: #F5F2E9;
+  --sp-hero-subtitle: #E8E5D9;
+  --sp-hero-muted: #C5D0BB;
+  --sp-hero-chip-bg: rgba(232,229,217,.09);
+  --sp-hero-chip-border: rgba(197,208,187,.25);
+  --sp-hero-button-bg: #A8B99A;
+  --sp-hero-button-text: #172019;
+  --sp-hero-button-hover: #BDCCB0;
+  --sp-hero-border: rgba(197,208,187,.2);
+  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+}
+
+/* Use the html.dark ancestor because the theme toggle applies .dark to <html>.
+   The .book-page compound selector deliberately beats older banner rules. */
+html.dark #contentViewport .book-page.chapter-hero,
+html.dark #contentViewport .book-page.lesson-hero,
+html.dark #contentViewport .book-page.home-hero,
+html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background-color: var(--sp-hero-start) !important;
+  background-image: linear-gradient(
+    112deg,
+    var(--sp-hero-start) 0%,
+    var(--sp-hero-mid) 54%,
+    var(--sp-hero-end) 100%
+  ) !important;
+  color: var(--sp-hero-title) !important;
+  border: 1px solid var(--sp-hero-border) !important;
+  box-shadow: var(--sp-hero-shadow) !important;
+}
+
+/* Main titles must stay ivory; supporting copy uses muted sage. */
+html.dark #contentViewport .book-page.chapter-hero h1,
+html.dark #contentViewport .book-page.chapter-hero h2,
+html.dark #contentViewport .book-page.lesson-hero h1,
+html.dark #contentViewport .book-page.lesson-hero h2,
+html.dark #contentViewport .book-page.home-hero h1,
+html.dark #contentViewport .book-page.home-hero h2 {
+  color: var(--sp-hero-title) !important;
+  -webkit-text-fill-color: var(--sp-hero-title) !important;
+  background: transparent !important;
+}
+html.dark #contentViewport .book-page.chapter-hero p,
+html.dark #contentViewport .book-page.lesson-hero p,
+html.dark #contentViewport .book-page.home-hero p,
+html.dark #contentViewport .book-page.chapter-hero .chapter-title-ar,
+html.dark #contentViewport .book-page.lesson-hero .lesson-title-ar {
+  color: var(--sp-hero-subtitle) !important;
+  -webkit-text-fill-color: var(--sp-hero-subtitle) !important;
+}
+
+/* Metadata pills and curriculum details. */
+html.dark #contentViewport .book-page.chapter-hero .chapter-curriculum,
+html.dark #contentViewport .book-page.lesson-hero .lesson-hero-kicker,
+html.dark #contentViewport .book-page.lesson-hero .chapter-curriculum,
+html.dark #contentViewport .book-page.chapter-hero span[class*="rounded-full"],
+html.dark #contentViewport .book-page.lesson-hero span[class*="rounded-full"] {
+  background: var(--sp-hero-chip-bg) !important;
+  border-color: var(--sp-hero-chip-border) !important;
+  color: var(--sp-hero-title) !important;
+}
+
+/* Lesson actions. */
+html.dark #contentViewport .book-page.lesson-hero button {
+  background: var(--sp-hero-button-bg) !important;
+  color: var(--sp-hero-button-text) !important;
+  border-color: var(--sp-hero-chip-border) !important;
+}
+html.dark #contentViewport .book-page.lesson-hero button:hover {
+  background: var(--sp-hero-button-hover) !important;
+  color: var(--sp-hero-button-text) !important;
+}
