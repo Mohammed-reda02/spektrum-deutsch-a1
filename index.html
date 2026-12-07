@@ -937,6 +937,110 @@
       .dark #redesignMobileMenu .redesign-nav-btn { color: var(--midnight-text) !important; }
       .dark #redesignMobileMenu .redesign-nav-btn:hover { background: var(--midnight-brand-tertiary) !important; }
     </style>
+
+    <!-- FINAL THEME OVERRIDE: keep the requested Earthy Minimal palette
+         above all legacy inline Midnight / Wine theme declarations. -->
+    <style id="spektrum-earthy-final-theme">
+      :root {
+        --sp-hero-start: #2E3A2F;
+        --sp-hero-mid: #465B45;
+        --sp-hero-end: #6B7F5B;
+        --sp-hero-title: #FFFDF7;
+        --sp-hero-subtitle: #F0EEE5;
+        --sp-hero-muted: #E0E5D8;
+        --sp-hero-chip-bg: rgba(255,253,247,.13);
+        --sp-hero-chip-border: rgba(255,253,247,.28);
+        --sp-hero-button-bg: #D9C9B2;
+        --sp-hero-button-text: #2E3A2F;
+        --sp-hero-button-hover: #E8DCCB;
+        --sp-hero-border: rgba(46,58,47,.22);
+        --sp-hero-shadow: 0 8px 24px rgba(26,38,28,.16);
+      }
+      html.dark,
+      .dark {
+        --sp-hero-start: #172019;
+        --sp-hero-mid: #263629;
+        --sp-hero-end: #405642;
+        --sp-hero-title: #F5F2E9;
+        --sp-hero-subtitle: #E8E5D9;
+        --sp-hero-muted: #C5D0BB;
+        --sp-hero-chip-bg: rgba(232,229,217,.09);
+        --sp-hero-chip-border: rgba(197,208,187,.25);
+        --sp-hero-button-bg: #A8B99A;
+        --sp-hero-button-text: #172019;
+        --sp-hero-button-hover: #BDCCB0;
+        --sp-hero-border: rgba(197,208,187,.2);
+        --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+      }
+
+      /* Main theme surfaces */
+      body { background: #F8F6EE !important; color: #2E3A2F !important; }
+      html.dark body, .dark body {
+        background: #172019 !important;
+        color: #F2F1E9 !important;
+      }
+      #sidebarNav, #sidebarAccountActions, #sidebarFooter {
+        background: #FFFDF7 !important;
+        border-color: #D9C9B2 !important;
+      }
+      html.dark #sidebarNav, html.dark #sidebarAccountActions,
+      html.dark #sidebarFooter, .dark #sidebarNav,
+      .dark #sidebarAccountActions, .dark #sidebarFooter {
+        background: #202B22 !important;
+        border-color: #405044 !important;
+      }
+      header.no-print {
+        background: #2E3A2F !important;
+        border-color: #6B7F5B !important;
+      }
+      html.dark header.no-print, .dark header.no-print {
+        background: #172019 !important;
+        border-color: #405044 !important;
+      }
+
+      /* All major top-of-view banners, independent of their old Tailwind gradient. */
+      #contentViewport .chapter-hero,
+      #contentViewport .lesson-hero,
+      #contentViewport > .space-y-6 > div[class*="bg-gradient"],
+      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] {
+        background-color: var(--sp-hero-start) !important;
+        background-image: linear-gradient(112deg,
+          var(--sp-hero-start) 0%, var(--sp-hero-mid) 54%,
+          var(--sp-hero-end) 100%) !important;
+        color: var(--sp-hero-title) !important;
+        border: 1px solid var(--sp-hero-border) !important;
+        box-shadow: var(--sp-hero-shadow) !important;
+      }
+      #contentViewport .chapter-hero *,
+      #contentViewport .lesson-hero *,
+      #contentViewport > .space-y-6 > div[class*="bg-gradient"] *,
+      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] * {
+        color: var(--sp-hero-title) !important;
+      }
+      #contentViewport .chapter-hero p,
+      #contentViewport .lesson-hero p,
+      #contentViewport > .space-y-6 > div[class*="bg-gradient"] p,
+      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] p {
+        color: var(--sp-hero-subtitle) !important;
+      }
+      #contentViewport .lesson-hero-kicker,
+      #contentViewport .chapter-curriculum,
+      #contentViewport > .space-y-6 > div[class*="bg-gradient"] span[class*="rounded-full"],
+      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] span[class*="rounded-full"] {
+        background-color: var(--sp-hero-chip-bg) !important;
+        border-color: var(--sp-hero-chip-border) !important;
+        color: var(--sp-hero-title) !important;
+      }
+      #contentViewport .lesson-hero button {
+        background: var(--sp-hero-button-bg) !important;
+        color: var(--sp-hero-button-text) !important;
+        border-color: var(--sp-hero-chip-border) !important;
+      }
+      #contentViewport .lesson-hero button:hover {
+        background: var(--sp-hero-button-hover) !important;
+        color: var(--sp-hero-button-text) !important;
+      }
+    </style>
   </head>
 
   <body>
