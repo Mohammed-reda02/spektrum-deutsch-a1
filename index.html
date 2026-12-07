@@ -5724,13 +5724,15 @@ Antwort: A"
       #printContent .print-lesson-cover .lesson-hero-kicker { font-size: 9pt !important; }
       #printContent .print-lesson-cover .chapter-curriculum { font-size: 9pt !important; }
 
-      /* Rule cards blend into the white page; their content remains grouped. */
-      #printContent .grammar-rule-card,
-      #printContent .grammar-rule-card .grammatikregel-box {
-        background: #FFFFFF !important;
+      /* Remove the tinted page/card backdrop in print while preserving
+         the original Grammatikregel box background from the live site. */
+      #printContent .grammar-rule-card {
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
         color: #171717 !important;
+        box-shadow: none !important;
       }
-      #printContent .grammar-rule-card { box-shadow: none !important; }
       #printContent .grammar-rule-card .grammatikregel-box {
         border-color: #D9D5C9 !important;
         border-left-color: #163832 !important;
@@ -5934,11 +5936,6 @@ Antwort: A"
       }
 
       @media print {
-        .grammatikregel-box {
-          background: #ffffff !important;
-          background-color: #ffffff !important;
-          background-image: none !important;
-        }
         #mainContentArea table,
         #singleChapterPrintRoot table {
           direction: ltr !important;
