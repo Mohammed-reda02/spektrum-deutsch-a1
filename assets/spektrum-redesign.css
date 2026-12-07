@@ -1585,7 +1585,6 @@ html:not(.dark) #redesignSidebarNav .redesign-chapter-title,
 html:not(.dark) #redesignMobileMenu .redesign-chapter-title {
   border: 1px solid var(--sp-primary) !important;
 }
-html:not(.dark) .redesign-chapter-metric,
 html:not(.dark) .redesign-chapter-group,
 html:not(.dark) .redesign-exam-link,
 html:not(.dark) .exam-index-card {
@@ -1694,9 +1693,10 @@ html:not(.dark) #redesignMobileMenu .redesign-chapter-title * {
   color: #FFFFFF !important;
 }
 html:not(.dark) .redesign-chapter-metric {
-  background: var(--sp-soft) !important;
+  background: transparent !important;
   color: var(--sp-primary) !important;
-  border-color: var(--sp-accent) !important;
+  border: 0 !important;
+  box-shadow: none !important;
 }
 html:not(.dark) .redesign-chapter-metric strong {
   color: var(--sp-primary) !important;
@@ -2263,7 +2263,12 @@ html.dark #redesignSidebarNav .redesign-chapter-title *,
 html.dark #redesignMobileMenu .redesign-chapter-title * {
   color: var(--text-main) !important;
 }
-html.dark .redesign-chapter-metric,
+html.dark .redesign-chapter-metric {
+  background: transparent !important;
+  color: var(--brand-accent) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
 html.dark .exam-index-count {
   background: var(--banner-end) !important;
   color: var(--brand-accent) !important;
@@ -2330,12 +2335,11 @@ html.dark .struktur-highlight {
   text-decoration-color: #FB923C !important;
 }
 
-/* Navigation chapter metrics: keep counts on the native navigation surface. */
-html:not(.dark) #redesignSidebarNav .redesign-chapter-metric,
-html:not(.dark) #redesignMobileMenu .redesign-chapter-metric,
-html.dark #redesignSidebarNav .redesign-chapter-metric,
-html.dark #redesignMobileMenu .redesign-chapter-metric {
+/* Canonical navigation metrics: text/icons sit directly on the native surface in both themes. */
+.redesign-chapter-metric {
   background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
   border: 0 !important;
   box-shadow: none !important;
   outline: 0 !important;
