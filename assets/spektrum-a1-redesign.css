@@ -699,3 +699,75 @@ header.no-print > div > div.flex.items-center.gap-2 {
   #visitCounterBadge { display:none !important; }
   #globalSearchContainer { flex:1 1 0%; min-width:0; max-width:none; }
 }
+
+
+/* Remove the redundant "Menü / X" sidebar strip at every breakpoint. */
+#sidebarNav > div:first-child,
+body.sidebar-open #sidebarNav > div:first-child { display:none !important; }
+
+/* Keep Arabic as the paragraph direction and isolate embedded German runs as LTR. */
+#mainContentArea .mixed-content {
+  direction:rtl !important; text-align:right !important; unicode-bidi:isolate !important;
+  overflow-wrap:anywhere; line-height:1.95;
+}
+#mainContentArea .mixed-content bdi,
+#mainContentArea .mixed-content .mixed-ltr {
+  direction:ltr !important; unicode-bidi:isolate !important; display:inline-block;
+  text-align:left; white-space:normal;
+}
+#mainContentArea .mixed-content strong,
+#mainContentArea .mixed-content em { unicode-bidi:isolate; }
+
+/* German rule title is primary; Arabic translation is smaller and contrasting. */
+#mainContentArea .a1-rule-title-de {
+  color:#D4AF37 !important; font-size:clamp(1.12rem,2.2vw,1.35rem); letter-spacing:-.015em;
+}
+#mainContentArea .a1-rule-title-ar { color:#B42332 !important; line-height:1.65; }
+.dark #mainContentArea .a1-rule-title-de { color:#E5C158 !important; }
+.dark #mainContentArea .a1-rule-title-ar { color:#FF858B !important; }
+
+/* Distinct surfaces for the explanation blocks. */
+#mainContentArea .a1-rule-de-explanation {
+  background:#EFF6FF; color:#1E3A5F; border:1px solid #BFDBFE; border-left:5px solid #3B82F6;
+}
+#mainContentArea .a1-rule-de-explanation > span { color:#1D4ED8; }
+#mainContentArea .a1-rule-ar-explanation {
+  background:#FFF7ED; color:#713F12; border:1px solid #FED7AA;
+  border-right:5px solid #F97316; border-radius:14px; padding:14px;
+}
+#mainContentArea .a1-rule-ar-label { color:#C2410C; }
+.dark #mainContentArea .a1-rule-de-explanation {
+  background:#172B45; color:#DBEAFE; border-color:#31577F; border-left-color:#60A5FA;
+}
+.dark #mainContentArea .a1-rule-de-explanation > span { color:#93C5FD; }
+.dark #mainContentArea .a1-rule-ar-explanation {
+  background:#3A2518; color:#FFEDD5; border-color:#8A4B25; border-right-color:#FB923C;
+}
+.dark #mainContentArea .a1-rule-ar-label { color:#FDBA74; }
+
+/* Satzbau panel and four matching token colors: red, green, yellow, blue. */
+#mainContentArea .a1-satzbau-panel { background:#EFF6FF; border:1px solid #BFDBFE; }
+#mainContentArea .a1-satzbau-label { color:#1D4ED8 !important; }
+.dark #mainContentArea .a1-satzbau-panel { background:#172B45; border-color:#31577F; }
+.dark #mainContentArea .a1-satzbau-label { color:#93C5FD !important; }
+#mainContentArea .sb-tok-1,
+#mainContentArea .sb-tok-2,
+#mainContentArea .sb-tok-3,
+#mainContentArea .sb-tok-4 {
+  display:inline-flex; align-items:center; padding:4px 9px; border:1px solid transparent;
+  border-radius:9px; font-weight:800; line-height:1.55; white-space:normal;
+}
+#mainContentArea .sb-tok-1 { color:#991B1B; background:#FEE2E2; border-color:#FCA5A5; }
+#mainContentArea .sb-tok-2 { color:#166534; background:#DCFCE7; border-color:#86EFAC; }
+#mainContentArea .sb-tok-3 { color:#854D0E; background:#FEF9C3; border-color:#FDE047; }
+#mainContentArea .sb-tok-4 { color:#1E40AF; background:#DBEAFE; border-color:#93C5FD; }
+.dark #mainContentArea .sb-tok-1 { color:#FECACA; background:#541D24; border-color:#9F343D; }
+.dark #mainContentArea .sb-tok-2 { color:#BBF7D0; background:#123D2A; border-color:#26734B; }
+.dark #mainContentArea .sb-tok-3 { color:#FEF08A; background:#493B12; border-color:#8A6D1C; }
+.dark #mainContentArea .sb-tok-4 { color:#BFDBFE; background:#1E3A66; border-color:#315FA0; }
+@media print {
+  #mainContentArea .sb-tok-1,#mainContentArea .sb-tok-2,
+  #mainContentArea .sb-tok-3,#mainContentArea .sb-tok-4 {
+    print-color-adjust:exact !important; -webkit-print-color-adjust:exact !important;
+  }
+}

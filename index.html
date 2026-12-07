@@ -427,24 +427,14 @@
           max-height: 100dvh;
         }
 
-        /* Google Sites can scroll the embedded document instead of the
-           chapter-list element. Pin the drawer title to the iframe viewport
-           while the drawer is open, and reserve its space above account actions. */
+        /* Remove the redundant green "Menü / X" title strip at all breakpoints. */
+        #sidebarNav > div:first-child,
         body.sidebar-open #sidebarNav > div:first-child {
-          display: flex !important;
-          position: fixed !important;
-          top: 0 !important;
-          left: 0 !important;
-          width: min(20rem, 88vw) !important;
-          height: 3.5rem;
-          min-height: 3.5rem;
-          z-index: 60 !important;
-          flex: 0 0 3.5rem !important;
-          transform: translateZ(0);
+          display: none !important;
         }
 
         body.sidebar-open #sidebarAccountActions {
-          margin-top: 3.5rem !important;
+          margin-top: 0 !important;
         }
 
         /* Google Sites may scroll the embedded page differently from Vercel.
@@ -3811,6 +3801,13 @@ Antwort: A"
 
         const rulesHTML = (ch.rules || [])
           .map((rule, rIdx) => {
+            const arabicTitleRaw = String(rule.titleAr || "");
+            const phoneticsTitle = "الأصوات المركبة ومجموعة الحروف الخاصة";
+            const arabicRuleTitle =
+              arabicTitleRaw.includes(phoneticsTitle) &&
+              arabicTitleRaw.indexOf("النطق") > arabicTitleRaw.indexOf(phoneticsTitle)
+                ? "النطق: " + phoneticsTitle
+                : arabicTitleRaw;
             const tableHTML = rule.table
               ? `
           <div class="my-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
@@ -3852,9 +3849,9 @@ Antwort: A"
             <div class="grammar-rule-heading flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
               <div class="flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
-                <div>
-                  <h3 class="font-extrabold text-base sm:text-lg text-brand-800 dark:text-amber-400">${rule.titleAr}</h3>
-                  <div class="de-text text-xs sm:text-sm font-bold text-teal-700 dark:text-teal-400">${rule.titleDe}</div>
+                <div class="min-w-0">
+                  <h3 class="a1-rule-title-de de-text font-extrabold text-lg sm:text-xl leading-snug">${rule.titleDe || arabicRuleTitle}</h3>
+                  ${arabicRuleTitle ? `<div class="a1-rule-title-ar ar-text text-xs sm:text-sm font-bold mt-1">${arabicRuleTitle}</div>` : ""}
                 </div>
               </div>
               ${PROGRESS_APP.renderBookmarkBtn(`rule:${ch.id}:${rIdx}`, { type: "rule", chapterId: ch.id, code: ch.code, title: rule.titleDe || rule.titleAr, subtitle: rule.titleAr || "" })}
@@ -3863,16 +3860,16 @@ Antwort: A"
             ${
               rule.deExplanation
                 ? `
-              <div class="print-keep-together p-3.5 rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border-l-4 border-brand-700 de-text text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-medium">
-                <span class="font-extrabold text-brand-800 dark:text-blue-400 block mb-1"><i class="fa-solid fa-circle-info mr-1"></i>Grammatikregel (Deutsch):</span>
+              <div class="a1-rule-de-explanation print-keep-together p-3.5 rounded-xl de-text text-xs sm:text-sm font-medium">
+                <span class="font-extrabold block mb-1"><i class="fa-solid fa-circle-info mr-1"></i>Grammatikregel (Deutsch):</span>
                 ${rule.deExplanation}
               </div>
             `
                 : ""
             }
 
-            <div class="print-keep-together mixed-content text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-200 whitespace-pre-line" dir="rtl" lang="ar">
-              <strong class="text-teal-700 dark:text-teal-400 block mb-1"><i class="fa-solid fa-lightbulb mr-1"></i>Erklärung:</strong>
+            <div class="a1-rule-ar-explanation print-keep-together mixed-content text-sm sm:text-base leading-relaxed whitespace-pre-line" dir="rtl" lang="ar">
+              <strong class="a1-rule-ar-label block mb-1"><i class="fa-solid fa-lightbulb mr-1"></i>Erklärung:</strong>
               ${renderMixedDirection(rule.arExplanation)}
             </div>
 
@@ -3929,9 +3926,9 @@ Antwort: A"
                         : defaultDemo;
 
                     return `
-    <div class="print-keep-together p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 space-y-3">
+    <div class="a1-satzbau-panel print-keep-together p-4 rounded-xl space-y-3">
       <div class="de-text text-xs sm:text-sm">
-        <span class="font-extrabold text-brand-700 dark:text-amber-400 uppercase tracking-wider"><i class="fa-solid fa-sitemap mr-1.5"></i>Satzbau (Satzstruktur): </span>
+        <span class="a1-satzbau-label font-extrabold uppercase tracking-wider"><i class="fa-solid fa-sitemap mr-1.5"></i>Satzbau (Satzstruktur): </span>
         <span class="font-mono font-bold text-slate-900 dark:text-white">${rule.satzbau}</span>
       </div>
       <div class="pt-3 border-t border-slate-200 dark:border-slate-700 space-y-2.5">
