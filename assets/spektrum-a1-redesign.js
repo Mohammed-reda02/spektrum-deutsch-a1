@@ -137,82 +137,133 @@
     }
   }
 
-  function installSidebarAccordions() {
-    const sidebar = byId("sidebarNav");
-    const originalGrid = sidebar?.querySelector(".grid.grid-cols-2");
-    if (!originalGrid || originalGrid.dataset.a1AccordionReady) return;
-    originalGrid.dataset.a1AccordionReady = "1";
 
-    const groups = [
-      { title: "التعلّم والمحتوى", icon: "fa-book-open", ids: ["modeBookBtn", "modeAppendixBtn", "modeDialoguesBtn", "modeShortcutsBtn"], open: true },
-      { title: "الاختبارات والتقدّم", icon: "fa-clipboard-check", ids: ["modeQuizBtn", "modeProgressBtn"], open: false }
-    ];
-    const root = document.createElement("div");
-    root.className = "a1-nav-accordion-root";
-    groups.forEach((group, index) => {
-      const section = document.createElement("section");
-      section.className = "a1-nav-accordion";
-      const panelId = "a1-nav-panel-" + index;
-      const trigger = document.createElement("button");
-      trigger.type = "button";
-      trigger.className = "a1-nav-accordion-trigger";
-      trigger.setAttribute("aria-expanded", String(group.open));
-      trigger.setAttribute("aria-controls", panelId);
-      trigger.innerHTML = '<span class="a1-nav-accordion-label"><i class="fa-solid ' + group.icon + '"></i><span>' + group.title + '</span></span><i class="fa-solid fa-chevron-down a1-nav-chevron"></i>';
-      const panel = document.createElement("div");
-      panel.id = panelId;
-      panel.className = "a1-nav-accordion-panel";
-      panel.hidden = !group.open;
-      group.ids.forEach((id) => {
-        const button = byId(id);
-        if (button) panel.appendChild(button);
-      });
-      trigger.addEventListener("click", () => {
-        const expanded = trigger.getAttribute("aria-expanded") === "true";
-        trigger.setAttribute("aria-expanded", String(!expanded));
-        panel.hidden = expanded;
-      });
-      section.append(trigger, panel);
-      root.appendChild(section);
+  function navButton(label, icon, action) {
+    const b=document.createElement("button"); b.type="button"; b.className="redesign-nav-btn";
+    b.innerHTML='<i class="fa-solid '+icon+'" aria-hidden="true"></i><span>'+label+'</span>';
+    b.addEventListener("click",action); return b;
+  }
+  function closeGuestSidebar() {
+    if(!window.matchMedia("(max-width: 1023px)").matches) return;
+    const s=byId("sidebarNav");
+    if(s&&!s.classList.contains("-translate-x-full")&&typeof window.toggleSidebar==="function") window.toggleSidebar();
+  }
+  function closeMenus() {
+    document.querySelectorAll(".redesign-section-submenu").forEach(s=>{
+      s.hidden=true; s.style.removeProperty("display");
+      s.closest(".redesign-section-group")?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
+        .forEach(b=>b.setAttribute("aria-expanded","false"));
     });
-    originalGrid.replaceWith(root);
   }
-
-  function enhanceChapterIndex() {
-    const container = byId("chapterListContainer");
-    if (!container || container.querySelector(":scope > .a1-chapter-index")) return;
-    const items = Array.from(container.children);
-    if (!items.length) return;
-    const details = document.createElement("details");
-    details.className = "a1-chapter-index";
-    details.open = true;
-    const summary = document.createElement("summary");
-    const title = typeof currentViewMode !== "undefined" && currentViewMode === "quiz" ? "فهرس الاختبارات" : "فهرس الفصول";
-    summary.innerHTML = '<span><i class="fa-solid fa-list-ol"></i> ' + title + '</span><span class="a1-chapter-count">' + items.length + '</span>';
-    const panel = document.createElement("div");
-    panel.className = "a1-chapter-index-list";
-    items.forEach((item) => panel.appendChild(item));
-    details.append(summary, panel);
-    container.replaceChildren(details);
+  function go(mode) {
+    if(typeof window.switchViewMode==="function") window.switchViewMode(mode);
+    closeMenus(); closeGuestSidebar();
   }
-
-  function installChapterIndexEnhancement() {
-    const original = window.renderSidebarChapters;
-    if (typeof original !== "function" || original.__a1IndexWrapped) return;
-    const wrapped = function (...args) {
-      const result = original.apply(this, args);
-      enhanceChapterIndex();
-      return result;
+  function getChapters() { return typeof bookData!=="undefined"&&Array.isArray(bookData)?bookData:[]; }
+  function chapterTitle(ch) { return String(ch.titleDe||ch.code||"Kapitel").replace(/^Kapitel\s*\d+\s*:?\s*/i,"").trim(); }
+  function makeIndexButton(label,meta,icon,action,extra="") {
+    const b=document.createElement("button"); b.type="button"; b.className="redesign-index-link "+extra;
+    const lead=document.createElement("span"); lead.className="redesign-index-link-main";
+    const glyph=document.createElement("i"); glyph.className="fa-solid "+icon;
+    const wrap=document.createElement("span"); wrap.className="redesign-index-link-text";
+    const title=document.createElement("span"); title.className="redesign-index-link-title"; title.textContent=label;
+    wrap.appendChild(title);
+    if(meta){const m=document.createElement("span");m.className="redesign-index-link-meta";m.textContent=meta;wrap.appendChild(m);}
+    lead.append(glyph,wrap); b.appendChild(lead); b.addEventListener("click",action); return b;
+  }
+  function buildLessonIndex(sub) {
+    sub.replaceChildren();
+    getChapters().forEach(ch=>{
+      const card=document.createElement("section"); card.className="redesign-chapter-group";
+      card.appendChild(makeIndexButton(String(ch.code||"")+" · "+chapterTitle(ch),"","fa-book-open",()=>{
+        if(typeof window.selectChapter==="function") window.selectChapter(ch.id);
+        closeMenus(); closeGuestSidebar();
+      },"redesign-chapter-title"));
+      const metrics=document.createElement("div"); metrics.className="redesign-chapter-metrics";
+      [["G"+(Array.isArray(ch.rules)?ch.rules.length:0),"fa-scale-balanced","قواعد"],
+       ["R"+(Array.isArray(ch.structures)?ch.structures.length:0),"fa-comments","Redemittel"],
+       ["D"+(Array.isArray(ch.dialogues)?ch.dialogues.length:0),"fa-message","حوارات"]].forEach(([v,ic,label])=>{
+        const m=document.createElement("span");m.className="redesign-chapter-metric";
+        m.innerHTML='<i class="fa-solid '+ic+'" aria-hidden="true"></i><strong>'+v+'</strong>';m.title=label+" "+v.slice(1);metrics.appendChild(m);
+      });
+      card.appendChild(metrics); sub.appendChild(card);
+    });
+    if(!sub.children.length){const e=document.createElement("p");e.className="redesign-index-empty";e.textContent="لا توجد فصول متاحة حاليًا";sub.appendChild(e);}
+  }
+  function buildExamIndex(sub) {
+    sub.replaceChildren();
+    getChapters().forEach(ch=>{
+      const count=typeof quizBank!=="undefined"&&Array.isArray(quizBank[ch.id])?quizBank[ch.id].length:0;
+      sub.appendChild(makeIndexButton(String(ch.code||"")+" · "+chapterTitle(ch),count+" أسئلة","fa-clipboard-check",()=>{
+        if(typeof window.selectQuizChapter==="function") window.selectQuizChapter(ch.id);
+        closeMenus(); closeGuestSidebar();
+      },"redesign-exam-link"));
+    });
+    if(!sub.children.length){const e=document.createElement("p");e.className="redesign-index-empty";e.textContent="لا توجد اختبارات متاحة حاليًا";sub.appendChild(e);}
+  }
+  function expandableNavItem(label,icon,makeIndex,id) {
+    const group=document.createElement("div");group.className="redesign-section-group";
+    const row=document.createElement("div");row.className="redesign-section-row";
+    const main=document.createElement("button");main.type="button";main.className="redesign-nav-btn redesign-section-main";
+    main.innerHTML='<i class="fa-solid '+icon+'"></i><span>'+label+'</span>';
+    const arrow=document.createElement("button");arrow.type="button";arrow.className="redesign-nav-arrow";
+    arrow.setAttribute("aria-label","فتح فهرس "+label);arrow.setAttribute("aria-controls",id+"Index");arrow.setAttribute("aria-expanded","false");
+    arrow.innerHTML='<i class="fa-solid fa-chevron-down"></i>';
+    const sub=document.createElement("div");sub.className="redesign-section-submenu";sub.id=id+"Index";sub.hidden=true;sub.setAttribute("aria-label",label);
+    const setOpen=open=>{
+      if(open){
+        document.querySelectorAll(".redesign-section-submenu").forEach(other=>{
+          if(other!==sub){other.hidden=true;other.style.removeProperty("display");
+            other.closest(".redesign-section-group")?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow").forEach(b=>b.setAttribute("aria-expanded","false"));}
+        });
+        makeIndex(sub);sub.hidden=false;sub.style.setProperty("display","flex","important");
+      }else{sub.hidden=true;sub.style.removeProperty("display");}
+      main.setAttribute("aria-expanded",String(open));arrow.setAttribute("aria-expanded",String(open));
     };
-    wrapped.__a1IndexWrapped = true;
-    window.renderSidebarChapters = wrapped;
-    enhanceChapterIndex();
+    const toggle=e=>{e.preventDefault();e.stopPropagation();setOpen(sub.hidden);};
+    main.setAttribute("aria-controls",id+"Index");main.setAttribute("aria-expanded","false");
+    main.addEventListener("click",toggle);arrow.addEventListener("click",toggle);
+    row.append(main,arrow);group.append(row,sub);return group;
+  }
+  function renderExamIndexPage() {
+    const viewport=byId("contentViewport");if(!viewport)return;
+    const section=document.createElement("section");section.className="space-y-5";
+    const heading=document.createElement("header");heading.className="rounded-2xl p-5 sm:p-6 bg-white border border-slate-200 shadow-sm";
+    const eyebrow=document.createElement("span");eyebrow.className="text-xs font-extrabold uppercase tracking-wider";eyebrow.style.color="var(--a1-emerald)";eyebrow.textContent="Prüfung";
+    const title=document.createElement("h1");title.className="text-2xl font-extrabold mt-2";title.textContent="Wähle ein Kapitel";
+    const desc=document.createElement("p");desc.className="text-sm text-slate-500 mt-1";desc.textContent="اختار الفصل لعرض الاختبارات المتاحة فيه.";
+    heading.append(eyebrow,title,desc);section.appendChild(heading);
+    const grid=document.createElement("div");grid.className="exam-index-grid";
+    getChapters().forEach(ch=>{
+      const count=typeof quizBank!=="undefined"&&Array.isArray(quizBank[ch.id])?quizBank[ch.id].length:0;
+      const card=document.createElement("button");card.type="button";card.className="exam-index-card";
+      const wrap=document.createElement("span");const name=document.createElement("strong");name.className="block text-sm font-extrabold";name.textContent=String(ch.titleDe||ch.code||"Kapitel");
+      const sub=document.createElement("span");sub.className="block mt-1 text-xs text-slate-500";sub.textContent="Prüfung für "+String(ch.code||"");
+      wrap.append(name,sub);const badge=document.createElement("span");badge.className="exam-index-count";badge.textContent=count+" Fragen";
+      card.append(wrap,badge);card.addEventListener("click",()=>{if(typeof window.selectQuizChapter==="function")window.selectQuizChapter(ch.id);closeGuestSidebar();});
+      grid.appendChild(card);
+    });
+    section.appendChild(grid);viewport.replaceChildren(section);closeMenus();
+    const scroller=byId("mainContentArea");if(scroller)scroller.scrollTop=0;
+  }
+  function buildDesktopNav() {
+    const sidebar=byId("sidebarNav");if(!sidebar||byId("redesignSidebarNav"))return;
+    const nav=document.createElement("nav");nav.id="redesignSidebarNav";nav.setAttribute("aria-label","القائمة الرئيسية");
+    nav.innerHTML='<span class="redesign-nav-label">Navigation</span>';
+    nav.appendChild(navButton("Startseite","fa-house",()=>go("home")));
+    nav.appendChild(expandableNavItem("Lektionen","fa-book-open",buildLessonIndex,"a1Lessons"));
+    nav.appendChild(expandableNavItem("Prüfungen","fa-clipboard-check",buildExamIndex,"a1Exams"));
+    nav.appendChild(navButton("Redemittel","fa-comments",()=>go("appendix")));
+    nav.appendChild(navButton("Dialoge","fa-message",()=>go("dialogues")));
+    nav.appendChild(navButton("Shortcuts","fa-bolt",()=>go("shortcuts")));
+    nav.appendChild(navButton("Fortschritt","fa-chart-line",()=>go("progress")));
+    const account=byId("sidebarAccountActions");if(account)sidebar.insertBefore(nav,account);else sidebar.insertBefore(nav,sidebar.firstChild);
   }
 
   function init() {
     installThemeReveal();
-    installSidebarAccordions();
-    installChapterIndexEnhancement();
+    buildDesktopNav();
+    window.renderExamIndexPage = renderExamIndexPage;
     installPageTransitions();
     installSearchMotion();
     improveDrawerAccessibility();
