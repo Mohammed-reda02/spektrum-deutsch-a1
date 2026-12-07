@@ -552,7 +552,7 @@
         <div class="flex items-center gap-3">
           <button
             onclick="toggleSidebar()"
-            class="inline-flex w-[42px] h-[42px] shrink-0 items-center justify-center p-0 rounded-xl bg-brand-700 hover:bg-brand-600 text-white focus:outline-none" aria-controls="sidebarNav" aria-expanded="true"
+            class="inline-flex w-[42px] h-[42px] shrink-0 items-center justify-center p-0 rounded-xl bg-brand-700 hover:bg-brand-600 text-white focus:outline-none"
             title="فتح/إغلاق القائمة"
             aria-controls="sidebarNav"
             aria-expanded="true"
@@ -603,8 +603,26 @@
           </div>
         </div>
 
-        <!-- Search Bar -->
-        <div id="globalSearchContainer" class="relative flex-1 max-w-md mx-2">
+        <!-- Action Buttons -->
+        <div class="flex flex-1 min-w-0 items-center gap-2">
+          <div
+            id="visitCounterBadge"
+            class="no-print flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-700 text-white text-xs sm:text-sm font-bold shadow cursor-pointer"
+            title="Besuche"
+          >
+            <i class="fa-solid fa-eye text-amber-300"></i>
+            <span class="hidden sm:inline">Besuche:</span>
+            <span id="visitCounterValue" class="de-text tabular-nums">38</span>
+          </div>
+          <button
+            type="button"
+            onclick="toggleDarkMode()"
+            class="w-10 h-10 rounded-xl bg-brand-700 hover:bg-brand-600 text-amber-300 flex items-center justify-center shadow transition"
+            title="Dunkelmodus umschalten"
+          >
+            <i id="themeIcon" class="fa-solid fa-moon"></i>
+          </button>
+          <div id="globalSearchContainer" class="relative flex-1 max-w-md mx-2">
           <i
             class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm"
           ></i>
@@ -625,25 +643,6 @@
           </button>
         </div>
 
-        <!-- Action Buttons -->
-        <div class="flex items-center gap-2">
-          <div
-            id="visitCounterBadge"
-            class="no-print flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-700 text-white text-xs sm:text-sm font-bold shadow cursor-pointer"
-            title="Besuche"
-          >
-            <i class="fa-solid fa-eye text-amber-300"></i>
-            <span class="hidden sm:inline">Besuche:</span>
-            <span id="visitCounterValue" class="de-text tabular-nums">38</span>
-          </div>
-          <button
-            type="button"
-            onclick="toggleDarkMode()"
-            class="w-10 h-10 rounded-xl bg-brand-700 hover:bg-brand-600 text-amber-300 flex items-center justify-center shadow transition"
-            title="Dunkelmodus umschalten"
-          >
-            <i id="themeIcon" class="fa-solid fa-moon"></i>
-          </button>
           <button
             id="loginBtn"
             type="button"

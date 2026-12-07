@@ -549,49 +549,153 @@ header button:focus-visible {
   .a1-nav-chevron { transition:none !important; }
 }
 
-/* A2-style navigation structure, recolored with A1 forest / emerald / gold. */
+
+/* Navigation imported from Spektrum Deutsch A2.
+   Structure, spacing, interaction classes and expandable index layout follow A2;
+   only the visual tokens are mapped to the approved A1 forest/emerald/gold palette. */
 #sidebarNav > div:has(#modeBookBtn), #chapterListContainer { display:none !important; }
-#redesignSidebarNav { display:flex; flex-direction:column; gap:6px; padding:18px 12px; flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; }
-.redesign-nav-label { display:block; padding:0 12px 8px; color:#6B8F7A; font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
-.redesign-nav-btn { width:100%; display:flex; align-items:center; gap:12px; min-height:46px; padding:10px 13px; border-radius:14px; border:1px solid transparent; color:var(--a1-ink); background:transparent; text-align:left; font-size:13px; font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease; }
-.redesign-nav-btn i { width:19px; flex:0 0 19px; text-align:center; color:var(--a1-emerald-warm); font-size:15px; }
-.redesign-nav-btn:hover { background:#EAF3EC; color:var(--a1-forest); transform:translateX(2px); }
-.redesign-nav-btn:focus-visible { outline:3px solid rgba(212,175,55,.38); outline-offset:2px; }
+#redesignSidebarNav {
+  display:flex; flex-direction:column; gap:6px; padding:18px 12px;
+  flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain;
+}
+.redesign-nav-label {
+  display:block; padding:0 12px 8px; color:#668174; font-size:10px;
+  font-weight:800; letter-spacing:.12em; text-transform:uppercase;
+}
+.redesign-nav-btn {
+  width:100%; display:flex; align-items:center; gap:12px; min-height:46px;
+  padding:10px 13px; border-radius:14px; border:1px solid transparent;
+  color:#163832; background:transparent; text-align:left; font-size:13px;
+  font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
+}
+.redesign-nav-btn i { width:19px; text-align:center; color:#235347; font-size:15px; }
+.redesign-nav-btn:hover { background:#DAF1DE; color:#051F20; transform:translateX(2px); }
+.redesign-nav-btn:focus-visible { outline:3px solid rgba(212,175,55,.35); outline-offset:2px; }
+.redesign-nav-btn.is-active { background:#DAF1DE; color:#051F20; border-color:#8EB69B; }
+.redesign-nav-btn.is-active i { color:#235347; }
+.redesign-nav-btn .nav-chevron { margin-left:auto; width:auto; font-size:11px; color:#8EB69B; transition:transform .2s ease; }
+.redesign-nav-btn[aria-expanded="true"] .nav-chevron { transform:rotate(180deg); }
+.redesign-submenu { display:grid; gap:4px; padding:5px 0 8px 14px; }
+.redesign-submenu[hidden] { display:none !important; }
+.redesign-submenu .redesign-nav-btn { min-height:40px; padding:8px 12px; font-size:12px; }
+.redesign-submenu .redesign-nav-btn i { font-size:13px; }
+#sidebarAccountActions {
+  order:4; margin-top:auto; padding:12px 14px !important;
+  border-top:1px solid var(--a1-line) !important; border-bottom:0 !important;
+  background:#F4F9F5 !important; justify-content:space-between !important;
+}
+#sidebarAccountActions #loginBtn {
+  background:#0B2826 !important; color:#fff !important; border-radius:12px !important;
+  min-height:40px; padding-inline:14px !important;
+}
+#sidebarAccountActions #loginBtn span { color:#fff !important; }
+#sidebarAccountActions #penAdminBtn {
+  background:#F5EBC8 !important; color:#051F20 !important; border:1px solid #D4AF37;
+}
+#sidebarFooter {
+  order:5; max-height:110px !important; padding:12px 14px 16px !important;
+  background:#F4F9F5 !important; border-color:var(--a1-line) !important;
+}
+#sidebarFooter > div:first-child { display:none !important; }
+#sidebarFooter button {
+  min-height:42px; background:#0B2826 !important; color:#fff !important;
+  border-radius:12px !important; font-weight:750 !important; border:0 !important;
+}
+#sidebarFooter button:hover { background:#163832 !important; }
+#desktopSidebarToggle {
+  width:38px; height:38px; flex:0 0 38px; display:inline-flex; align-items:center; justify-content:center;
+  border:1px solid rgba(142,182,155,.28); border-radius:12px; color:#DAF1DE;
+  background:rgba(255,255,255,.08); transition:background .18s ease,transform .18s ease;
+}
+#desktopSidebarToggle:hover { background:rgba(255,255,255,.16); transform:translateY(-1px); }
 .redesign-section-group { display:flex; flex-direction:column; gap:3px; }
 .redesign-section-row { display:flex; align-items:center; gap:4px; }
 .redesign-section-main { flex:1 1 auto; min-width:0; }
-.redesign-nav-arrow { flex:0 0 36px; width:36px; height:42px; display:flex; align-items:center; justify-content:center; border:1px solid var(--a1-line); border-radius:12px; background:#F1F7F2; color:var(--a1-emerald); }
+.redesign-nav-arrow {
+  flex:0 0 36px; width:36px; height:42px; display:flex; align-items:center; justify-content:center;
+  border:1px solid rgba(142,182,155,.42); border-radius:12px; background:#F1F7F2; color:#235347;
+  transition:background .18s ease,transform .2s ease,color .18s ease;
+}
+.redesign-nav-arrow:hover { background:#EAF3EC; color:#051F20; }
+.redesign-nav-arrow[aria-expanded="true"] { background:#DAF1DE; color:#051F20; }
 .redesign-nav-arrow[aria-expanded="true"] i { transform:rotate(180deg); }
 .redesign-nav-arrow i { transition:transform .2s ease; font-size:11px; }
-.redesign-section-submenu { display:flex; flex-direction:column; gap:5px; padding:7px 6px 9px 12px; margin:0 0 4px 7px; border-left:2px solid var(--a1-sage); }
+.redesign-section-submenu {
+  display:flex; flex-direction:column; gap:5px; padding:7px 6px 9px 12px;
+  margin:0 0 4px 7px; border-left:2px solid #8EB69B;
+}
 .redesign-section-submenu[hidden] { display:none !important; }
-.redesign-chapter-group { display:flex; flex-direction:column; gap:2px; padding:5px 6px 6px; border:1px solid var(--a1-line); border-radius:12px; background:#F4F9F5; }
-.redesign-index-link { display:flex; align-items:center; width:100%; min-width:0; padding:8px 9px; border:1px solid transparent; border-radius:11px; background:transparent; color:#29463B; text-align:left; font-size:11px; line-height:1.4; }
-.redesign-index-link:hover { background:#EAF3EC; border-color:var(--a1-line); color:var(--a1-forest); }
+.redesign-chapter-group {
+  display:flex; flex-direction:column; gap:2px;
+  padding:5px 6px 6px; border:1px solid rgba(142,182,155,.42); border-radius:12px;
+  background:#F4F9F5;
+}
+.redesign-index-link {
+  display:flex; align-items:center; justify-content:space-between; width:100%; min-width:0;
+  padding:8px 9px; border:1px solid transparent; border-radius:11px;
+  background:transparent; color:#29463B; text-align:left; font-size:11px; line-height:1.4;
+  transition:background .16s ease,border-color .16s ease,color .16s ease;
+}
+.redesign-index-link:hover { background:#EAF3EC; border-color:rgba(142,182,155,.42); color:#051F20; }
 .redesign-index-link-main { display:flex; align-items:flex-start; gap:8px; min-width:0; }
-.redesign-index-link-main > i { width:15px; margin-top:2px; color:var(--a1-emerald-warm); text-align:center; flex:0 0 15px; }
+.redesign-index-link-main > i { width:15px; margin-top:2px; color:#235347; text-align:center; flex:0 0 15px; }
 .redesign-index-link-text { display:flex; flex-direction:column; min-width:0; }
 .redesign-index-link-title { font-weight:750; overflow-wrap:anywhere; }
 .redesign-index-link-meta { margin-top:2px; color:#668174; font-size:10px; }
-.redesign-chapter-metrics { display:flex; flex-wrap:wrap; gap:8px; padding:2px 8px 4px 28px; }
-.redesign-chapter-metric { display:inline-flex; align-items:center; gap:4px; color:var(--a1-emerald); font-size:10px; }
-.redesign-chapter-metric strong { color:#A17B16; font-weight:800; }
-.redesign-exam-link { background:#F8FBF8; border-color:var(--a1-line); }
+.redesign-chapter-title { background:transparent; border-color:transparent; color:#163832; font-size:11px; padding:5px 4px 3px; }
+.redesign-chapter-topics { display:grid; gap:2px; padding-left:14px; }
+.redesign-chapter-topics .redesign-index-link { padding:6px 8px; }
+.redesign-exam-link { background:#F8FBF8; border-color:rgba(142,182,155,.42); }
+.redesign-exam-link .redesign-index-link { flex:1; }
 .redesign-index-empty { padding:10px; color:#668174; font-size:11px; }
-#sidebarAccountActions { order:4; margin-top:auto; padding:12px 14px !important; border-top:1px solid var(--a1-line) !important; border-bottom:0 !important; background:#F4F9F5 !important; justify-content:space-between !important; }
-#sidebarFooter { order:5; }
-#sidebarNav { flex:0 0 min(18.5rem,88vw); }
-body.redesign-sidebar-collapsed #sidebarNav { width:0 !important; flex-basis:0 !important; min-width:0 !important; border:0 !important; overflow:hidden !important; transform:translateX(-100%); }
-header.no-print button[onclick="toggleSidebar()"] { display:inline-flex !important; align-items:center !important; justify-content:center !important; align-self:center !important; vertical-align:middle !important; line-height:1 !important; position:relative !important; top:0 !important; transform:none !important; }
-header.no-print button[onclick="toggleSidebar()"] i { display:block; line-height:1; }
-.dark #redesignSidebarNav .redesign-nav-btn { color:var(--a1-mint); }
-.dark #redesignSidebarNav .redesign-nav-btn i { color:var(--a1-sage); }
-.dark #redesignSidebarNav .redesign-nav-btn:hover { background:#163832; color:#DAF1DE; border-color:#235347; }
+.redesign-chapter-metrics {
+  display:flex; flex-wrap:wrap; align-items:center; gap:12px;
+  padding:1px 8px 3px 31px;
+}
+.redesign-chapter-metric {
+  display:inline-flex; align-items:center; gap:4px; padding:0; border:0; border-radius:0;
+  background:transparent; color:#668174; font-size:10px; line-height:1.4;
+  white-space:nowrap; pointer-events:none; cursor:default;
+}
+.redesign-chapter-metric i { color:#235347; font-size:10px; }
+.redesign-chapter-metric strong { color:#A17B16; font-weight:850; }
+.dark .redesign-nav-btn { color:#DAF1DE; }
+.dark .redesign-nav-btn i { color:#8EB69B; }
+.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active { background:#163832; color:#FFFFFF; border-color:#235347; }
+.dark .redesign-nav-btn.is-active i { color:#D4AF37; }
 .dark .redesign-nav-arrow { background:#0B2826; border-color:#235347; color:#8EB69B; }
+.dark .redesign-nav-arrow:hover, .dark .redesign-nav-arrow[aria-expanded="true"] { background:#163832; color:#DAF1DE; }
 .dark .redesign-section-submenu { border-color:#235347; }
-.dark .redesign-chapter-group,.dark .redesign-exam-link { background:#0B2826; border-color:#235347; }
+.dark .redesign-chapter-group { background:#0B2826; border-color:#235347; }
 .dark .redesign-index-link { color:#DAF1DE; }
 .dark .redesign-index-link:hover { background:#163832; border-color:#235347; color:#FFFFFF; }
-.dark .redesign-index-link-meta,.dark .redesign-index-empty { color:#8EB69B; }
-.dark #sidebarAccountActions { background:#0B2826 !important; border-color:#235347 !important; }
-@media (max-width:1023px) { #sidebarNav { flex-basis:auto !important; } #redesignSidebarNav { padding:14px 12px !important; } #redesignSidebarNav .redesign-section-submenu { max-height:42vh; overflow-y:auto; } }
+.dark .redesign-exam-link { background:#0B2826; border-color:#235347; color:#DAF1DE; }
+.dark .redesign-index-link-meta, .dark .redesign-index-empty { color:#8EB69B; }
+.dark .redesign-chapter-title { color:#DAF1DE; }
+.dark .redesign-chapter-metric { color:#8EB69B; }
+.dark .redesign-chapter-metric i, .dark .redesign-chapter-metric strong { color:#D4AF37; }
+.dark #sidebarAccountActions, .dark #sidebarFooter { background:#0B2826 !important; border-color:#235347 !important; }
+.dark #sidebarAccountActions #loginBtn { background:#235347 !important; color:#DAF1DE !important; }
+.dark #sidebarAccountActions #penAdminBtn { background:#163832 !important; color:#D4AF37 !important; border-color:#235347; }
+@media (max-width:1023px) {
+  #redesignSidebarNav { padding:14px 12px !important; }
+  #redesignSidebarNav .redesign-section-submenu { max-height:42vh; overflow-y:auto; }
+}
+
+/* Keep the A1 search field immediately beside the dark-mode control, as in A2. */
+header.no-print > div { gap:12px !important; }
+header.no-print > div > div:first-child { flex:0 0 auto; }
+header.no-print > div > div.flex.items-center.gap-2 {
+  flex:1 1 420px; min-width:0; justify-content:flex-end; gap:10px !important;
+}
+#globalSearchContainer {
+  order:3; flex:1 1 260px; min-width:180px; max-width:420px; margin:0 !important;
+}
+#globalSearchInput { width:100%; }
+@media (max-width:767px) {
+  header.no-print > div { flex-wrap:wrap !important; }
+  header.no-print > div > div:first-child { flex:1 1 100%; }
+  header.no-print > div > div.flex.items-center.gap-2 { flex:1 1 100%; width:100%; }
+  #visitCounterBadge { display:none !important; }
+  #globalSearchContainer { flex:1 1 0%; min-width:0; max-width:none; }
+}

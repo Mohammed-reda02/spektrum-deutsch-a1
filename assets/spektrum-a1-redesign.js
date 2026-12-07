@@ -138,93 +138,250 @@
   }
 
 
-  function navButton(label, icon, action) {
-    const b=document.createElement("button"); b.type="button"; b.className="redesign-nav-btn";
-    b.innerHTML='<i class="fa-solid '+icon+'" aria-hidden="true"></i><span>'+label+'</span>';
-    b.addEventListener("click",action); return b;
+    function navButton(label, icon, action, extra = "") {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "redesign-nav-btn " + extra;
+    b.innerHTML = '<i class="fa-solid ' + icon + '"></i><span>' + label + '</span>';
+    b.addEventListener("click", action);
+    return b;
   }
+
   function closeGuestSidebar() {
-    if(!window.matchMedia("(max-width: 1023px)").matches) return;
-    const s=byId("sidebarNav");
-    if(s&&!s.classList.contains("-translate-x-full")&&typeof window.toggleSidebar==="function") window.toggleSidebar();
+    if (!isMobile()) return;
+    const sidebar = $("sidebarNav");
+    if (sidebar && !sidebar.classList.contains("-translate-x-full") && typeof window.toggleSidebar === "function") {
+      window.toggleSidebar();
+    }
   }
-  function closeMenus() {
-    document.querySelectorAll(".redesign-section-submenu").forEach(s=>{
-      s.hidden=true; s.style.removeProperty("display");
-      s.closest(".redesign-section-group")?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
-        .forEach(b=>b.setAttribute("aria-expanded","false"));
-    });
-  }
+
   function go(mode) {
-    if(typeof window.switchViewMode==="function") window.switchViewMode(mode);
-    closeMenus(); closeGuestSidebar();
+    if (typeof window.switchViewMode === "function") window.switchViewMode(mode);
+    closeMenus();
+    closeGuestSidebar();
   }
-  function getChapters() { return typeof bookData!=="undefined"&&Array.isArray(bookData)?bookData:[]; }
-  function chapterTitle(ch) { return String(ch.titleDe||ch.code||"Kapitel").replace(/^Kapitel\s*\d+\s*:?\s*/i,"").trim(); }
-  function makeIndexButton(label,meta,icon,action,extra="") {
-    const b=document.createElement("button"); b.type="button"; b.className="redesign-index-link "+extra;
-    const lead=document.createElement("span"); lead.className="redesign-index-link-main";
-    const glyph=document.createElement("i"); glyph.className="fa-solid "+icon;
-    const wrap=document.createElement("span"); wrap.className="redesign-index-link-text";
-    const title=document.createElement("span"); title.className="redesign-index-link-title"; title.textContent=label;
-    wrap.appendChild(title);
-    if(meta){const m=document.createElement("span");m.className="redesign-index-link-meta";m.textContent=meta;wrap.appendChild(m);}
-    lead.append(glyph,wrap); b.appendChild(lead); b.addEventListener("click",action); return b;
+
+  function updateThemeIcons() {
+    const dark = document.documentElement.classList.contains("dark");
+    const headerIcon = $("themeIcon");
+    const dockIcon = $("dockThemeBtn") && $("dockThemeBtn").querySelector("i");
+    if (headerIcon) headerIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+    if (dockIcon) dockIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
   }
-  function buildLessonIndex(sub) {
-    sub.replaceChildren();
-    getChapters().forEach(ch=>{
-      const card=document.createElement("section"); card.className="redesign-chapter-group";
-      card.appendChild(makeIndexButton(String(ch.code||"")+" · "+chapterTitle(ch),"","fa-book-open",()=>{
-        if(typeof window.selectChapter==="function") window.selectChapter(ch.id);
-        closeMenus(); closeGuestSidebar();
-      },"redesign-chapter-title"));
-      const metrics=document.createElement("div"); metrics.className="redesign-chapter-metrics";
-      [["G"+(Array.isArray(ch.rules)?ch.rules.length:0),"fa-scale-balanced","قواعد"],
-       ["R"+(Array.isArray(ch.structures)?ch.structures.length:0),"fa-comments","Redemittel"],
-       ["D"+(Array.isArray(ch.dialogues)?ch.dialogues.length:0),"fa-message","حوارات"]].forEach(([v,ic,label])=>{
-        const m=document.createElement("span");m.className="redesign-chapter-metric";
-        m.innerHTML='<i class="fa-solid '+ic+'" aria-hidden="true"></i><strong>'+v+'</strong>';m.title=label+" "+v.slice(1);metrics.appendChild(m);
+
+  function closeMenus() {
+    document.querySelectorAll(".redesign-section-submenu").forEach((submenu) => {
+      submenu.hidden = true;
+      submenu.style.removeProperty("display");
+      const group = submenu.closest(".redesign-section-group");
+      group?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
+        .forEach((control) => control.setAttribute("aria-expanded", "false"));
+    });
+    const mobile = $("redesignMobileMenu");
+    const dockContent = $("dockContentBtn");
+    if (mobile) mobile.classList.remove("menu-open");
+    if (dockContent) dockContent.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("dock-menu-open");
+  }
+
+  function getChapters() {
+    return Array.isArray(bookData) ? bookData : [];
+  }
+
+  function chapterTitle(ch) {
+    return String(ch.titleDe || ch.code || "Kapitel").replace(/^Kapitel\s*\d+\s*:\s*/i, "").trim();
+  }
+
+  function makeIndexButton(label, meta, icon, action, className = "") {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "redesign-index-link " + className;
+    const leading = document.createElement("span");
+    leading.className = "redesign-index-link-main";
+    const glyph = document.createElement("i");
+    glyph.className = "fa-solid " + icon;
+    const textWrap = document.createElement("span");
+    textWrap.className = "redesign-index-link-text";
+    const title = document.createElement("span");
+    title.className = "redesign-index-link-title";
+    title.textContent = label;
+    textWrap.appendChild(title);
+    if (meta) {
+      const detail = document.createElement("span");
+      detail.className = "redesign-index-link-meta";
+      detail.textContent = meta;
+      textWrap.appendChild(detail);
+    }
+    leading.append(glyph, textWrap);
+    button.appendChild(leading);
+    button.addEventListener("click", action);
+    return button;
+  }
+
+  function buildLessonIndex(submenu) {
+    submenu.replaceChildren();
+    getChapters().forEach((chapter) => {
+      const card = document.createElement("section");
+      card.className = "redesign-chapter-group";
+      const titleButton = makeIndexButton(
+        chapter.code + " · " + chapterTitle(chapter),
+        "",
+        "fa-book-open",
+        () => {
+          if (typeof window.selectChapter === "function") window.selectChapter(chapter.id);
+          closeMenus();
+          closeGuestSidebar();
+        },
+        "redesign-chapter-title"
+      );
+      card.appendChild(titleButton);
+      const topics = document.createElement("div");
+      topics.className = "redesign-chapter-metrics";
+      const rules = Array.isArray(chapter.rules) ? chapter.rules.length : 0;
+      const structures = Array.isArray(chapter.structures) ? chapter.structures.length : 0;
+      const dialogues = Array.isArray(chapter.dialogues) ? chapter.dialogues.length : 0;
+      [
+        ["G" + rules, "fa-scale-balanced", "Grammatik: " + rules],
+        ["R" + structures, "fa-comments", "Redemittel: " + structures],
+        ["D" + dialogues, "fa-message", "Dialoge: " + dialogues]
+      ].forEach(([label, icon, description]) => {
+        const metric = document.createElement("span");
+        metric.className = "redesign-chapter-metric";
+        metric.setAttribute("aria-label", description);
+        metric.title = description;
+        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><strong>' + label + '</strong>';
+        topics.appendChild(metric);
       });
-      card.appendChild(metrics); sub.appendChild(card);
+      card.appendChild(topics);
+      submenu.appendChild(card);
     });
-    if(!sub.children.length){const e=document.createElement("p");e.className="redesign-index-empty";e.textContent="لا توجد فصول متاحة حاليًا";sub.appendChild(e);}
+    if (!submenu.children.length) {
+      const empty = document.createElement("p");
+      empty.className = "redesign-index-empty";
+      empty.textContent = "Noch keine Kapitel vorhanden";
+      submenu.appendChild(empty);
+    }
   }
-  function buildExamIndex(sub) {
-    sub.replaceChildren();
-    getChapters().forEach(ch=>{
-      const count=typeof quizBank!=="undefined"&&Array.isArray(quizBank[ch.id])?quizBank[ch.id].length:0;
-      sub.appendChild(makeIndexButton(String(ch.code||"")+" · "+chapterTitle(ch),count+" أسئلة","fa-clipboard-check",()=>{
-        if(typeof window.selectQuizChapter==="function") window.selectQuizChapter(ch.id);
-        closeMenus(); closeGuestSidebar();
-      },"redesign-exam-link"));
+
+  function buildExamIndex(submenu) {
+    submenu.replaceChildren();
+    getChapters().forEach((chapter) => {
+      const count = typeof quizBank !== "undefined" && Array.isArray(quizBank[chapter.id])
+        ? quizBank[chapter.id].length : 0;
+      submenu.appendChild(makeIndexButton(
+        chapter.code + " · " + chapterTitle(chapter),
+        count + " Fragen",
+        "fa-clipboard-check",
+        () => {
+          if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(chapter.id);
+          closeMenus();
+          closeGuestSidebar();
+        },
+        "redesign-exam-link"
+      ));
     });
-    if(!sub.children.length){const e=document.createElement("p");e.className="redesign-index-empty";e.textContent="لا توجد اختبارات متاحة حاليًا";sub.appendChild(e);}
+    if (!submenu.children.length) {
+      const empty = document.createElement("p");
+      empty.className = "redesign-index-empty";
+      empty.textContent = "Noch keine Kapitel vorhanden";
+      submenu.appendChild(empty);
+    }
   }
-  function expandableNavItem(label,icon,makeIndex,id) {
-    const group=document.createElement("div");group.className="redesign-section-group";
-    const row=document.createElement("div");row.className="redesign-section-row";
-    const main=document.createElement("button");main.type="button";main.className="redesign-nav-btn redesign-section-main";
-    main.innerHTML='<i class="fa-solid '+icon+'"></i><span>'+label+'</span>';
-    const arrow=document.createElement("button");arrow.type="button";arrow.className="redesign-nav-arrow";
-    arrow.setAttribute("aria-label","فتح فهرس "+label);arrow.setAttribute("aria-controls",id+"Index");arrow.setAttribute("aria-expanded","false");
-    arrow.innerHTML='<i class="fa-solid fa-chevron-down"></i>';
-    const sub=document.createElement("div");sub.className="redesign-section-submenu";sub.id=id+"Index";sub.hidden=true;sub.setAttribute("aria-label",label);
-    const setOpen=open=>{
-      if(open){
-        document.querySelectorAll(".redesign-section-submenu").forEach(other=>{
-          if(other!==sub){other.hidden=true;other.style.removeProperty("display");
-            other.closest(".redesign-section-group")?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow").forEach(b=>b.setAttribute("aria-expanded","false"));}
+
+  function expandableNavItem(label, icon, openPage, makeIndex, id) {
+    const group = document.createElement("div");
+    group.className = "redesign-section-group";
+    const row = document.createElement("div");
+    row.className = "redesign-section-row";
+
+    const main = document.createElement("button");
+    main.type = "button";
+    main.className = "redesign-nav-btn redesign-section-main";
+    main.innerHTML = '<i class="fa-solid ' + icon + '"></i><span>' + label + '</span>';
+
+    const arrow = document.createElement("button");
+    arrow.type = "button";
+    arrow.className = "redesign-nav-arrow";
+    arrow.id = id + "Arrow";
+    arrow.setAttribute("aria-label", "Inhaltsverzeichnis " + label + " öffnen");
+    arrow.setAttribute("aria-controls", id + "Index");
+    arrow.setAttribute("aria-expanded", "false");
+    arrow.innerHTML = '<i class="fa-solid fa-chevron-down"></i>';
+
+    const submenu = document.createElement("div");
+    submenu.className = "redesign-section-submenu";
+    submenu.id = id + "Index";
+    submenu.hidden = true;
+    submenu.setAttribute("aria-label", label);
+
+    function setOpen(open) {
+      if (open) {
+        document.querySelectorAll(".redesign-section-submenu").forEach((other) => {
+          if (other !== submenu) {
+            other.hidden = true;
+            other.style.removeProperty("display");
+            const otherGroup = other.closest(".redesign-section-group");
+            otherGroup?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
+              .forEach((control) => control.setAttribute("aria-expanded", "false"));
+          }
         });
-        makeIndex(sub);sub.hidden=false;sub.style.setProperty("display","flex","important");
-      }else{sub.hidden=true;sub.style.removeProperty("display");}
-      main.setAttribute("aria-expanded",String(open));arrow.setAttribute("aria-expanded",String(open));
+        makeIndex(submenu);
+        submenu.hidden = false;
+        submenu.style.setProperty("display", "flex", "important");
+      } else {
+        submenu.hidden = true;
+        submenu.style.removeProperty("display");
+      }
+      main.setAttribute("aria-expanded", String(open));
+      arrow.setAttribute("aria-expanded", String(open));
+    }
+
+    const toggle = (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      setOpen(submenu.hidden);
     };
-    const toggle=e=>{e.preventDefault();e.stopPropagation();setOpen(sub.hidden);};
-    main.setAttribute("aria-controls",id+"Index");main.setAttribute("aria-expanded","false");
-    main.addEventListener("click",toggle);arrow.addEventListener("click",toggle);
-    row.append(main,arrow);group.append(row,sub);return group;
+    main.setAttribute("aria-controls", id + "Index");
+    main.setAttribute("aria-expanded", "false");
+    main.addEventListener("click", toggle);
+    arrow.addEventListener("click", toggle);
+
+    row.append(main, arrow);
+    group.append(row, submenu);
+    return group;
   }
+
+  function moveAccountControlsToSidebar() {
+    const account = $("sidebarAccountActions");
+    if (!account) return;
+    ["loginBtn", "userBox", "adminMenuContainer"].forEach((id) => {
+      const control = $(id);
+      if (control && control.parentElement !== account) account.appendChild(control);
+    });
+  }
+
+  function buildDesktopNav() {
+    const sidebar = $("sidebarNav");
+    if (!sidebar || $("redesignSidebarNav")) return;
+    const nav = document.createElement("nav");
+    nav.id = "redesignSidebarNav";
+    nav.setAttribute("aria-label", "Hauptnavigation");
+    nav.innerHTML = '<span class="redesign-nav-label">Navigation</span>';
+    nav.appendChild(navButton("Startseite", "fa-house", () => go("home")));
+    nav.appendChild(expandableNavItem("Lektionen", "fa-book-open", () => go("book"), buildLessonIndex, "desktopLessons"));
+    nav.appendChild(expandableNavItem("Prüfungen", "fa-clipboard-check", () => {
+      if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
+      closeMenus();
+    }, buildExamIndex, "desktopExams"));
+    nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
+    nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
+    nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
+    nav.appendChild(navButton("Fortschritt", "fa-chart-line", () => go("progress")));
+    const account = $("sidebarAccountActions");
+    if (account) sidebar.insertBefore(nav, account);
+    else sidebar.insertBefore(nav, sidebar.firstChild);
+  }
+
   function renderExamIndexPage() {
     const viewport=byId("contentViewport");if(!viewport)return;
     const section=document.createElement("section");section.className="space-y-5";
@@ -246,24 +403,13 @@
     section.appendChild(grid);viewport.replaceChildren(section);closeMenus();
     const scroller=byId("mainContentArea");if(scroller)scroller.scrollTop=0;
   }
-  function buildDesktopNav() {
-    const sidebar=byId("sidebarNav");if(!sidebar||byId("redesignSidebarNav"))return;
-    const nav=document.createElement("nav");nav.id="redesignSidebarNav";nav.setAttribute("aria-label","القائمة الرئيسية");
-    nav.innerHTML='<span class="redesign-nav-label">Navigation</span>';
-    nav.appendChild(navButton("Startseite","fa-house",()=>go("home")));
-    nav.appendChild(expandableNavItem("Lektionen","fa-book-open",buildLessonIndex,"a1Lessons"));
-    nav.appendChild(expandableNavItem("Prüfungen","fa-clipboard-check",buildExamIndex,"a1Exams"));
-    nav.appendChild(navButton("Redemittel","fa-comments",()=>go("appendix")));
-    nav.appendChild(navButton("Dialoge","fa-message",()=>go("dialogues")));
-    nav.appendChild(navButton("Shortcuts","fa-bolt",()=>go("shortcuts")));
-    nav.appendChild(navButton("Fortschritt","fa-chart-line",()=>go("progress")));
-    const account=byId("sidebarAccountActions");if(account)sidebar.insertBefore(nav,account);else sidebar.insertBefore(nav,sidebar.firstChild);
-  }
 
   function init() {
     installThemeReveal();
-    buildDesktopNav();
     window.renderExamIndexPage = renderExamIndexPage;
+    if (typeof window.moveAccountActionsIntoSidebar === "function") window.moveAccountActionsIntoSidebar();
+    moveAccountControlsToSidebar();
+    buildDesktopNav();
     installPageTransitions();
     installSearchMotion();
     improveDrawerAccessibility();
