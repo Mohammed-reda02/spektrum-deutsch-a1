@@ -5737,12 +5737,12 @@ Antwort: A"
       /* The print window uses #contentViewport as its root. The theme stylesheet
          assigns !important surface colors to .book-page, so this more-specific
          print-only selector must override that rule on the outer rule card only. */
-      @media print {
-        #contentViewport #printContent .grammar-rule-card.book-page {
-          background: transparent !important;
-          background-color: transparent !important;
-          background-image: none !important;
-        }
+      /* Override the theme's !important .book-page surface directly.
+         This stylesheet is already inside the print-only block. */
+      #contentViewport #printContent section.grammar-rule-card.book-page:not(.chapter-hero):not(.lesson-hero) {
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
       }
       #printContent .grammar-rule-card .grammatikregel-box {
         border-color: #D9D5C9 !important;
