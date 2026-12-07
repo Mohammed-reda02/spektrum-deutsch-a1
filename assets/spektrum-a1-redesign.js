@@ -72,16 +72,20 @@
     const original = window.handleGlobalSearch;
     if (typeof original !== "function" || original.__a1SearchWrapped) return;
     let frame = 0;
+    let settleTimer = 0;
     const wrapped = function (...args) {
       const result = original.apply(this, args);
       const viewport = byId("contentViewport");
       if (viewport && !reducedMotion()) {
+        window.clearTimeout(settleTimer);
         cancelAnimationFrame(frame);
-        frame = requestAnimationFrame(() => {
-          viewport.classList.remove("sp-search-enter");
-          void viewport.offsetWidth;
-          viewport.classList.add("sp-search-enter");
-        });
+        settleTimer = window.setTimeout(() => {
+          frame = requestAnimationFrame(() => {
+            viewport.classList.remove("sp-search-enter");
+            void viewport.offsetWidth;
+            viewport.classList.add("sp-search-enter");
+          });
+        }, 180);
       }
       return result;
     };
