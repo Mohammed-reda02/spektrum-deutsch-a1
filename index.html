@@ -39,7 +39,8 @@
                   800: "#2E3A2F",
                   900: "#172019",
                 },
-                tealAccent: {
+                /* Legacy utility alias: mapped to the approved Earthy Minimal sage palette. */
+              tealAccent: {
                   50: "#F0EEE5",
                   600: "#6B7F5B",
                   700: "#465B45",
@@ -91,7 +92,7 @@
       .book-page {
         background: #ffffff;
         border-left: 6px solid #465B45;
-        box-shadow: 0 8px 24px rgba(115, 51, 42, 0.08);
+        box-shadow: 0 8px 24px rgba(46, 58, 47, 0.08);
       }
 
       .dark .book-page {
@@ -154,16 +155,16 @@
       }
 
       ::-webkit-scrollbar-track {
-        background: rgba(148, 163, 184, 0.1);
+        background: rgba(64, 80, 68, 0.10);
       }
 
       ::-webkit-scrollbar-thumb {
-        background: rgba(30, 58, 138, 0.35);
+        background: rgba(107, 127, 91, 0.55);
         border-radius: 9999px;
       }
 
       .dark ::-webkit-scrollbar-thumb {
-        background: rgba(148, 163, 184, 0.4);
+        background: rgba(168, 185, 154, 0.55);
       }
 
       [contenteditable="true"] {
@@ -509,20 +510,20 @@
       /* EARTHY MINIMAL — HTML + PRINT PALETTE */
       :root {
         --earth-primary: #2E3A2F;
-        --earth-secondary: #6B7F5B;
+        --earth-secondary: #465B45;
         --earth-tertiary: #D9C9B2;
         --earth-accent: #C96F4F;
-        --earth-background: #F8F6EE;
+        --earth-background: #FFFDF7;
         --earth-text: #263229;
         --earth-border: #D9D5C9;
-        --earth-dark-background: #131B14;
-        --earth-dark-surface: #1E271F;
-        --earth-dark-raised: #1E271F;
-        --earth-dark-text: #E8DFD1;
-        --earth-dark-muted: #9AB08D;
-        --earth-dark-border: #2E3C30;
-        --earth-dark-sage: #7B936C;
-        --earth-dark-terracotta: #D97D5D;
+        --earth-dark-background: #172019;
+        --earth-dark-surface: #263629;
+        --earth-dark-raised: #263629;
+        --earth-dark-text: #F5F2E9;
+        --earth-dark-muted: #C5D0BB;
+        --earth-dark-border: #405044;
+        --earth-dark-sage: #A8B99A;
+        --earth-dark-terracotta: #E08A6B;
       }
 
       body {
@@ -534,7 +535,7 @@
         color: var(--earth-dark-text);
       }
       .book-page {
-        background: #fffefa;
+        background: #FFFDF7;
         color: var(--earth-text);
         border-left-color: var(--earth-secondary);
         box-shadow: 0 8px 24px rgba(46, 58, 47, .09);
@@ -704,7 +705,7 @@
         }
         #singleChapterPrintRoot thead,
         #mainContentArea thead {
-          background: #E9E4D8 !important;
+          background: #F0EEE5 !important;
           color: var(--earth-primary) !important;
           print-color-adjust: exact !important;
           -webkit-print-color-adjust: exact !important;
