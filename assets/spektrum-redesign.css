@@ -94,9 +94,6 @@ body.redesign-sidebar-collapsed #sidebarNav {
 .exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px; font-size:11px; font-weight:800; }
 
 
-.dark #contentViewport .book-page,
-
-
 @media (max-width:767px) {
   header.no-print button[onclick="toggleDarkMode()"] { display:none !important; }
   #sidebarNav, #sidebarBackdrop { display:none !important; }
@@ -157,24 +154,6 @@ html, body, #mainContentArea, #contentViewport,
   transition: background-color .38s ease, color .38s ease,
               border-color .38s ease, box-shadow .38s ease;
 }
-.dark #contentViewport .book-page,
-.dark .book-page,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-.dark #contentViewport .bg-slate-800,
-
-.dark #contentViewport .bg-slate-900,
-
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-
-.dark #contentViewport input,
-.dark #contentViewport textarea,
-
-
 /* Keep the admin action in the sidebar, but show its popovers as focused,
    centered dialogs with a dimmed, softly blurred page behind them. */
 #adminPasscodeBox,
@@ -312,9 +291,6 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-chapter-metric strong {  font-weight:850; }
 
 
-#redesignMobileMenu .redesign-chapter-metric i,
-
-
 /* Restore reliable vertical scrolling in the content viewport, including touch devices. */
 #mainWorkspace { min-height:0 !important; }
 #mainContentShell {
@@ -394,67 +370,6 @@ html, body, button, input, textarea, select {
 /* Light surfaces and readable near-black typography. */
 
 
-/* Chapter title chips: solid dark wine, never a pale fill or gradient. */
-#redesignSidebarNav .redesign-chapter-title,
-
-#redesignSidebarNav .redesign-chapter-title *,
-
-#redesignSidebarNav .redesign-chapter-title:hover,
-
-
-/* Home hero: a single, consistent deep-forest surface. */
-
-
-/* Dashboard cards and exam cards: neutral surfaces, forest/terracotta accents only. */
-#contentViewport .book-page,
-#contentViewport .bg-white,
-#contentViewport .bg-slate-50,
-
-#contentViewport .text-slate-900,
-#contentViewport .text-slate-800,
-#contentViewport .text-slate-700,
-
-#contentViewport .text-slate-500,
-
-#contentViewport .text-brand-700,
-
-
-.redesign-chapter-metric i,
-
-
-/* Mobile navigation uses the same deep-forest identity. */
-
-
-#redesignMobileMenu .redesign-nav-btn,
-
-#redesignMobileMenu .redesign-nav-btn i,
-
-#redesignMobileMenu .redesign-nav-btn:hover,
-
-
-/* Dark mode: true charcoal surfaces with the same forest/terracotta accents. */
-
-
-.dark #redesignSidebarNav .redesign-chapter-title,
-
-.dark #contentViewport .book-page,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-.dark #contentViewport .bg-slate-800,
-
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-.dark #contentViewport .text-slate-500,
-
-.dark .exam-index-count,
-
-.dark .exam-index-count,
-.dark .redesign-chapter-metric i,
-
-
 /* Page transitions: soft focus + subtle scale, with a short settle.
    The motion starts from the content's own visual center, not from below.
    Keep it quick, interruptible, and restrained so navigation feels responsive. */
@@ -503,16 +418,6 @@ html, body, button, input, textarea, select {
 
 /* Search results use the same restrained palette and a very short entrance. */
 
-
-#contentViewport .text-orange-800,
-
-#contentViewport .bg-orange-100,
-
-#contentViewport .text-orange-800,
-
-.dark #contentViewport .bg-orange-100,
-
-.dark #contentViewport .text-orange-800,
 
 #contentViewport.sp-search-enter > :first-child {
   animation:sp-search-enter .14s ease-out both;
@@ -678,44 +583,7 @@ html, body, button, input, textarea, select {
     
     font-size:10px !important;
   }
-  #redesignMobileMenu .redesign-mobile-direct-link:active,
-
 }
-
-
-.redesign-nav-btn:hover,
-
-
-.redesign-chapter-title .redesign-index-link-title,
-
-
-#contentViewport .text-slate-900,
-
-
-#contentViewport .text-slate-600,
-
-
-.dark #sidebarNav,
-.dark #sidebarAccountActions,
-
-
-.dark .redesign-nav-btn:hover,
-
-
-.dark .redesign-chapter-metric i,
-
-.dark #contentViewport .book-page,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-
-.dark #contentViewport input,
-.dark #contentViewport textarea,
 
 
 /* Tablets use the same desktop workspace and sidebar as laptops. */
@@ -780,12 +648,6 @@ html, body, button, input, textarea, select {
 #contentViewport .grammar-rule-card .sb-tok-2 {  font-weight: 800; }
 #contentViewport .grammar-rule-card .sb-tok-3 {  font-weight: 800; }
 #contentViewport .grammar-rule-card .sb-tok-4 {  font-weight: 800; }
-.dark #contentViewport .grammar-rule-card .grammar-rule-title-ar,
-
-.dark #contentViewport .grammar-rule-card .grammar-rule-title-de,
-.dark #contentViewport .grammar-rule-card .text-teal-700,
-
-
 /* Header brand blocks: remove the amber/teal clash and use a crisp wine treatment. */
 
 header.no-print #siteBadge {
@@ -799,43 +661,6 @@ header.no-print #siteBadge {
 }
 
 /* A quiet green counterpoint across navigation and small interface accents. */
-.redesign-nav-btn i,
-.redesign-index-link-main > i,
-.redesign-chapter-metric i,
-
-.redesign-nav-btn:hover,
-
-.redesign-nav-btn:hover i,
-
-
-.redesign-nav-arrow:hover,
-
-
-/* Keep the mobile navigation consistent with the same wine + muted-green balance. */
-.dock-action:hover,
-
-
-/* Dark mode: retain readable white lettering and soften the green accent. */
-.dark header.no-print #siteLogo,
-
-.dark .redesign-nav-btn i,
-.dark .redesign-index-link-main > i,
-.dark .redesign-chapter-metric i,
-
-.dark .redesign-nav-btn:hover,
-.dark .redesign-nav-btn.is-active,
-.dark .redesign-index-link:hover,
-.dark .redesign-nav-arrow:hover,
-
-.dark .redesign-nav-btn:hover i,
-.dark .redesign-nav-btn.is-active i,
-.dark .redesign-nav-arrow:hover,
-
-.dark .dock-action:hover,
-.dark .dock-action[aria-expanded="true"],
-
-
-/* Mobile dock v2: seven icon-only destinations, with Home centered. */
 @media (max-width:767px) {
   header.no-print { position:relative !important; }
   header.no-print button:has(#themeIcon) {
@@ -942,135 +767,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 
   
 }
-
-
-.redesign-nav-btn i,
-.redesign-index-link-main > i,
-.redesign-chapter-metric i,
-
-.redesign-nav-btn:hover,
-.redesign-nav-btn.is-active,
-.redesign-index-link:hover,
-.redesign-nav-arrow:hover,
-
-.redesign-nav-btn:hover i,
-
-
-#sidebarAccountActions #loginBtn,
-
-#sidebarAccountActions #loginBtn:hover,
-
-
-#sidebarAccountActions #userBox,
-
-
-#contentViewport .book-page,
-#contentViewport .bg-white,
-#contentViewport .bg-slate-50,
-#contentViewport .bg-slate-100,
-#contentViewport .overflow-hidden.bg-white,
-
-#contentViewport .text-slate-900,
-#contentViewport .text-slate-800,
-#contentViewport .text-slate-700,
-#contentViewport .text-slate-600,
-
-#contentViewport .text-brand-800,
-#contentViewport .text-brand-700,
-#contentViewport .text-rose-700,
-
-#contentViewport .text-teal-700,
-#contentViewport .text-teal-800,
-#contentViewport .text-emerald-700,
-
-#contentViewport .bg-brand-800,
-#contentViewport .bg-brand-700,
-#contentViewport .bg-rose-700,
-
-#contentViewport .bg-teal-600,
-#contentViewport .bg-teal-700,
-#contentViewport .bg-emerald-600,
-#contentViewport .bg-emerald-700,
-#contentViewport .bg-green-600,
-
-#contentViewport .border-slate-200,
-#contentViewport .border-slate-300,
-
-#contentViewport .grammar-rule-card .grammar-rule-title-ar,
-
-#contentViewport .grammar-rule-card .grammar-rule-title-de,
-#contentViewport .grammar-rule-card .text-teal-700,
-
-
-.dark body, .dark html, .dark #mainWorkspace, .dark #mainContentShell,
-
-
-.dark header.no-print #siteLogo,
-
-
-.dark header.no-print button[onclick="toggleSidebar()"],
-
-
-.dark .redesign-nav-btn i,
-.dark .redesign-index-link-main > i,
-.dark .redesign-chapter-metric i,
-
-.dark .redesign-nav-btn:hover,
-.dark .redesign-nav-btn.is-active,
-.dark .redesign-index-link:hover,
-.dark .redesign-nav-arrow:hover,
-
-
-.dark .redesign-index-link,
-.dark .redesign-index-link-meta,
-
-.dark .redesign-chapter-title,
-.dark .redesign-exam-link,
-
-.dark #sidebarAccountActions #loginBtn,
-
-.dark #sidebarAccountActions #loginBtn:hover,
-
-
-.dark #sidebarAccountActions #userBox,
-
-.dark #contentViewport,
-.dark #contentViewport .book-page,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-.dark #contentViewport .overflow-hidden.bg-white,
-
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-
-.dark #contentViewport .text-brand-800,
-.dark #contentViewport .text-brand-700,
-.dark #contentViewport .text-rose-700,
-
-.dark #contentViewport .text-teal-700,
-.dark #contentViewport .text-teal-800,
-.dark #contentViewport .text-emerald-700,
-
-.dark #contentViewport .bg-brand-800,
-.dark #contentViewport .bg-brand-700,
-.dark #contentViewport .bg-rose-700,
-
-.dark #contentViewport .bg-teal-600,
-.dark #contentViewport .bg-teal-700,
-.dark #contentViewport .bg-emerald-600,
-.dark #contentViewport .bg-emerald-700,
-.dark #contentViewport .bg-green-600,
-
-.dark #contentViewport .border-slate-200,
-.dark #contentViewport .border-slate-300,
-
-.dark #contentViewport .grammar-rule-card .grammar-rule-title-ar,
-
-.dark #contentViewport .grammar-rule-card .grammar-rule-title-de,
-.dark #contentViewport .grammar-rule-card .text-teal-700,
 
 
 /* Phone: open the exact same sidebar navigation used on desktop. */
@@ -1237,76 +933,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 .redesign-chapter-metric { padding:0 !important; }
 
 
-.redesign-nav-btn:hover,
-.redesign-nav-btn.is-active,
-.redesign-index-link:hover,
-.redesign-nav-arrow:hover,
-
-.redesign-nav-btn:hover i,
-.redesign-nav-btn.is-active i,
-.redesign-index-link-main > i,
-
-.redesign-chapter-metric,
-
-
-#siteBadge,
-.premium-badge,
-.membership-badge,
-
-.premium-badge,
-.membership-badge,
-
-
-.dark .redesign-nav-btn:hover,
-.dark .redesign-nav-btn.is-active,
-.dark .redesign-index-link:hover,
-.dark .redesign-nav-arrow:hover,
-
-.dark .redesign-nav-btn:hover i,
-.dark .redesign-nav-btn.is-active i,
-.dark .redesign-index-link-main > i,
-.dark .redesign-nav-arrow,
-.dark .redesign-chapter-metric,
-
-
-.dark .premium-badge,
-.dark .membership-badge,
-
-
-:root {
-  /* Swap the page and reading-surface neutrals: the former card/menu tone
-     becomes the site canvas, while cards and navigation use the lighter tone. */
-
-  
-
-}
-html, body,
-
-#sidebarNav,
-#sidebarAccountActions,
-#sidebarFooter,
-#contentViewport .book-page,
-#contentViewport .bg-white,
-#contentViewport .bg-slate-50,
-#contentViewport .bg-slate-100,
-#contentViewport .overflow-hidden.bg-white,
-#contentViewport .grammar-rule-card,
-.exam-index-card,
-.redesign-chapter-title,
-
-
-/* Visit counter uses the same treatment as the dark-mode control. */
-
-
-/* The header menu control is highlighted with the selected sand. */
-
-
-/* Header brand mark and course badge: sand with forest green text. */
-
-
-.dark header.no-print #siteLogo,
-
-
 /* Satzbau word colors: clear red, green and blue; a lighter purple for the
    optional fourth segment. The four-part first example keeps all four colors,
    while three-part rules naturally use only the first three. */
@@ -1338,38 +964,6 @@ html, body,
 .dark #contentViewport .grammar-rule-card .sb-tok-4 {
   color: #D8B4FE !important;
 }
-
-
-.dark #redesignSidebarNav .redesign-nav-btn,
-.dark #redesignMobileMenu .redesign-nav-btn,
-.dark .redesign-nav-btn,
-.dark .redesign-nav-btn:hover,
-
-.dark #redesignSidebarNav .redesign-nav-btn i,
-.dark #redesignMobileMenu .redesign-nav-btn i,
-
-
-/* Softer forest green chapter-title chips in light mode only. */
-#redesignSidebarNav .redesign-chapter-title,
-#redesignMobileMenu .redesign-chapter-title,
-
-#redesignSidebarNav .redesign-chapter-title:hover,
-#redesignMobileMenu .redesign-chapter-title:hover,
-
-/* Preserve the existing dark-mode chapter-title treatment. */
-.dark #redesignSidebarNav .redesign-chapter-title,
-.dark #redesignMobileMenu .redesign-chapter-title,
-
-
-/* Dark mode: remove the green-tinted fill behind each chapter heading and
-   its grammar / Redemittel / dialogue counts. Keep text and icon colors. */
-.dark #redesignSidebarNav .redesign-chapter-group,
-.dark #redesignMobileMenu .redesign-chapter-group,
-.dark .redesign-chapter-group,
-.dark #redesignSidebarNav .redesign-chapter-title,
-.dark #redesignMobileMenu .redesign-chapter-title,
-.dark .redesign-chapter-title,
-.dark .redesign-chapter-metrics,
 
 
 #sidebarAccountActions #penAdminBtn:hover {
@@ -2265,6 +1859,28 @@ html.dark #contentViewport .rule-shortcut-card {
   color: #E2E8F0 !important;
   border-color: #212933 !important;
 }
+/* Redemittel hero follows the same Forest / Emerald banner identity. */
+html:not(.dark) #contentViewport .redemittel-hero {
+  background: linear-gradient(112deg, #163832 0%, #0B2826 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(212,175,55,.45) !important;
+  box-shadow: 0 12px 28px rgba(5,31,32,.14) !important;
+}
+html:not(.dark) #contentViewport .redemittel-hero h1,
+html:not(.dark) #contentViewport .redemittel-hero h2,
+html:not(.dark) #contentViewport .redemittel-hero h3 {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+html:not(.dark) #contentViewport .redemittel-hero p {
+  color: #DAF1DE !important;
+  -webkit-text-fill-color: #DAF1DE !important;
+}
+html:not(.dark) #contentViewport .redemittel-hero button {
+  background: #8EB69B !important;
+  color: #051F20 !important;
+  border-color: #D4AF37 !important;
+}
 html:not(.dark) #contentViewport .book-page.chapter-hero,
 html:not(.dark) #contentViewport .book-page.lesson-hero,
 html:not(.dark) #contentViewport .home-hero,
@@ -2546,6 +2162,28 @@ html.dark #sidebarFooter {
 }
 html.dark #contentViewport .book-page:not(.chapter-hero):not(.lesson-hero) {
   border-left-color: #10B981 !important;
+}
+/* Redemittel hero follows Midnight Slate without recoloring orange semantic content. */
+html.dark #contentViewport .redemittel-hero {
+  background: linear-gradient(135deg, #0B0F13 0%, #1C2735 100%) !important;
+  color: #E2E8F0 !important;
+  border: 1px solid #212933 !important;
+  box-shadow: 0 12px 28px rgba(0,0,0,.24) !important;
+}
+html.dark #contentViewport .redemittel-hero h1,
+html.dark #contentViewport .redemittel-hero h2,
+html.dark #contentViewport .redemittel-hero h3 {
+  color: #E2E8F0 !important;
+  -webkit-text-fill-color: #E2E8F0 !important;
+}
+html.dark #contentViewport .redemittel-hero p {
+  color: #8A9CAE !important;
+  -webkit-text-fill-color: #8A9CAE !important;
+}
+html.dark #contentViewport .redemittel-hero button {
+  background: #DFA53B !important;
+  color: #0B0F13 !important;
+  border-color: #E2B25B !important;
 }
 html.dark #contentViewport .book-page.chapter-hero,
 html.dark #contentViewport .book-page.lesson-hero,
