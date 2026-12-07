@@ -5368,7 +5368,10 @@ Antwort: A"
         const colorStage = document.createElement("div");
         colorStage.style.cssText =
           "position:fixed;left:-100000px;top:0;width:1000px;visibility:hidden;pointer-events:none;z-index:-1;";
-        colorStage.innerHTML = printMarkup;
+        // Recreate the same CSS scopes used by the live page so the
+        // redesign rules are applied before computed styles are copied.
+        colorStage.id = "contentViewport";
+        colorStage.innerHTML = '<div id="mainContentArea">' + printMarkup + '</div>';
         document.body.appendChild(colorStage);
 
         const sourceNodes = [colorStage, ...colorStage.querySelectorAll("*")];
@@ -5455,6 +5458,77 @@ Antwort: A"
     .ar-text, .mixed-content { font-family: Cairo, sans-serif; direction: rtl; text-align: right; }
     .mixed-content { line-height: 1.9; unicode-bidi: isolate; }
     .struktur-highlight { font-family: Inter, sans-serif; direction: ltr; text-align: left; font-weight: 800; }
+
+    /* Preserve the A1 redesign components in the standalone print window. */
+    .a1-rule-title-de {
+      color:#D4AF37 !important;
+      font-size:clamp(1.12rem,2.2vw,1.35rem) !important;
+      letter-spacing:-.015em;
+    }
+    .a1-rule-title-ar {
+      color:#B42332 !important;
+      line-height:1.65;
+    }
+    .a1-rule-de-explanation {
+      background:#EFF6FF !important;
+      color:#1E3A5F !important;
+      border:1px solid #BFDBFE !important;
+      border-left:5px solid #3B82F6 !important;
+      border-radius:12px !important;
+      padding:10px 12px !important;
+    }
+    .a1-rule-de-explanation > span { color:#1D4ED8 !important; }
+    .a1-rule-ar-explanation {
+      background:#FFF7ED !important;
+      color:#713F12 !important;
+      border:1px solid #FED7AA !important;
+      border-right:5px solid #F97316 !important;
+      border-radius:11px !important;
+      padding:8px 12px !important;
+      line-height:1.65 !important;
+      font-size:.94rem !important;
+    }
+    .a1-rule-ar-label {
+      display:inline-block;
+      color:#C2410C !important;
+      font-size:1.15rem !important;
+      font-weight:800 !important;
+      line-height:1.5;
+      margin:0 0 4px !important;
+    }
+    .a1-rule-ar-text { display:inline; line-height:1.65; }
+    .a1-satzbau-panel {
+      background:#EFF6FF !important;
+      border:1px solid #BFDBFE !important;
+      border-radius:12px !important;
+      padding:10px 12px !important;
+    }
+    .a1-satzbau-label { color:#1D4ED8 !important; }
+    .sb-tok-1,.sb-tok-2,.sb-tok-3,.sb-tok-4 {
+      display:inline-flex;
+      align-items:center;
+      padding:2px 7px;
+      border:1px solid transparent;
+      border-radius:7px;
+      font-weight:800;
+      line-height:1.4;
+      -webkit-print-color-adjust:exact !important;
+      print-color-adjust:exact !important;
+    }
+    .sb-tok-1 { color:#991B1B !important; background:#FEE2E2 !important; border-color:#FCA5A5 !important; }
+    .sb-tok-2 { color:#166534 !important; background:#DCFCE7 !important; border-color:#86EFAC !important; }
+    .sb-tok-3 { color:#854D0E !important; background:#FEF9C3 !important; border-color:#FDE047 !important; }
+    .sb-tok-4 { color:#1E40AF !important; background:#DBEAFE !important; border-color:#93C5FD !important; }
+    .a1-shortcut-card {
+      width:100%;
+      padding:16px 18px !important;
+      gap:10px !important;
+      border:1px solid #E9D5FF !important;
+      border-radius:16px !important;
+      background:#FFFFFF !important;
+    }
+    .a1-shortcut-card h3 { color:#6B21A8 !important; font-size:1.05rem !important; line-height:1.45 !important; }
+    .a1-shortcut-card p { font-size:.96rem !important; line-height:1.75 !important; }
     table { width: 100%; border-collapse: collapse; }
     th, td { border: 1px solid #cbd5e1; }
     img { max-width: 100%; }
@@ -5466,6 +5540,16 @@ Antwort: A"
       *, *::before, *::after {
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
+      }
+      .a1-rule-de-explanation,
+      .a1-rule-ar-explanation,
+      .a1-satzbau-panel,
+      .a1-shortcut-card,
+      .sb-tok-1,.sb-tok-2,.sb-tok-3,.sb-tok-4 {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
       }
       .no-print, button { display: none !important; }
       .print-page-break { break-before: page; page-break-before: always; }
