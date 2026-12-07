@@ -594,7 +594,7 @@
         </div>
 
         <!-- Action Buttons -->
-        <div class="flex flex-1 min-w-0 items-center gap-2">
+        <div id="headerActionControls" class="flex flex-1 min-w-0 items-center gap-2">
           <div
             id="visitCounterBadge"
             class="no-print flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-700 text-white text-xs sm:text-sm font-bold shadow cursor-pointer"
@@ -612,26 +612,7 @@
           >
             <i id="themeIcon" class="fa-solid fa-moon"></i>
           </button>
-          <div id="globalSearchContainer" class="relative flex-1 max-w-md mx-2">
-          <i
-            class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm"
-          ></i>
-          <input
-            id="globalSearchInput"
-            type="text"
-            oninput="handleGlobalSearch(this.value)"
-            placeholder="Nach Grammatik, Redemitteln oder Dialogen suchen..."
-            class="w-full pl-10 pr-8 py-2 rounded-xl bg-brand-900/80 dark:bg-slate-900 border border-brand-600 dark:border-slate-700 text-sm text-white placeholder-blue-200/70 focus:outline-none focus:ring-2 focus:ring-amber-400"
-            value=""
-          />
-          <button
-            id="clearSearchBtn"
-            onclick="clearGlobalSearch()"
-            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-blue-200 hover:text-white text-xs"
-          >
-            <i class="fa-solid fa-xmark"></i>
-          </button>
-        </div>
+
 
           <button
             id="loginBtn"
@@ -844,6 +825,24 @@
               </div>
             </div>
           </div>
+        </div>
+        <div id="globalSearchContainer" class="relative flex-1 max-w-md mx-2">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm"></i>
+          <input
+            id="globalSearchInput"
+            type="text"
+            oninput="handleGlobalSearch(this.value)"
+            placeholder="Nach Grammatik, Redemitteln oder Dialogen suchen..."
+            class="w-full pl-10 pr-8 py-2 rounded-xl bg-brand-900/80 dark:bg-slate-900 border border-brand-600 dark:border-slate-700 text-sm text-white placeholder-blue-200/70 focus:outline-none focus:ring-2 focus:ring-amber-400"
+            value=""
+          />
+          <button
+            id="clearSearchBtn"
+            onclick="clearGlobalSearch()"
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-blue-200 hover:text-white text-xs"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
         </div>
       </div>
     </header>

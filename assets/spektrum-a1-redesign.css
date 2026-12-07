@@ -133,8 +133,8 @@ header button[onclick="toggleSidebar()"] {
   border-radius:12px !important;
   font-weight:800 !important;
 }
-#mainContentArea { padding:clamp(14px,2.4vw,34px) !important; }
-#contentViewport { width:100%; max-width:1240px; margin-inline:auto; }
+#mainContentArea { padding:clamp(16px,2.5vw,36px) !important; }
+#contentViewport { width:100%; max-width:1200px; margin-inline:auto; }
 #contentViewport .book-page,
 #contentViewport .rounded-2xl,
 #contentViewport .rounded-3xl {
@@ -436,9 +436,9 @@ header button:focus-visible {
 /* Unified desktop sidebar + mobile drawer navigation */
 @media (min-width:1024px) {
   #sidebarNav {
-    width:20rem !important;
-    min-width:20rem !important;
-    flex:0 0 20rem !important;
+    width:17.5rem !important;
+    min-width:17.5rem !important;
+    flex:0 0 17.5rem !important;
     transition:width .28s var(--a1-ease),min-width .28s var(--a1-ease),flex-basis .28s var(--a1-ease),transform .28s var(--a1-ease),box-shadow .2s ease !important;
     overflow:hidden !important;
   }
@@ -682,22 +682,63 @@ header button:focus-visible {
   #redesignSidebarNav .redesign-section-submenu { max-height:42vh; overflow-y:auto; }
 }
 
-/* Keep the A1 search field immediately beside the dark-mode control, as in A2. */
-header.no-print > div { gap:12px !important; }
-header.no-print > div > div:first-child { flex:0 0 auto; }
-header.no-print > div > div.flex.items-center.gap-2 {
-  flex:1 1 420px; min-width:0; justify-content:flex-end; gap:10px !important;
+/* Desktop header: brand on the left, search centered, visit count beside it,
+   and dark-mode control at the far right. Tablet/phone keep a compact flow. */
+@media (min-width:1024px) {
+  header.no-print > div {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) minmax(240px,360px) minmax(0,1fr) !important;
+    align-items:center !important;
+    gap:12px !important;
+    flex-wrap:nowrap !important;
+    position:relative !important;
+  }
+  header.no-print > div > div:first-child {
+    grid-column:1; min-width:0 !important; justify-self:start;
+  }
+  #globalSearchContainer {
+    grid-column:2; grid-row:1;
+    width:100% !important; min-width:0 !important; max-width:360px !important;
+    margin:0 !important; justify-self:center;
+  }
+  #headerActionControls {
+    grid-column:3; grid-row:1;
+    display:flex !important; flex:0 0 auto !important; min-width:0 !important;
+    width:100%; align-items:center !important; justify-content:flex-end !important;
+    gap:8px !important; white-space:nowrap;
+  }
+  #headerActionControls #loginBtn,
+  #headerActionControls #userBox,
+  #headerActionControls #adminMenuContainer { order:0 !important; }
+  #headerActionControls #visitCounterBadge { order:1 !important; }
+  #headerActionControls button[onclick="toggleDarkMode()"] {
+    order:2 !important; margin-left:2px;
+  }
+  #globalSearchInput { width:100% !important; min-width:0 !important; }
 }
-#globalSearchContainer {
-  order:0; flex:1 1 260px; min-width:180px; max-width:420px; margin:0 !important;
+@media (max-width:1023px) {
+  header.no-print > div {
+    display:flex !important; flex-wrap:wrap !important;
+    align-items:center !important; gap:10px !important;
+  }
+  header.no-print > div > div:first-child { flex:1 1 100% !important; }
+  #globalSearchContainer {
+    order:2; flex:1 1 180px; min-width:150px; max-width:none !important; margin:0 !important;
+  }
+  #headerActionControls {
+    order:3; flex:0 0 auto !important; width:auto !important;
+    min-width:0; justify-content:flex-end; gap:8px !important;
+  }
+  #visitCounterBadge { order:0; }
+  #headerActionControls button[onclick="toggleDarkMode()"] { order:1; }
 }
-#globalSearchInput { width:100%; }
 @media (max-width:767px) {
-  header.no-print > div { flex-wrap:wrap !important; }
-  header.no-print > div > div:first-child { flex:1 1 100%; }
-  header.no-print > div > div.flex.items-center.gap-2 { flex:1 1 100%; width:100%; }
+  header.no-print > div { gap:7px !important; padding-block:8px !important; }
+  header.no-print > div > div:first-child { flex:1 1 100% !important; }
   #visitCounterBadge { display:none !important; }
-  #globalSearchContainer { flex:1 1 0%; min-width:0; max-width:none; }
+  #globalSearchContainer { flex:1 1 0%; min-width:0; }
+  #globalSearchInput { min-height:36px; padding-top:7px !important; padding-bottom:7px !important; }
+  #headerActionControls { gap:5px !important; }
 }
 
 
