@@ -824,7 +824,7 @@ body.sidebar-open #sidebarNav > div:first-child { display:none !important; }
 #mainContentArea .a1-rule-ar-label {
   display: inline-block;
   margin: 0 0 4px 0 !important;
-  font-size: 1.05rem !important;
+  font-size: 1.15rem !important;
   font-weight: 800 !important;
   line-height: 1.5;
   vertical-align: baseline;
@@ -919,4 +919,53 @@ body.sidebar-open #sidebarNav > div:first-child { display:none !important; }
   #mainContentArea .a1-satzbau-demo-de,
   #mainContentArea .a1-satzbau-demo-ar { flex-basis: 100%; }
   #mainContentArea .a1-satzbau-panel { padding: 9px 10px !important; }
+}
+
+
+/* Balanced shortcut card dimensions: compact footprint, clear title and readable text. */
+#contentViewport .a1-shortcut-card {
+  width: 100%;
+  min-width: 0;
+  padding: 16px 18px !important;
+  gap: 10px !important;
+  border-radius: 16px !important;
+}
+#contentViewport .a1-shortcut-card > div:first-child {
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+#contentViewport .a1-shortcut-card > div:first-child > h3 {
+  min-width: 0;
+  flex: 1 1 220px;
+  font-size: 1.05rem !important;
+  line-height: 1.45 !important;
+  overflow-wrap: anywhere;
+}
+#contentViewport .a1-shortcut-card > div:first-child > div {
+  flex: 0 0 auto;
+  max-width: 100%;
+}
+#contentViewport .a1-shortcut-card > p {
+  margin: 0 !important;
+  font-size: 0.96rem !important;
+  line-height: 1.75 !important;
+  overflow-wrap: anywhere;
+}
+#contentViewport .a1-shortcut-card > div:last-child:not(:first-child) {
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  #contentViewport .a1-shortcut-card {
+    padding: 13px 14px !important;
+    gap: 9px !important;
+  }
+  #contentViewport .a1-shortcut-card > div:first-child {
+    flex-wrap: wrap;
+  }
+  #contentViewport .a1-shortcut-card > div:first-child > h3 {
+    flex-basis: 100%;
+    font-size: 1rem !important;
+  }
 }
