@@ -504,6 +504,143 @@
     </style>
     <!-- TOP HEADER BAR -->
       <link rel="stylesheet" href="assets/spektrum-redesign.css" />
+
+    <style id="earthy-minimal-html-print">
+      /* EARTHY MINIMAL — HTML + PRINT PALETTE */
+      :root {
+        --earth-primary: #2E3A2F;
+        --earth-secondary: #6B7F5B;
+        --earth-tertiary: #D9C9B2;
+        --earth-accent: #C96F4F;
+        --earth-background: #F8F6EE;
+        --earth-text: #263229;
+        --earth-border: #D9D5C9;
+        --earth-dark-background: #172019;
+        --earth-dark-surface: #202B22;
+        --earth-dark-raised: #29372B;
+        --earth-dark-text: #F2F1E9;
+        --earth-dark-border: #405044;
+        --earth-dark-sage: #A8B99A;
+        --earth-dark-terracotta: #E08A6B;
+      }
+
+      body {
+        background-color: var(--earth-background);
+        color: var(--earth-text);
+      }
+      .dark body {
+        background-color: var(--earth-dark-background);
+        color: var(--earth-dark-text);
+      }
+      .book-page {
+        background: #fffefa;
+        color: var(--earth-text);
+        border-left-color: var(--earth-secondary);
+        box-shadow: 0 8px 24px rgba(46, 58, 47, .09);
+      }
+      .dark .book-page {
+        background: var(--earth-dark-surface);
+        color: var(--earth-dark-text);
+        border-left-color: var(--earth-dark-sage);
+      }
+      .struktur-highlight {
+        color: var(--earth-accent);
+        text-decoration-color: var(--earth-accent);
+      }
+      .dark .struktur-highlight {
+        color: var(--earth-dark-terracotta);
+        text-decoration-color: var(--earth-dark-terracotta);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(107, 127, 91, .55);
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: rgba(168, 185, 154, .55);
+      }
+
+      /* Match the Earthy Minimal palette in the standalone HTML UI. */
+      .bg-brand-800, .bg-brand-900 { background-color: var(--earth-primary) !important; }
+      .bg-brand-700, .bg-brand-600 { background-color: var(--earth-secondary) !important; }
+      .bg-amber-500 { background-color: var(--earth-accent) !important; }
+      .bg-teal-600 { background-color: var(--earth-secondary) !important; }
+      .text-amber-300, .text-amber-400 { color: #F0C5B4 !important; }
+      .border-brand-700, .border-brand-600 { border-color: var(--earth-secondary) !important; }
+      .dark .bg-slate-950, .dark .bg-slate-900 { background-color: var(--earth-dark-background) !important; }
+      .dark .border-slate-800, .dark .border-slate-700 { border-color: var(--earth-dark-border) !important; }
+
+      @media print {
+        :root {
+          color-scheme: light;
+        }
+        html, body {
+          background: var(--earth-background) !important;
+          color: var(--earth-text) !important;
+          print-color-adjust: exact !important;
+          -webkit-print-color-adjust: exact !important;
+        }
+        body, #mainContentArea, #singleChapterPrintRoot {
+          background: var(--earth-background) !important;
+          color: var(--earth-text) !important;
+        }
+        #singleChapterPrintRoot .book-page,
+        #singleChapterPrintRoot .bg-white,
+        #singleChapterPrintRoot .bg-slate-50,
+        #mainContentArea .book-page,
+        #mainContentArea .bg-white,
+        #mainContentArea .bg-slate-50 {
+          background: #fffefa !important;
+          color: var(--earth-text) !important;
+          print-color-adjust: exact !important;
+          -webkit-print-color-adjust: exact !important;
+        }
+        #singleChapterPrintRoot .struktur-highlight,
+        #mainContentArea .struktur-highlight {
+          color: var(--earth-accent) !important;
+          text-decoration-color: var(--earth-accent) !important;
+        }
+        #singleChapterPrintRoot th,
+        #singleChapterPrintRoot td,
+        #mainContentArea th,
+        #mainContentArea td {
+          border-color: var(--earth-border) !important;
+          color: var(--earth-text) !important;
+          print-color-adjust: exact !important;
+          -webkit-print-color-adjust: exact !important;
+        }
+        #singleChapterPrintRoot thead,
+        #mainContentArea thead {
+          background: #E9E4D8 !important;
+          color: var(--earth-primary) !important;
+          print-color-adjust: exact !important;
+          -webkit-print-color-adjust: exact !important;
+        }
+        #singleChapterPrintRoot a,
+        #mainContentArea a {
+          color: var(--earth-primary) !important;
+        }
+        #singleChapterPrintRoot .bg-brand-800,
+        #singleChapterPrintRoot .bg-brand-900,
+        #mainContentArea .bg-brand-800,
+        #mainContentArea .bg-brand-900 {
+          background: var(--earth-primary) !important;
+          color: #fffefa !important;
+        }
+        #singleChapterPrintRoot .bg-brand-700,
+        #singleChapterPrintRoot .bg-brand-600,
+        #singleChapterPrintRoot .bg-teal-600,
+        #mainContentArea .bg-brand-700,
+        #mainContentArea .bg-brand-600,
+        #mainContentArea .bg-teal-600 {
+          background: var(--earth-secondary) !important;
+          color: #ffffff !important;
+        }
+        #singleChapterPrintRoot .bg-amber-500,
+        #mainContentArea .bg-amber-500 {
+          background: var(--earth-accent) !important;
+          color: #ffffff !important;
+        }
+      }
+    </style>
   </head>
 
   <body>
