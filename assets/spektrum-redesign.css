@@ -312,38 +312,6 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 #adminDropdownMenu { z-index: 10002 !important; }
 
 
-/* Softer warm-neutral palette: coordinated with the existing cocoa/wine brand. */
-:root {
-  --sp-paper: #F8F6EE;
-  --sp-ink: #465B45;
-  --sp-wine: #202B22;
-  --sp-crimson: #805057;
-  --sp-coral: #B87570;
-  --sp-bright: #C98A7F;
-  --sp-light: #DDB4A8;
-  --sp-pink: #E9D8D0;
-  --sp-dark-bg: #202B22;
-  --sp-dark-surface: #202B22;
-  --sp-dark-surface-raised: #3A2D30;
-}
-body { background: #F8F6EE !important; color: #465B45 !important; }
-#sidebarNav { background: #F8F6EE !important; border-color: #E3D8D1 !important; }
-#sidebarAccountActions, #sidebarFooter { background: #F8F6EE !important; border-color: #E3D8D1 !important; }
-.redesign-nav-btn { color: #465B45; }
-.redesign-nav-btn i { color: #71806A; }
-.redesign-nav-btn:hover, .redesign-nav-btn.is-active { background: #EEE7D9; color: #202B22; border-color: #DCC7BE; }
-.exam-index-card { background: #FAF7F3; border-color: #E5DAD2; color: #465B45; }
-.exam-index-count { background: #EEE7D9; color: #465B45; }
-.dark body { background: #202B22 !important; color: #F0E7E1 !important; }
-.dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter { background: #291D20 !important; border-color: #465B45 !important; }
-.dark .redesign-nav-btn { color: #EEE7D9; }
-.dark .redesign-nav-btn i { color: #C98A7F; }
-.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active { background: #465B45; color: #F8F6EE; border-color: #6B7F5B; }
-.dark #sidebarAccountActions #penAdminBtn { background: #465B45 !important; color: #EEE7D9 !important; border-color: #6B7F5B; }
-.dark .exam-index-card { background: #202B22; border-color: #465B45; color: #EEE7D9; }
-.dark .exam-index-count { background: #465B45; color: #EEE7D9; }
-
-
 /* Expandable lesson and exam indexes in desktop sidebar and mobile menu. */
 .redesign-section-group { display:flex; flex-direction:column; gap:3px; }
 .redesign-section-row { display:flex; align-items:center; gap:4px; }
@@ -408,64 +376,14 @@ body { background: #F8F6EE !important; color: #465B45 !important; }
 }
 
 
-/* Warm reading surfaces: reduce stark white/blue contrast and harmonize with cocoa accents. */
-#contentViewport .book-page,
-#contentViewport .bg-white,
-#contentViewport .bg-slate-50 {
-  background-color: #FBF8F4 !important;
-  border-color: #E7DDD5 !important;
-  color: #465B45;
-}
-#contentViewport .text-slate-900,
-#contentViewport .text-slate-800 { color: #463735 !important; }
-#contentViewport .text-slate-700,
-#contentViewport .text-slate-600 { color: #71806A !important; }
-.dark #contentViewport .book-page,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-.dark #contentViewport .bg-slate-800,
-.dark #contentViewport .overflow-hidden.bg-white {
-  background-color: #202B22 !important;
-  border-color: #465B45 !important;
-  color: #E8DFD1 !important;
-}
-.dark #contentViewport .bg-slate-900,
-.dark #contentViewport .bg-slate-800\/60 {
-  background-color: #3A2D30 !important;
-  color: #E8DFD1 !important;
-}
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-.dark #contentViewport .text-slate-500 {
-  color: #E7DAD4 !important;
-}
-.dark #contentViewport input,
-.dark #contentViewport textarea,
-.dark #contentViewport select {
-  background-color: #292022 !important;
-  color: #E8DFD1 !important;
-  border-color: #6B7F5B !important;
-}
-
 /* Refined reading palette: true near-black typography on clean white / warm ivory cards. */
 :root { --sp-reading-white:#FFFFFF; --sp-reading-ivory:#FBF8F1; --sp-reading-ink:#171717; }
-#contentViewport .book-page, #contentViewport .grammar-rule-card, #contentViewport .bg-white, #contentViewport .bg-slate-50 { background-color:var(--sp-reading-ivory) !important; color:var(--sp-reading-ink) !important; border-color:#E8DFD1 !important; }
-#contentViewport .grammar-rule-card { background-color:var(--sp-reading-white) !important; }
-#contentViewport .text-slate-900, #contentViewport .text-slate-800, #contentViewport .text-slate-700, #contentViewport .text-slate-600 { color:#171717 !important; }
 #contentViewport .grammar-rule-heading { direction:ltr; justify-content:space-between; }
 #contentViewport .grammar-rule-title-group { direction:ltr; justify-content:flex-start; min-width:0; }
 #contentViewport .grammar-rule-title-stack { direction:rtl; text-align:left; min-width:0; flex:1 1 auto; }
 #contentViewport .grammar-rule-title-ar { direction:rtl; text-align:left; unicode-bidi:plaintext; color:#171717 !important; font-weight:850; font-size:clamp(1rem,2.2vw,1.15rem); line-height:1.65; overflow-wrap:anywhere; }
 #contentViewport .grammar-rule-title-de { direction:ltr; text-align:left; unicode-bidi:isolate; color:#171717 !important; font-size:.82rem; font-weight:750; line-height:1.55; margin-top:2px; overflow-wrap:anywhere; }
 #contentViewport .grammar-rule-card .mixed-content { color:#171717 !important; }
-#contentViewport .grammar-rule-card .bg-blue-50\/70 { background-color:#FBF8F1 !important; color:#171717 !important; border-left-color:#6B7F5B !important; }
-#contentViewport .grammar-rule-card .text-brand-800, #contentViewport .grammar-rule-card .text-teal-700 { color:#171717 !important; }
-.dark #contentViewport .book-page, .dark #contentViewport .grammar-rule-card, .dark #contentViewport .bg-white, .dark #contentViewport .bg-slate-50 { background-color:#202B22 !important; color:#F8F6EE !important; border-color:#465B45 !important; }
-.dark #contentViewport .grammar-rule-title-ar, .dark #contentViewport .grammar-rule-title-de, .dark #contentViewport .grammar-rule-card .mixed-content, .dark #contentViewport .grammar-rule-card .text-slate-900, .dark #contentViewport .grammar-rule-card .text-slate-800, .dark #contentViewport .grammar-rule-card .text-slate-700, .dark #contentViewport .grammar-rule-card .text-slate-600 { color:#F8F6EE !important; }
-.dark #contentViewport .grammar-rule-card .bg-blue-50\/70 { background-color:#3A2D30 !important; color:#F8F6EE !important; }
 
 
 /* Lesson index: counts are informational labels, never navigation controls. */
@@ -508,88 +426,6 @@ body { background: #F8F6EE !important; color: #465B45 !important; }
   touch-action:pan-y !important;
   overscroll-behavior-y:contain !important;
 }
-
-
-/* Restore the original high-contrast Spektrum identity and near-black reading text. */
-:root {
-  --sp-wine:#2E3A2F;
-  --sp-crimson:#6B7F5B;
-  --sp-coral:#C96F4F;
-  --sp-bright:#D98A6D;
-  --sp-light:#D9C9B2;
-  --sp-pink:#EEE7D9;
-  --sp-paper:#FFFFFF;
-  --sp-ink:#171717;
-  --sp-dark-bg:#172019;
-  --sp-dark-surface:#202B22;
-  --sp-dark-surface-raised:#263629;
-}
-#siteLogo, #siteBadge {
-  background:#FFFFFF !important;
-  color:#2E3A2F !important;
-  border:1px solid rgba(53,16,22,.12) !important;
-}
-header.no-print { background:#2E3A2F !important; border-color:#6B7F5B !important; }
-body { background:#FFFFFF !important; color:#171717 !important; }
-#sidebarNav { background:#FFFFFF !important; border-color:#E5E7EB !important; }
-#sidebarAccountActions, #sidebarFooter { background:#FFFFFF !important; border-color:#E5E7EB !important; }
-.redesign-nav-btn { color:#202B22 !important; }
-.redesign-nav-btn i { color:#6B7F5B !important; }
-.redesign-nav-btn:hover, .redesign-nav-btn.is-active {
-  background:#EEE7D9 !important; color:#2E3A2F !important; border-color:#D9C9B2 !important;
-}
-.redesign-index-link { color:#202B22 !important; }
-.redesign-index-link:hover { background:#EEE7D9 !important; color:#2E3A2F !important; }
-.redesign-chapter-title, .exam-index-card { color:#171717 !important; }
-#contentViewport .book-page,
-#contentViewport .grammar-rule-card,
-#contentViewport .bg-white,
-#contentViewport .bg-slate-50 {
-  background:#FFFFFF !important; color:#171717 !important; border-color:#E5E7EB !important;
-}
-#contentViewport .text-slate-900,
-#contentViewport .text-slate-800,
-#contentViewport .text-slate-700,
-#contentViewport .text-slate-600,
-#contentViewport .grammar-rule-title-ar,
-#contentViewport .grammar-rule-title-de {
-  color:#171717 !important;
-}
-#contentViewport a, #contentViewport .text-brand-700,
-#contentViewport .text-brand-800 { color:#465B45; }
-
-/* Dark mode stays genuinely dark, with the original wine/red accents. */
-.dark body { background:#172019 !important; color:#F5F5F5 !important; }
-.dark header.no-print { background:#172019 !important; border-color:#2E3A2F !important; }
-.dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:#2E3A2F !important; }
-.dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
-  background:#172019 !important; border-color:#333333 !important;
-}
-.dark .redesign-nav-btn { color:#F0F0F0 !important; }
-.dark .redesign-nav-btn i { color:#D98A6D !important; }
-.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
-  background:#202B22 !important; color:#FFFFFF !important; border-color:#2E3A2F !important;
-}
-.dark .redesign-index-link { color:#F0F0F0 !important; }
-.dark .redesign-index-link:hover,
-.dark .redesign-chapter-title { background:#202B22 !important; color:#FFFFFF !important; border-color:#2E3A2F !important; }
-.dark #contentViewport .book-page,
-.dark #contentViewport .grammar-rule-card,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-.dark #contentViewport .bg-slate-800 {
-  background:#202B22 !important; color:#F5F5F5 !important; border-color:#383838 !important;
-}
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-.dark #contentViewport .grammar-rule-title-ar,
-.dark #contentViewport .grammar-rule-title-de {
-  color:#F5F5F5 !important;
-}
-.dark .exam-index-card { background:#202B22 !important; color:#F5F5F5 !important; border-color:#383838 !important; }
 
 
 /* Restore scrolling for the redesigned lesson/exam navigation lists.
@@ -640,41 +476,6 @@ body { background:#FFFFFF !important; color:#171717 !important; }
 }
 @media (max-width:767px) {
   #redesignMobileMenu { max-height:calc(100dvh - 120px) !important; }
-}
-
-
-/* Restore the original dark Spektrum panels; only change their typography to white.
-   Keep the panel backgrounds intact instead of turning them into pale cards. */
-#redesignSidebarNav .redesign-chapter-title,
-#redesignMobileMenu .redesign-chapter-title {
-  background:#2E3A2F !important;
-  border-color:#6B7F5B !important;
-  color:#FFFFFF !important;
-}
-#redesignSidebarNav .redesign-chapter-title .redesign-index-link-title,
-#redesignSidebarNav .redesign-chapter-title .redesign-index-link-main > i,
-#redesignMobileMenu .redesign-chapter-title .redesign-index-link-title,
-#redesignMobileMenu .redesign-chapter-title .redesign-index-link-main > i {
-  color:#FFFFFF !important;
-}
-#redesignSidebarNav .redesign-chapter-title:hover,
-#redesignMobileMenu .redesign-chapter-title:hover {
-  background:#6B7F5B !important;
-  border-color:#C96F4F !important;
-  color:#FFFFFF !important;
-}
-
-/* The home/dashboard hero keeps its original dark forest-to-sage gradient.
-   White text is applied without recoloring the surrounding lesson cards. */
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:linear-gradient(105deg,#2E3A2F 0%,#6B7F5B 58%,#C96F4F 100%) !important;
-  border-color:#6B7F5B !important;
-  color:#FFFFFF !important;
-}
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p,
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r span {
-  color:#FFFFFF !important;
 }
 
 
@@ -2568,7 +2369,6 @@ header.no-print #siteBadge {
     line-height: 1.35 !important;
   }
 }
-
 
 
 /* === Live lesson UI refinements: mixed Arabic/German, explanation, Satzbau, shortcuts and search === */
