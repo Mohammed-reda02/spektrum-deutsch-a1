@@ -138,98 +138,20 @@ html.sp-theme-changing * {
 }
 
 
-/* =========================================================
-   A1 theme-transition coverage: lessons, exams and Redemittel
-   Keep all theme-dependent surfaces on the same palette.
-   ========================================================= */
-:root {
-  --a1-redemittel-hero-start: #C96F4F;
-  --a1-redemittel-hero-mid: #D98A6D;
-  --a1-redemittel-hero-end: #2E3A2F;
-  --a1-redemittel-hero-text: #FFFFFF;
-  --a1-redemittel-hero-muted: #FCE7D8;
-  --a1-exam-card-bg: #F8F6EE;
-  --a1-exam-card-border: #E8DFD1;
-  --a1-exam-card-text: #2E3A2F;
-}
-.dark {
-  --a1-redemittel-hero-start: #202B22;
-  --a1-redemittel-hero-mid: #2E3A2F;
-  --a1-redemittel-hero-end: #172019;
-  --a1-redemittel-hero-text: #F8F6EE;
-  --a1-redemittel-hero-muted: #D9C9B2;
-  --a1-exam-card-bg: #202B22;
-  --a1-exam-card-border: #465B45;
-  --a1-exam-card-text: #F8F6EE;
-}
 
-/* Redemittel hero uses theme tokens instead of fixed Tailwind gradient colors. */
-#contentViewport .redemittel-hero {
-  background: linear-gradient(110deg,
-    var(--a1-redemittel-hero-start) 0%,
-    var(--a1-redemittel-hero-mid) 52%,
-    var(--a1-redemittel-hero-end) 100%) !important;
-  color: var(--a1-redemittel-hero-text) !important;
-  transition: background-color .25s ease, color .25s ease, border-color .25s ease !important;
-}
-#contentViewport .redemittel-hero h1,
-#contentViewport .redemittel-hero span {
-  color: var(--a1-redemittel-hero-text) !important;
-}
-#contentViewport .redemittel-hero p {
-  color: var(--a1-redemittel-hero-muted) !important;
-}
 
-/* Exam cards: include their background in the same theme transition. */
-#contentViewport .exam-index-card {
-  background-color: var(--a1-exam-card-bg) !important;
-  border-color: var(--a1-exam-card-border) !important;
-  color: var(--a1-exam-card-text) !important;
-  transition: background-color .25s ease, color .25s ease,
-    border-color .25s ease, box-shadow .2s ease, transform .2s ease !important;
-}
-#contentViewport .exam-index-card * {
-  transition: color .25s ease, background-color .25s ease, border-color .25s ease !important;
-}
-#contentViewport .exam-index-count {
-  transition: background-color .25s ease, color .25s ease !important;
-}
-
-/* Lesson-specific surfaces that were previously outside the shared surface set. */
+/* Theme changes use the single palette layer in spektrum-redesign.css.
+   This file keeps motion/transition behavior only; it must not define colors. */
+#contentViewport .redemittel-hero,
+#contentViewport .exam-index-card,
+#contentViewport .exam-index-card *,
 #contentViewport .grammar-explanation-card,
 #contentViewport .satzbau-card,
 #contentViewport .shortcut-card,
 #contentViewport .rule-shortcut-card,
 #contentViewport .grammatikregel-box,
 #contentViewport .stats-bar,
-#contentViewport .stats-bar > div {
-  transition: background-color .25s ease, color .25s ease,
-    border-color .25s ease, box-shadow .25s ease !important;
-}
-.dark #contentViewport .grammar-explanation-card {
-  background-color: var(--earth-dark-surface, #202B22) !important;
-  color: var(--earth-dark-text, #F8F6EE) !important;
-  border-color: var(--earth-dark-border, #465B45) !important;
-}
-.dark #contentViewport .satzbau-card {
-  background-color: var(--earth-dark-raised, #263629) !important;
-  color: var(--earth-dark-text, #F8F6EE) !important;
-  border-color: var(--earth-dark-border, #465B45) !important;
-}
-.dark #contentViewport .shortcut-card,
-.dark #contentViewport .rule-shortcut-card,
-.dark #contentViewport .grammatikregel-box {
-  background-color: var(--earth-dark-surface, #202B22) !important;
-  color: var(--earth-dark-text, #F8F6EE) !important;
-  border-color: var(--earth-dark-border, #465B45) !important;
-}
-.dark #contentViewport .stats-bar > div {
-  background-color: var(--earth-dark-surface, #202B22) !important;
-  color: var(--earth-dark-text, #F8F6EE) !important;
-  border-color: var(--earth-dark-border, #465B45) !important;
-}
-
-/* Redemittel table rows and cells must transition together, not as detached bands. */
+#contentViewport .stats-bar > div,
 #contentViewport .redemittel-print-row,
 #contentViewport .redemittel-print-row > td,
 #contentViewport table thead,
@@ -237,21 +159,8 @@ html.sp-theme-changing * {
 #contentViewport table tbody,
 #contentViewport table tbody td {
   transition: background-color .25s ease, color .25s ease,
-    border-color .25s ease !important;
+    border-color .25s ease, box-shadow .2s ease !important;
 }
-.dark #contentViewport .redemittel-print-row,
-.dark #contentViewport .redemittel-print-row > td {
-  background-color: var(--earth-dark-surface, #202B22) !important;
-  color: var(--earth-dark-text, #F8F6EE) !important;
-  border-color: var(--earth-dark-border, #465B45) !important;
-}
-
-/* The circular View Transition remains the only transition during theme changes. */
-html.sp-theme-changing,
-html.sp-theme-changing * {
-  transition: none !important;
-}
-
 @media (prefers-reduced-motion: reduce) {
   #contentViewport .redemittel-hero,
   #contentViewport .exam-index-card,
@@ -264,7 +173,11 @@ html.sp-theme-changing * {
   #contentViewport .stats-bar,
   #contentViewport .stats-bar > div,
   #contentViewport .redemittel-print-row,
-  #contentViewport .redemittel-print-row > td {
+  #contentViewport .redemittel-print-row > td,
+  #contentViewport table thead,
+  #contentViewport table thead th,
+  #contentViewport table tbody,
+  #contentViewport table tbody td {
     transition: none !important;
   }
 }
