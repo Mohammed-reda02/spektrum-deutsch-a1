@@ -5000,6 +5000,16 @@ Antwort: A"
             selectedQuizChapter, correctCount, answeredCount, totalQ,
           );
         }
+        const wrongCount = answeredCount - correctCount;
+        const scorePercent = totalQ > 0 ? Math.round((correctCount / totalQ) * 100) : 0;
+        const answeredMetric = document.getElementById("quizAnsweredCount");
+        const correctMetric = document.getElementById("quizCorrectCount");
+        const wrongMetric = document.getElementById("quizWrongCount");
+        const scoreMetric = document.getElementById("quizScorePercent");
+        if (answeredMetric) answeredMetric.textContent = answeredCount + " / " + totalQ;
+        if (correctMetric) correctMetric.textContent = correctCount;
+        if (wrongMetric) wrongMetric.textContent = wrongCount;
+        if (scoreMetric) scoreMetric.textContent = scorePercent + "%";
 
         // Update this question only. Rebuilding #contentViewport here caused
         // the entire quiz page to flash/re-enter after every selected answer.
@@ -5261,20 +5271,20 @@ Antwort: A"
             <div class="flex flex-wrap items-center gap-4 sm:gap-6">
               <div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">Beantwortet</div>
-                <div class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
+                <div id="quizAnsweredCount" class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
               </div>
               <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
               <div>
                 <div class="text-xs text-emerald-600 dark:text-emerald-400 font-bold">Richtig</div>
-                <div class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
+                <div id="quizCorrectCount" class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
               </div>
               <div>
                 <div class="text-xs text-red-600 dark:text-red-400 font-bold">Falsch</div>
-                <div class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
+                <div id="quizWrongCount" class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
               </div>
               <div>
                 <div class="text-xs text-brand-700 dark:text-amber-400 font-bold">Ergebnis</div>
-                <div class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
+                <div id="quizScorePercent" class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
               </div>
             </div>
 
