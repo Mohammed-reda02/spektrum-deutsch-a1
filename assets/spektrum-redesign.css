@@ -3342,3 +3342,112 @@ header #themeIcon { color: #D9C9B2 !important; }
     break-inside: avoid;
   }
 }
+
+
+/* =========================================================
+   SPEKTRUM HERO SYSTEM — centralized Earthy Minimal tokens
+   All major banners use the same palette in Light and Dark mode.
+   ========================================================= */
+:root {
+  --sp-hero-start: #2E3A2F;
+  --sp-hero-mid: #465B45;
+  --sp-hero-end: #6B7F5B;
+  --sp-hero-title: #FFFDF7;
+  --sp-hero-subtitle: #F0EEE5;
+  --sp-hero-muted: #E0E5D8;
+  --sp-hero-chip-bg: rgba(255,253,247,.13);
+  --sp-hero-chip-border: rgba(255,253,247,.28);
+  --sp-hero-button-bg: #D9C9B2;
+  --sp-hero-button-text: #2E3A2F;
+  --sp-hero-button-hover: #E8DCCB;
+  --sp-hero-border: rgba(46,58,47,.18);
+  --sp-hero-shadow: 0 8px 24px rgba(26,38,28,.16);
+}
+
+.dark,
+[data-theme="dark"] {
+  --sp-hero-start: #172019;
+  --sp-hero-mid: #263629;
+  --sp-hero-end: #405642;
+  --sp-hero-title: #F5F2E9;
+  --sp-hero-subtitle: #E8E5D9;
+  --sp-hero-muted: #C5D0BB;
+  --sp-hero-chip-bg: rgba(232,229,217,.09);
+  --sp-hero-chip-border: rgba(197,208,187,.25);
+  --sp-hero-button-bg: #A8B99A;
+  --sp-hero-button-text: #172019;
+  --sp-hero-button-hover: #BDCCB0;
+  --sp-hero-border: rgba(197,208,187,.2);
+  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+}
+
+/* Chapter, lesson and dashboard banners share one visual foundation. */
+#contentViewport .book-page.chapter-hero,
+#contentViewport .book-page.lesson-hero,
+#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background-color: var(--sp-hero-start) !important;
+  background-image: linear-gradient(
+    112deg,
+    var(--sp-hero-start) 0%,
+    var(--sp-hero-mid) 54%,
+    var(--sp-hero-end) 100%
+  ) !important;
+  color: var(--sp-hero-title) !important;
+  border: 1px solid var(--sp-hero-border) !important;
+  box-shadow: var(--sp-hero-shadow) !important;
+}
+
+/* Titles and supporting copy: consistent contrast in every banner. */
+#contentViewport .chapter-hero .home-book-title,
+#contentViewport .chapter-hero .chapter-title-de,
+#contentViewport .chapter-hero .chapter-title-ar,
+#contentViewport .lesson-hero .lesson-title-de,
+#contentViewport .lesson-hero .lesson-title-ar,
+#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
+#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2 {
+  color: var(--sp-hero-title) !important;
+  background: none !important;
+  -webkit-text-fill-color: var(--sp-hero-title) !important;
+}
+#contentViewport .chapter-hero .chapter-description,
+#contentViewport .lesson-hero .chapter-description,
+#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p {
+  color: var(--sp-hero-subtitle) !important;
+}
+#contentViewport .chapter-hero .chapter-curriculum,
+#contentViewport .lesson-hero .chapter-curriculum {
+  color: var(--sp-hero-muted) !important;
+  border-color: var(--sp-hero-chip-border) !important;
+}
+
+/* Lesson kicker / metadata chip. */
+#contentViewport .lesson-hero .lesson-hero-kicker {
+  color: var(--sp-hero-title) !important;
+  background: var(--sp-hero-chip-bg) !important;
+  border: 1px solid var(--sp-hero-chip-border) !important;
+}
+
+/* Chapter actions use the same warm neutral accent in both themes. */
+#contentViewport .lesson-hero button[onclick^="openChapterQuizDirectly"],
+#contentViewport .lesson-hero button[onclick^="PROGRESS_APP.toggleChapterCompleted"] {
+  background: var(--sp-hero-button-bg) !important;
+  color: var(--sp-hero-button-text) !important;
+  border: 1px solid var(--sp-hero-chip-border) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12) !important;
+}
+#contentViewport .lesson-hero button[onclick^="openChapterQuizDirectly"]:hover,
+#contentViewport .lesson-hero button[onclick^="PROGRESS_APP.toggleChapterCompleted"]:hover {
+  background: var(--sp-hero-button-hover) !important;
+  color: var(--sp-hero-button-text) !important;
+}
+
+/* Preserve the same banner palette when printing. */
+@media print {
+  #contentViewport .book-page.chapter-hero,
+  #contentViewport .book-page.lesson-hero,
+  #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+    break-inside: avoid;
+  }
+}
