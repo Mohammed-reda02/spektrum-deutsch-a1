@@ -2397,7 +2397,8 @@ html.dark {
 }
 
 /* Progress/statistics cards use a warm neutral surface, not another green. */
-#contentViewport .stats-bar > .book-page {
+html:not(.dark) #contentViewport .stats-bar > .book-page,
+html.dark #contentViewport .stats-bar > .book-page {
   background: var(--sp-stats-surface) !important;
   background-color: var(--sp-stats-surface) !important;
   border-color: var(--sp-stats-border) !important;
@@ -2406,8 +2407,10 @@ html.dark {
 }
 
 /* Shortcut cards use a restrained blue accent in both themes. */
-#contentViewport .shortcut-card,
-#contentViewport .rule-shortcut-card {
+html:not(.dark) #contentViewport .shortcut-card,
+html:not(.dark) #contentViewport .rule-shortcut-card,
+html.dark #contentViewport .shortcut-card,
+html.dark #contentViewport .rule-shortcut-card {
   background: var(--sp-shortcut-surface) !important;
   background-color: var(--sp-shortcut-surface) !important;
   border-color: var(--sp-shortcut-border) !important;
