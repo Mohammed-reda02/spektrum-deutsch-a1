@@ -2,28 +2,28 @@
 /* Spektrum Deutsch A2 — Editorial redesign layer */
 :root {
   
-  --sp-crimson: #6B7F5B;
+  ;
   
   --sp-bright: #D98A6D;
   
-  --sp-pink: #EEE7D9;
+  ;
   
   --sp-ink: #28191B;
   
-  --sp-dark-surface: #2B151B;
+  ;
 }
 html { scroll-behavior: smooth; }
-body {  color: var(--sp-ink); }
+body {  ; }
 body, button, input { -webkit-font-smoothing: antialiased; }
 header.no-print {
   
-  border-color: rgba(255,178,157,.18) !important;
+  ;
   
 }
 header.no-print > div { max-width: none !important; padding-inline: clamp(14px,2vw,28px) !important; }
-#siteLogo {  color: var(--sp-wine) !important; }
+#siteLogo {  ; }
 #siteBadge {  }
-#globalSearchInput {  border-color: rgba(255,178,157,.28) !important; }
+#globalSearchInput {  ; }
 header #themeIcon {  }
 header button[onclick="toggleSidebar()"] { display: none !important; }
 
@@ -31,7 +31,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
   width: 17.5rem !important;
   flex: 0 0 17.5rem !important;
   
-  border-color: #E8DFD1 !important;
+  ;
   
   transition: width .28s cubic-bezier(.22,.8,.25,1), flex-basis .28s cubic-bezier(.22,.8,.25,1), transform .28s cubic-bezier(.22,.8,.25,1) !important;
 }
@@ -49,9 +49,9 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
   font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
 }
 .redesign-nav-btn i { width:19px; text-align:center;  font-size:15px; }
-.redesign-nav-btn:hover {  color:var(--sp-wine); transform:translateX(2px); }
+.redesign-nav-btn:hover {  ; transform:translateX(2px); }
 .redesign-nav-btn:focus-visible {  outline-offset:2px; }
-.redesign-nav-btn.is-active {  color:var(--sp-wine);  }
+.redesign-nav-btn.is-active {  ;  }
 .redesign-nav-btn.is-active i {  }
 .redesign-nav-btn .nav-chevron { margin-left:auto; width:auto; font-size:11px;  transition:transform .2s ease; }
 .redesign-nav-btn[aria-expanded="true"] .nav-chevron { transform:rotate(180deg); }
@@ -65,28 +65,28 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
    justify-content:space-between !important;
 }
 #sidebarAccountActions #loginBtn {
-   color:#fff !important; border-radius:12px !important;
+   ; border-radius:12px !important;
   min-height:40px; padding-inline:14px !important;
 }
 #sidebarAccountActions #loginBtn span {  }
 #sidebarAccountActions #penAdminBtn {
-   color:var(--sp-wine) !important;
+   ;
   
 }
 #sidebarFooter {
   order:5; max-height:110px !important; padding:12px 14px 16px !important;
-   border-color:#E8DFD1 !important;
+   ;
 }
 #sidebarFooter > div:first-child { display:none !important; }
 #sidebarFooter button {
-  min-height:42px;  color:#fff !important;
+  min-height:42px;  ;
   border-radius:12px !important; font-weight:750 !important; border:0 !important;
 }
 #sidebarFooter button:hover {  }
 #desktopSidebarToggle {
   width:38px; height:38px; flex:0 0 38px; display:inline-flex; align-items:center; justify-content:center;
    border-radius:12px; 
-  background:rgba(255,255,255,.08); transition:background .18s ease,transform .18s ease;
+  ; transition:background .18s ease,transform .18s ease;
 }
 #desktopSidebarToggle:hover {  transform:translateY(-1px); }
 body.redesign-sidebar-collapsed #sidebarNav {
@@ -99,7 +99,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
 #contentViewport .book-page h1 { letter-spacing:-.025em; }
 #homeLoginBtn {
   display:inline-flex; align-items:center; gap:8px; margin:10px 0 0 12px;
-  padding:9px 15px; border-radius:12px;  color:white;
+  padding:9px 15px; border-radius:12px;  ;
   font-size:12px; font-weight:800; 
 }
 #homeLoginBtn:hover {  }
@@ -115,22 +115,22 @@ body.redesign-sidebar-collapsed #sidebarNav {
    text-align:left; 
   transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
 }
-.exam-index-card:hover { transform:translateY(-2px);  box-shadow:0 12px 28px rgba(53,16,22,.08); }
-.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px;  color:#2E3A2F; font-size:11px; font-weight:800; }
+.exam-index-card:hover { transform:translateY(-2px);  ; }
+.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px;  ; font-size:11px; font-weight:800; }
 
-.dark body {  color:#EEE7D9 !important; }
-.dark header.no-print {  border-color:#2E3A2F !important; }
-.dark #sidebarNav {  border-color:#2E3A2F !important; }
-.dark #sidebarAccountActions, .dark #sidebarFooter {  border-color:#2E3A2F !important; }
+.dark body {  ; }
+.dark header.no-print {  ; }
+.dark #sidebarNav {  ; }
+.dark #sidebarAccountActions, .dark #sidebarFooter {  ; }
 .dark .redesign-nav-btn {  }
 .dark .redesign-nav-btn i {  }
-.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {  color:#F8F6EE;  }
+.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {  ;  }
 .dark .redesign-nav-btn.is-active i {  }
-.dark #sidebarAccountActions #loginBtn {  color:#fff !important; }
-.dark #sidebarAccountActions #penAdminBtn {  color:#EEE7D9 !important;  }
-.dark #sidebarFooter button {  color:white !important; }
+.dark #sidebarAccountActions #loginBtn {  ; }
+.dark #sidebarAccountActions #penAdminBtn {  ;  }
+.dark #sidebarFooter button {  ; }
 .dark #contentViewport .book-page,
-.dark .book-page {  border-color:#2E3A2F !important;  }
+.dark .book-page {  ;  }
 .dark .bg-white, .dark .bg-slate-800 {  }
 .dark .bg-slate-900 {  }
 .dark .border-slate-200, .dark .border-slate-700 {  }
@@ -156,7 +156,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
     transform:translateX(-50%); display:flex; align-items:center; justify-content:space-around;
     width:min(480px,calc(100vw - 24px)); min-height:64px; padding:7px;
      border-radius:22px;
-     color:#EEE7D9;
+     ;
     
     backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
     transition:transform .26s cubic-bezier(.22,.8,.25,1),opacity .2s ease;
@@ -168,13 +168,13 @@ body.redesign-sidebar-collapsed #sidebarNav {
     font-size:18px; transition:background .18s ease,color .18s ease,transform .18s ease;
   }
   .dock-action:active { transform:scale(.92); }
-  .dock-action:hover, .dock-action[aria-expanded="true"] {  color:white; }
-  .dock-action.dock-active {  color:white;  }
+  .dock-action:hover, .dock-action[aria-expanded="true"] {  ; }
+  .dock-action.dock-active {  ;  }
   #redesignMobileMenu {
     position:fixed; z-index:9989; left:50%; bottom:calc(84px + env(safe-area-inset-bottom));
     transform:translate(-50%,10px) scale(.98); width:min(340px,calc(100vw - 30px));
     display:grid; gap:5px; padding:10px; border-radius:20px;
-     background:rgba(43,21,27,.98);
+     ;
      opacity:0; pointer-events:none;
     transition:opacity .18s ease,transform .22s cubic-bezier(.22,.8,.25,1);
     backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
@@ -197,7 +197,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
    mobile dock retain the existing Earthy Minimal palette; reading surfaces become navy. */
 :root {
   
-  --sp-dark-surface-raised: #263629;
+  ;
 }
 html, body, #mainContentArea, #contentViewport,
 #contentViewport .book-page, #contentViewport .bg-white,
@@ -218,13 +218,13 @@ html, body, #mainContentArea, #contentViewport,
 .dark #contentViewport .bg-slate-800,
 .dark #contentViewport .overflow-hidden.bg-white {
   
-  color: #F8FAFC !important;
+  ;
   
 }
 .dark #contentViewport .bg-slate-900,
 .dark #contentViewport .bg-slate-800\/60 {
   
-  color: #F8FAFC !important;
+  ;
 }
 .dark #contentViewport .text-slate-900,
 .dark #contentViewport .text-slate-800,
@@ -237,17 +237,17 @@ html, body, #mainContentArea, #contentViewport,
 .dark #contentViewport textarea,
 .dark #contentViewport select {
   
-  color: #F8FAFC !important;
+  ;
   
 }
 .dark .exam-index-card {
   
-  border-color: #405642;
+  ;
   
 }
 .dark .exam-index-count {
   
-  color: #EEE7D9;
+  ;
 }
 
 /* Keep the admin action in the sidebar, but show its popovers as focused,
@@ -318,11 +318,11 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-section-main { flex:1 1 auto; min-width:0; }
 .redesign-nav-arrow {
   flex:0 0 36px; width:36px; height:42px; display:flex; align-items:center; justify-content:center;
-   border-radius:12px;  color:#6B7F5B;
+   border-radius:12px;  ;
   transition:background .18s ease,transform .2s ease,color .18s ease;
 }
-.redesign-nav-arrow:hover {  color:#465B45; }
-.redesign-nav-arrow[aria-expanded="true"] {  color:#465B45; }
+.redesign-nav-arrow:hover {  ; }
+.redesign-nav-arrow[aria-expanded="true"] {  ; }
 .redesign-nav-arrow[aria-expanded="true"] i { transform:rotate(180deg); }
 .redesign-nav-arrow i { transition:transform .2s ease; font-size:11px; }
 .redesign-section-submenu {
@@ -338,37 +338,37 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-index-link {
   display:flex; align-items:center; justify-content:space-between; width:100%; min-width:0;
   padding:8px 9px; border:1px solid transparent; border-radius:11px;
-   color:#465B45; text-align:left; font-size:11px; line-height:1.4;
+   ; text-align:left; font-size:11px; line-height:1.4;
   transition:background .16s ease,border-color .16s ease,color .16s ease;
 }
-.redesign-index-link:hover {  border-color:#E1D1C8;  }
+.redesign-index-link:hover {  ;  }
 .redesign-index-link-main { display:flex; align-items:flex-start; gap:8px; min-width:0; }
 .redesign-index-link-main > i { width:15px; margin-top:2px;  text-align:center; flex:0 0 15px; }
 .redesign-index-link-text { display:flex; flex-direction:column; min-width:0; }
 .redesign-index-link-title { font-weight:750; overflow-wrap:anywhere; }
 .redesign-index-link-meta { margin-top:2px;  font-size:10px; }
 .redesign-chapter-title {
-   border-color:transparent; 
+   ; 
   font-size:11px; padding:5px 4px 3px;
 }
 .redesign-chapter-topics { display:grid; gap:2px; padding-left:14px; }
 .redesign-chapter-topics .redesign-index-link { padding:6px 8px; }
-.redesign-exam-link {  border-color:#E9DFD8; }
+.redesign-exam-link {  ; }
 .redesign-exam-link .redesign-index-link { flex:1; }
 .redesign-index-empty { padding:10px;  font-size:11px; }
 #redesignMobileMenu .redesign-section-submenu { max-height:42vh; overflow-y:auto; }
 #redesignMobileMenu .redesign-section-main {  }
-#redesignMobileMenu .redesign-nav-arrow {  border-color:rgba(255,230,220,.16);  }
+#redesignMobileMenu .redesign-nav-arrow {  ;  }
 #redesignMobileMenu .redesign-index-link {  }
-#redesignMobileMenu .redesign-index-link:hover {  border-color:#6B7F5B;  }
+#redesignMobileMenu .redesign-index-link:hover {  ;  }
 #redesignMobileMenu .redesign-chapter-group:hover {  }
 #redesignMobileMenu .redesign-index-link-meta {  }
-.dark .redesign-nav-arrow {  border-color:#465B45;  }
-.dark .redesign-nav-arrow:hover, .dark .redesign-nav-arrow[aria-expanded="true"] {  color:#FFF4EE; }
+.dark .redesign-nav-arrow {  ;  }
+.dark .redesign-nav-arrow:hover, .dark .redesign-nav-arrow[aria-expanded="true"] {  ; }
 .dark .redesign-section-submenu {  }
 .dark .redesign-index-link {  }
-.dark .redesign-index-link:hover {  border-color:#6B7F5B;  }
-.dark .redesign-exam-link {  border-color:#465B45;  }
+.dark .redesign-index-link:hover {  ;  }
+.dark .redesign-exam-link {  ;  }
 .dark .redesign-index-link-meta, .dark .redesign-index-empty {  }
 @media (max-width:767px) {
   #redesignMobileMenu { grid-template-columns:1fr; max-height:min(72vh,620px); overflow-y:auto; }
@@ -377,7 +377,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 
 
 /* Refined reading palette: true near-black typography on clean white / warm ivory cards. */
-:root {  --sp-reading-ivory:#FBF8F1;  }
+:root {  ;  }
 #contentViewport .grammar-rule-heading { direction:ltr; justify-content:space-between; }
 #contentViewport .grammar-rule-title-group { direction:ltr; justify-content:flex-start; min-width:0; }
 #contentViewport .grammar-rule-title-stack { direction:rtl; text-align:left; min-width:0; flex:1 1 auto; }
@@ -394,19 +394,19 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-chapter-metric {
   display:inline-flex; align-items:center; gap:4px;
   padding:0; border:0; border-radius:0;
-   color:#71806A; font-size:10px; line-height:1.4;
+   ; font-size:10px; line-height:1.4;
   white-space:nowrap; pointer-events:none; cursor:default;
 }
 .redesign-chapter-metric i {  font-size:10px; }
 .redesign-chapter-metric strong {  font-weight:850; }
 #redesignMobileMenu .redesign-chapter-group {
-   border-color:rgba(255,230,220,.14);
+   ;
 }
 #redesignMobileMenu .redesign-chapter-title {  }
 #redesignMobileMenu .redesign-chapter-metric {  }
 #redesignMobileMenu .redesign-chapter-metric i,
 #redesignMobileMenu .redesign-chapter-metric strong {  }
-.dark .redesign-chapter-group {  border-color:#465B45; }
+.dark .redesign-chapter-group {  ; }
 .dark .redesign-chapter-title {  }
 .dark .redesign-chapter-metric {  }
 .dark .redesign-chapter-metric i, .dark .redesign-chapter-metric strong {  }
@@ -485,15 +485,15 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
    ========================================================= */
 :root {
   
-  --sp-crimson: #6B7F5B;
+  ;
   
   --sp-bright: #D98A6D;
   
-  --sp-pink: #EEE7D9;
+  ;
   
   --sp-ink: #171717;
   
-  --sp-dark-surface: #202B22;
+  ;
   
   --sp-border: #E8DFD1;
   
@@ -508,43 +508,43 @@ html, body, button, input, textarea, select {
 }
 
 /* Light surfaces and readable near-black typography. */
-body {  color:var(--sp-ink) !important; }
+body {  ; }
 #sidebarNav, #sidebarAccountActions, #sidebarFooter {
   
-  border-color:var(--sp-border) !important;
+  ;
 }
 #sidebarNav {  }
 header.no-print {
   
-  border-color:var(--sp-crimson) !important;
+  ;
 }
 #siteLogo, #siteBadge {
   
-  color:var(--sp-wine) !important;
+  ;
   
 }
 .redesign-nav-btn {  }
 .redesign-nav-btn i {  }
 .redesign-nav-btn:hover, .redesign-nav-btn.is-active {
   
-  color:var(--sp-wine) !important;
+  ;
   
 }
 .redesign-nav-btn.is-active i {  }
 .redesign-nav-arrow {
   
-  border-color:#F0D8D1 !important;
+  ;
   
 }
 .redesign-nav-arrow:hover, .redesign-nav-arrow[aria-expanded="true"] {
   
-  color:var(--sp-wine) !important;
+  ;
 }
 .redesign-section-submenu {  }
 .redesign-index-link {  }
 .redesign-index-link:hover {
   
-  border-color:#D9C9B2 !important;
+  ;
   
 }
 .redesign-index-link-main > i {  }
@@ -554,7 +554,7 @@ header.no-print {
 #redesignSidebarNav .redesign-chapter-title,
 #redesignMobileMenu .redesign-chapter-title {
   
-  background-image:none !important;
+  ;
   
   color:#FFFFFF !important;
   
@@ -564,21 +564,21 @@ header.no-print {
 #redesignSidebarNav .redesign-chapter-title:hover,
 #redesignMobileMenu .redesign-chapter-title:hover {
   
-  background-image:none !important;
+  ;
   
 }
 
 /* Home hero: a single, consistent deep-forest surface. */
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
   
-  background-image:none !important;
+  ;
   
   color:#FFFFFF !important;
 }
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r * {  }
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r > span {
   
-  color:#FFFFFF !important;
+  ;
 }
 
 /* Dashboard cards and exam cards: neutral surfaces, forest/terracotta accents only. */
@@ -587,7 +587,7 @@ header.no-print {
 #contentViewport .bg-slate-50,
 .exam-index-card {
   
-  color:var(--sp-ink) !important;
+  ;
   
 }
 #contentViewport .text-slate-900,
@@ -600,15 +600,15 @@ header.no-print {
 #contentViewport .text-brand-800 {  }
 .exam-index-card:hover {
   
-  box-shadow:0 10px 24px rgba(53,16,22,.08) !important;
+  ;
 }
 .exam-index-count {
   
-  color:var(--sp-wine) !important;
+  ;
 }
 .redesign-chapter-metric {
   
-  border-color:#E8DFD1 !important;
+  ;
   
 }
 .redesign-chapter-metric i,
@@ -617,15 +617,15 @@ header.no-print {
 /* Mobile navigation uses the same deep-forest identity. */
 #redesignMobileDock {
   
-  border-color:rgba(255,229,222,.2) !important;
+  ;
   
 }
 .dock-action {  }
 .dock-action:hover, .dock-action[aria-expanded="true"] {
   
-  color:#FFFFFF !important;
+  ;
 }
-.dock-action.dock-active {  color:#FFFFFF !important; }
+.dock-action.dock-active {  ; }
 #redesignMobileMenu {  }
 #redesignMobileMenu .redesign-nav-btn,
 #redesignMobileMenu .redesign-index-link {  }
@@ -634,40 +634,40 @@ header.no-print {
 #redesignMobileMenu .redesign-nav-btn:hover,
 #redesignMobileMenu .redesign-index-link:hover {
   
-  border-color:#465B45 !important;
+  ;
   
 }
 #redesignMobileMenu .redesign-chapter-metric {
   
-  border-color:rgba(255,229,222,.16) !important;
+  ;
   
 }
 
 /* Dark mode: true charcoal surfaces with the same forest/terracotta accents. */
-.dark body {  color:#F5F5F5 !important; }
-.dark header.no-print {  border-color:#2E3A2F !important; }
-.dark #siteLogo, .dark #siteBadge {  color:var(--sp-wine) !important; }
+.dark body {  ; }
+.dark header.no-print {  ; }
+.dark #siteLogo, .dark #siteBadge {  ; }
 .dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
-   border-color:#333333 !important;
+   ;
 }
 .dark .redesign-nav-btn {  }
 .dark .redesign-nav-btn i {  }
 .dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
-   color:#FFFFFF !important; 
+   ; 
 }
 .dark .redesign-nav-arrow {
-   border-color:#2E3A2F !important; 
+   ; 
 }
 .dark .redesign-nav-arrow:hover, .dark .redesign-nav-arrow[aria-expanded="true"] {
-   color:#FFFFFF !important;
+   ;
 }
 .dark .redesign-section-submenu {  }
 .dark .redesign-index-link {  }
-.dark .redesign-index-link:hover {  color:#FFFFFF !important; }
+.dark .redesign-index-link:hover {  ; }
 .dark #redesignSidebarNav .redesign-chapter-title,
 .dark #redesignMobileMenu .redesign-chapter-title {
   
-  background-image:none !important;
+  ;
   
   color:#FFFFFF !important;
 }
@@ -678,7 +678,7 @@ header.no-print {
 .dark #contentViewport .bg-slate-800,
 .dark .exam-index-card {
   
-  color:#F5F5F5 !important;
+  ;
   
 }
 .dark #contentViewport .text-slate-900,
@@ -690,7 +690,7 @@ header.no-print {
 .dark .exam-index-count,
 .dark .redesign-chapter-metric {
   
-  border-color:#54232B !important;
+  ;
   
 }
 .dark .exam-index-count,
@@ -698,7 +698,7 @@ header.no-print {
 .dark .redesign-chapter-metric strong {  }
 .dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
   
-  background-image:none !important;
+  ;
 }
 .dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r * {  }
 
@@ -751,7 +751,7 @@ header.no-print {
 /* Search results use the same restrained palette and a very short entrance. */
 #contentViewport .space-y-6 > .bg-brand-800 {
   
-  background-image:none !important;
+  ;
   
 }
 #contentViewport .space-y-6 > .bg-brand-800 * {  }
@@ -906,7 +906,7 @@ header.no-print {
     
     border-radius:12px !important;
     
-    color:#FFFFFF !important;
+    ;
     text-align:start !important;
   }
   #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-main {
@@ -932,7 +932,7 @@ header.no-print {
   #redesignMobileMenu .redesign-mobile-direct-link:active,
   #redesignMobileMenu .redesign-mobile-direct-link:hover {
     
-    border-color:#6B7F5B !important;
+    ;
   }
 }
 
@@ -940,89 +940,89 @@ header.no-print {
 /* Original Spektrum A2 palette restored from the original main branch. */
 :root {
   
-  --sp-crimson: #465B45;
+  ;
   
   --sp-bright: #C96F4F;
   
-  --sp-pink: #EEE7D9;
+  ;
   
   --sp-ink: #202B22;
   
-  --sp-dark-surface: #202B22;
+  ;
   
 }
-body {  color:#202B22 !important; }
+body {  ; }
 header.no-print {
   
-  border-color:#465B45 !important;
+  ;
   
 }
-#siteLogo {  color:#172019 !important; }
+#siteLogo {  ; }
 #siteBadge {  }
 #globalSearchInput {
   
-  border-color:#6B7F5B !important;
+  ;
 }
 header #themeIcon {  }
 #desktopSidebarToggle {
   
-  color:#D9C9B2 !important;
+  ;
   
 }
 #desktopSidebarToggle:hover {  }
 #sidebarNav {
   
-  border-color:#E8E5D9 !important;
+  ;
   
 }
 #sidebarAccountActions, #sidebarFooter {
   
-  border-color:#E8E5D9 !important;
+  ;
 }
 .redesign-nav-btn {  }
 .redesign-nav-btn i {  }
 .redesign-nav-btn:hover,
 .redesign-nav-btn.is-active {
   
-  color:#54231C !important;
+  ;
   
 }
 .redesign-nav-btn.is-active i {  }
 .redesign-nav-arrow {
   
-  border-color:#D9C9B2 !important;
+  ;
   
 }
 .redesign-section-submenu {  }
 .redesign-index-link {  }
 .redesign-index-link:hover {
   
-  border-color:#D9C9B2 !important;
+  ;
   
 }
 .redesign-index-link-main > i {  }
 .redesign-index-link-meta {  }
 .redesign-chapter-title {
   
-  border-color:#465B45 !important;
+  ;
   
 }
 .redesign-chapter-title .redesign-index-link-title,
 .redesign-chapter-title .redesign-index-link-main > i {  }
 .redesign-chapter-title:hover {
   
-  border-color:#6B7F5B !important;
+  ;
 }
 .redesign-chapter-metric {
   
-  border-color:#A7F3D0 !important;
+  ;
   
 }
 .redesign-chapter-metric i {  }
 .redesign-chapter-metric strong {  }
 #contentViewport .book-page {
   
-  border-color:#E8E5D9 !important;
+  ;
   
   color:#202B22 !important;
 }
@@ -1031,42 +1031,42 @@ header #themeIcon {  }
 #contentViewport .text-slate-700 {  }
 #contentViewport .text-slate-600,
 #contentViewport .text-slate-500 {  }
-.dark body {  color:#E8E5D9 !important; }
-.dark header.no-print {  border-color:#202B22 !important; }
+.dark body {  ; }
+.dark header.no-print {  ; }
 .dark #sidebarNav,
 .dark #sidebarAccountActions,
-.dark #sidebarFooter {  border-color:#405642 !important; }
+.dark #sidebarFooter {  ; }
 .dark .redesign-nav-btn {  }
 .dark .redesign-nav-btn i {  }
 .dark .redesign-nav-btn:hover,
 .dark .redesign-nav-btn.is-active {
   
-  color:#FFFFFF !important;
+  ;
   
 }
 .dark .redesign-nav-btn.is-active i {  }
 .dark .redesign-nav-arrow {
   
-  border-color:#71806A !important;
+  ;
   
 }
 .dark .redesign-section-submenu {  }
 .dark .redesign-index-link {  }
 .dark .redesign-index-link:hover {
   
-  border-color:#71806A !important;
+  ;
   
 }
 .dark .redesign-index-link-main > i {  }
 .dark .redesign-index-link-meta {  }
 .dark .redesign-chapter-title {
   
-  border-color:#465B45 !important;
+  ;
   
 }
 .dark .redesign-chapter-metric {
   
-  border-color:#047857 !important;
+  ;
   
 }
 .dark .redesign-chapter-metric i,
@@ -1077,7 +1077,7 @@ header #themeIcon {  }
 .dark #contentViewport .bg-slate-100,
 .dark #contentViewport .bg-slate-800 {
   
-  border-color:#405642 !important;
+  ;
   
 }
 .dark #contentViewport .text-slate-900,
@@ -1089,7 +1089,7 @@ header #themeIcon {  }
 .dark #contentViewport textarea,
 .dark #contentViewport select {
   
-  color:#E8E5D9 !important;
+  ;
   
 }
 
@@ -1204,20 +1204,20 @@ header #themeIcon {  }
 /* Balanced identity palette: wine remains primary; muted green is a restrained accent. */
 :root {
   
-  --sp-accent-green-soft: #EEE7D9;
+  ;
   
 }
 
 /* Header brand blocks: remove the amber/teal clash and use a crisp wine treatment. */
 header.no-print #siteLogo {
   
-  color: #FFFFFF !important;
+  ;
   
   box-shadow: 0 0 0 1px rgba(255,255,255,.10), 0 3px 10px rgba(0,0,0,.16) !important;
 }
 header.no-print #siteBadge {
   
-  color: #FFFFFF !important;
+  ;
   
   border-radius: 7px !important;
   padding: 4px 9px !important;
@@ -1235,7 +1235,7 @@ header.no-print #siteBadge {
 .redesign-nav-btn:hover,
 .redesign-nav-btn.is-active {
   
-  border-color: var(--sp-accent-green-border) !important;
+  ;
   
 }
 .redesign-nav-btn:hover i,
@@ -1244,12 +1244,12 @@ header.no-print #siteBadge {
 }
 .redesign-index-link:hover {
   
-  color: #465B45 !important;
+  ;
 }
 .redesign-nav-arrow:hover,
 .redesign-nav-arrow[aria-expanded="true"] {
   
-  border-color: var(--sp-accent-green-border) !important;
+  ;
   
 }
 #desktopSidebarToggle {
@@ -1257,25 +1257,25 @@ header.no-print #siteBadge {
 }
 #desktopSidebarToggle:hover {
   
-  color: #FFFFFF !important;
+  ;
 }
 
 /* Keep the mobile navigation consistent with the same wine + muted-green balance. */
 .dock-action:hover,
 .dock-action[aria-expanded="true"] {
   
-  color: #FFFFFF !important;
+  ;
 }
 .dock-action.dock-active {
   
-  color: #FFFFFF !important;
+  ;
 }
 
 /* Dark mode: retain readable white lettering and soften the green accent. */
 .dark header.no-print #siteLogo,
 .dark header.no-print #siteBadge {
   
-  color: #FFFFFF !important;
+  ;
   
 }
 .dark .redesign-nav-btn i,
@@ -1290,7 +1290,7 @@ header.no-print #siteBadge {
 .dark .redesign-nav-arrow:hover,
 .dark .redesign-nav-arrow[aria-expanded="true"] {
   
-  border-color: rgba(121,173,154,.45) !important;
+  ;
   
 }
 .dark .redesign-nav-btn:hover i,
@@ -1303,7 +1303,7 @@ header.no-print #siteBadge {
 .dark .dock-action[aria-expanded="true"],
 .dark .dock-action.dock-active {
   
-  color: #FFFFFF !important;
+  ;
 }
 
 
@@ -1319,7 +1319,7 @@ header.no-print #siteBadge {
     width:38px !important;
     height:38px !important;
     
-    background:rgba(255,255,255,.10) !important;
+    ;
     
     box-shadow:0 3px 12px rgba(0,0,0,.16) !important;
   }
@@ -1354,7 +1354,7 @@ header.no-print #siteBadge {
     height:48px !important;
     border-radius:15px !important;
     
-    color:#FFFFFF !important;
+    ;
     
   }
   #redesignMobileDock .dock-home-action i { font-size:19px !important; }
@@ -1373,56 +1373,56 @@ header.no-print #siteBadge {
   /* Light mode: warm ivory, premium forest green, olive and sage. */
   --sp-primary: #2E3A2F;
   
-  --sp-accent: #6B7F5B;
+  ;
   
   --sp-page: #F8F6EE;
   
-  --sp-text: #1C241E;
+  ;
   
   --sp-secondary-soft: #E9EEE9;
   
-  --sp-border: #D9DED8;
+  ;
 
   /* Dark mode: deep deep forest with softened forest green and sage. */
   --sp-dark-primary: #6B7F5B;
   
-  --sp-dark-accent: #6B7F5B;
+  ;
   
   --sp-dark-page: #172019;
   
-  --sp-dark-text: #F5F0EB;
+  ;
   
   --sp-dark-secondary-soft: #26382F;
   
-  --sp-dark-border: #465B45;
+  ;
 
   
   --sp-crimson: #2E3A2F;
   
-  --sp-bright: #6B7F5B;
+  ;
   
   --sp-pink: #EEE7D9;
   
-  --sp-ink: #1C241E;
+  ;
   
 }
-html, body {  color:var(--sp-text) !important; }
-body {  color:var(--sp-text) !important; }
+html, body {  ; }
+body {  ; }
 header.no-print {
   
-  color:#FFFFFF !important;
+  ;
   
   box-shadow:0 8px 26px rgba(94,29,36,.16) !important;
 }
 header.no-print #siteLogo,
 header.no-print #siteBadge {
   
-  color:#FFFFFF !important;
+  ;
   
 }
 header.no-print #globalSearchInput {
   
-  color:#FFFFFF !important;
+  ;
   
 }
 header.no-print #globalSearchInput::placeholder {  }
@@ -1431,26 +1431,26 @@ header.no-print button[onclick="toggleSidebar()"] {
   align-items:center !important;
   justify-content:center !important;
   
-  background:rgba(255,255,255,.12) !important;
+  ;
   
 }
 header.no-print button:has(#themeIcon) {
   
-  color:#FFFFFF !important;
+  ;
 }
 header.no-print #themeIcon {  }
 
 #mainWorkspace, #mainContentShell, #mainContentArea {  }
 #sidebarNav {
   
-  border-color:var(--sp-border) !important;
+  ;
   
 }
 #redesignSidebarNav {  }
 .redesign-nav-label {  }
 .redesign-nav-btn {
   
-  background:transparent !important;
+  ;
 }
 .redesign-nav-btn i,
 .redesign-index-link-main > i,
@@ -1462,14 +1462,14 @@ header.no-print #themeIcon {  }
 .redesign-nav-arrow:hover,
 .redesign-nav-arrow[aria-expanded="true"] {
   
-  border-color:#A8B99A !important;
+  ;
   
 }
 .redesign-nav-btn:hover i,
 .redesign-nav-btn.is-active i {  }
 .redesign-nav-arrow {
   
-  color:var(--sp-secondary) !important;
+  ;
   
 }
 .redesign-section-submenu {  }
@@ -1477,29 +1477,29 @@ header.no-print #themeIcon {  }
 .redesign-index-link-meta, .redesign-index-empty {  }
 .redesign-chapter-title, .redesign-exam-link {
   
-  color:var(--sp-primary) !important;
+  ;
   
 }
 .redesign-chapter-metric {
   
-  color:var(--sp-secondary) !important;
+  ;
   
 }
 #sidebarAccountActions, #sidebarFooter {
   
-  border-color:var(--sp-border) !important;
+  ;
 }
 #sidebarAccountActions #loginBtn,
 #sidebarFooter button {
   
-  color:#FFFFFF !important;
+  ;
   
 }
 #sidebarAccountActions #loginBtn:hover,
 #sidebarFooter button:hover {  }
 #sidebarAccountActions #penAdminBtn {
   
-  color:var(--sp-secondary) !important;
+  ;
   
 }
 #sidebarAccountActions #userBox,
@@ -1513,7 +1513,7 @@ header.no-print #themeIcon {  }
 #contentViewport .overflow-hidden.bg-white,
 .exam-index-card {
   
-  color:var(--sp-text) !important;
+  ;
   
 }
 #contentViewport .text-slate-900,
@@ -1532,13 +1532,13 @@ header.no-print #themeIcon {  }
 #contentViewport .bg-brand-800,
 #contentViewport .bg-brand-700,
 #contentViewport .bg-rose-700,
-#contentViewport .bg-red-700 {  color:#FFFFFF !important; }
+#contentViewport .bg-red-700 {  ; }
 #contentViewport .bg-teal-600,
 #contentViewport .bg-teal-700,
 #contentViewport .bg-emerald-600,
 #contentViewport .bg-emerald-700,
 #contentViewport .bg-green-600,
-#contentViewport .bg-green-700 {  color:#FFFFFF !important; }
+#contentViewport .bg-green-700 {  ; }
 #contentViewport .border-slate-200,
 #contentViewport .border-slate-300,
 #contentViewport .border-slate-700 {  }
@@ -1552,40 +1552,40 @@ header.no-print #themeIcon {  }
 .exam-index-card:hover {  }
 .exam-index-count {
   
-  color:var(--sp-secondary) !important;
+  ;
 }
 
 .dark body, .dark html, .dark #mainWorkspace, .dark #mainContentShell,
 .dark #mainContentArea {
   
-  color:var(--sp-dark-text) !important;
+  ;
 }
 .dark header.no-print {
   
-  color:var(--sp-dark-text) !important;
+  ;
   
 }
 .dark header.no-print #siteLogo,
 .dark header.no-print #siteBadge {
   
-  color:#FFFFFF !important;
+  ;
   
 }
 .dark header.no-print #globalSearchInput {
   
-  color:var(--sp-dark-text) !important;
+  ;
   
 }
 .dark header.no-print button[onclick="toggleSidebar()"],
 .dark header.no-print button:has(#themeIcon) {
   
-  color:var(--sp-dark-text) !important;
+  ;
   
 }
 .dark header.no-print #themeIcon {  }
 .dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
   
-  border-color:var(--sp-dark-border) !important;
+  ;
 }
 .dark .redesign-nav-label {  }
 .dark .redesign-nav-btn {  }
@@ -1599,12 +1599,12 @@ header.no-print #themeIcon {  }
 .dark .redesign-nav-arrow:hover,
 .dark .redesign-nav-arrow[aria-expanded="true"] {
   
-  border-color:rgba(78,154,123,.48) !important;
+  ;
   
 }
 .dark .redesign-nav-arrow {
   
-  border-color:var(--sp-dark-border) !important;
+  ;
   
 }
 .dark .redesign-section-submenu {  }
@@ -1615,20 +1615,20 @@ header.no-print #themeIcon {  }
 .dark .redesign-exam-link,
 .dark .redesign-chapter-metric {
   
-  border-color:var(--sp-dark-border) !important;
+  ;
   
 }
 .dark #sidebarAccountActions #loginBtn,
 .dark #sidebarFooter button {
   
-  color:#FFFFFF !important;
+  ;
   
 }
 .dark #sidebarAccountActions #loginBtn:hover,
 .dark #sidebarFooter button:hover {  }
 .dark #sidebarAccountActions #penAdminBtn {
   
-  color:var(--sp-dark-text) !important;
+  ;
   
 }
 .dark #sidebarAccountActions #userBox,
@@ -1641,7 +1641,7 @@ header.no-print #themeIcon {  }
 .dark #contentViewport .overflow-hidden.bg-white,
 .dark .exam-index-card {
   
-  color:var(--sp-dark-text) !important;
+  ;
   
 }
 .dark #contentViewport .text-slate-900,
@@ -1660,13 +1660,13 @@ header.no-print #themeIcon {  }
 .dark #contentViewport .bg-brand-800,
 .dark #contentViewport .bg-brand-700,
 .dark #contentViewport .bg-rose-700,
-.dark #contentViewport .bg-red-700 {  color:#FFFFFF !important; }
+.dark #contentViewport .bg-red-700 {  ; }
 .dark #contentViewport .bg-teal-600,
 .dark #contentViewport .bg-teal-700,
 .dark #contentViewport .bg-emerald-600,
 .dark #contentViewport .bg-emerald-700,
 .dark #contentViewport .bg-green-600,
-.dark #contentViewport .bg-green-700 {  color:#FFFFFF !important; }
+.dark #contentViewport .bg-green-700 {  ; }
 .dark #contentViewport .border-slate-200,
 .dark #contentViewport .border-slate-300,
 .dark #contentViewport .border-slate-700 {  }
@@ -1677,7 +1677,7 @@ header.no-print #themeIcon {  }
 .dark #contentViewport .grammar-rule-card .grammar-explanation-label {  }
 .dark #contentViewport .grammar-rule-card .sb-tok-1 {  }
 .dark #contentViewport .grammar-rule-card .sb-tok-2 {  }
-.dark .exam-index-count {  color:var(--sp-dark-text) !important; }
+.dark .exam-index-count {  ; }
 
 /* Phone: open the exact same sidebar navigation used on desktop. */
 @media (max-width:767px) {
@@ -1715,17 +1715,17 @@ header.no-print #themeIcon {  }
     transform:translateX(-100%);
     transition:transform .28s cubic-bezier(.22,.8,.25,1) !important;
     
-    box-shadow:18px 0 42px rgba(35,28,29,.18) !important;
+    ;
   }
   #sidebarNav:not(.-translate-x-full) { transform:translateX(0) !important; }
   #sidebarNav > div:first-child {
     display:flex !important;
     
-    color:#FFFFFF !important;
+    ;
   }
   #sidebarNav > div:first-child button {
     
-    color:#FFFFFF !important;
+    ;
   }
   #redesignSidebarNav {
     flex:1 1 auto !important;
@@ -1818,20 +1818,20 @@ header.no-print button[onclick="toggleSidebar()"] {
 /* Home book title: show the book name once, directly on the hero card. */
 #contentViewport .chapter-hero .home-book-title {
   display:block; margin-top:0; 
-  background:none !important; -webkit-text-fill-color:#FFFFFF !important;
+  ; -webkit-text-fill-color:#FFFFFF !important;
 }
 
 /* Chapter hero: put the wine-to-green gradient on the whole card, not the
    German heading. Keep the two titles distinct and all supporting copy unified. */
 #contentViewport .book-page.chapter-hero {
   
-  background-image:linear-gradient(112deg, var(--sp-primary) 0%, var(--sp-secondary) 100%) !important;
+  ;
   
   border-color:rgba(255,255,255,.18) !important;
 }
 #contentViewport .chapter-hero .chapter-title-de {
   
-  background:none !important;
+  ;
   -webkit-text-fill-color:#FFFFFF !important;
 }
 #contentViewport .chapter-hero .chapter-title-ar {
@@ -1845,7 +1845,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 }
 .dark #contentViewport .book-page.chapter-hero {
   
-  background-image:linear-gradient(112deg, var(--sp-dark-primary) 0%, var(--sp-dark-secondary) 100%) !important;
+  ;
 }
 .dark #contentViewport .chapter-hero .chapter-title-ar {
   
@@ -1857,26 +1857,21 @@ header.no-print button[onclick="toggleSidebar()"] {
 /* Lesson title card: vivid forest-green to fresh green gradient. */
 #contentViewport .book-page.lesson-hero {
   
-  background-image:linear-gradient(
-    112deg,
-    #6B7F5B 0%,
-    #A93643 38%,
-    #36845D 100%
-  ) !important;
+  ;
   
   border-color:rgba(255,255,255,.24) !important;
 }
 #contentViewport .lesson-hero .lesson-hero-kicker {
   display:inline-block;
   
-  background:rgba(255,255,255,.12);
+  ;
   
   border-radius:999px;
   padding:.35rem .8rem;
 }
 #contentViewport .lesson-hero .lesson-title-de {
   
-  background:none !important;
+  ;
   -webkit-text-fill-color:#F8F6EE !important;
 }
 #contentViewport .lesson-hero .lesson-title-ar {
@@ -1884,16 +1879,11 @@ header.no-print button[onclick="toggleSidebar()"] {
 }
 .dark #contentViewport .book-page.lesson-hero {
   
-  background-image:linear-gradient(
-    112deg,
-    #6B7F5B 0%,
-    #963A48 38%,
-    #327653 100%
-  ) !important;
+  ;
 }
 .dark #contentViewport .lesson-hero .lesson-hero-kicker {
   
-  background:rgba(255,255,255,.1);
+  ;
   
 }
 .dark #contentViewport .lesson-hero .lesson-title-de {
@@ -1909,14 +1899,14 @@ header.no-print button[onclick="toggleSidebar()"] {
 .redesign-chapter-metric i,
 .redesign-chapter-metric strong {
   
-  box-shadow:none !important;
+  ;
   border:0 !important;
 }
 .redesign-chapter-metric { padding:0 !important; }
 .redesign-chapter-group {  }
 #redesignMobileMenu .redesign-chapter-group {
   
-  border-color:rgba(255,230,220,.14) !important;
+  ;
 }
 .dark .redesign-chapter-group {  }
 
@@ -1929,7 +1919,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 .redesign-nav-arrow:hover,
 .redesign-nav-arrow[aria-expanded="true"] {
   
-  border-color:var(--sp-accent) !important;
+  ;
   
 }
 .redesign-nav-btn:hover i,
@@ -1953,7 +1943,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 }
 .exam-index-count {
   
-  color:var(--sp-secondary) !important;
+  ;
 }
 #siteBadge,
 .premium-badge,
@@ -1968,21 +1958,11 @@ header.no-print button[onclick="toggleSidebar()"] {
 }
 #contentViewport .book-page.lesson-hero {
   
-  background-image:linear-gradient(
-    112deg,
-    var(--sp-primary) 0%,
-    var(--sp-secondary) 58%,
-    var(--sp-accent) 100%
-  ) !important;
+  ;
 }
 .dark #contentViewport .book-page.lesson-hero {
   
-  background-image:linear-gradient(
-    112deg,
-    var(--sp-dark-primary) 0%,
-    #69434B 48%,
-    var(--sp-dark-secondary) 100%
-  ) !important;
+  ;
 }
 .dark .redesign-nav-btn:hover,
 .dark .redesign-nav-btn.is-active,
@@ -1990,7 +1970,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 .dark .redesign-nav-arrow:hover,
 .dark .redesign-nav-arrow[aria-expanded="true"] {
   
-  border-color:var(--sp-dark-secondary) !important;
+  ;
   
 }
 .dark .redesign-nav-btn:hover i,
@@ -2012,7 +1992,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 }
 .dark .exam-index-count {
   
-  color:var(--sp-dark-text) !important;
+  ;
 }
 .dark .premium-badge,
 .dark .membership-badge,
@@ -2027,7 +2007,7 @@ header.no-print button[onclick="toggleSidebar()"] {
      becomes the site canvas, while cards and navigation use the lighter tone. */
   --sp-page: #F5F0EB;
   
-  --sp-paper: #F5F0EB;
+  ;
 }
 html, body,
 #mainWorkspace, #mainContentShell, #mainContentArea {
@@ -2051,7 +2031,7 @@ html, body,
 /* Visit counter uses the same treatment as the dark-mode control. */
 header.no-print #visitCounterBadge {
   
-  color: #FFFFFF !important;
+  ;
   
 }
 header.no-print #visitCounterBadge i {
@@ -2061,7 +2041,7 @@ header.no-print #visitCounterBadge i {
 /* The header menu control is highlighted with the selected sand. */
 header.no-print button[onclick="toggleSidebar()"] {
   
-  border-color: var(--sp-premium) !important;
+  ;
   
 }
 header.no-print button[onclick="toggleSidebar()"] i {
@@ -2069,7 +2049,7 @@ header.no-print button[onclick="toggleSidebar()"] i {
 }
 .dark header.no-print button[onclick="toggleSidebar()"] {
   
-  border-color: var(--sp-dark-premium) !important;
+  ;
   
 }
 .dark header.no-print button[onclick="toggleSidebar()"] i {
@@ -2080,19 +2060,19 @@ header.no-print button[onclick="toggleSidebar()"] i {
 /* Header brand mark and course badge: sand with forest green text. */
 header.no-print #siteLogo {
   
-  color: var(--sp-primary) !important;
+  ;
   
   box-shadow: 0 4px 12px rgba(197,160,89,.22) !important;
 }
 header.no-print #siteBadge {
   
-  color: var(--sp-primary) !important;
+  ;
   
 }
 .dark header.no-print #siteLogo,
 .dark header.no-print #siteBadge {
   
-  color: #202B22 !important;
+  ;
   
 }
 
@@ -2137,14 +2117,14 @@ header.no-print #siteBadge {
 .dark .redesign-nav-btn,
 .dark .redesign-nav-btn:hover,
 .dark .redesign-nav-btn.is-active {
-  background: transparent !important;
+  ;
   background-color: transparent !important;
-  box-shadow: none !important;
+  ;
 }
 .dark #redesignSidebarNav .redesign-nav-btn i,
 .dark #redesignMobileMenu .redesign-nav-btn i,
 .dark .redesign-nav-btn i {
-  background: transparent !important;
+  ;
   box-shadow: none !important;
 }
 
@@ -2152,25 +2132,25 @@ header.no-print #siteBadge {
 #redesignSidebarNav .redesign-chapter-title,
 #redesignMobileMenu .redesign-chapter-title,
 .redesign-chapter-title {
-  background: #8A4A50 !important;
+  ;
   background-image: none !important;
-  border-color: #A96B70 !important;
+  ;
   color: #FFFFFF !important;
-  box-shadow: 0 2px 7px rgba(80, 35, 40, .09) !important;
+  ;
 }
 #redesignSidebarNav .redesign-chapter-title:hover,
 #redesignMobileMenu .redesign-chapter-title:hover,
 .redesign-chapter-title:hover {
-  background: #9A5A60 !important;
+  ;
   border-color: #B77A7F !important;
 }
 /* Preserve the existing dark-mode chapter-title treatment. */
 .dark #redesignSidebarNav .redesign-chapter-title,
 .dark #redesignMobileMenu .redesign-chapter-title,
 .dark .redesign-chapter-title {
-  background: var(--sp-dark-secondary-soft) !important;
+  ;
   border-color: var(--sp-dark-border) !important;
-  color: var(--sp-dark-text) !important;
+  ;
   box-shadow: none !important;
 }
 
@@ -2185,26 +2165,26 @@ header.no-print #siteBadge {
 .dark .redesign-chapter-title,
 .dark .redesign-chapter-metrics,
 .dark .redesign-chapter-metric {
-  background: transparent !important;
+  ;
   background-color: transparent !important;
-  box-shadow: none !important;
+  ;
 }
 
 
 /* User-requested finishing touches: use the site's champagne-gold palette
    for the edit action and keep the visit counter visible on small screens. */
 #sidebarAccountActions #penAdminBtn {
-  background: var(--sp-premium, #D9C9B2) !important;
+  ;
   color: var(--sp-primary, #2E3A2F) !important;
-  border: 1px solid var(--sp-premium, #D9C9B2) !important;
+  ;
 }
 #sidebarAccountActions #penAdminBtn:hover {
   filter: brightness(1.07);
 }
 .dark #sidebarAccountActions #penAdminBtn {
-  background: var(--sp-dark-premium, #D9C9B2) !important;
+  ;
   color: #202B22 !important;
-  border-color: var(--sp-dark-premium, #D9C9B2) !important;
+  ;
 }
 @media (max-width: 767px) {
   #visitCounterBadge { display: flex !important; }
