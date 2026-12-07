@@ -2342,6 +2342,78 @@ html.dark .struktur-highlight {
   text-decoration-color: #FB923C !important;
 }
 
+
+/* =========================================================
+   SPEKTRUM A1 — THEME COMPONENT TOKENS
+   Edit these values here to update grammar headings, stats,
+   and shortcut surfaces in both light and dark themes.
+   ========================================================= */
+
+:root {
+  /* Grammar heading hierarchy: German is the main title; Arabic is the subtitle. */
+  --sp-rule-title-ar: #78988B;
+  --sp-rule-title-de: #163832;
+  --sp-rule-title-ar-size: .82rem;
+  --sp-rule-title-de-size: 1.12rem;
+
+  /* Warm champagne surface for progress/statistics cards. */
+  --sp-stats-surface: #F7F2E8;
+  --sp-stats-border: #E5D8BE;
+  --sp-stats-text: #3E493F;
+
+  /* Soft blue surface for shortcuts, balancing the forest-green palette. */
+  --sp-shortcut-surface: #EFF6FF;
+  --sp-shortcut-border: #C9DCF5;
+  --sp-shortcut-text: #1E3A5F;
+}
+
+html.dark {
+  --sp-rule-title-ar: #9FB5AA;
+  --sp-rule-title-de: #E2B25B;
+
+  --sp-stats-surface: #202833;
+  --sp-stats-border: #3A4655;
+  --sp-stats-text: #E2E8F0;
+
+  --sp-shortcut-surface: #17263A;
+  --sp-shortcut-border: #34506E;
+  --sp-shortcut-text: #DBEAFE;
+}
+
+/* Grammar rule title: smaller Arabic label + larger German heading. */
+#contentViewport .grammar-rule-card .grammar-rule-title-ar {
+  color: var(--sp-rule-title-ar) !important;
+  font-size: var(--sp-rule-title-ar-size) !important;
+  font-weight: 750 !important;
+  line-height: 1.55 !important;
+}
+
+#contentViewport .grammar-rule-card .grammar-rule-title-de {
+  color: var(--sp-rule-title-de) !important;
+  font-size: var(--sp-rule-title-de-size) !important;
+  font-weight: 850 !important;
+  line-height: 1.45 !important;
+  margin-top: 3px !important;
+}
+
+/* Progress/statistics cards use a warm neutral surface, not another green. */
+#contentViewport .stats-bar > .book-page {
+  background: var(--sp-stats-surface) !important;
+  background-color: var(--sp-stats-surface) !important;
+  border-color: var(--sp-stats-border) !important;
+  border-left-color: var(--sp-stats-border) !important;
+  color: var(--sp-stats-text) !important;
+}
+
+/* Shortcut cards use a restrained blue accent in both themes. */
+#contentViewport .shortcut-card,
+#contentViewport .rule-shortcut-card {
+  background: var(--sp-shortcut-surface) !important;
+  background-color: var(--sp-shortcut-surface) !important;
+  border-color: var(--sp-shortcut-border) !important;
+  color: var(--sp-shortcut-text) !important;
+}
+
 /* Chapter statistics stay directly on the native navigation surface. */
 .redesign-chapter-group,
 .redesign-chapter-metrics,
