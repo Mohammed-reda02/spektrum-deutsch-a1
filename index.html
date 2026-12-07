@@ -3890,10 +3890,10 @@ Antwort: A"
             const tableHTML = rule.table
               ? `
           <div class="print-table-block print-keep-together my-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
-            <table class="w-full text-xs sm:text-sm de-text border-collapse">
+            <table dir="ltr" class="grammar-rule-table w-full text-xs sm:text-sm de-text border-collapse">
               <thead>
                 <tr class="bg-brand-800 text-white">
-                  ${rule.table.headers.map((h) => `<th class="p-3 font-bold border border-brand-700">${h}</th>`).join("")}
+                  ${rule.table.headers.map((h) => `<th dir="ltr" lang="de" class="p-3 font-bold border border-brand-700">${h}</th>`).join("")}
                 </tr>
               </thead>
               <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
@@ -3901,7 +3901,7 @@ Antwort: A"
                   .map(
                     (r, rIdx) => `
                   <tr class="${rIdx % 2 === 0 ? "bg-white dark:bg-slate-800" : "bg-slate-50 dark:bg-slate-800/60"}">
-                    ${r.map((cell, cIdx) => `<td class="p-3 border border-slate-200 dark:border-slate-700 whitespace-pre-line ${cIdx === 0 ? "font-bold text-brand-800 dark:text-amber-400" : ""}">${cell}</td>`).join("")}
+                    ${r.map((cell, cIdx) => `<td dir="auto" class="p-3 border border-slate-200 dark:border-slate-700 whitespace-pre-line ${cIdx === 0 ? "font-bold text-brand-800 dark:text-amber-400" : ""}">${cell}</td>`).join("")}
                   </tr>
                 `,
                   )
@@ -5912,7 +5912,48 @@ Antwort: A"
       header.no-print > div { gap: 5px !important; }
       header.no-print #globalSearchContainer { min-width: 58px !important; }
     }
-  </style>
+  
+      /* Grammar tables: keep the table grid and column order left-to-right.
+         Individual cells detect their own text direction (Arabic RTL / German LTR). */
+      #mainContentArea table,
+      #singleChapterPrintRoot table,
+      #contentViewport table {
+        direction: ltr !important;
+      }
+      #mainContentArea table th,
+      #singleChapterPrintRoot table th,
+      #contentViewport table th {
+        direction: ltr !important;
+        text-align: left !important;
+        unicode-bidi: plaintext !important;
+      }
+      #mainContentArea table td,
+      #singleChapterPrintRoot table td,
+      #contentViewport table td {
+        unicode-bidi: plaintext !important;
+      }
+
+      @media print {
+        .grammatikregel-box {
+          background: #ffffff !important;
+          background-color: #ffffff !important;
+          background-image: none !important;
+        }
+        #mainContentArea table,
+        #singleChapterPrintRoot table {
+          direction: ltr !important;
+        }
+        #mainContentArea table th,
+        #singleChapterPrintRoot table th {
+          direction: ltr !important;
+          text-align: left !important;
+        }
+        #mainContentArea table td,
+        #singleChapterPrintRoot table td {
+          unicode-bidi: plaintext !important;
+        }
+      }
+</style>
 </head>
 <body>
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
