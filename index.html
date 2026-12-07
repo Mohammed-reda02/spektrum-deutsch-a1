@@ -73,31 +73,21 @@
         font-display: swap;
       }
 
-      /* Main Page Background */
+      /* Global colors are owned by the single theme layer in spektrum-redesign.css. */
       body {
         font-family: "Inter", "Cairo", sans-serif;
-        background-color: #F8F6EE;
-        color: #202B22;
         transition:
           background-color 0.3s ease,
           color 0.3s ease;
       }
 
-      /* Dark Mode Background */
-      .dark body {
-        background-color: #172019;
-        color: #E8E5D9;
-      }
-
+      /* Preserve the original A1 book-page accent borders. */
       .book-page {
-        background: #ffffff;
-        border-left: 6px solid #465B45;
-        box-shadow: 0 8px 24px rgba(46, 58, 47, 0.08);
+        border-left: 6px solid #007A3D;
       }
 
       .dark .book-page {
-        background: #202B22;
-        border-left: 6px solid #6B7F5B;
+        border-left: 6px solid #10B981;
       }
 
       .de-text {
@@ -138,15 +128,8 @@
         direction: ltr;
         text-align: left;
         font-weight: 800;
-        color: #465B45;
         text-decoration: underline;
-        text-decoration-color: #C96F4F;
         text-underline-offset: 4px;
-      }
-
-      .dark .struktur-highlight {
-        color: #D9C9B2;
-        text-decoration-color: #D98A6D;
       }
 
       ::-webkit-scrollbar {
@@ -183,7 +166,7 @@
       @media print {
         body {
           background: #ffffff !important;
-          color: #172019 !important;
+          color: #051F20 !important;
         }
 
         .no-print {
@@ -271,7 +254,7 @@
           max-width: 100% !important;
           margin: 0 !important;
           padding: 0 !important;
-          color: #172019 !important;
+          color: #051F20 !important;
           background: #ffffff !important;
         }
 
@@ -279,7 +262,7 @@
         #singleChapterPrintRoot .bg-white,
         #singleChapterPrintRoot .bg-slate-50 {
           background: #ffffff !important;
-          color: #172019 !important;
+          color: #051F20 !important;
         }
 
         #singleChapterPrintRoot table {
@@ -289,8 +272,8 @@
 
         #singleChapterPrintRoot th,
         #singleChapterPrintRoot td {
-          border: 1px solid #D9D5C9 !important;
-          color: #172019 !important;
+          border: 1px solid #D7E6DC !important;
+          color: #051F20 !important;
           print-color-adjust: exact;
           -webkit-print-color-adjust: exact;
         }
@@ -385,7 +368,7 @@
       /* Sidebar account controls are placed above the Kapitel selector. */
       #sidebarAccountActions #loginBtn {
         display: inline-flex;
-        color: #172019;
+        color: #051F20;
         white-space: nowrap;
       }
       #sidebarAccountActions #loginBtn span { display: inline !important; }
