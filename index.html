@@ -164,6 +164,19 @@
       }
 
       @media print {
+        /* Remove the theme's green page canvas in print only.
+           Keep individual lesson cards and their inner colored boxes unchanged. */
+        html,
+        body,
+        #mainWorkspace,
+        #mainContentShell,
+        #mainContentArea,
+        #contentViewport {
+          background: #ffffff !important;
+          background-color: #ffffff !important;
+          background-image: none !important;
+        }
+
         body {
           background: #ffffff !important;
           color: #051F20 !important;
