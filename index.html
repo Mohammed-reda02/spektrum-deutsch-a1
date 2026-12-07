@@ -5623,6 +5623,15 @@ Antwort: A"
     }
 
     @media print {
+      /* The full-book print route uses the live document, not the isolated PDF window.
+         Override the theme surface on the outer rule card in both print routes. */
+      html:not(.dark) #contentViewport section.grammar-rule-card.book-page:not(.chapter-hero):not(.lesson-hero),
+      html.dark #contentViewport section.grammar-rule-card.book-page:not(.chapter-hero):not(.lesson-hero) {
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
+      }
+
       @page { size: auto; margin: 12mm; }
       html, body { height: auto !important; overflow: visible !important; background: #FFFFFF !important; }
       body { display: block !important; padding: 0 !important; }
@@ -6013,6 +6022,19 @@ Antwort: A"
         const allChapsHTML = bookData
           .map((ch, idx) => buildChapterHTML(ch, idx > 0))
           .join('<hr class="my-10 border-slate-300 dark:border-slate-700" />');
+
+        // Normalize outer grammar cards for the legacy full-book print route too.
+        const fullBookPrintNormalizer = document.createElement("div");
+        fullBookPrintNormalizer.innerHTML = allChapsHTML;
+        fullBookPrintNormalizer
+          .querySelectorAll("section.grammar-rule-card.book-page")
+          .forEach((card) => {
+            card.style.setProperty("background", "transparent", "important");
+            card.style.setProperty("background-color", "transparent", "important");
+            card.style.setProperty("background-image", "none", "important");
+          });
+        const normalizedAllChapsHTML = fullBookPrintNormalizer.innerHTML;
+
         viewport.innerHTML = `
         <div class="space-y-8">
           <div class="no-print bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-400 p-4 rounded-2xl flex items-center justify-between">
@@ -6021,7 +6043,7 @@ Antwort: A"
             </div>
             <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-extrabold shadow">Jetzt drucken / Als PDF speichern</button>
           </div>
-          ${allChapsHTML}
+          ${normalizedAllChapsHTML}
         </div>
       `;
         window.scrollTo({ top: 0, behavior: "smooth" });
