@@ -5733,6 +5733,17 @@ Antwort: A"
         color: #171717 !important;
         box-shadow: none !important;
       }
+
+      /* The print window uses #contentViewport as its root. The theme stylesheet
+         assigns !important surface colors to .book-page, so this more-specific
+         print-only selector must override that rule on the outer rule card only. */
+      @media print {
+        #contentViewport #printContent .grammar-rule-card.book-page {
+          background: transparent !important;
+          background-color: transparent !important;
+          background-image: none !important;
+        }
+      }
       #printContent .grammar-rule-card .grammatikregel-box {
         border-color: #D9D5C9 !important;
         border-left-color: #163832 !important;
