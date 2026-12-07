@@ -187,7 +187,7 @@
     details.className = "a1-chapter-index";
     details.open = true;
     const summary = document.createElement("summary");
-    const title = window.currentViewMode === "quiz" ? "فهرس الاختبارات" : "فهرس الفصول";
+    const title = typeof currentViewMode !== "undefined" && currentViewMode === "quiz" ? "فهرس الاختبارات" : "فهرس الفصول";
     summary.innerHTML = '<span><i class="fa-solid fa-list-ol"></i> ' + title + '</span><span class="a1-chapter-count">' + items.length + '</span>';
     const panel = document.createElement("div");
     panel.className = "a1-chapter-index-list";
