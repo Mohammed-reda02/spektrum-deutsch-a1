@@ -2837,6 +2837,21 @@ html.dark .dark-mode-accent {
   border-color: rgba(226,178,91,.42) !important;
 }
 
+
+/* Preserved initial A1 utility accents — intentionally outside the palette. */
+::-webkit-scrollbar-track {
+  background: rgba(148,163,184,.10);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30,58,138,.35);
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148,163,184,.40);
+}
+[contenteditable="true"] {
+  outline-color: #F59E0B !important;
+}
+
 /* Preserve the initial A1 semantic colors: structure highlighting stays orange. */
 html:not(.dark) .struktur-highlight {
   color: #9A3412 !important;
