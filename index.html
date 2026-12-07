@@ -5736,12 +5736,13 @@ Antwort: A"
         border-left-color: #163832 !important;
       }
 
-      /* Preserve the live site's muted-green Erklärung card in print. */
+      /* Print grammar explanations on a clean white page without tinted fills. */
       #printContent .grammar-rule-card .grammar-explanation-card {
-        background: #F0EEE5 !important;
-        background-color: #F0EEE5 !important;
+        background: #FFFFFF !important;
+        background-color: #FFFFFF !important;
+        background-image: none !important;
         color: #051F20 !important;
-        border: 1px solid #8EB69B !important;
+        border: 1px solid #D9D5C9 !important;
         border-right: 5px solid #235347 !important;
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
@@ -5773,6 +5774,9 @@ Antwort: A"
       }
       #printContent .space-y-6 > .grammar-rule-card {
         margin-top: 0 !important;
+        margin-bottom: .75rem !important;
+      }
+      #printContent .space-y-6 > .grammar-rule-card:last-child {
         margin-bottom: 0 !important;
       }
 
