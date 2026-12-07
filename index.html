@@ -75,8 +75,8 @@
       /* Main Page Background */
       body {
         font-family: "Inter", "Cairo", sans-serif;
-        background-color: #faf7f6;
-        color: #1e293b;
+        background-color: #F8F6EE;
+        color: #202B22;
         transition:
           background-color 0.3s ease,
           color 0.3s ease;
@@ -84,19 +84,19 @@
 
       /* Dark Mode Background */
       .dark body {
-        background-color: #0f172a;
-        color: #e2e8f0;
+        background-color: #172019;
+        color: #E8E5D9;
       }
 
       .book-page {
         background: #ffffff;
-        border-left: 6px solid #007a3d;
+        border-left: 6px solid #465B45;
         box-shadow: 0 8px 24px rgba(115, 51, 42, 0.08);
       }
 
       .dark .book-page {
-        background: #1e293b;
-        border-left: 6px solid #10b981;
+        background: #202B22;
+        border-left: 6px solid #6B7F5B;
       }
 
       .de-text {
@@ -137,15 +137,15 @@
         direction: ltr;
         text-align: left;
         font-weight: 800;
-        color: #9a3412;
+        color: #465B45;
         text-decoration: underline;
-        text-decoration-color: #ea580c;
+        text-decoration-color: #C96F4F;
         text-underline-offset: 4px;
       }
 
       .dark .struktur-highlight {
-        color: #fdba74;
-        text-decoration-color: #fb923c;
+        color: #D9C9B2;
+        text-decoration-color: #D98A6D;
       }
 
       ::-webkit-scrollbar {
@@ -167,7 +167,7 @@
       }
 
       [contenteditable="true"] {
-        outline: 2px dashed #f59e0b;
+        outline: 2px dashed #C96F4F;
         outline-offset: 4px;
         border-radius: 6px;
       }
@@ -182,7 +182,7 @@
       @media print {
         body {
           background: #ffffff !important;
-          color: #0f172a !important;
+          color: #172019 !important;
         }
 
         .no-print {
@@ -270,7 +270,7 @@
           max-width: 100% !important;
           margin: 0 !important;
           padding: 0 !important;
-          color: #0f172a !important;
+          color: #172019 !important;
           background: #ffffff !important;
         }
 
@@ -278,7 +278,7 @@
         #singleChapterPrintRoot .bg-white,
         #singleChapterPrintRoot .bg-slate-50 {
           background: #ffffff !important;
-          color: #0f172a !important;
+          color: #172019 !important;
         }
 
         #singleChapterPrintRoot table {
@@ -289,7 +289,7 @@
         #singleChapterPrintRoot th,
         #singleChapterPrintRoot td {
           border: 1px solid #cbd5e1 !important;
-          color: #0f172a !important;
+          color: #172019 !important;
           print-color-adjust: exact;
           -webkit-print-color-adjust: exact;
         }
@@ -384,12 +384,12 @@
       /* Sidebar account controls are placed above the Kapitel selector. */
       #sidebarAccountActions #loginBtn {
         display: inline-flex;
-        color: #0f172a;
+        color: #172019;
         white-space: nowrap;
       }
       #sidebarAccountActions #loginBtn span { display: inline !important; }
       #sidebarAccountActions #userBox { color: #475569; }
-      .dark #sidebarAccountActions #userBox { color: #e2e8f0; }
+      .dark #sidebarAccountActions #userBox { color: #E8E5D9; }
       #sidebarAccountActions #syncStatus { color: #64748b; }
       .dark #sidebarAccountActions #syncStatus { color: #cbd5e1; }
       /* Keep the sidebar bounded at every viewport size.
@@ -5906,7 +5906,7 @@ Antwort: A"
     html, body { min-height: 100%; height: auto !important; overflow: visible !important; }
     body {
       display: block !important; margin: 0 !important; padding: 0 !important;
-      background: #FFFFFF !important; color: #28191B !important;
+      background: #FFFFFF !important; color: #2E3A2F !important;
       font-family: Inter, Cairo, sans-serif;
     }
     #contentViewport { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important; }
@@ -5926,8 +5926,8 @@ Antwort: A"
       justify-content: center;
       text-align: center;
       color: #FFFFFF !important;
-      background-color: #5E1D24 !important;
-      background-image: linear-gradient(112deg, #5E1D24 0%, #3D4A3E 58%, #6B8E7B 100%) !important;
+      background-color: #2E3A2F !important;
+      background-image: linear-gradient(112deg, #2E3A2F 0%, #465B45 58%, #6B7F5B 100%) !important;
       break-before: page;
       page-break-before: always;
       break-after: page;
@@ -5942,17 +5942,17 @@ Antwort: A"
     }
     .print-cover-kicker {
       display: inline-block; padding: .45rem 1rem; border-radius: 999px;
-      color: #FFF1E8 !important; background: rgba(255,255,255,.12);
+      color: #EEE7D9 !important; background: rgba(255,255,255,.12);
       border: 1px solid rgba(255,255,255,.28);
       font-size: 11pt; font-weight: 800; letter-spacing: .08em;
     }
     .print-cover h1 {
-      margin: 0; max-width: 100%; color: #FFF8F0 !important;
+      margin: 0; max-width: 100%; color: #F8F6EE !important;
       font-size: 32pt; line-height: 1.35; font-weight: 850;
       text-align: center; overflow-wrap: anywhere;
     }
     .print-cover h2 {
-      margin: 0; max-width: 100%; color: #FFE9DF !important;
+      margin: 0; max-width: 100%; color: #EEE7D9 !important;
       font-family: Cairo, sans-serif; font-size: 23pt;
       line-height: 1.6; font-weight: 800; text-align: center;
     }
@@ -6080,21 +6080,21 @@ Antwort: A"
       #printContent .grammar-rule-card { box-shadow: none !important; }
       #printContent .grammar-rule-card .grammatikregel-box {
         border-color: #D8DDE3 !important;
-        border-left-color: #8F4338 !important;
+        border-left-color: #465B45 !important;
       }
 
       /* Preserve the live site's muted-green Erklärung card in print. */
       #printContent .grammar-rule-card .grammar-explanation-card {
-        background: #EAF3EF !important;
-        background-color: #EAF3EF !important;
-        color: #203A32 !important;
-        border: 1px solid #B9D2C8 !important;
-        border-right: 5px solid #397565 !important;
+        background: #E0E5D8 !important;
+        background-color: #E0E5D8 !important;
+        color: #2E3A2F !important;
+        border: 1px solid #D9C9B2 !important;
+        border-right: 5px solid #6B7F5B !important;
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
       }
       #printContent .grammar-rule-card .grammar-explanation-card .grammar-explanation-label {
-        color: #286251 !important;
+        color: #465B45 !important;
       }
 
       /* Let each grammar rule flow naturally after the previous one.
