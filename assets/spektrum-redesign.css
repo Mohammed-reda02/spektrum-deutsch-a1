@@ -741,10 +741,7 @@ html, body, button, input, textarea, select {
   #redesignMobileDock, #redesignMobileMenu { display:none !important; }
 }
 
-/* Restore the original grammar heading colors from the main branch.
-   Arabic rule title: brand-800 (#465B45).
-   German rule title: Tailwind teal-700 (#6B7F5B).
-   Keep the original dark-mode amber/teal colors as well. */
+
 
 
 /* Restore the grammar typography accents from the original main-branch lesson UI.
