@@ -3504,3 +3504,107 @@ header #themeIcon { color: #D9C9B2 !important; }
     break-inside: avoid;
   }
 }
+
+/* =========================================================
+   HERO BANNERS — explicit Dark Mode finish
+   Kapitel Banner, Lesson Banner and Home Hero use the same
+   Earthy Minimal dark palette, regardless of legacy gradients.
+   ========================================================= */
+.dark,
+[data-theme="dark"] {
+  --sp-hero-start: #172019;
+  --sp-hero-mid: #263629;
+  --sp-hero-end: #405642;
+  --sp-hero-title: #F5F2E9;
+  --sp-hero-subtitle: #E8E5D9;
+  --sp-hero-muted: #C5D0BB;
+  --sp-hero-chip-bg: rgba(232,229,217,.09);
+  --sp-hero-chip-border: rgba(197,208,187,.25);
+  --sp-hero-button-bg: #A8B99A;
+  --sp-hero-button-text: #172019;
+  --sp-hero-button-hover: #BDCCB0;
+  --sp-hero-border: rgba(197,208,187,.2);
+  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+}
+
+.dark #contentViewport .chapter-hero,
+.dark #contentViewport .lesson-hero,
+.dark #contentViewport .home-hero,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+[data-theme="dark"] #contentViewport .chapter-hero,
+[data-theme="dark"] #contentViewport .lesson-hero,
+[data-theme="dark"] #contentViewport .home-hero,
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background-color: var(--sp-hero-start) !important;
+  background-image: linear-gradient(112deg,
+    var(--sp-hero-start) 0%,
+    var(--sp-hero-mid) 54%,
+    var(--sp-hero-end) 100%) !important;
+  color: var(--sp-hero-title) !important;
+  border-color: var(--sp-hero-border) !important;
+  box-shadow: var(--sp-hero-shadow) !important;
+}
+
+.dark #contentViewport .chapter-hero h1,
+.dark #contentViewport .chapter-hero h2,
+.dark #contentViewport .chapter-hero p,
+.dark #contentViewport .lesson-hero h1,
+.dark #contentViewport .lesson-hero h2,
+.dark #contentViewport .lesson-hero p,
+.dark #contentViewport .home-hero h1,
+.dark #contentViewport .home-hero h2,
+.dark #contentViewport .home-hero p,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p,
+[data-theme="dark"] #contentViewport .chapter-hero h1,
+[data-theme="dark"] #contentViewport .chapter-hero h2,
+[data-theme="dark"] #contentViewport .chapter-hero p,
+[data-theme="dark"] #contentViewport .lesson-hero h1,
+[data-theme="dark"] #contentViewport .lesson-hero h2,
+[data-theme="dark"] #contentViewport .lesson-hero p,
+[data-theme="dark"] #contentViewport .home-hero h1,
+[data-theme="dark"] #contentViewport .home-hero h2,
+[data-theme="dark"] #contentViewport .home-hero p,
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2,
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p {
+  color: var(--sp-hero-subtitle) !important;
+  -webkit-text-fill-color: var(--sp-hero-subtitle) !important;
+}
+
+.dark #contentViewport .chapter-hero h1,
+.dark #contentViewport .chapter-hero h2,
+.dark #contentViewport .lesson-hero h1,
+.dark #contentViewport .lesson-hero h2,
+.dark #contentViewport .home-hero h1,
+.dark #contentViewport .home-hero h2,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2,
+[data-theme="dark"] #contentViewport .chapter-hero h1,
+[data-theme="dark"] #contentViewport .chapter-hero h2,
+[data-theme="dark"] #contentViewport .lesson-hero h1,
+[data-theme="dark"] #contentViewport .lesson-hero h2,
+[data-theme="dark"] #contentViewport .home-hero h1,
+[data-theme="dark"] #contentViewport .home-hero h2,
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2 {
+  color: var(--sp-hero-title) !important;
+  -webkit-text-fill-color: var(--sp-hero-title) !important;
+}
+
+.dark #contentViewport .lesson-hero-kicker,
+.dark #contentViewport .chapter-curriculum,
+.dark #contentViewport .chapter-hero span[class*="rounded-full"],
+.dark #contentViewport .home-hero span[class*="rounded-full"],
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r span[class*="rounded-full"],
+[data-theme="dark"] #contentViewport .lesson-hero-kicker,
+[data-theme="dark"] #contentViewport .chapter-curriculum,
+[data-theme="dark"] #contentViewport .chapter-hero span[class*="rounded-full"],
+[data-theme="dark"] #contentViewport .home-hero span[class*="rounded-full"],
+[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r span[class*="rounded-full"] {
+  background-color: var(--sp-hero-chip-bg) !important;
+  border-color: var(--sp-hero-chip-border) !important;
+  color: var(--sp-hero-title) !important;
+}
+
