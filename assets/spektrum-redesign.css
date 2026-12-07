@@ -1587,7 +1587,7 @@ html, body,
   #visitCounterBadge { display: flex !important; }
 }
 
-/* === A2 reading cards, shortcuts and print layout refinements === */
+/* === A1 reading cards, shortcuts and print layout refinements === */
 
 /* Grammar-rule cards: improve reading size while retaining the existing palette. */
 #contentViewport .grammar-rule-card {
