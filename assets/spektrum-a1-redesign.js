@@ -106,20 +106,25 @@
     if (!document.body.dataset.a1DrawerEvents) {
       document.body.dataset.a1DrawerEvents = "1";
       const sync = () => {
-        const open = document.body.classList.contains("sidebar-open") ||
-          !sidebar.classList.contains("-translate-x-full");
+        const desktop = window.matchMedia("(min-width: 1024px)").matches;
+        const open = desktop
+          ? !document.body.classList.contains("redesign-sidebar-collapsed")
+          : !sidebar.classList.contains("-translate-x-full");
         toggleButtons.forEach((button) => button.setAttribute("aria-expanded", String(open)));
       };
       const observer = new MutationObserver(sync);
       observer.observe(document.body, { attributes: true, attributeFilter: ["class"] });
       sidebar.addEventListener("click", (event) => {
         const target = event.target.closest("button");
-        if (!target) return;
-        if (target.id && /^mode/.test(target.id)) {
-          if (window.matchMedia("(max-width: 1023px)").matches &&
-              typeof window.toggleSidebar === "function") {
-            window.toggleSidebar();
-          }
+        if (!target || target.classList.contains("a1-nav-accordion-trigger")) return;
+        const isNavigationAction =
+          (target.id && /^mode/.test(target.id)) ||
+          !!target.closest("#chapterListContainer");
+        if (isNavigationAction &&
+            window.matchMedia("(max-width: 1023px)").matches &&
+            !sidebar.classList.contains("-translate-x-full") &&
+            typeof window.toggleSidebar === "function") {
+          window.toggleSidebar();
         }
       });
       document.addEventListener("keydown", (event) => {
@@ -132,8 +137,82 @@
     }
   }
 
+  function installSidebarAccordions() {
+    const sidebar = byId("sidebarNav");
+    const originalGrid = sidebar?.querySelector(".grid.grid-cols-2");
+    if (!originalGrid || originalGrid.dataset.a1AccordionReady) return;
+    originalGrid.dataset.a1AccordionReady = "1";
+
+    const groups = [
+      { title: "التعلّم والمحتوى", icon: "fa-book-open", ids: ["modeBookBtn", "modeAppendixBtn", "modeDialoguesBtn", "modeShortcutsBtn"], open: true },
+      { title: "الاختبارات والتقدّم", icon: "fa-clipboard-check", ids: ["modeQuizBtn", "modeProgressBtn"], open: false }
+    ];
+    const root = document.createElement("div");
+    root.className = "a1-nav-accordion-root";
+    groups.forEach((group, index) => {
+      const section = document.createElement("section");
+      section.className = "a1-nav-accordion";
+      const panelId = "a1-nav-panel-" + index;
+      const trigger = document.createElement("button");
+      trigger.type = "button";
+      trigger.className = "a1-nav-accordion-trigger";
+      trigger.setAttribute("aria-expanded", String(group.open));
+      trigger.setAttribute("aria-controls", panelId);
+      trigger.innerHTML = '<span class="a1-nav-accordion-label"><i class="fa-solid ' + group.icon + '"></i><span>' + group.title + '</span></span><i class="fa-solid fa-chevron-down a1-nav-chevron"></i>';
+      const panel = document.createElement("div");
+      panel.id = panelId;
+      panel.className = "a1-nav-accordion-panel";
+      panel.hidden = !group.open;
+      group.ids.forEach((id) => {
+        const button = byId(id);
+        if (button) panel.appendChild(button);
+      });
+      trigger.addEventListener("click", () => {
+        const expanded = trigger.getAttribute("aria-expanded") === "true";
+        trigger.setAttribute("aria-expanded", String(!expanded));
+        panel.hidden = expanded;
+      });
+      section.append(trigger, panel);
+      root.appendChild(section);
+    });
+    originalGrid.replaceWith(root);
+  }
+
+  function enhanceChapterIndex() {
+    const container = byId("chapterListContainer");
+    if (!container || container.querySelector(":scope > .a1-chapter-index")) return;
+    const items = Array.from(container.children);
+    if (!items.length) return;
+    const details = document.createElement("details");
+    details.className = "a1-chapter-index";
+    details.open = true;
+    const summary = document.createElement("summary");
+    const title = window.currentViewMode === "quiz" ? "فهرس الاختبارات" : "فهرس الفصول";
+    summary.innerHTML = '<span><i class="fa-solid fa-list-ol"></i> ' + title + '</span><span class="a1-chapter-count">' + items.length + '</span>';
+    const panel = document.createElement("div");
+    panel.className = "a1-chapter-index-list";
+    items.forEach((item) => panel.appendChild(item));
+    details.append(summary, panel);
+    container.replaceChildren(details);
+  }
+
+  function installChapterIndexEnhancement() {
+    const original = window.renderSidebarChapters;
+    if (typeof original !== "function" || original.__a1IndexWrapped) return;
+    const wrapped = function (...args) {
+      const result = original.apply(this, args);
+      enhanceChapterIndex();
+      return result;
+    };
+    wrapped.__a1IndexWrapped = true;
+    window.renderSidebarChapters = wrapped;
+    enhanceChapterIndex();
+  }
+
   function init() {
     installThemeReveal();
+    installSidebarAccordions();
+    installChapterIndexEnhancement();
     installPageTransitions();
     installSearchMotion();
     improveDrawerAccessibility();

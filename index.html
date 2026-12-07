@@ -552,8 +552,10 @@
         <div class="flex items-center gap-3">
           <button
             onclick="toggleSidebar()"
-            class="lg:hidden p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none"
-            title="Seitenleiste"
+            class="inline-flex p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none"
+            title="فتح/إغلاق القائمة"
+            aria-controls="sidebarNav"
+            aria-expanded="true"
           >
             <i class="fa-solid fa-bars text-lg"></i>
           </button>
@@ -865,12 +867,13 @@
         class="no-print fixed lg:sticky top-0 lg:top-0 left-0 z-50 lg:z-30 w-80 h-[100dvh] lg:h-full bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 flex flex-col transform -translate-x-full lg:translate-x-0 transition-[transform,top,height] duration-300 shadow-xl lg:shadow-none"
       >
         <div
-          class="lg:hidden flex items-center justify-between px-4 py-3 bg-brand-800 text-white"
+          class="flex items-center justify-between px-4 py-3 bg-brand-800 text-white"
         >
           <span class="font-extrabold text-sm">Menü</span>
           <button
             onclick="toggleSidebar()"
             class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center"
+            aria-label="إغلاق القائمة"
           >
             <i class="fa-solid fa-xmark"></i>
           </button>
@@ -986,7 +989,7 @@
       <div
         id="sidebarBackdrop"
         onclick="toggleSidebar()"
-        class="no-print fixed inset-0 bg-black/50 z-40 hidden lg:hidden"
+        class="no-print fixed inset-0 bg-black/50 z-40 hidden"
       ></div>
 
       <!-- MAIN CONTENT AREA -->
@@ -5815,12 +5818,12 @@ Antwort: A"
         const backdrop = document.getElementById("sidebarBackdrop");
         const header = document.querySelector("header.no-print");
         const sidebarFooter = document.getElementById("sidebarFooter");
+        const menuButton = document.querySelector('header.no-print button[onclick="toggleSidebar()"]');
+        if (!sidebar || !backdrop) return;
 
-        // In desktop layout (including a phone's browser Desktop view), the
-        // sidebar is part of the page layout, not a dismissible drawer.
-        // Keep it visible and restore the green header if either was hidden.
         if (window.matchMedia("(min-width: 1024px)").matches) {
-          sidebar.classList.remove("-translate-x-full", "sidebar-shifted");
+          const collapsed = document.body.classList.toggle("redesign-sidebar-collapsed");
+          if (menuButton) menuButton.setAttribute("aria-expanded", String(!collapsed));
           backdrop.classList.add("hidden");
           document.body.classList.remove("sidebar-open");
           if (header) header.classList.remove("header-hidden");
@@ -5828,18 +5831,16 @@ Antwort: A"
           return;
         }
 
-        // When opening the mobile drawer, restore the header and footer first.
-        // They may have been collapsed by the reader's previous scroll position.
         const isOpening = sidebar.classList.contains("-translate-x-full");
         if (isOpening) {
           if (header) header.classList.remove("header-hidden");
           if (sidebarFooter) sidebarFooter.classList.remove("sidebar-footer-hidden");
           sidebar.classList.remove("sidebar-shifted");
         }
-
         sidebar.classList.toggle("-translate-x-full");
         backdrop.classList.toggle("hidden");
         document.body.classList.toggle("sidebar-open", isOpening);
+        if (menuButton) menuButton.setAttribute("aria-expanded", String(isOpening));
       }
 
       function toggleDarkMode() {
@@ -7883,8 +7884,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       function renderPublicAuthGate(state = "SIGNED_OUT") {
         const sidebar = document.getElementById("sidebarNav");
         const search = document.getElementById("globalSearchInput");
-        if (sidebar) sidebar.style.display = "none";
-        if (search && search.parentElement) search.parentElement.style.display = "none";
+        if (sidebar) {
+          sidebar.style.display = state === "AUTH_CHECKING" ? "none" : "";
+          sidebar.setAttribute("aria-hidden", state === "AUTH_CHECKING" ? "true" : "false");
+        }
+        if (search && search.parentElement) search.parentElement.style.display = "";
 
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
@@ -7901,6 +7905,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         loadPublicVisitorContent().then(() => {
           if (window.SPEKTRUM_AUTH_STATE !== "SIGNED_OUT" || !publicContentLoaded) return;
           currentViewMode = "home";
+          renderSidebarChapters();
+          updateModeButtonsUI();
           renderHomeView();
         });
       }
@@ -7999,8 +8005,12 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           selectedQuizChapter = null;
           const sidebar = document.getElementById("sidebarNav");
           const search = document.getElementById("globalSearchInput");
-          if (sidebar) sidebar.style.display = "none";
-          if (search && search.parentElement) search.parentElement.style.display = "none";
+          if (sidebar) {
+            sidebar.style.display = "";
+            sidebar.setAttribute("aria-hidden", "false");
+          }
+          if (search && search.parentElement) search.parentElement.style.display = "";
+          if (typeof moveAccountActionsIntoSidebar === "function") moveAccountActionsIntoSidebar();
           renderPublicAuthGate("SIGNED_OUT");
           return;
         }
