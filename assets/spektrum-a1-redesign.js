@@ -8,6 +8,8 @@
   const reducedMotion = () =>
     !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   const byId = (id) => document.getElementById(id);
+  const $ = byId;
+  const isMobile = () => window.matchMedia("(max-width: 1023px)").matches;
 
   function installThemeReveal() {
     const original = window.toggleDarkMode;
