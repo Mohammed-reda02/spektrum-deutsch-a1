@@ -2329,3 +2329,15 @@ html.dark .struktur-highlight {
   color: #FDBA74 !important;
   text-decoration-color: #FB923C !important;
 }
+
+/* Navigation chapter metrics: keep counts on the native navigation surface. */
+html:not(.dark) #redesignSidebarNav .redesign-chapter-metric,
+html:not(.dark) #redesignMobileMenu .redesign-chapter-metric,
+html.dark #redesignSidebarNav .redesign-chapter-metric,
+html.dark #redesignMobileMenu .redesign-chapter-metric {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+  padding: 0 !important;
+}
