@@ -3593,3 +3593,228 @@ html.dark #contentViewport .book-page.lesson-hero button:hover {
   background: var(--sp-hero-button-hover) !important;
   color: var(--sp-hero-button-text) !important;
 }
+
+/* =========================================================
+   SPEKTRUM DEUTSCH A1+ — FINAL EARTHY MINIMAL THEME
+   Centralized semantic tokens and final component overrides.
+   Legacy rules above are retained temporarily for compatibility;
+   this layer is the single source of truth for the active palette.
+   ========================================================= */
+:root {
+  color-scheme: light;
+  --sp-primary: #2E3A2F;
+  --sp-secondary: #465B45;
+  --sp-sage: #6B7F5B;
+  --sp-sand: #D9C9B2;
+  --sp-terracotta: #C96F4F;
+  --sp-bg: #FFFDF7;
+  --sp-bg-soft: #F8F6EE;
+  --sp-bg-muted: #F0EEE5;
+  --sp-text: #263229;
+  --sp-text-muted: #52664F;
+  --sp-border: #D9D5C9;
+  --sp-surface: #FFFFFF;
+  --sp-surface-raised: #F8F6EE;
+  --sp-success: #28734A;
+  --sp-warning: #A96520;
+  --sp-danger: #B94B43;
+  --sp-info: #426B83;
+
+  --sp-wine: var(--sp-primary);
+  --sp-crimson: var(--sp-sage);
+  --sp-coral: var(--sp-terracotta);
+  --sp-bright: #E08A6B;
+  --sp-light: var(--sp-sand);
+  --sp-pink: var(--sp-bg-muted);
+  --sp-paper: var(--sp-bg-soft);
+  --sp-ink: var(--sp-text);
+  --sp-dark-bg: #172019;
+  --sp-dark-surface: #263629;
+
+  --sp-hero-start: #2E3A2F;
+  --sp-hero-mid: #465B45;
+  --sp-hero-end: #6B7F5B;
+  --sp-hero-title: #FFFDF7;
+  --sp-hero-subtitle: #F0EEE5;
+  --sp-hero-muted: #E8E5D9;
+  --sp-hero-chip-bg: rgba(255,253,247,.12);
+  --sp-hero-chip-border: rgba(255,253,247,.24);
+  --sp-hero-button-bg: #D9C9B2;
+  --sp-hero-button-text: #2E3A2F;
+  --sp-hero-button-hover: #E8DCCB;
+  --sp-hero-border: rgba(217,201,178,.35);
+  --sp-hero-shadow: 0 10px 28px rgba(23,32,25,.16);
+}
+html.dark, .dark, [data-theme="dark"] {
+  color-scheme: dark;
+  --sp-primary: #172019;
+  --sp-secondary: #263629;
+  --sp-sage: #A8B99A;
+  --sp-sand: #D9C9B2;
+  --sp-terracotta: #E08A6B;
+  --sp-bg: #172019;
+  --sp-bg-soft: #202B22;
+  --sp-bg-muted: #263629;
+  --sp-text: #F5F2E9;
+  --sp-text-muted: #C5D0BB;
+  --sp-border: #405044;
+  --sp-surface: #263629;
+  --sp-surface-raised: #202B22;
+  --sp-wine: var(--sp-primary);
+  --sp-crimson: var(--sp-sage);
+  --sp-coral: var(--sp-terracotta);
+  --sp-light: #D9C9B2;
+  --sp-pink: #263629;
+  --sp-paper: var(--sp-bg);
+  --sp-ink: var(--sp-text);
+  --sp-dark-bg: #172019;
+  --sp-dark-surface: #263629;
+
+  --sp-hero-start: #172019;
+  --sp-hero-mid: #263629;
+  --sp-hero-end: #405642;
+  --sp-hero-title: #F5F2E9;
+  --sp-hero-subtitle: #E8E5D9;
+  --sp-hero-muted: #C5D0BB;
+  --sp-hero-chip-bg: rgba(232,229,217,.09);
+  --sp-hero-chip-border: rgba(197,208,187,.25);
+  --sp-hero-button-bg: #A8B99A;
+  --sp-hero-button-text: #172019;
+  --sp-hero-button-hover: #BDCCB0;
+  --sp-hero-border: rgba(197,208,187,.2);
+  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+}
+
+/* Global surfaces and typography */
+body { background: var(--sp-bg-soft) !important; color: var(--sp-text) !important; }
+html.dark body, .dark body { background: var(--sp-bg) !important; color: var(--sp-text) !important; }
+#contentViewport .book-page, .book-page {
+  background-color: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border);
+}
+html.dark #contentViewport .book-page, html.dark .book-page,
+.dark #contentViewport .book-page, .dark .book-page {
+  background-color: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+#sidebarNav, #sidebarAccountActions, #sidebarFooter {
+  background: var(--sp-bg-soft) !important;
+  border-color: var(--sp-border) !important;
+}
+html.dark #sidebarNav, html.dark #sidebarAccountActions, html.dark #sidebarFooter,
+.dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
+  background: var(--sp-bg) !important;
+  border-color: var(--sp-border) !important;
+}
+.redesign-nav-label { color: var(--sp-text-muted) !important; }
+.redesign-nav-btn { color: var(--sp-text) !important; }
+.redesign-nav-btn i, .redesign-nav-btn.is-active i { color: var(--sp-sage) !important; }
+.redesign-nav-btn:hover, .redesign-nav-btn.is-active {
+  background: var(--sp-bg-muted) !important;
+  color: var(--sp-primary) !important;
+  border-color: var(--sp-sand) !important;
+}
+html.dark .redesign-nav-btn, .dark .redesign-nav-btn { color: var(--sp-text) !important; }
+html.dark .redesign-nav-btn:hover, html.dark .redesign-nav-btn.is-active,
+.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
+  background: var(--sp-secondary) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+header.no-print {
+  background: var(--sp-primary) !important;
+  border-color: var(--sp-border) !important;
+  box-shadow: 0 8px 28px rgba(23,32,25,.14) !important;
+}
+#siteLogo { background: var(--sp-sand) !important; color: var(--sp-primary) !important; }
+#siteBadge { background: var(--sp-sage) !important; color: #FFFDF7 !important; }
+#globalSearchInput {
+  background: rgba(23,32,25,.24) !important;
+  border-color: rgba(217,201,178,.38) !important;
+  color: #FFFDF7 !important;
+}
+#sidebarAccountActions #loginBtn, #sidebarFooter button, #homeLoginBtn {
+  background: var(--sp-secondary) !important;
+  color: #FFFDF7 !important;
+}
+#sidebarAccountActions #penAdminBtn {
+  background: var(--sp-bg-muted) !important;
+  color: var(--sp-primary) !important;
+  border-color: var(--sp-border) !important;
+}
+.exam-index-card {
+  background: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+.exam-index-count { background: var(--sp-bg-muted) !important; color: var(--sp-primary) !important; }
+.exam-index-card:hover { border-color: var(--sp-terracotta) !important; }
+html.dark .exam-index-card, .dark .exam-index-card {
+  background: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html.dark .exam-index-count, .dark .exam-index-count {
+  background: var(--sp-bg-muted) !important; color: var(--sp-text) !important;
+}
+
+/* Home Hero, Kapitel Banner and Lesson Banner */
+#contentViewport .chapter-hero,
+#contentViewport .lesson-hero,
+#contentViewport .home-hero {
+  background: linear-gradient(112deg,var(--sp-hero-start),var(--sp-hero-mid) 54%,var(--sp-hero-end)) !important;
+  color: var(--sp-hero-title) !important;
+  border-color: var(--sp-hero-border) !important;
+  box-shadow: var(--sp-hero-shadow) !important;
+}
+#contentViewport .chapter-hero h1, #contentViewport .chapter-hero h2,
+#contentViewport .lesson-hero h1, #contentViewport .lesson-hero h2,
+#contentViewport .home-hero h1, #contentViewport .home-hero h2 {
+  color: var(--sp-hero-title) !important;
+  -webkit-text-fill-color: var(--sp-hero-title) !important;
+}
+#contentViewport .chapter-hero p, #contentViewport .lesson-hero p,
+#contentViewport .home-hero p { color: var(--sp-hero-subtitle) !important; }
+#contentViewport .chapter-hero button, #contentViewport .lesson-hero button,
+#contentViewport .home-hero button {
+  background: var(--sp-hero-button-bg) !important;
+  color: var(--sp-hero-button-text) !important;
+  border-color: var(--sp-hero-chip-border) !important;
+}
+#contentViewport .chapter-hero button:hover, #contentViewport .lesson-hero button:hover,
+#contentViewport .home-hero button:hover {
+  background: var(--sp-hero-button-hover) !important;
+  color: var(--sp-hero-button-text) !important;
+}
+#contentViewport .chapter-hero span[class*="rounded-full"],
+#contentViewport .lesson-hero span[class*="rounded-full"],
+#contentViewport .home-hero span[class*="rounded-full"] {
+  background: var(--sp-hero-chip-bg) !important;
+  color: var(--sp-hero-title) !important;
+  border-color: var(--sp-hero-chip-border) !important;
+}
+
+/* Mobile navigation — same semantic palette in both themes */
+#redesignMobileDock {
+  background: rgba(23,32,25,.96) !important;
+  color: #F5F2E9 !important;
+  border-color: rgba(217,201,178,.24) !important;
+  box-shadow: 0 14px 42px rgba(23,32,25,.28), inset 0 1px rgba(255,255,255,.08) !important;
+}
+#redesignMobileMenu {
+  background: var(--sp-primary) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html.dark #redesignMobileDock, .dark #redesignMobileDock {
+  background: rgba(23,32,25,.98) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html.dark #redesignMobileMenu, .dark #redesignMobileMenu {
+  background: var(--sp-bg-soft) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
