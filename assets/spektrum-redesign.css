@@ -8,15 +8,13 @@ body, button, input { -webkit-font-smoothing: antialiased; }
 header.no-print > div { max-width: none !important; padding-inline: clamp(14px,2vw,28px) !important; }
 
 
-
-
 header button[onclick="toggleSidebar()"] { display: none !important; }
 
 #sidebarNav {
   width: 17.5rem !important;
   flex: 0 0 17.5rem !important;
   
-  ;
+
   
   transition: width .28s cubic-bezier(.22,.8,.25,1), flex-basis .28s cubic-bezier(.22,.8,.25,1), transform .28s cubic-bezier(.22,.8,.25,1) !important;
 }
@@ -58,7 +56,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 }
 #sidebarFooter > div:first-child { display:none !important; }
 #sidebarFooter button {
-  min-height:42px;  ;
+  min-height:42px;
   border-radius:12px !important; font-weight:750 !important; border:0 !important;
 }
 
@@ -76,7 +74,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
 #contentViewport .book-page h1 { letter-spacing:-.025em; }
 #homeLoginBtn {
   display:inline-flex; align-items:center; gap:8px; margin:10px 0 0 12px;
-  padding:9px 15px; border-radius:12px;  ;
+  padding:9px 15px; border-radius:12px;
   font-size:12px; font-weight:800; 
 }
 
@@ -92,31 +90,11 @@ body.redesign-sidebar-collapsed #sidebarNav {
    text-align:left; 
   transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
 }
-.exam-index-card:hover { transform:translateY(-2px);  ; }
-.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px;  ; font-size:11px; font-weight:800; }
-
-
-
-
-
-
-
-
-
-
+.exam-index-card:hover { transform:translateY(-2px); }
+.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px; font-size:11px; font-weight:800; }
 
 
 .dark #contentViewport .book-page,
-
-
-
-
-
-
-
-
-
-
 
 
 @media (max-width:767px) {
@@ -140,7 +118,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
   #redesignMobileDock.dock-hidden { transform:translate(-50%,120%); opacity:0; pointer-events:none; }
   .dock-action {
     width:48px; height:48px; flex:0 0 48px; display:flex; align-items:center; justify-content:center;
-    border-radius:16px; border:0; ; 
+    border-radius:16px; border:0; 
     font-size:18px; transition:background .18s ease,color .18s ease,transform .18s ease;
   }
   .dock-action:active { transform:scale(.92); }
@@ -166,8 +144,6 @@ body.redesign-sidebar-collapsed #sidebarNav {
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
 }
-
-
 
 
 html, body, #mainContentArea, #contentViewport,
@@ -197,8 +173,6 @@ html, body, #mainContentArea, #contentViewport,
 
 .dark #contentViewport input,
 .dark #contentViewport textarea,
-
-
 
 
 /* Keep the admin action in the sidebar, but show its popovers as focused,
@@ -269,7 +243,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-section-main { flex:1 1 auto; min-width:0; }
 .redesign-nav-arrow {
   flex:0 0 36px; width:36px; height:42px; display:flex; align-items:center; justify-content:center;
-   border-radius:12px;  ;
+   border-radius:12px;
   transition:background .18s ease,transform .2s ease,color .18s ease;
 }
 
@@ -298,7 +272,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-index-link-title { font-weight:750; overflow-wrap:anywhere; }
 .redesign-index-link-meta { margin-top:2px;  font-size:10px; }
 .redesign-chapter-title {
-   ; 
+
   font-size:11px; padding:5px 4px 3px;
 }
 .redesign-chapter-topics { display:grid; gap:2px; padding-left:14px; }
@@ -307,17 +281,6 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-exam-link .redesign-index-link { flex:1; }
 .redesign-index-empty { padding:10px;  font-size:11px; }
 #redesignMobileMenu .redesign-section-submenu { max-height:42vh; overflow-y:auto; }
-
-
-
-
-
-
-
-
-
-
-
 
 
 @media (max-width:767px) {
@@ -335,7 +298,6 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 #contentViewport .grammar-rule-title-de { direction:ltr; text-align:left; unicode-bidi:isolate;  font-size:.82rem; font-weight:750; line-height:1.55; margin-top:2px; overflow-wrap:anywhere; }
 
 
-
 /* Lesson index: counts are informational labels, never navigation controls. */
 .redesign-chapter-metrics {
   display:flex; flex-wrap:wrap; align-items:center; gap:12px;
@@ -350,12 +312,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 .redesign-chapter-metric strong {  font-weight:850; }
 
 
-
 #redesignMobileMenu .redesign-chapter-metric i,
-
-
-
-
 
 
 /* Restore reliable vertical scrolling in the content viewport, including touch devices. */
@@ -426,9 +383,6 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 }
 
 
-
-
-
 /* Typography: Cairo for Arabic UI, Inter for German text. */
 html, body, button, input, textarea, select {
   font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif !important;
@@ -440,21 +394,6 @@ html, body, button, input, textarea, select {
 /* Light surfaces and readable near-black typography. */
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* Chapter title chips: solid dark wine, never a pale fill or gradient. */
 #redesignSidebarNav .redesign-chapter-title,
 
@@ -464,8 +403,6 @@ html, body, button, input, textarea, select {
 
 
 /* Home hero: a single, consistent deep-forest surface. */
-
-
 
 
 /* Dashboard cards and exam cards: neutral surfaces, forest/terracotta accents only. */
@@ -482,15 +419,10 @@ html, body, button, input, textarea, select {
 #contentViewport .text-brand-700,
 
 
-
-
 .redesign-chapter-metric i,
 
 
 /* Mobile navigation uses the same deep-forest identity. */
-
-
-
 
 
 #redesignMobileMenu .redesign-nav-btn,
@@ -500,18 +432,7 @@ html, body, button, input, textarea, select {
 #redesignMobileMenu .redesign-nav-btn:hover,
 
 
-
 /* Dark mode: true charcoal surfaces with the same forest/terracotta accents. */
-
-
-
-
-
-
-
-
-
-
 
 
 .dark #redesignSidebarNav .redesign-chapter-title,
@@ -532,8 +453,6 @@ html, body, button, input, textarea, select {
 
 .dark .exam-index-count,
 .dark .redesign-chapter-metric i,
-
-
 
 
 /* Page transitions: soft focus + subtle scale, with a short settle.
@@ -736,7 +655,7 @@ html, body, button, input, textarea, select {
     
     border-radius:12px !important;
     
-    ;
+
     text-align:start !important;
   }
   #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-main {
@@ -764,35 +683,10 @@ html, body, button, input, textarea, select {
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .redesign-nav-btn:hover,
 
 
-
-
-
-
-
-
-
 .redesign-chapter-title .redesign-index-link-title,
-
-
-
-
 
 
 #contentViewport .text-slate-900,
@@ -801,21 +695,11 @@ html, body, button, input, textarea, select {
 #contentViewport .text-slate-600,
 
 
-
 .dark #sidebarNav,
 .dark #sidebarAccountActions,
 
 
-
 .dark .redesign-nav-btn:hover,
-
-
-
-
-
-
-
-
 
 
 .dark .redesign-chapter-metric i,
@@ -863,19 +747,11 @@ html, body, button, input, textarea, select {
    Keep the original dark-mode amber/teal colors as well. */
 
 
-
-
-
-
-
-
 /* Restore the grammar typography accents from the original main-branch lesson UI.
    Keep body copy dark/readable, but do not flatten semantic heading colors. */
 #contentViewport .grammar-rule-card .grammar-rule-title-ar,
 
 #contentViewport .grammar-rule-card .grammar-rule-title-de,
-
-
 
 
 #contentViewport .grammar-rule-card .grammar-rule-title-ar {
@@ -913,21 +789,11 @@ html, body, button, input, textarea, select {
 .dark #contentViewport .grammar-rule-card .text-teal-700,
 
 
-
-
-
-
-
-
-
-
-
-
 /* Header brand blocks: remove the amber/teal clash and use a crisp wine treatment. */
 
 header.no-print #siteBadge {
   
-  ;
+
   
   border-radius: 7px !important;
   padding: 4px 9px !important;
@@ -948,11 +814,8 @@ header.no-print #siteBadge {
 .redesign-nav-arrow:hover,
 
 
-
-
 /* Keep the mobile navigation consistent with the same wine + muted-green balance. */
 .dock-action:hover,
-
 
 
 /* Dark mode: retain readable white lettering and soften the green accent. */
@@ -975,7 +838,6 @@ header.no-print #siteBadge {
 .dark .dock-action[aria-expanded="true"],
 
 
-
 /* Mobile dock v2: seven icon-only destinations, with Home centered. */
 @media (max-width:767px) {
   header.no-print { position:relative !important; }
@@ -988,9 +850,9 @@ header.no-print #siteBadge {
     width:38px !important;
     height:38px !important;
     
-    ;
+
     
-    ;
+
   }
 
   #redesignMobileDock {
@@ -1023,7 +885,7 @@ header.no-print #siteBadge {
     height:48px !important;
     border-radius:15px !important;
     
-    ;
+
     
   }
   #redesignMobileDock .dock-home-action i { font-size:19px !important; }
@@ -1033,49 +895,46 @@ header.no-print #siteBadge {
 }
 
 
-
 :root {
   /* Light mode: warm ivory, premium forest green, olive and sage. */
-  ;
+
   
-  ;
+
   
-  ;
+
   
-  ;
+
   
-  ;
+
   
-  ;
+
 
   /* Dark mode: deep deep forest with softened forest green and sage. */
-  ;
-  
-  ;
-  
-  ;
-  
-  ;
-  
-  ;
-  
-  ;
 
   
-  ;
+
   
-  ;
+
   
-  ;
+
   
-  ;
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
   
 }
 
 
-
 header.no-print #siteLogo,
-
 
 
 header.no-print button[onclick="toggleSidebar()"] {
@@ -1083,15 +942,9 @@ header.no-print button[onclick="toggleSidebar()"] {
   align-items:center !important;
   justify-content:center !important;
   
-  ;
+
   
 }
-
-
-
-
-
-
 
 
 .redesign-nav-btn i,
@@ -1106,19 +959,12 @@ header.no-print button[onclick="toggleSidebar()"] {
 .redesign-nav-btn:hover i,
 
 
-
-
-
-
-
-
 #sidebarAccountActions #loginBtn,
 
 #sidebarAccountActions #loginBtn:hover,
 
 
 #sidebarAccountActions #userBox,
-
 
 
 #contentViewport .book-page,
@@ -1159,10 +1005,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 #contentViewport .grammar-rule-card .text-teal-700,
 
 
-
-
-
-
 .dark body, .dark html, .dark #mainWorkspace, .dark #mainContentShell,
 
 
@@ -1170,9 +1012,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 
 
 .dark header.no-print button[onclick="toggleSidebar()"],
-
-
-
 
 
 .dark .redesign-nav-btn i,
@@ -1183,7 +1022,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 .dark .redesign-nav-btn.is-active,
 .dark .redesign-index-link:hover,
 .dark .redesign-nav-arrow:hover,
-
 
 
 .dark .redesign-index-link,
@@ -1238,9 +1076,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 .dark #contentViewport .grammar-rule-card .text-teal-700,
 
 
-
-
-
 /* Phone: open the exact same sidebar navigation used on desktop. */
 @media (max-width:767px) {
   header.no-print { position:relative !important; }
@@ -1277,13 +1112,13 @@ header.no-print button[onclick="toggleSidebar()"] {
     transform:translateX(-100%);
     transition:transform .28s cubic-bezier(.22,.8,.25,1) !important;
     
-    ;
+
   }
   #sidebarNav:not(.-translate-x-full) { transform:translateX(0) !important; }
   #sidebarNav > div:first-child {
     display:flex !important;
     
-    ;
+
   }
 
   #redesignSidebarNav {
@@ -1373,19 +1208,11 @@ header.no-print button[onclick="toggleSidebar()"] {
 
 /* Home book title: show the book name once, directly on the hero card. */
 #contentViewport .chapter-hero .home-book-title {
-  display:block; margin-top:0;;
+  display:block; margin-top:0;
 }
 
 /* Chapter hero: put the wine-to-green gradient on the whole card, not the
    German heading. Keep the two titles distinct and all supporting copy unified. */
-
-#contentViewport .chapter-hero .chapter-title-de {
-  
-  ;
-}
-
-
-
 
 
 
@@ -1395,22 +1222,15 @@ header.no-print button[onclick="toggleSidebar()"] {
 #contentViewport .lesson-hero .lesson-hero-kicker {
   display:inline-block;
   
-  ;
+
   
   border-radius:999px;
   padding:.35rem .8rem;
 }
-#contentViewport .lesson-hero .lesson-title-de {
-  
-  ;
-}
 
 
 
-.dark #contentViewport .lesson-hero .lesson-title-de {
-  
-  ;
-}
+
 
 
 /* Keep lesson counts clean: no tinted chips behind icons or labels. */
@@ -1418,10 +1238,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 .redesign-chapter-metric i,
 
 .redesign-chapter-metric { padding:0 !important; }
-
-
-
-
 
 
 .redesign-nav-btn:hover,
@@ -1436,16 +1252,12 @@ header.no-print button[onclick="toggleSidebar()"] {
 .redesign-chapter-metric,
 
 
-
-
-
 #siteBadge,
 .premium-badge,
 .membership-badge,
 
 .premium-badge,
 .membership-badge,
-
 
 
 .dark .redesign-nav-btn:hover,
@@ -1460,21 +1272,16 @@ header.no-print button[onclick="toggleSidebar()"] {
 .dark .redesign-chapter-metric,
 
 
-
-
-
 .dark .premium-badge,
 .dark .membership-badge,
-
-
 
 
 :root {
   /* Swap the page and reading-surface neutrals: the former card/menu tone
      becomes the site canvas, while cards and navigation use the lighter tone. */
-  ;
+
   
-  ;
+
 }
 html, body,
 
@@ -1494,19 +1301,13 @@ html, body,
 /* Visit counter uses the same treatment as the dark-mode control. */
 
 
-
 /* The header menu control is highlighted with the selected sand. */
-
-
-
-
 
 
 /* Header brand mark and course badge: sand with forest green text. */
 
 
 .dark header.no-print #siteLogo,
-
 
 
 /* Satzbau word colors: clear red, green and blue; a lighter purple for the
@@ -1542,7 +1343,6 @@ html, body,
 }
 
 
-
 .dark #redesignSidebarNav .redesign-nav-btn,
 .dark #redesignMobileMenu .redesign-nav-btn,
 .dark .redesign-nav-btn,
@@ -1564,7 +1364,6 @@ html, body,
 .dark #redesignMobileMenu .redesign-chapter-title,
 
 
-
 /* Dark mode: remove the green-tinted fill behind each chapter heading and
    its grammar / Redemittel / dialogue counts. Keep text and icon colors. */
 .dark #redesignSidebarNav .redesign-chapter-group,
@@ -1574,9 +1373,6 @@ html, body,
 .dark #redesignMobileMenu .redesign-chapter-title,
 .dark .redesign-chapter-title,
 .dark .redesign-chapter-metrics,
-
-
-
 
 
 #sidebarAccountActions #penAdminBtn:hover {
@@ -1614,24 +1410,19 @@ html, body,
   width: 100%;
   min-width: 0;
   padding: .9rem 1rem;
-  ;
+
   border-radius: .85rem;
-  ;
+
   line-height: 1.85;
   overflow-wrap: anywhere;
 }
 #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  ;
+
   font-size: .95rem;
   font-weight: 850;
 }
-.dark #contentViewport .grammar-explanation-card {
-  ;
-  ;
-}
-.dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  ;
-}
+
+
 
 /* Shortcut cards grow naturally with their own content. */
 #contentViewport .shortcut-card {
@@ -1696,13 +1487,10 @@ html, body,
     break-inside: avoid-page !important;
     page-break-inside: avoid !important;
   }
-  .grammar-explanation-card {
-    ;
-    ;
-  }
+
   .book-page,
   .grammar-rule-card {
-    ;
+
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
@@ -1763,20 +1551,10 @@ html, body,
 }
 
 /* Explanation: its own muted-green surface, clearly different from Grammatikregel. */
-#contentViewport .grammar-explanation-card {
-  ;
-  ;
-}
-#contentViewport .grammar-explanation-card .grammar-explanation-label {
-  ;
-}
-.dark #contentViewport .grammar-explanation-card {
-  ;
-  ;
-}
-.dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  ;
-}
+
+
+
+
 
 /* Satzbau: a separate cool-blue panel, with matching rounded token outlines. */
 #contentViewport .satzbau-card {
@@ -2144,8 +1922,6 @@ html, body,
 .shortcut-example .shortcut-line-spacer {
   min-height: 0.45rem;
 }
-
-
 
 
 /* =========================================================
@@ -2695,14 +2471,17 @@ html.dark #contentViewport .dark\:bg-slate-800\/80 {
   color: #E2E8F0 !important;
 }
 html.dark #contentViewport .dark\:bg-slate-900,
+html.dark #contentViewport .dark\:bg-slate-950 {
+  background: #0E1319 !important;
+  color: #E2E8F0 !important;
+}
 html.dark #contentViewport .dark\:bg-slate-900\/40,
 html.dark #contentViewport .dark\:bg-slate-900\/50,
 html.dark #contentViewport .dark\:bg-slate-900\/60,
 html.dark #contentViewport .dark\:bg-slate-900\/70,
 html.dark #contentViewport .dark\:bg-slate-900\/80,
-html.dark #contentViewport .dark\:bg-slate-900\/90,
-html.dark #contentViewport .dark\:bg-slate-950 {
-  background: #0E1319 !important;
+html.dark #contentViewport .dark\:bg-slate-900\/90 {
+  background: #141A22 !important;
   color: #E2E8F0 !important;
 }
 html.dark #contentViewport .dark\:bg-brand-600 {
