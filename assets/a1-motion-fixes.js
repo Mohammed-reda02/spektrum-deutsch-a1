@@ -37,7 +37,10 @@
             original();
             if (typeof window.updateThemeIcons === "function") window.updateThemeIcons();
           });
-          transition.finished.finally(() => root.classList.remove("sp-theme-changing"));
+          transition.finished.then(
+            () => root.classList.remove("sp-theme-changing"),
+            () => root.classList.remove("sp-theme-changing")
+          );
           return;
         } catch (error) {
           root.classList.remove("sp-theme-changing");
@@ -54,9 +57,7 @@
     window.toggleDarkMode = wrapped;
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", installCircularThemeReveal, { once: true });
-  } else {
-    installCircularThemeReveal();
-  }
+  // Install immediately, before the legacy redesign layer's DOMContentLoaded
+  // hook, so it cannot add a second nested View Transition around this one.
+  installCircularThemeReveal();
 })();
