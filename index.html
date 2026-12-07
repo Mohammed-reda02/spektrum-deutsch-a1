@@ -515,13 +515,14 @@
         --earth-background: #F8F6EE;
         --earth-text: #263229;
         --earth-border: #D9D5C9;
-        --earth-dark-background: #172019;
-        --earth-dark-surface: #202B22;
-        --earth-dark-raised: #29372B;
-        --earth-dark-text: #F2F1E9;
-        --earth-dark-border: #405044;
-        --earth-dark-sage: #A8B99A;
-        --earth-dark-terracotta: #E08A6B;
+        --earth-dark-background: #131B14;
+        --earth-dark-surface: #1E271F;
+        --earth-dark-raised: #1E271F;
+        --earth-dark-text: #E8DFD1;
+        --earth-dark-muted: #9AB08D;
+        --earth-dark-border: #2E3C30;
+        --earth-dark-sage: #7B936C;
+        --earth-dark-terracotta: #D97D5D;
       }
 
       body {
@@ -567,6 +568,100 @@
       .border-brand-700, .border-brand-600 { border-color: var(--earth-secondary) !important; }
       .dark .bg-slate-950, .dark .bg-slate-900 { background-color: var(--earth-dark-background) !important; }
       .dark .border-slate-800, .dark .border-slate-700 { border-color: var(--earth-dark-border) !important; }
+
+      /* DARK MODE — requested forest / sage / clay palette.
+         These overrides are intentionally scoped to .dark so Light Mode stays unchanged. */
+      .dark body,
+      .dark #mainWorkspace,
+      .dark #mainContentArea,
+      .dark #contentViewport {
+        background-color: var(--earth-dark-background) !important;
+        color: var(--earth-dark-text) !important;
+      }
+
+      .dark header.no-print,
+      .dark #sidebarNav,
+      .dark #sidebarFooter,
+      .dark #singleChapterPrintRoot {
+        background-color: var(--earth-dark-background) !important;
+        color: var(--earth-dark-text) !important;
+        border-color: var(--earth-dark-border) !important;
+      }
+
+      .dark .book-page,
+      .dark .bg-white,
+      .dark .bg-slate-50,
+      .dark .bg-slate-100,
+      .dark .bg-slate-800,
+      .dark .bg-slate-800\/60,
+      .dark .bg-slate-900,
+      .dark .bg-slate-900\/60,
+      .dark .bg-slate-950,
+      .dark .grammar-explanation-card,
+      .dark .shortcut-card,
+      .dark .rule-shortcut-card,
+      .dark .dialogue-print-card,
+      .dark .redemittel-print-row {
+        background-color: var(--earth-dark-surface) !important;
+        color: var(--earth-dark-text) !important;
+        border-color: var(--earth-dark-border) !important;
+      }
+
+      .dark .bg-brand-800,
+      .dark .bg-brand-900,
+      .dark .bg-brand-700,
+      .dark .bg-brand-600,
+      .dark .bg-teal-600 {
+        background-color: var(--earth-dark-raised) !important;
+        color: var(--earth-dark-text) !important;
+      }
+
+      .dark .text-slate-900,
+      .dark .text-slate-800,
+      .dark .text-slate-700,
+      .dark .text-slate-600,
+      .dark .text-gray-900,
+      .dark .text-gray-800,
+      .dark .text-gray-700,
+      .dark .text-brand-800 {
+        color: var(--earth-dark-text) !important;
+      }
+
+      .dark .text-slate-500,
+      .dark .text-slate-400,
+      .dark .text-gray-500,
+      .dark .text-gray-400,
+      .dark .text-slate-300,
+      .dark .text-teal-700,
+      .dark .text-teal-600 {
+        color: var(--earth-dark-muted) !important;
+      }
+
+      .dark .text-amber-300,
+      .dark .text-amber-400,
+      .dark .text-orange-400,
+      .dark .text-orange-500,
+      .dark .struktur-highlight {
+        color: var(--earth-dark-terracotta) !important;
+        text-decoration-color: var(--earth-dark-terracotta) !important;
+      }
+
+      .dark .border,
+      .dark [class*="border-slate-"],
+      .dark [class*="border-gray-"],
+      .dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+        border-color: var(--earth-dark-border) !important;
+      }
+
+      .dark button,
+      .dark a,
+      .dark [role="button"] {
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      .dark ::-webkit-scrollbar-thumb {
+        background: var(--earth-dark-muted) !important;
+      }
 
       @media print {
         :root {
