@@ -4,11 +4,11 @@
   
   ;
   
-  --sp-bright: #D98A6D;
+  ;
   
   ;
   
-  --sp-ink: #28191B;
+  ;
   
   ;
 }
@@ -45,7 +45,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 .redesign-nav-btn {
   width:100%; display:flex; align-items:center; gap:12px; min-height:46px;
   padding:10px 13px; border-radius:14px; border:1px solid transparent;
-  color:#594448;  text-align:left; font-size:13px;
+  ;  text-align:left; font-size:13px;
   font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
 }
 .redesign-nav-btn i { width:19px; text-align:center;  font-size:15px; }
@@ -164,7 +164,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
   #redesignMobileDock.dock-hidden { transform:translate(-50%,120%); opacity:0; pointer-events:none; }
   .dock-action {
     width:48px; height:48px; flex:0 0 48px; display:flex; align-items:center; justify-content:center;
-    border-radius:16px; border:0; color:#EEE7D9; 
+    border-radius:16px; border:0; ; 
     font-size:18px; transition:background .18s ease,color .18s ease,transform .18s ease;
   }
   .dock-action:active { transform:scale(.92); }
@@ -487,15 +487,15 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
   
   ;
   
-  --sp-bright: #D98A6D;
+  ;
   
   ;
   
-  --sp-ink: #171717;
+  ;
   
   ;
   
-  --sp-border: #E8DFD1;
+  ;
   
 }
 
@@ -556,7 +556,7 @@ header.no-print {
   
   ;
   
-  color:#FFFFFF !important;
+  ;
   
 }
 #redesignSidebarNav .redesign-chapter-title *,
@@ -573,7 +573,7 @@ header.no-print {
   
   ;
   
-  color:#FFFFFF !important;
+  ;
 }
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r * {  }
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r > span {
@@ -669,7 +669,7 @@ header.no-print {
   
   ;
   
-  color:#FFFFFF !important;
+  ;
 }
 .dark #contentViewport .book-page,
 .dark #contentViewport .bg-white,
@@ -942,11 +942,11 @@ header.no-print {
   
   ;
   
-  --sp-bright: #C96F4F;
+  ;
   
   ;
   
-  --sp-ink: #202B22;
+  ;
   
   ;
   
@@ -1024,7 +1024,7 @@ header #themeIcon {  }
   
   ;
   
-  color:#202B22 !important;
+  ;
 }
 #contentViewport .text-slate-900,
 #contentViewport .text-slate-800 {  }
@@ -1213,7 +1213,7 @@ header.no-print #siteLogo {
   
   ;
   
-  box-shadow: 0 0 0 1px rgba(255,255,255,.10), 0 3px 10px rgba(0,0,0,.16) !important;
+  ;
 }
 header.no-print #siteBadge {
   
@@ -1321,7 +1321,7 @@ header.no-print #siteBadge {
     
     ;
     
-    box-shadow:0 3px 12px rgba(0,0,0,.16) !important;
+    ;
   }
   header.no-print button:has(#themeIcon) #themeIcon {  }
   #redesignMobileDock {
@@ -1375,11 +1375,11 @@ header.no-print #siteBadge {
   
   ;
   
-  --sp-page: #F8F6EE;
+  ;
   
   ;
   
-  --sp-secondary-soft: #E9EEE9;
+  ;
   
   ;
 
@@ -1388,20 +1388,20 @@ header.no-print #siteBadge {
   
   ;
   
-  --sp-dark-page: #172019;
+  ;
   
   ;
   
-  --sp-dark-secondary-soft: #26382F;
+  ;
   
   ;
 
   
-  --sp-crimson: #2E3A2F;
+  ;
   
   ;
   
-  --sp-pink: #EEE7D9;
+  ;
   
   ;
   
@@ -1412,7 +1412,7 @@ header.no-print {
   
   ;
   
-  box-shadow:0 8px 26px rgba(94,29,36,.16) !important;
+  ;
 }
 header.no-print #siteLogo,
 header.no-print #siteBadge {
@@ -1827,7 +1827,7 @@ header.no-print button[onclick="toggleSidebar()"] {
   
   ;
   
-  border-color:rgba(255,255,255,.18) !important;
+  ;
 }
 #contentViewport .chapter-hero .chapter-title-de {
   
@@ -1859,7 +1859,7 @@ header.no-print button[onclick="toggleSidebar()"] {
   
   ;
   
-  border-color:rgba(255,255,255,.24) !important;
+  ;
 }
 #contentViewport .lesson-hero .lesson-hero-kicker {
   display:inline-block;
@@ -2062,7 +2062,7 @@ header.no-print #siteLogo {
   
   ;
   
-  box-shadow: 0 4px 12px rgba(197,160,89,.22) !important;
+  ;
 }
 header.no-print #siteBadge {
   
@@ -2118,14 +2118,14 @@ header.no-print #siteBadge {
 .dark .redesign-nav-btn:hover,
 .dark .redesign-nav-btn.is-active {
   ;
-  background-color: transparent !important;
+  ;
   ;
 }
 .dark #redesignSidebarNav .redesign-nav-btn i,
 .dark #redesignMobileMenu .redesign-nav-btn i,
 .dark .redesign-nav-btn i {
   ;
-  box-shadow: none !important;
+  ;
 }
 
 /* Softer forest green chapter-title chips in light mode only. */
@@ -2133,25 +2133,25 @@ header.no-print #siteBadge {
 #redesignMobileMenu .redesign-chapter-title,
 .redesign-chapter-title {
   ;
-  background-image: none !important;
   ;
-  color: #FFFFFF !important;
+  ;
+  ;
   ;
 }
 #redesignSidebarNav .redesign-chapter-title:hover,
 #redesignMobileMenu .redesign-chapter-title:hover,
 .redesign-chapter-title:hover {
   ;
-  border-color: #B77A7F !important;
+  ;
 }
 /* Preserve the existing dark-mode chapter-title treatment. */
 .dark #redesignSidebarNav .redesign-chapter-title,
 .dark #redesignMobileMenu .redesign-chapter-title,
 .dark .redesign-chapter-title {
   ;
-  border-color: var(--sp-dark-border) !important;
   ;
-  box-shadow: none !important;
+  ;
+  ;
 }
 
 
@@ -2166,7 +2166,7 @@ header.no-print #siteBadge {
 .dark .redesign-chapter-metrics,
 .dark .redesign-chapter-metric {
   ;
-  background-color: transparent !important;
+  ;
   ;
 }
 
@@ -2175,7 +2175,7 @@ header.no-print #siteBadge {
    for the edit action and keep the visit counter visible on small screens. */
 #sidebarAccountActions #penAdminBtn {
   ;
-  color: var(--sp-primary, #2E3A2F) !important;
+  ;
   ;
 }
 #sidebarAccountActions #penAdminBtn:hover {
@@ -2183,7 +2183,7 @@ header.no-print #siteBadge {
 }
 .dark #sidebarAccountActions #penAdminBtn {
   ;
-  color: #202B22 !important;
+  ;
   ;
 }
 @media (max-width: 767px) {
