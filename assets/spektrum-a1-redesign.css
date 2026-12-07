@@ -823,9 +823,10 @@ body.sidebar-open #sidebarNav > div:first-child { display:none !important; }
 }
 #mainContentArea .a1-rule-ar-label {
   display: inline-block;
-  margin: 0 0 3px 0 !important;
-  font-size: 0.78rem;
-  line-height: 1.35;
+  margin: 0 0 4px 0 !important;
+  font-size: 1.05rem !important;
+  font-weight: 800 !important;
+  line-height: 1.5;
   vertical-align: baseline;
 }
 #mainContentArea .a1-rule-ar-text {
