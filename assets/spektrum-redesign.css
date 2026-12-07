@@ -2980,841 +2980,203 @@ header.no-print #siteBadge {
 
 
 /* =========================================================
-   EARTHY MINIMAL — final palette override
-   Light: warm off-white, forest green, sage, sand and terracotta.
-   Dark: deep forest surfaces with softened sage and terracotta accents.
-   ========================================================= */
-:root {
-  --sp-primary: #2E3A2F;
-  --sp-secondary: #6B7F5B;
-  --sp-tertiary: #D9C9B2;
-  --sp-accent: #C96F4F;
-  --sp-background: #F8F6EE;
-  --sp-page: #F8F6EE;
-  --sp-paper: #F8F6EE;
-  --sp-surface: #FFFDF7;
-  --sp-reading-white: #FFFFFF;
-  --sp-reading-ivory: #FBF9F2;
-  --sp-text: #2E3A2F;
-  --sp-ink: #2E3A2F;
-  --sp-border: #D9C9B2;
-  --sp-muted: #71806A;
-
-  --sp-wine: #2E3A2F;
-  --sp-crimson: #6B7F5B;
-  --sp-coral: #C96F4F;
-  --sp-bright: #D98A6D;
-  --sp-light: #D9C9B2;
-  --sp-pink: #EEE7D9;
-  --sp-dark-bg: #172019;
-  --sp-dark-surface: #202B22;
-  --sp-dark-surface-raised: #29372B;
-
-  --sp-dark-primary: #A8B99A;
-  --sp-dark-secondary: #A8B99A;
-  --sp-dark-accent: #E08A6B;
-  --sp-dark-premium: #D9C9B2;
-  --sp-dark-page: #172019;
-  --sp-dark-text: #F2F1E9;
-  --sp-dark-primary-soft: #304033;
-  --sp-dark-secondary-soft: #2B3A2D;
-  --sp-dark-accent-soft: #493329;
-  --sp-dark-border: #405044;
-}
-
-body { background: #F8F6EE !important; color: #2E3A2F !important; }
-header.no-print {
-  background: #2E3A2F !important;
-  border-color: rgba(217,201,178,.25) !important;
-  box-shadow: 0 8px 28px rgba(46,58,47,.14) !important;
-}
-#siteLogo { background: #D9C9B2 !important; color: #2E3A2F !important; }
-#siteBadge { background: #6B7F5B !important; color: #fff !important; }
-#globalSearchInput {
-  background: rgba(23,32,25,.48) !important;
-  border-color: rgba(217,201,178,.42) !important;
-}
-header #themeIcon { color: #D9C9B2 !important; }
-#visitCounterBadge { background: #6B7F5B !important; }
-#visitCounterBadge i { color: #D9C9B2 !important; }
-#sidebarNav {
-  background: #FFFDF7 !important;
-  border-color: #D9C9B2 !important;
-  box-shadow: 8px 0 30px rgba(46,58,47,.05) !important;
-}
-#sidebarAccountActions, #sidebarFooter {
-  background: #F3F0E6 !important;
-  border-color: #D9C9B2 !important;
-}
-.redesign-nav-label { color: #78836D !important; }
-.redesign-nav-btn { color: #465447 !important; }
-.redesign-nav-btn i { color: #6B7F5B !important; }
-.redesign-nav-btn:hover,
-.redesign-nav-btn.is-active {
-  background: #EAEDE3 !important;
-  color: #2E3A2F !important;
-  border-color: #D9C9B2 !important;
-}
-.redesign-nav-btn.is-active i { color: #C96F4F !important; }
-#sidebarAccountActions #loginBtn,
-#sidebarFooter button,
-#homeLoginBtn {
-  background: #2E3A2F !important;
-  color: #fff !important;
-}
-#sidebarAccountActions #penAdminBtn {
-  background: #EEE7D9 !important;
-  color: #2E3A2F !important;
-  border-color: #D9C9B2 !important;
-}
-#sidebarFooter button:hover,
-#homeLoginBtn:hover { background: #6B7F5B !important; }
-#desktopSidebarToggle {
-  color: #F8F6EE !important;
-  border-color: rgba(217,201,178,.35) !important;
-}
-.exam-index-card {
-  background: #FFFDF7 !important;
-  border-color: #D9C9B2 !important;
-  color: #2E3A2F !important;
-}
-.exam-index-card:hover { border-color: #C96F4F !important; }
-.exam-index-count {
-  background: #EEE7D9 !important;
-  color: #2E3A2F !important;
-}
-.redesign-nav-arrow {
-  background: #F3F0E6 !important;
-  border-color: #D9C9B2 !important;
-  color: #6B7F5B !important;
-}
-.redesign-nav-arrow:hover,
-.redesign-nav-arrow[aria-expanded="true"] {
-  background: #EAEDE3 !important;
-  color: #2E3A2F !important;
-}
-.redesign-section-submenu { border-left-color: #D9C9B2 !important; }
-.redesign-chapter-group {
-  background: #F3F0E6 !important;
-  border-color: #D9C9B2 !important;
-}
-.redesign-index-link { color: #465447 !important; }
-.redesign-index-link:hover {
-  background: #EAEDE3 !important;
-  border-color: #D9C9B2 !important;
-  color: #2E3A2F !important;
-}
-.redesign-index-link-main > i { color: #6B7F5B !important; }
-.redesign-index-link-meta,
-.redesign-index-empty { color: #78836D !important; }
-.redesign-exam-link { background: #FFFDF7 !important; border-color: #D9C9B2 !important; }
-
-/* Content surfaces and common controls */
-#contentViewport .book-page,
-.book-page {
-  color: #2E3A2F;
-}
-#contentViewport .border-slate-200,
-#contentViewport table,
-#contentViewport th,
-#contentViewport td { border-color: #D9C9B2 !important; }
-#contentViewport .text-brand-800,
-#contentViewport .text-brand-700 { color: #2E3A2F !important; }
-#contentViewport .bg-brand-800 { background-color: #2E3A2F !important; }
-#contentViewport .bg-brand-700 { background-color: #6B7F5B !important; }
-#contentViewport .text-amber-500,
-#contentViewport .text-amber-600 { color: #C96F4F !important; }
-#contentViewport .bg-amber-500,
-#contentViewport .bg-amber-600 { background-color: #C96F4F !important; }
-#contentViewport .border-amber-400,
-#contentViewport .border-amber-500 { border-color: #C96F4F !important; }
-#contentViewport input:focus,
-#contentViewport textarea:focus,
-#contentViewport select:focus {
-  --tw-ring-color: rgba(107,127,91,.35) !important;
-  border-color: #6B7F5B !important;
-}
-
-/* Dark mode — deep green, readable warm text and muted sage surfaces */
-.dark body { background: #172019 !important; color: #F2F1E9 !important; }
-.dark header.no-print {
-  background: #172019 !important;
-  border-color: #405044 !important;
-}
-.dark #sidebarNav,
-.dark #sidebarAccountActions,
-.dark #sidebarFooter {
-  background: #202B22 !important;
-  border-color: #405044 !important;
-}
-.dark .redesign-nav-btn { color: #E5E9DD !important; }
-.dark .redesign-nav-btn i { color: #A8B99A !important; }
-.dark .redesign-nav-btn:hover,
-.dark .redesign-nav-btn.is-active {
-  background: #304033 !important;
-  color: #FFFDF5 !important;
-  border-color: #52664F !important;
-}
-.dark .redesign-nav-btn.is-active i { color: #E08A6B !important; }
-.dark #sidebarAccountActions #loginBtn,
-.dark #sidebarFooter button { background: #6B7F5B !important; color: #fff !important; }
-.dark #sidebarAccountActions #penAdminBtn {
-  background: #304033 !important;
-  color: #E9E8DC !important;
-  border-color: #52664F !important;
-}
-.dark #redesignMobileDock {
-  background: rgba(23,32,25,.97) !important;
-  color: #F1EBDD !important;
-  border-color: rgba(217,201,178,.2) !important;
-}
-.dark #redesignMobileMenu {
-  background: rgba(32,43,34,.98) !important;
-  border-color: #405044 !important;
-}
-.dark #redesignMobileMenu .redesign-nav-btn { color: #F1EBDD !important; }
-.dark #redesignMobileMenu .redesign-nav-btn:hover { background: #304033 !important; }
-.dark .redesign-nav-arrow {
-  background: #29372B !important;
-  border-color: #405044 !important;
-  color: #C3D0B7 !important;
-}
-.dark .redesign-nav-arrow:hover,
-.dark .redesign-nav-arrow[aria-expanded="true"] {
-  background: #304033 !important;
-  color: #F1EBDD !important;
-}
-.dark .redesign-section-submenu { border-left-color: #52664F !important; }
-.dark .redesign-chapter-group {
-  background: #29372B !important;
-  border-color: #405044 !important;
-}
-.dark .redesign-index-link { color: #E5E9DD !important; }
-.dark .redesign-index-link:hover {
-  background: #304033 !important;
-  border-color: #52664F !important;
-  color: #FFFDF5 !important;
-}
-.dark .redesign-index-link-main > i,
-.dark .redesign-index-link-meta { color: #A8B99A !important; }
-.dark .redesign-exam-link { background: #202B22 !important; border-color: #405044 !important; }
-.dark .exam-index-card {
-  background: #202B22 !important;
-  border-color: #405044 !important;
-  color: #F2F1E9 !important;
-}
-.dark .exam-index-card:hover { border-color: #C96F4F !important; }
-.dark .exam-index-count { background: #304033 !important; color: #F1EBDD !important; }
-.dark #contentViewport .book-page,
-.dark .book-page,
-.dark #contentViewport .bg-white,
-.dark #contentViewport .bg-slate-50,
-.dark #contentViewport .bg-slate-100,
-.dark #contentViewport .bg-slate-800,
-.dark #contentViewport .overflow-hidden.bg-white {
-  background: #202B22 !important;
-  color: #F2F1E9 !important;
-  border-color: #405044 !important;
-}
-.dark #contentViewport .bg-slate-900,
-.dark #contentViewport .bg-slate-800\/60 {
-  background: #29372B !important;
-  color: #F2F1E9 !important;
-}
-.dark #contentViewport .text-slate-900,
-.dark #contentViewport .text-slate-800,
-.dark #contentViewport .text-slate-700,
-.dark #contentViewport .text-slate-600,
-.dark #contentViewport .text-slate-500 { color: #E5E9DD !important; }
-.dark #contentViewport input,
-.dark #contentViewport textarea,
-.dark #contentViewport select {
-  background: #172019 !important;
-  color: #F2F1E9 !important;
-  border-color: #52664F !important;
-}
-.dark #contentViewport .border-slate-200,
-.dark #contentViewport table,
-.dark #contentViewport th,
-.dark #contentViewport td { border-color: #405044 !important; }
-.dark #contentViewport .bg-brand-800 { background-color: #2E3A2F !important; }
-.dark #contentViewport .bg-brand-700 { background-color: #6B7F5B !important; }
-.dark #contentViewport .text-brand-800,
-.dark #contentViewport .text-brand-700 { color: #A8B99A !important; }
-.dark #contentViewport .text-amber-500,
-.dark #contentViewport .text-amber-600 { color: #E08A6B !important; }
-.dark #contentViewport .bg-amber-500,
-.dark #contentViewport .bg-amber-600 { background-color: #C96F4F !important; }
-
-
-/* =========================================================
-   SPEKTRUM HERO SYSTEM — centralized Earthy Minimal tokens
-   All major banners use the same palette in Light and Dark mode.
-   ========================================================= */
-:root {
-  --sp-hero-start: #2E3A2F;
-  --sp-hero-mid: #465B45;
-  --sp-hero-end: #6B7F5B;
-  --sp-hero-title: #FFFDF7;
-  --sp-hero-subtitle: #F0EEE5;
-  --sp-hero-muted: #E0E5D8;
-  --sp-hero-chip-bg: rgba(255,253,247,.13);
-  --sp-hero-chip-border: rgba(255,253,247,.28);
-  --sp-hero-button-bg: #D9C9B2;
-  --sp-hero-button-text: #2E3A2F;
-  --sp-hero-button-hover: #E8DCCB;
-  --sp-hero-border: rgba(46,58,47,.18);
-  --sp-hero-shadow: 0 8px 24px rgba(26,38,28,.16);
-}
-
-.dark,
-[data-theme="dark"] {
-  --sp-hero-start: #172019;
-  --sp-hero-mid: #263629;
-  --sp-hero-end: #405642;
-  --sp-hero-title: #F5F2E9;
-  --sp-hero-subtitle: #E8E5D9;
-  --sp-hero-muted: #C5D0BB;
-  --sp-hero-chip-bg: rgba(232,229,217,.09);
-  --sp-hero-chip-border: rgba(197,208,187,.25);
-  --sp-hero-button-bg: #A8B99A;
-  --sp-hero-button-text: #172019;
-  --sp-hero-button-hover: #BDCCB0;
-  --sp-hero-border: rgba(197,208,187,.2);
-  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
-}
-
-/* Chapter, lesson and dashboard banners share one visual foundation. */
-#contentViewport .book-page.chapter-hero,
-#contentViewport .book-page.lesson-hero,
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background-color: var(--sp-hero-start) !important;
-  background-image: linear-gradient(
-    112deg,
-    var(--sp-hero-start) 0%,
-    var(--sp-hero-mid) 54%,
-    var(--sp-hero-end) 100%
-  ) !important;
-  color: var(--sp-hero-title) !important;
-  border: 1px solid var(--sp-hero-border) !important;
-  box-shadow: var(--sp-hero-shadow) !important;
-}
-
-/* Titles and supporting copy: consistent contrast in every banner. */
-#contentViewport .chapter-hero .home-book-title,
-#contentViewport .chapter-hero .chapter-title-de,
-#contentViewport .chapter-hero .chapter-title-ar,
-#contentViewport .lesson-hero .lesson-title-de,
-#contentViewport .lesson-hero .lesson-title-ar,
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2 {
-  color: var(--sp-hero-title) !important;
-  background: none !important;
-  -webkit-text-fill-color: var(--sp-hero-title) !important;
-}
-#contentViewport .chapter-hero .chapter-description,
-#contentViewport .lesson-hero .chapter-description,
-#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p {
-  color: var(--sp-hero-subtitle) !important;
-}
-#contentViewport .chapter-hero .chapter-curriculum,
-#contentViewport .lesson-hero .chapter-curriculum {
-  color: var(--sp-hero-muted) !important;
-  border-color: var(--sp-hero-chip-border) !important;
-}
-
-/* Lesson kicker / metadata chip. */
-#contentViewport .lesson-hero .lesson-hero-kicker {
-  color: var(--sp-hero-title) !important;
-  background: var(--sp-hero-chip-bg) !important;
-  border: 1px solid var(--sp-hero-chip-border) !important;
-}
-
-/* Chapter actions use the same warm neutral accent in both themes. */
-#contentViewport .lesson-hero button[onclick^="openChapterQuizDirectly"],
-#contentViewport .lesson-hero button[onclick^="PROGRESS_APP.toggleChapterCompleted"] {
-  background: var(--sp-hero-button-bg) !important;
-  color: var(--sp-hero-button-text) !important;
-  border: 1px solid var(--sp-hero-chip-border) !important;
-  box-shadow: 0 2px 8px rgba(0,0,0,.12) !important;
-}
-#contentViewport .lesson-hero button[onclick^="openChapterQuizDirectly"]:hover,
-#contentViewport .lesson-hero button[onclick^="PROGRESS_APP.toggleChapterCompleted"]:hover {
-  background: var(--sp-hero-button-hover) !important;
-  color: var(--sp-hero-button-text) !important;
-}
-
-/* Preserve the same banner palette when printing. */
-@media print {
-  #contentViewport .book-page.chapter-hero,
-  #contentViewport .book-page.lesson-hero,
-  #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-    print-color-adjust: exact !important;
-    -webkit-print-color-adjust: exact !important;
-    break-inside: avoid;
-  }
-}
-
-
-/* =========================================================
-   SECTION HEROES — Prüfungen, Redemittel, Dialoge,
-   Shortcuts and Fortschritt (Light / Dark theme aware)
-   ========================================================= */
-/* These views render their own gradient header cards as the first
-   direct child of the page's .space-y-6 wrapper. */
-#contentViewport > .space-y-6 > div[class*="bg-gradient"],
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] {
-  background-color: var(--sp-hero-start) !important;
-  background-image: linear-gradient(
-    112deg,
-    var(--sp-hero-start) 0%,
-    var(--sp-hero-mid) 54%,
-    var(--sp-hero-end) 100%
-  ) !important;
-  color: var(--sp-hero-title) !important;
-  border: 1px solid var(--sp-hero-border) !important;
-  box-shadow: var(--sp-hero-shadow) !important;
-}
-#contentViewport > .space-y-6 > div[class*="bg-gradient"] h1,
-#contentViewport > .space-y-6 > div[class*="bg-gradient"] h2,
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] h1,
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] h2 {
-  color: var(--sp-hero-title) !important;
-  -webkit-text-fill-color: var(--sp-hero-title) !important;
-}
-#contentViewport > .space-y-6 > div[class*="bg-gradient"] p,
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] p {
-  color: var(--sp-hero-subtitle) !important;
-}
-#contentViewport > .space-y-6 > div[class*="bg-gradient"] > span,
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] > span,
-#contentViewport > .space-y-6 > div[class*="bg-gradient"] span[class*="rounded-full"],
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] span[class*="rounded-full"] {
-  color: var(--sp-hero-title) !important;
-  background-color: var(--sp-hero-chip-bg) !important;
-  border: 1px solid var(--sp-hero-chip-border) !important;
-}
-/* Progress header contains two subtitle paragraphs; keep both legible. */
-#contentViewport > .space-y-6 > div[class*="bg-gradient"] .ar-text,
-#contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] .ar-text {
-  color: var(--sp-hero-subtitle) !important;
-}
-@media print {
-  #contentViewport > .space-y-6 > div[class*="bg-gradient"],
-  #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] {
-    print-color-adjust: exact !important;
-    -webkit-print-color-adjust: exact !important;
-    break-inside: avoid;
-  }
-}
-
-/* =========================================================
-   HERO BANNERS — explicit Dark Mode finish
-   Kapitel Banner, Lesson Banner and Home Hero use the same
-   Earthy Minimal dark palette, regardless of legacy gradients.
-   ========================================================= */
-.dark,
-[data-theme="dark"] {
-  --sp-hero-start: #172019;
-  --sp-hero-mid: #263629;
-  --sp-hero-end: #405642;
-  --sp-hero-title: #F5F2E9;
-  --sp-hero-subtitle: #E8E5D9;
-  --sp-hero-muted: #C5D0BB;
-  --sp-hero-chip-bg: rgba(232,229,217,.09);
-  --sp-hero-chip-border: rgba(197,208,187,.25);
-  --sp-hero-button-bg: #A8B99A;
-  --sp-hero-button-text: #172019;
-  --sp-hero-button-hover: #BDCCB0;
-  --sp-hero-border: rgba(197,208,187,.2);
-  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
-}
-
-.dark #contentViewport .chapter-hero,
-.dark #contentViewport .lesson-hero,
-.dark #contentViewport .home-hero,
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
-[data-theme="dark"] #contentViewport .chapter-hero,
-[data-theme="dark"] #contentViewport .lesson-hero,
-[data-theme="dark"] #contentViewport .home-hero,
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background-color: var(--sp-hero-start) !important;
-  background-image: linear-gradient(112deg,
-    var(--sp-hero-start) 0%,
-    var(--sp-hero-mid) 54%,
-    var(--sp-hero-end) 100%) !important;
-  color: var(--sp-hero-title) !important;
-  border-color: var(--sp-hero-border) !important;
-  box-shadow: var(--sp-hero-shadow) !important;
-}
-
-.dark #contentViewport .chapter-hero h1,
-.dark #contentViewport .chapter-hero h2,
-.dark #contentViewport .chapter-hero p,
-.dark #contentViewport .lesson-hero h1,
-.dark #contentViewport .lesson-hero h2,
-.dark #contentViewport .lesson-hero p,
-.dark #contentViewport .home-hero h1,
-.dark #contentViewport .home-hero h2,
-.dark #contentViewport .home-hero p,
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2,
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p,
-[data-theme="dark"] #contentViewport .chapter-hero h1,
-[data-theme="dark"] #contentViewport .chapter-hero h2,
-[data-theme="dark"] #contentViewport .chapter-hero p,
-[data-theme="dark"] #contentViewport .lesson-hero h1,
-[data-theme="dark"] #contentViewport .lesson-hero h2,
-[data-theme="dark"] #contentViewport .lesson-hero p,
-[data-theme="dark"] #contentViewport .home-hero h1,
-[data-theme="dark"] #contentViewport .home-hero h2,
-[data-theme="dark"] #contentViewport .home-hero p,
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2,
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r p {
-  color: var(--sp-hero-subtitle) !important;
-  -webkit-text-fill-color: var(--sp-hero-subtitle) !important;
-}
-
-.dark #contentViewport .chapter-hero h1,
-.dark #contentViewport .chapter-hero h2,
-.dark #contentViewport .lesson-hero h1,
-.dark #contentViewport .lesson-hero h2,
-.dark #contentViewport .home-hero h1,
-.dark #contentViewport .home-hero h2,
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2,
-[data-theme="dark"] #contentViewport .chapter-hero h1,
-[data-theme="dark"] #contentViewport .chapter-hero h2,
-[data-theme="dark"] #contentViewport .lesson-hero h1,
-[data-theme="dark"] #contentViewport .lesson-hero h2,
-[data-theme="dark"] #contentViewport .home-hero h1,
-[data-theme="dark"] #contentViewport .home-hero h2,
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h1,
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r h2 {
-  color: var(--sp-hero-title) !important;
-  -webkit-text-fill-color: var(--sp-hero-title) !important;
-}
-
-.dark #contentViewport .lesson-hero-kicker,
-.dark #contentViewport .chapter-curriculum,
-.dark #contentViewport .chapter-hero span[class*="rounded-full"],
-.dark #contentViewport .home-hero span[class*="rounded-full"],
-.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r span[class*="rounded-full"],
-[data-theme="dark"] #contentViewport .lesson-hero-kicker,
-[data-theme="dark"] #contentViewport .chapter-curriculum,
-[data-theme="dark"] #contentViewport .chapter-hero span[class*="rounded-full"],
-[data-theme="dark"] #contentViewport .home-hero span[class*="rounded-full"],
-[data-theme="dark"] #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r span[class*="rounded-full"] {
-  background-color: var(--sp-hero-chip-bg) !important;
-  border-color: var(--sp-hero-chip-border) !important;
-  color: var(--sp-hero-title) !important;
-}
-
-
-
-/* =========================================================
-   DARK MODE — final banner override (A1+)
-   Explicitly outranks legacy hard-coded banner gradients.
-   Covers Home Hero (chapter-hero), Kapitel Banner and Lesson Banner.
+   MIDNIGHT SLATE — DARK MODE ONLY
+   Replaces the former Earthy Minimal palette overrides.
+   Light Mode styles above this point are intentionally untouched.
    ========================================================= */
 html.dark {
-  --sp-hero-start: #172019;
-  --sp-hero-mid: #263629;
-  --sp-hero-end: #405642;
-  --sp-hero-title: #F5F2E9;
-  --sp-hero-subtitle: #E8E5D9;
-  --sp-hero-muted: #C5D0BB;
-  --sp-hero-chip-bg: rgba(232,229,217,.09);
-  --sp-hero-chip-border: rgba(197,208,187,.25);
-  --sp-hero-button-bg: #A8B99A;
-  --sp-hero-button-text: #172019;
-  --sp-hero-button-hover: #BDCCB0;
-  --sp-hero-border: rgba(197,208,187,.2);
-  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
-}
-
-/* Use the html.dark ancestor because the theme toggle applies .dark to <html>.
-   The .book-page compound selector deliberately beats older banner rules. */
-html.dark #contentViewport .book-page.chapter-hero,
-html.dark #contentViewport .book-page.lesson-hero,
-html.dark #contentViewport .book-page.home-hero,
-html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background-color: var(--sp-hero-start) !important;
-  background-image: linear-gradient(
-    112deg,
-    var(--sp-hero-start) 0%,
-    var(--sp-hero-mid) 54%,
-    var(--sp-hero-end) 100%
-  ) !important;
-  color: var(--sp-hero-title) !important;
-  border: 1px solid var(--sp-hero-border) !important;
-  box-shadow: var(--sp-hero-shadow) !important;
-}
-
-/* Main titles must stay ivory; supporting copy uses muted sage. */
-html.dark #contentViewport .book-page.chapter-hero h1,
-html.dark #contentViewport .book-page.chapter-hero h2,
-html.dark #contentViewport .book-page.lesson-hero h1,
-html.dark #contentViewport .book-page.lesson-hero h2,
-html.dark #contentViewport .book-page.home-hero h1,
-html.dark #contentViewport .book-page.home-hero h2 {
-  color: var(--sp-hero-title) !important;
-  -webkit-text-fill-color: var(--sp-hero-title) !important;
-  background: transparent !important;
-}
-html.dark #contentViewport .book-page.chapter-hero p,
-html.dark #contentViewport .book-page.lesson-hero p,
-html.dark #contentViewport .book-page.home-hero p,
-html.dark #contentViewport .book-page.chapter-hero .chapter-title-ar,
-html.dark #contentViewport .book-page.lesson-hero .lesson-title-ar {
-  color: var(--sp-hero-subtitle) !important;
-  -webkit-text-fill-color: var(--sp-hero-subtitle) !important;
-}
-
-/* Metadata pills and curriculum details. */
-html.dark #contentViewport .book-page.chapter-hero .chapter-curriculum,
-html.dark #contentViewport .book-page.lesson-hero .lesson-hero-kicker,
-html.dark #contentViewport .book-page.lesson-hero .chapter-curriculum,
-html.dark #contentViewport .book-page.chapter-hero span[class*="rounded-full"],
-html.dark #contentViewport .book-page.lesson-hero span[class*="rounded-full"] {
-  background: var(--sp-hero-chip-bg) !important;
-  border-color: var(--sp-hero-chip-border) !important;
-  color: var(--sp-hero-title) !important;
-}
-
-/* Lesson actions. */
-html.dark #contentViewport .book-page.lesson-hero button {
-  background: var(--sp-hero-button-bg) !important;
-  color: var(--sp-hero-button-text) !important;
-  border-color: var(--sp-hero-chip-border) !important;
-}
-html.dark #contentViewport .book-page.lesson-hero button:hover {
-  background: var(--sp-hero-button-hover) !important;
-  color: var(--sp-hero-button-text) !important;
-}
-
-/* =========================================================
-   SPEKTRUM DEUTSCH A1+ — FINAL EARTHY MINIMAL THEME
-   Centralized semantic tokens and final component overrides.
-   Legacy rules above are retained temporarily for compatibility;
-   this layer is the single source of truth for the active palette.
-   ========================================================= */
-:root {
-  color-scheme: light;
-  --sp-primary: #2E3A2F;
-  --sp-secondary: #465B45;
-  --sp-sage: #6B7F5B;
-  --sp-sand: #D9C9B2;
-  --sp-terracotta: #C96F4F;
-  --sp-bg: #FFFDF7;
-  --sp-bg-soft: #F8F6EE;
-  --sp-bg-muted: #F0EEE5;
-  --sp-text: #263229;
-  --sp-text-muted: #52664F;
-  --sp-border: #D9D5C9;
-  --sp-surface: #FFFFFF;
-  --sp-surface-raised: #F8F6EE;
-  --sp-success: #28734A;
-  --sp-warning: #A96520;
-  --sp-danger: #B94B43;
-  --sp-info: #426B83;
-
-  --sp-wine: var(--sp-primary);
-  --sp-crimson: var(--sp-sage);
-  --sp-coral: var(--sp-terracotta);
-  --sp-bright: #E08A6B;
-  --sp-light: var(--sp-sand);
-  --sp-pink: var(--sp-bg-muted);
-  --sp-paper: var(--sp-bg-soft);
-  --sp-ink: var(--sp-text);
-  --sp-dark-bg: #172019;
-  --sp-dark-surface: #263629;
-
-  --sp-hero-start: #2E3A2F;
-  --sp-hero-mid: #465B45;
-  --sp-hero-end: #6B7F5B;
-  --sp-hero-title: #FFFDF7;
-  --sp-hero-subtitle: #F0EEE5;
-  --sp-hero-muted: #E8E5D9;
-  --sp-hero-chip-bg: rgba(255,253,247,.12);
-  --sp-hero-chip-border: rgba(255,253,247,.24);
-  --sp-hero-button-bg: #D9C9B2;
-  --sp-hero-button-text: #2E3A2F;
-  --sp-hero-button-hover: #E8DCCB;
-  --sp-hero-border: rgba(217,201,178,.35);
-  --sp-hero-shadow: 0 10px 28px rgba(23,32,25,.16);
-}
-html.dark, .dark, [data-theme="dark"] {
   color-scheme: dark;
-  --sp-primary: #172019;
-  --sp-secondary: #263629;
-  --sp-sage: #A8B99A;
-  --sp-sand: #D9C9B2;
-  --sp-terracotta: #E08A6B;
-  --sp-bg: #172019;
-  --sp-bg-soft: #202B22;
-  --sp-bg-muted: #263629;
-  --sp-text: #F5F2E9;
-  --sp-text-muted: #C5D0BB;
-  --sp-border: #405044;
-  --sp-surface: #263629;
-  --sp-surface-raised: #202B22;
-  --sp-wine: var(--sp-primary);
-  --sp-crimson: var(--sp-sage);
-  --sp-coral: var(--sp-terracotta);
-  --sp-light: #D9C9B2;
-  --sp-pink: #263629;
-  --sp-paper: var(--sp-bg);
-  --sp-ink: var(--sp-text);
-  --sp-dark-bg: #172019;
-  --sp-dark-surface: #263629;
-
-  --sp-hero-start: #172019;
-  --sp-hero-mid: #263629;
-  --sp-hero-end: #405642;
-  --sp-hero-title: #F5F2E9;
-  --sp-hero-subtitle: #E8E5D9;
-  --sp-hero-muted: #C5D0BB;
-  --sp-hero-chip-bg: rgba(232,229,217,.09);
-  --sp-hero-chip-border: rgba(197,208,187,.25);
-  --sp-hero-button-bg: #A8B99A;
-  --sp-hero-button-text: #172019;
-  --sp-hero-button-hover: #BDCCB0;
-  --sp-hero-border: rgba(197,208,187,.2);
-  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+  --bg-main: #0B0F13;
+  --bg-card: #141A22;
+  --bg-sidebar: #0E1319;
+  --banner-end: #1C2735;
+  --border-color: #212933;
+  --text-main: #E2E8F0;
+  --text-muted: #8A9CAE;
+  --brand-primary: #1C355E;
+  --brand-accent: #E2B25B;
+  --btn-pill: #E2B25B;
+  --sp-bg: var(--bg-main);
+  --sp-bg-soft: var(--bg-main);
+  --sp-bg-muted: var(--banner-end);
+  --sp-text: var(--text-main);
+  --sp-text-muted: var(--text-muted);
+  --sp-border: var(--border-color);
+  --sp-surface: var(--bg-card);
+  --sp-surface-raised: var(--bg-sidebar);
+  --sp-hero-start: var(--bg-main);
+  --sp-hero-mid: var(--bg-sidebar);
+  --sp-hero-end: var(--banner-end);
+  --sp-hero-title: var(--text-main);
+  --sp-hero-subtitle: var(--text-muted);
+  --sp-hero-chip-bg: rgba(226,178,91,.10);
+  --sp-hero-chip-border: rgba(226,178,91,.30);
+  --sp-hero-button-bg: var(--btn-pill);
+  --sp-hero-button-text: var(--bg-main);
+  --sp-hero-button-hover: #F0C978;
+  --sp-hero-border: var(--border-color);
+  --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.32);
 }
 
-/* Global surfaces and typography */
-body { background: var(--sp-bg-soft) !important; color: var(--sp-text) !important; }
-html.dark body, .dark body { background: var(--sp-bg) !important; color: var(--sp-text) !important; }
-#contentViewport .book-page, .book-page {
-  background-color: var(--sp-surface) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border);
+html.dark body,
+html.dark #mainWorkspace,
+html.dark #mainContentArea,
+html.dark #contentViewport {
+  background: var(--bg-main) !important;
+  color: var(--text-main) !important;
 }
-html.dark #contentViewport .book-page, html.dark .book-page,
-.dark #contentViewport .book-page, .dark .book-page {
-  background-color: var(--sp-surface) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
+html.dark header.no-print,
+html.dark #sidebarNav,
+html.dark #sidebarAccountActions,
+html.dark #sidebarFooter,
+html.dark #redesignMobileMenu {
+  background: var(--bg-sidebar) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
 }
-#sidebarNav, #sidebarAccountActions, #sidebarFooter {
-  background: var(--sp-bg-soft) !important;
-  border-color: var(--sp-border) !important;
+html.dark .book-page,
+html.dark #contentViewport .bg-white,
+html.dark #contentViewport .bg-slate-50,
+html.dark #contentViewport .bg-slate-100,
+html.dark #contentViewport .bg-slate-800,
+html.dark #contentViewport .bg-slate-800\\/60,
+html.dark #contentViewport .bg-slate-900,
+html.dark #contentViewport .bg-slate-900\\/60,
+html.dark #contentViewport .bg-slate-950,
+html.dark #contentViewport .grammar-explanation-card,
+html.dark #contentViewport .shortcut-card,
+html.dark #contentViewport .rule-shortcut-card,
+html.dark #contentViewport .dialogue-print-card,
+html.dark #contentViewport .redemittel-print-row,
+html.dark #contentViewport .exam-index-card {
+  background: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
 }
-html.dark #sidebarNav, html.dark #sidebarAccountActions, html.dark #sidebarFooter,
-.dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
-  background: var(--sp-bg) !important;
-  border-color: var(--sp-border) !important;
+html.dark #contentViewport .bg-slate-900,
+html.dark #contentViewport .bg-slate-950 {
+  background: var(--bg-sidebar) !important;
 }
-.redesign-nav-label { color: var(--sp-text-muted) !important; }
-.redesign-nav-btn { color: var(--sp-text) !important; }
-.redesign-nav-btn i, .redesign-nav-btn.is-active i { color: var(--sp-sage) !important; }
-.redesign-nav-btn:hover, .redesign-nav-btn.is-active {
-  background: var(--sp-bg-muted) !important;
-  color: var(--sp-primary) !important;
-  border-color: var(--sp-sand) !important;
+html.dark #contentViewport [class*="text-slate-"],
+html.dark #contentViewport [class*="text-gray-"],
+html.dark #contentViewport .text-brand-800,
+html.dark #contentViewport .text-brand-700 {
+  color: var(--text-main) !important;
 }
-html.dark .redesign-nav-btn, .dark .redesign-nav-btn { color: var(--sp-text) !important; }
-html.dark .redesign-nav-btn:hover, html.dark .redesign-nav-btn.is-active,
-.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
-  background: var(--sp-secondary) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
+html.dark #contentViewport .text-slate-400,
+html.dark #contentViewport .text-slate-500,
+html.dark #contentViewport .text-slate-600,
+html.dark #contentViewport .text-gray-400,
+html.dark #contentViewport .text-gray-500,
+html.dark #contentViewport .text-gray-600,
+html.dark .redesign-nav-label,
+html.dark #sidebarAccountActions #syncStatus {
+  color: var(--text-muted) !important;
 }
-header.no-print {
-  background: var(--sp-primary) !important;
-  border-color: var(--sp-border) !important;
-  box-shadow: 0 8px 28px rgba(23,32,25,.14) !important;
+html.dark #contentViewport input,
+html.dark #contentViewport textarea,
+html.dark #contentViewport select,
+html.dark #globalSearchInput {
+  background: var(--bg-main) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
 }
-#siteLogo { background: var(--sp-sand) !important; color: var(--sp-primary) !important; }
-#siteBadge { background: var(--sp-sage) !important; color: #FFFDF7 !important; }
-#globalSearchInput {
-  background: rgba(23,32,25,.24) !important;
-  border-color: rgba(217,201,178,.38) !important;
-  color: #FFFDF7 !important;
+html.dark #contentViewport input::placeholder,
+html.dark #contentViewport textarea::placeholder,
+html.dark #globalSearchInput::placeholder {
+  color: var(--text-muted) !important;
 }
-#sidebarAccountActions #loginBtn, #sidebarFooter button, #homeLoginBtn {
-  background: var(--sp-secondary) !important;
-  color: #FFFDF7 !important;
-}
-#sidebarAccountActions #penAdminBtn {
-  background: var(--sp-bg-muted) !important;
-  color: var(--sp-primary) !important;
-  border-color: var(--sp-border) !important;
-}
-.exam-index-card {
-  background: var(--sp-surface) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
-}
-.exam-index-count { background: var(--sp-bg-muted) !important; color: var(--sp-primary) !important; }
-.exam-index-card:hover { border-color: var(--sp-terracotta) !important; }
-html.dark .exam-index-card, .dark .exam-index-card {
-  background: var(--sp-surface) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
-}
-html.dark .exam-index-count, .dark .exam-index-count {
-  background: var(--sp-bg-muted) !important; color: var(--sp-text) !important;
-}
-
-/* Home Hero, Kapitel Banner and Lesson Banner */
-#contentViewport .chapter-hero,
-#contentViewport .lesson-hero,
-#contentViewport .home-hero {
-  background: linear-gradient(112deg,var(--sp-hero-start),var(--sp-hero-mid) 54%,var(--sp-hero-end)) !important;
-  color: var(--sp-hero-title) !important;
-  border-color: var(--sp-hero-border) !important;
-  box-shadow: var(--sp-hero-shadow) !important;
-}
-#contentViewport .chapter-hero h1, #contentViewport .chapter-hero h2,
-#contentViewport .lesson-hero h1, #contentViewport .lesson-hero h2,
-#contentViewport .home-hero h1, #contentViewport .home-hero h2 {
-  color: var(--sp-hero-title) !important;
-  -webkit-text-fill-color: var(--sp-hero-title) !important;
-}
-#contentViewport .chapter-hero p, #contentViewport .lesson-hero p,
-#contentViewport .home-hero p { color: var(--sp-hero-subtitle) !important; }
-#contentViewport .chapter-hero button, #contentViewport .lesson-hero button,
-#contentViewport .home-hero button {
-  background: var(--sp-hero-button-bg) !important;
-  color: var(--sp-hero-button-text) !important;
-  border-color: var(--sp-hero-chip-border) !important;
-}
-#contentViewport .chapter-hero button:hover, #contentViewport .lesson-hero button:hover,
-#contentViewport .home-hero button:hover {
-  background: var(--sp-hero-button-hover) !important;
-  color: var(--sp-hero-button-text) !important;
-}
-#contentViewport .chapter-hero span[class*="rounded-full"],
-#contentViewport .lesson-hero span[class*="rounded-full"],
-#contentViewport .home-hero span[class*="rounded-full"] {
-  background: var(--sp-hero-chip-bg) !important;
-  color: var(--sp-hero-title) !important;
-  border-color: var(--sp-hero-chip-border) !important;
+html.dark #contentViewport table,
+html.dark #contentViewport th,
+html.dark #contentViewport td,
+html.dark #contentViewport [class*="border-"],
+html.dark #sidebarNav,
+html.dark #sidebarFooter {
+  border-color: var(--border-color) !important;
 }
 
-/* Mobile navigation — same semantic palette in both themes */
-#redesignMobileDock {
-  background: rgba(23,32,25,.96) !important;
-  color: #F5F2E9 !important;
-  border-color: rgba(217,201,178,.24) !important;
-  box-shadow: 0 14px 42px rgba(23,32,25,.28), inset 0 1px rgba(255,255,255,.08) !important;
+/* Header, Home Hero, Kapitel Banner and Lesson Banner */
+html.dark header.no-print,
+html.dark #contentViewport .header-banner,
+html.dark #contentViewport .hero-banner,
+html.dark #contentViewport .chapter-hero,
+html.dark #contentViewport .lesson-hero,
+html.dark #contentViewport .home-hero,
+html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient"] {
+  background: linear-gradient(135deg, var(--bg-main) 0%, var(--banner-end) 100%) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
 }
-#redesignMobileMenu {
-  background: var(--sp-primary) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
+html.dark #contentViewport .chapter-hero h1,
+html.dark #contentViewport .chapter-hero h2,
+html.dark #contentViewport .lesson-hero h1,
+html.dark #contentViewport .lesson-hero h2,
+html.dark #contentViewport .home-hero h1,
+html.dark #contentViewport .home-hero h2 {
+  color: var(--text-main) !important;
+  -webkit-text-fill-color: var(--text-main) !important;
 }
-html.dark #redesignMobileDock, .dark #redesignMobileDock {
-  background: rgba(23,32,25,.98) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
+html.dark #contentViewport .chapter-hero p,
+html.dark #contentViewport .lesson-hero p,
+html.dark #contentViewport .home-hero p {
+  color: var(--text-muted) !important;
+  -webkit-text-fill-color: var(--text-muted) !important;
 }
-html.dark #redesignMobileMenu, .dark #redesignMobileMenu {
-  background: var(--sp-bg-soft) !important;
-  color: var(--sp-text) !important;
-  border-color: var(--sp-border) !important;
+
+/* Gold accents and primary actions */
+html.dark .btn-primary,
+html.dark .badge-gold,
+html.dark #contentViewport .chapter-hero button,
+html.dark #contentViewport .lesson-hero button,
+html.dark #contentViewport .home-hero button,
+html.dark #sidebarAccountActions #loginBtn,
+html.dark #sidebarFooter button,
+html.dark #homeLoginBtn,
+html.dark #contentViewport .bg-amber-500,
+html.dark #contentViewport .bg-amber-600 {
+  background: var(--brand-accent) !important;
+  color: var(--bg-main) !important;
+  border-color: var(--brand-accent) !important;
+  font-weight: 600;
 }
+html.dark .highlight-tag,
+html.dark .struktur-highlight,
+html.dark #contentViewport .text-amber-300,
+html.dark #contentViewport .text-amber-400,
+html.dark #contentViewport .text-amber-500,
+html.dark #contentViewport .text-amber-600 {
+  color: var(--brand-accent) !important;
+  text-decoration-color: var(--brand-accent) !important;
+}
+html.dark .highlight-tag { border-color: var(--brand-accent) !important; }
+html.dark .redesign-nav-btn { color: var(--text-main) !important; }
+html.dark .redesign-nav-btn i,
+html.dark .redesign-nav-btn.is-active i { color: var(--brand-accent) !important; }
+html.dark .redesign-nav-btn:hover,
+html.dark .redesign-nav-btn.is-active {
+  background: var(--banner-end) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark #siteLogo {
+  background: var(--brand-accent) !important;
+  color: var(--bg-main) !important;
+}
+html.dark #siteBadge,
+html.dark #visitCounterBadge,
+html.dark .exam-index-count {
+  background: var(--banner-end) !important;
+  color: var(--brand-accent) !important;
+}
+html.dark #redesignMobileDock {
+  background: rgba(11,15,19,.98) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark ::-webkit-scrollbar-track { background: var(--bg-sidebar); }
+html.dark ::-webkit-scrollbar-thumb { background: var(--banner-end); }
+
+/* Keep the supplied highlight and accent treatment in dark mode only. */
+html.dark .dark-mode-accent,
+html.dark .highlight-tag { color: var(--brand-accent) !important; }
