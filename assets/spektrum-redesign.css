@@ -1,5 +1,5 @@
 
-/* Spektrum Deutsch A2 — Editorial redesign layer */
+/* SPEKTRUM DEUTSCH A1+ — layout and component structure */
 
 html { scroll-behavior: smooth; }
 
@@ -29,8 +29,7 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 }
 .redesign-nav-btn {
   width:100%; display:flex; align-items:center; gap:12px; min-height:46px;
-  padding:10px 13px; border-radius:14px; border:1px solid transparent;
-  ;  text-align:left; font-size:13px;
+  padding:10px 13px; border-radius:14px; border:1px solid transparent;  text-align:left; font-size:13px;
   font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
 }
 .redesign-nav-btn i { width:19px; text-align:center;  font-size:15px; }
@@ -46,7 +45,6 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 .redesign-submenu .redesign-nav-btn i { font-size:13px; }
 #sidebarAccountActions {
   order: 4; margin-top:auto; padding:12px 14px !important;
-   ;
    justify-content:space-between !important;
 }
 #sidebarAccountActions #loginBtn {
@@ -57,7 +55,6 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 
 #sidebarFooter {
   order:5; max-height:110px !important; padding:12px 14px 16px !important;
-   ;
 }
 #sidebarFooter > div:first-child { display:none !important; }
 #sidebarFooter button {
@@ -67,13 +64,11 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 
 #desktopSidebarToggle {
   width:38px; height:38px; flex:0 0 38px; display:inline-flex; align-items:center; justify-content:center;
-   border-radius:12px; 
-  ; transition:background .18s ease,transform .18s ease;
+   border-radius:12px; transition:background .18s ease,transform .18s ease;
 }
 #desktopSidebarToggle:hover {  transform:translateY(-1px); }
 body.redesign-sidebar-collapsed #sidebarNav {
-  width:0 !important; flex-basis:0 !important; min-width:0 !important;
-  ; overflow:hidden !important; transform:translateX(-100%);
+  width:0 !important; flex-basis:0 !important; min-width:0 !important; overflow:hidden !important; transform:translateX(-100%);
 }
 #mainContentArea { padding:clamp(16px,2.5vw,36px) !important; }
 #contentViewport { max-width:1200px; margin-inline:auto; }
@@ -138,7 +133,6 @@ body.redesign-sidebar-collapsed #sidebarNav {
     transform:translateX(-50%); display:flex; align-items:center; justify-content:space-around;
     width:min(480px,calc(100vw - 24px)); min-height:64px; padding:7px;
      border-radius:22px;
-     ;
     
     backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
     transition:transform .26s cubic-bezier(.22,.8,.25,1),opacity .2s ease;
@@ -156,7 +150,6 @@ body.redesign-sidebar-collapsed #sidebarNav {
     position:fixed; z-index:9989; left:50%; bottom:calc(84px + env(safe-area-inset-bottom));
     transform:translate(-50%,10px) scale(.98); width:min(340px,calc(100vw - 30px));
     display:grid; gap:5px; padding:10px; border-radius:20px;
-     ;
      opacity:0; pointer-events:none;
     transition:opacity .18s ease,transform .22s cubic-bezier(.22,.8,.25,1);
     backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
@@ -295,8 +288,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 }
 .redesign-index-link {
   display:flex; align-items:center; justify-content:space-between; width:100%; min-width:0;
-  padding:8px 9px; border:1px solid transparent; border-radius:11px;
-   ; text-align:left; font-size:11px; line-height:1.4;
+  padding:8px 9px; border:1px solid transparent; border-radius:11px; text-align:left; font-size:11px; line-height:1.4;
   transition:background .16s ease,border-color .16s ease,color .16s ease;
 }
 
@@ -351,8 +343,7 @@ body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminM
 }
 .redesign-chapter-metric {
   display:inline-flex; align-items:center; gap:4px;
-  padding:0; border:0; border-radius:0;
-   ; font-size:10px; line-height:1.4;
+  padding:0; border:0; border-radius:0; font-size:10px; line-height:1.4;
   white-space:nowrap; pointer-events:none; cursor:default;
 }
 .redesign-chapter-metric i {  font-size:10px; }
@@ -1364,7 +1355,6 @@ header.no-print button[onclick="toggleSidebar()"] {
   
   -webkit-background-clip: text;
   background-clip: text;
-  -webkit-text-fill-color: transparent;
   
 }
 
@@ -1383,8 +1373,7 @@ header.no-print button[onclick="toggleSidebar()"] {
 
 /* Home book title: show the book name once, directly on the hero card. */
 #contentViewport .chapter-hero .home-book-title {
-  display:block; margin-top:0; 
-  ; -webkit-text-fill-color:#FFFFFF !important;
+  display:block; margin-top:0;;
 }
 
 /* Chapter hero: put the wine-to-green gradient on the whole card, not the
@@ -1393,7 +1382,6 @@ header.no-print button[onclick="toggleSidebar()"] {
 #contentViewport .chapter-hero .chapter-title-de {
   
   ;
-  -webkit-text-fill-color:#FFFFFF !important;
 }
 
 
@@ -1415,14 +1403,13 @@ header.no-print button[onclick="toggleSidebar()"] {
 #contentViewport .lesson-hero .lesson-title-de {
   
   ;
-  -webkit-text-fill-color:#F8F6EE !important;
 }
 
 
 
 .dark #contentViewport .lesson-hero .lesson-title-de {
   
-  -webkit-text-fill-color:#F8F6EE !important;
+  ;
 }
 
 
@@ -1627,27 +1614,23 @@ html, body,
   width: 100%;
   min-width: 0;
   padding: .9rem 1rem;
-  border: 1px solid #E8DFD1;
-  border-right: 4px solid #6B7F5B;
+  ;
   border-radius: .85rem;
-  background: #FBF8F1;
-  color: #171717;
+  ;
   line-height: 1.85;
   overflow-wrap: anywhere;
 }
 #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  color: #8A4A50 !important;
+  ;
   font-size: .95rem;
   font-weight: 850;
 }
 .dark #contentViewport .grammar-explanation-card {
-  background: #202B22 !important;
-  border-color: #465B45 !important;
-  border-right-color: #D9C9B2 !important;
-  color: #F8F6EE !important;
+  ;
+  ;
 }
 .dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  color: #E4C27A !important;
+  ;
 }
 
 /* Shortcut cards grow naturally with their own content. */
@@ -1714,14 +1697,12 @@ html, body,
     page-break-inside: avoid !important;
   }
   .grammar-explanation-card {
-    background: #FBF8F1 !important;
-    border: 1px solid #E8DFD1 !important;
-    border-right: 4px solid #6B7F5B !important;
-    color: #171717 !important;
+    ;
+    ;
   }
   .book-page,
   .grammar-rule-card {
-    box-shadow: none !important;
+    ;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
@@ -1783,22 +1764,18 @@ html, body,
 
 /* Explanation: its own muted-green surface, clearly different from Grammatikregel. */
 #contentViewport .grammar-explanation-card {
-  background: #EEE7D9 !important;
-  color: #465B45 !important;
-  border: 1px solid #A8B99A !important;
-  border-right: 5px solid #6B7F5B !important;
+  ;
+  ;
 }
 #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  color: #465B45 !important;
+  ;
 }
 .dark #contentViewport .grammar-explanation-card {
-  background: #202F2B !important;
-  color: #E5F1EC !important;
-  border-color: #6B7F5B !important;
-  border-right-color: #6B7F5B !important;
+  ;
+  ;
 }
 .dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
-  color: #A9D5C4 !important;
+  ;
 }
 
 /* Satzbau: a separate cool-blue panel, with matching rounded token outlines. */
@@ -2443,6 +2420,37 @@ html:not(.dark) #redesignMobileMenu .redesign-index-link:hover {
   border-color: var(--sp-accent) !important;
 }
 
+
+html:not(.dark) #contentViewport .grammar-explanation-card {
+  background: #DAF1DE !important;
+  color: #051F20 !important;
+  border: 1px solid #8EB69B !important;
+  border-right: 5px solid #235347 !important;
+}
+html:not(.dark) #contentViewport .grammar-explanation-card .grammar-explanation-label {
+  color: #163832 !important;
+}
+html:not(.dark) #contentViewport .shortcut-card,
+html:not(.dark) #contentViewport .rule-shortcut-card {
+  background: #FFFFFF !important;
+  color: #051F20 !important;
+  border-color: #D7E6DC !important;
+}
+html.dark #contentViewport .grammar-explanation-card {
+  background: #1C2735 !important;
+  color: #E2E8F0 !important;
+  border: 1px solid #212933 !important;
+  border-right: 5px solid #4A607A !important;
+}
+html.dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
+  color: #E2B25B !important;
+}
+html.dark #contentViewport .shortcut-card,
+html.dark #contentViewport .rule-shortcut-card {
+  background: #141A22 !important;
+  color: #E2E8F0 !important;
+  border-color: #212933 !important;
+}
 html:not(.dark) #contentViewport .book-page.chapter-hero,
 html:not(.dark) #contentViewport .book-page.lesson-hero,
 html:not(.dark) #contentViewport .home-hero,
@@ -2590,9 +2598,6 @@ html.dark #contentViewport .bg-slate-900,
 html.dark #contentViewport .bg-slate-950,
 html.dark #contentViewport .overflow-hidden.bg-white,
 html.dark #contentViewport .exam-index-card,
-html.dark #contentViewport .grammar-explanation-card,
-html.dark #contentViewport .shortcut-card,
-html.dark #contentViewport .rule-shortcut-card,
 html.dark #contentViewport .dialogue-print-card,
 html.dark #contentViewport .redemittel-print-row,
 html.dark #contentViewport .redemittel-print-row > td {
