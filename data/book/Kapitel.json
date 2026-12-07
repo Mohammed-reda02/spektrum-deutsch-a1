@@ -36,9 +36,9 @@
         },
         "table": {
           "headers": [
-            "التركيب / الحرف",
-            "النطق التقريبي",
-            "أمثلة من الدرس"
+            "Struktur / Buchstabe",
+            "Ungefähre Aussprache",
+            "Beispiele aus der Lektion"
           ],
           "rows": [
             [
@@ -138,10 +138,10 @@
         },
         "table": {
           "headers": [
-            "النوع",
-            "الضمير",
-            "المعنى بالعربية",
-            "مثال من الدرس"
+            "Typ",
+            "Pronomen",
+            "Bedeutung auf Arabisch",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -246,10 +246,10 @@
         "table": {
           "headers": [
             "Pronomen",
-            "lernen (منتظم)",
-            "arbeiten (جذر ينتهي بـ t)",
-            "heißen / tanzen (نهاية صفير)",
-            "sprechen (تغيير e → i)",
+            "lernen (regelmäßig)",
+            "arbeiten (Stamm endet auf -t)",
+            "heißen / tanzen (Zischlaut-Endung)",
+            "sprechen (e → i-Wechsel)",
             "sein",
             "haben"
           ],
@@ -355,11 +355,11 @@
         },
         "table": {
           "headers": [
-            "نوع الجملة",
+            "Satzart",
             "Position 1",
             "Position 2",
             "Position 3 / Ende",
-            "المعنى بالعربية"
+            "Bedeutung auf Arabisch"
           ],
           "rows": [
             [
@@ -437,9 +437,9 @@
         },
         "table": {
           "headers": [
-            "أداة الاستفهام",
-            "المعنى بالعربية",
-            "مثال من الدرس"
+            "Fragewort",
+            "Bedeutung auf Arabisch",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -534,10 +534,10 @@
         },
         "table": {
           "headers": [
-            "الجنس / العدد",
-            "أداة التعريف (bestimmt)",
-            "أداة التنكير (unbestimmt)",
-            "مثال من الدرس"
+            "Genus / Numerus",
+            "Bestimmter Artikel",
+            "Unbestimmter Artikel",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -611,10 +611,10 @@
         },
         "table": {
           "headers": [
-            "الفئة النحوية",
-            "اللفظ / الصيغة",
-            "الاستخدام والمقارنة",
-            "مثال من الدرس"
+            "Grammatische Kategorie",
+            "Form / Ausdruck",
+            "Verwendung und Vergleich",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -814,11 +814,11 @@
         },
         "table": {
           "headers": [
-            "النوع / الحالة (Nominativ)",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Typ / Kasus (Nominativ)",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -893,12 +893,12 @@
         },
         "table": {
           "headers": [
-            "الضمير / الشخص",
-            "الأداة الأساسية",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Pronomen / Person",
+            "Grundform des Artikels",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -1024,9 +1024,9 @@
         },
         "table": {
           "headers": [
-            "طريقة الجمع",
-            "المفرد (Singular)",
-            "الجمع (Plural)"
+            "Pluralbildung",
+            "Singular",
+            "Plural"
           ],
           "rows": [
             [
@@ -1105,7 +1105,7 @@
         },
         "table": {
           "headers": [
-            "الضمير",
+            "Pronomen",
             "lesen",
             "unterrichten",
             "arbeiten",
@@ -1220,9 +1220,9 @@
         },
         "table": {
           "headers": [
-            "حرف الجر",
-            "الوظيفة / السياق في الدرس",
-            "مثال من الدرس"
+            "Präposition",
+            "Funktion / Kontext in der Lektion",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -1296,10 +1296,10 @@
         },
         "table": {
           "headers": [
-            "النوع",
-            "التعبير / التركيب",
-            "المعنى / الاستخدام",
-            "مثال"
+            "Typ",
+            "Ausdruck / Struktur",
+            "Bedeutung / Verwendung",
+            "Beispiel"
           ],
           "rows": [
             [
@@ -1441,11 +1441,11 @@
         },
         "table": {
           "headers": [
-            "الحالة / النوع",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Kasus / Typ",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -1541,10 +1541,10 @@
         },
         "table": {
           "headers": [
-            "الضمير في Nominativ",
-            "الضمير في Akkusativ",
-            "مثال في Akkusativ",
-            "الترجمة العربية"
+            "Pronomen im Nominativ",
+            "Pronomen im Akkusativ",
+            "Beispiel im Akkusativ",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -1642,7 +1642,7 @@
         },
         "table": {
           "headers": [
-            "الضمير",
+            "Pronomen",
             "essen",
             "fahren",
             "landen",
@@ -1773,11 +1773,11 @@
         },
         "table": {
           "headers": [
-            "الضمير",
+            "Pronomen",
             "sein (Präsens)",
             "sein (Präteritum)",
             "haben (Präteritum)",
-            "مثال بالماضي"
+            "Beispiel im Präteritum"
           ],
           "rows": [
             [
@@ -1881,7 +1881,7 @@
         },
         "table": {
           "headers": [
-            "نوع الجملة",
+            "Satzart",
             "Position 1",
             "Position 2",
             "Mittelfeld",
@@ -1963,10 +1963,10 @@
         },
         "table": {
           "headers": [
-            "العنصر اللغوي",
-            "الاستخدام / المعنى",
-            "مثال من الدرس",
-            "الترجمة العربية"
+            "Sprachliches Element",
+            "Verwendung / Bedeutung",
+            "Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -2152,10 +2152,10 @@
         },
         "table": {
           "headers": [
-            "الوقت الرقمي",
-            "الصيغة الرسمية (24 ساعة)",
-            "الصيغة اليومية / العامية (12 ساعة)",
-            "حرف الجر المناسب في الجملة"
+            "Digitale Uhrzeit",
+            "Offizielle Zeitangabe (24-Stunden-Format)",
+            "Umgangssprachliche Zeitangabe (12-Stunden-Format)",
+            "Passende Präposition im Satz"
           ],
           "rows": [
             [
@@ -2234,9 +2234,9 @@
         },
         "table": {
           "headers": [
-            "النوع / الصيغة",
-            "أمثلة من الدرس",
-            "المعنى / الاستخدام"
+            "Typ / Form",
+            "Beispiele aus der Lektion",
+            "Bedeutung / Verwendung"
           ],
           "rows": [
             [
@@ -2306,10 +2306,10 @@
         },
         "table": {
           "headers": [
-            "النوع",
-            "البادئات / الأفعال في الدرس",
-            "مثال في الجملة",
-            "الترجمة العربية"
+            "Typ",
+            "Präfixe / Verben aus der Lektion",
+            "Beispiel im Satz",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -2376,7 +2376,7 @@
         },
         "table": {
           "headers": [
-            "الضمير",
+            "Pronomen",
             "anfangen",
             "schlafen",
             "sprechen",
@@ -2479,9 +2479,9 @@
         },
         "table": {
           "headers": [
-            "حرف الجر",
-            "الاستخدام / المعنى في الدرس",
-            "مثال من الدرس"
+            "Präposition",
+            "Verwendung / Bedeutung in der Lektion",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -2566,10 +2566,10 @@
         },
         "table": {
           "headers": [
-            "الرابط",
-            "الوظيفة / المعنى",
-            "مثال من الدرس",
-            "الترجمة العربية"
+            "Konnektor",
+            "Funktion / Bedeutung",
+            "Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -2715,10 +2715,10 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "تصريف mögen",
-            "صيغة الطلب المهذب",
-            "مثال من الدرس"
+            "Pronomen",
+            "Konjugation von mögen",
+            "Höfliche Bitte",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -2804,10 +2804,10 @@
         },
         "table": {
           "headers": [
-            "الكلمة الأولى",
-            "الكلمة الأخيرة وأداتها",
-            "الاسم المركب الناتج",
-            "المعنى بالعربية"
+            "Erstes Wort",
+            "Letztes Wort mit Artikel",
+            "Zusammengesetztes Nomen",
+            "Bedeutung auf Arabisch"
           ],
           "rows": [
             [
@@ -2893,11 +2893,11 @@
         },
         "table": {
           "headers": [
-            "الحالة الإعرابية",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Kasus",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -2973,10 +2973,10 @@
         },
         "table": {
           "headers": [
-            "نوع النفي / العنصر المنفي",
-            "الأداة / الموضع",
-            "مثال من الدرس",
-            "الترجمة العربية"
+            "Art der Verneinung / verneintes Element",
+            "Partikel / Position",
+            "Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -3061,10 +3061,10 @@
         },
         "table": {
           "headers": [
-            "التعبير / الحرف",
-            "المعنى",
-            "مثال تطبيقي من الدرس",
-            "الترجمة العربية"
+            "Ausdruck / Präposition",
+            "Bedeutung",
+            "Anwendungsbeispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -3223,10 +3223,10 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "تصريف haben كفعل مساعد",
-            "تصريف sein كفعل مساعد",
-            "نموذج في نهاية الجملة (Partizip II)"
+            "Pronomen",
+            "Konjugation von haben als Hilfsverb",
+            "Konjugation von sein als Hilfsverb",
+            "Satzende mit Partizip II"
           ],
           "rows": [
             [
@@ -3317,10 +3317,10 @@
         },
         "table": {
           "headers": [
-            "الفعل المساعد",
-            "نوع الأفعال المحددة",
-            "أمثلة أفعال شهيرة من الدرس",
-            "أمثلة جمل كاملة"
+            "Hilfsverb",
+            "Art der betreffenden Verben",
+            "Häufige Verben aus der Lektion",
+            "Beispiele vollständiger Sätze"
           ],
           "rows": [
             [
@@ -3399,10 +3399,10 @@
         },
         "table": {
           "headers": [
-            "نوع الفعل النحوي",
-            "القاعدة والتركيب النحوي",
-            "المصدر (Infinitiv)",
-            "اسم المفعول (Partizip II) في الماضي"
+            "Grammatische Verbgruppe",
+            "Grammatische Regel und Struktur",
+            "Infinitiv",
+            "Partizip II"
           ],
           "rows": [
             [
@@ -3494,10 +3494,10 @@
         },
         "table": {
           "headers": [
-            "الضمير الشخصي",
-            "haben في الماضي (hatte)",
-            "sein في الماضي (war)",
-            "مثال من واقع محادثات الدرس"
+            "Personalpronomen",
+            "haben im Präteritum (hatte)",
+            "sein im Präteritum (war)",
+            "Beispiel aus den Dialogen der Lektion"
           ],
           "rows": [
             [
@@ -3603,10 +3603,10 @@
         },
         "table": {
           "headers": [
-            "الرابط (Position 0)",
-            "الوظيفة الدلالية",
-            "مثال توضيحي من شروحات الدرس",
-            "ملاحظة نحوية هامة"
+            "Konnektor (Position 0)",
+            "Semantische Funktion",
+            "Beispiel aus den Erläuterungen",
+            "Wichtiger Grammatikhinweis"
           ],
           "rows": [
             [
@@ -3696,10 +3696,10 @@
         },
         "table": {
           "headers": [
-            "الظرف / الكلمة",
-            "المعنى النحوي والدلالي",
-            "الموقع النحوي والتأثير",
-            "مثال من نصوص الدرس"
+            "Adverb / Wort",
+            "Grammatische und semantische Bedeutung",
+            "Satzposition und Wirkung",
+            "Beispiel aus den Lektionstexten"
           ],
           "rows": [
             [
@@ -3842,11 +3842,11 @@
         },
         "table": {
           "headers": [
-            "النوع / الحالة",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Typ / Kasus",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -3931,11 +3931,11 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "الضمير في Dativ",
-            "مذكر/محايد ملكية (Dativ)",
-            "مؤنث ملكية (Dativ)",
-            "جمع ملكية (Dativ)"
+            "Pronomen",
+            "Pronomen im Dativ",
+            "Possessivartikel: Maskulin / Neutrum (Dativ)",
+            "Possessivartikel: Feminin (Dativ)",
+            "Possessivartikel: Plural (Dativ)"
           ],
           "rows": [
             [
@@ -4046,10 +4046,10 @@
         },
         "table": {
           "headers": [
-            "حرف الجر",
-            "الحالة الإعرابية",
-            "الاستخدام والسياق",
-            "أمثلة واضحة من الدرس"
+            "Präposition",
+            "Kasus",
+            "Verwendung und Kontext",
+            "Weitere Beispiele aus der Lektion"
           ],
           "rows": [
             [
@@ -4140,10 +4140,10 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "تصريف wollen",
-            "تصريف weiterfahren (المضارع)",
-            "صيغة Perfekt في الماضي"
+            "Pronomen",
+            "Konjugation von wollen",
+            "Konjugation von weiterfahren (Präsens)",
+            "Perfektform"
           ],
           "rows": [
             [
@@ -4234,10 +4234,10 @@
         },
         "table": {
           "headers": [
-            "الظاهرة / العنصر",
-            "التعبير في المضارع (Präsens)",
-            "التعبير في الماضي (Perfekt)",
-            "الترجمة العربية"
+            "Phänomen / Element",
+            "Ausdruck im Präsens",
+            "Ausdruck im Perfekt",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -4396,11 +4396,11 @@
         },
         "table": {
           "headers": [
-            "الحالة الإعرابية",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Kasus",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -4483,11 +4483,11 @@
         },
         "table": {
           "headers": [
-            "التركيب / الحالة",
-            "مذكر (maskulin)",
-            "مؤنث (feminin)",
-            "محايد (neutral)",
-            "جمع (Plural)"
+            "Struktur / Kasus",
+            "Maskulin",
+            "Feminin",
+            "Neutrum",
+            "Plural"
           ],
           "rows": [
             [
@@ -4586,10 +4586,10 @@
         },
         "table": {
           "headers": [
-            "النوع / القاعدة",
-            "الصيغة العادية (Positiv)",
-            "صيغة المقارنة (Komparativ)",
-            "المعنى بالعربية"
+            "Typ / Regel",
+            "Grundform (Positiv)",
+            "Komparativ",
+            "Bedeutung auf Arabisch"
           ],
           "rows": [
             [
@@ -4668,7 +4668,7 @@
         },
         "table": {
           "headers": [
-            "الضمير",
+            "Pronomen",
             "müssen",
             "tragen (a -> ä)",
             "fahren (a -> ä)",
@@ -4769,10 +4769,10 @@
         },
         "table": {
           "headers": [
-            "الأداة / الرابط",
-            "الوظيفة والقاعدة",
-            "مثال من الدرس",
-            "الترجمة العربية"
+            "Partikel / Konnektor",
+            "Funktion und Regel",
+            "Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -4898,10 +4898,10 @@
         },
         "table": {
           "headers": [
-            "الرقم الأصلي",
-            "العدد الترتيبي المرفوع (der ...)",
-            "صيغة التاريخ مع am (في يوم ...)",
-            "مثال كامل من الدرس"
+            "Grundzahl",
+            "Ordinalzahl im Nominativ (der ...)",
+            "Datumsangabe mit am",
+            "Vollständiges Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -5004,10 +5004,10 @@
         },
         "table": {
           "headers": [
-            "ضمير الفاعل (Nominativ)",
-            "ضمير المفعول به (Akkusativ)",
-            "مثال تطبيقي من اتصالات ومواقف الدرس",
-            "الترجمة العربية"
+            "Subjektpronomen (Nominativ)",
+            "Objektpronomen (Akkusativ)",
+            "Anwendungsbeispiel aus Gesprächen und Situationen",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -5111,10 +5111,10 @@
         },
         "table": {
           "headers": [
-            "السؤال",
-            "حرف الجر",
-            "الحالة الإعرابية",
-            "الاستخدام والنموذج من الدرس"
+            "Frage",
+            "Präposition",
+            "Kasus",
+            "Verwendung und Muster aus der Lektion"
           ],
           "rows": [
             [
@@ -5215,10 +5215,10 @@
         },
         "table": {
           "headers": [
-            "الفعل في المصدر",
-            "صيغة الحاضر (Präsens)",
-            "صيغة الماضي المركب (Perfekt)",
-            "المعنى بالعربية"
+            "Verb im Infinitiv",
+            "Präsensform",
+            "Perfektform",
+            "Bedeutung auf Arabisch"
           ],
           "rows": [
             [
@@ -5331,10 +5331,10 @@
         },
         "table": {
           "headers": [
-            "المشكلة أو الحدث (الجملة الرئيسية)",
-            "رابط السبب",
-            "سبب المشكلة مع الفعل في النهاية (weil-Satz)",
-            "الترجمة العربية"
+            "Problem oder Ereignis (Hauptsatz)",
+            "Kausaler Konnektor",
+            "Begründung mit Verb am Satzende (weil-Satz)",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -5498,9 +5498,9 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "sollen (المضارع)",
-            "unternehmen (المضارع)",
+            "Pronomen",
+            "sollen (Präsens)",
+            "unternehmen (Präsens)",
             "unternehmen (Perfekt)"
           ],
           "rows": [
@@ -5587,10 +5587,10 @@
         },
         "table": {
           "headers": [
-            "الفعل / الحالة",
-            "صيغة du (مفرد ودي)",
-            "صيغة ihr (جمع ودي)",
-            "صيغة Sie (رسمي / احترام)"
+            "Verb / Kasus",
+            "du-Form (informell, Singular)",
+            "ihr-Form (informell, Plural)",
+            "Sie-Form (formell)"
           ],
           "rows": [
             [
@@ -5681,10 +5681,10 @@
         },
         "table": {
           "headers": [
-            "الرابط",
-            "الوظيفة الدلالية",
-            "مثال من الدرس",
-            "الترجمة العربية"
+            "Konnektor",
+            "Semantische Funktion",
+            "Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -5747,10 +5747,10 @@
         },
         "table": {
           "headers": [
-            "حرف الجر",
-            "الحالة الإعرابية",
-            "الاستخدام في الدرس",
-            "مثال من الدرس"
+            "Präposition",
+            "Kasus",
+            "Verwendung in der Lektion",
+            "Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -5887,11 +5887,11 @@
         },
         "table": {
           "headers": [
-            "الصيغة الأساسية (Positiv)",
-            "صيغة المقارنة (Komparativ)",
-            "صيغة التفضيل المطلقة (am ...-sten)",
-            "صيغة التفضيل مع أداة واسم (der/die/das ...-ste)",
-            "المعنى بالعربية"
+            "Grundform (Positiv)",
+            "Komparativ",
+            "Superlativ (am ...-sten)",
+            "Superlativ mit Artikel und Nomen (der/die/das ...-ste)",
+            "Bedeutung auf Arabisch"
           ],
           "rows": [
             [
@@ -6011,10 +6011,10 @@
         },
         "table": {
           "headers": [
-            "حرف الجر المتغير",
-            "المكان الثابت (Wo? + Dativ)",
-            "الاتجاه والحركة (Wohin? + Akkusativ)",
-            "المعنى والاستخدام"
+            "Wechselpräposition",
+            "Ort / Position (Wo? + Dativ)",
+            "Richtung / Bewegung (Wohin? + Akkusativ)",
+            "Bedeutung und Verwendung"
           ],
           "rows": [
             [
@@ -6123,10 +6123,10 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "تصريف dürfen",
-            "مثال كامل من الدرس",
-            "الترجمة العربية"
+            "Pronomen",
+            "Konjugation von dürfen",
+            "Vollständiges Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -6217,10 +6217,10 @@
         },
         "table": {
           "headers": [
-            "الفعل / التعبير",
-            "الحالة الإعرابية",
-            "مثال كامل من الدرس",
-            "الترجمة العربية"
+            "Verb / Ausdruck",
+            "Kasus",
+            "Vollständiges Beispiel aus der Lektion",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -6312,10 +6312,10 @@
         },
         "table": {
           "headers": [
-            "التعبير أو الظرف",
-            "المعنى",
-            "مثال كامل من قسم Wegbeschreibung",
-            "الترجمة العربية"
+            "Ausdruck / Adverb",
+            "Bedeutung",
+            "Vollständiges Beispiel aus dem Abschnitt Wegbeschreibung",
+            "Arabische Übersetzung"
           ],
           "rows": [
             [
@@ -6480,10 +6480,10 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "werden في المضارع (Präsens)",
-            "werden في الماضي (Perfekt)",
-            "مثال كامل من الدرس"
+            "Pronomen",
+            "werden im Präsens",
+            "werden im Perfekt",
+            "Vollständiges Beispiel aus der Lektion"
           ],
           "rows": [
             [
@@ -6574,12 +6574,12 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "können (استطاع)",
-            "müssen (وجب عليه)",
-            "dürfen (سُمح له)",
-            "sollen (كان ينبغي)",
-            "wollen (أراد)"
+            "Pronomen",
+            "können (Fähigkeit)",
+            "müssen (Notwendigkeit)",
+            "dürfen (Erlaubnis)",
+            "sollen (Sollte / Empfehlung)",
+            "wollen (Absicht)"
           ],
           "rows": [
             [
@@ -6682,10 +6682,10 @@
         },
         "table": {
           "headers": [
-            "الضمير",
-            "einladen (المضارع)",
+            "Pronomen",
+            "einladen (Präsens)",
             "einladen (Perfekt)",
-            "teilnehmen (المضارع)",
+            "teilnehmen (Präsens)",
             "teilnehmen (Perfekt)"
           ],
           "rows": [
@@ -6783,10 +6783,10 @@
         },
         "table": {
           "headers": [
-            "التعبير أو حرف الجر",
-            "الحالة الإعرابية",
-            "المعنى والاستخدام",
-            "مثال كامل من الدرس"
+            "Ausdruck / Präposition",
+            "Kasus",
+            "Bedeutung und Verwendung",
+            "Vollständiges Beispiel aus der Lektion"
           ],
           "rows": [
             [
