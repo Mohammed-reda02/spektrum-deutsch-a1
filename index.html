@@ -507,341 +507,164 @@
       <link rel="stylesheet" href="assets/spektrum-redesign.css" />
       <link rel="stylesheet" href="assets/a1-motion-fixes.css?v=20261208-theme3" />
 
-    <style id="earthy-minimal-html-print">
-      /* EARTHY MINIMAL — HTML + PRINT PALETTE */
-      :root {
-        --earth-primary: #2E3A2F;
-        --earth-secondary: #465B45;
-        --earth-tertiary: #D9C9B2;
-        --earth-accent: #C96F4F;
-        --earth-background: #FFFDF7;
-        --earth-text: #263229;
-        --earth-border: #D9D5C9;
-        --earth-dark-background: #172019;
-        --earth-dark-surface: #263629;
-        --earth-dark-raised: #263629;
-        --earth-dark-text: #F5F2E9;
-        --earth-dark-muted: #C5D0BB;
-        --earth-dark-border: #405044;
-        --earth-dark-sage: #A8B99A;
-        --earth-dark-terracotta: #E08A6B;
-      }
-
-      body {
-        background-color: var(--earth-background);
-        color: var(--earth-text);
-      }
-      .dark body {
-        background-color: var(--earth-dark-background);
-        color: var(--earth-dark-text);
-      }
-      .book-page {
-        background: #FFFDF7;
-        color: var(--earth-text);
-        border-left-color: var(--earth-secondary);
-        box-shadow: 0 8px 24px rgba(46, 58, 47, .09);
-      }
-      .dark .book-page {
-        background: var(--earth-dark-surface);
-        color: var(--earth-dark-text);
-        border-left-color: var(--earth-dark-sage);
-      }
-      .struktur-highlight {
-        color: var(--earth-accent);
-        text-decoration-color: var(--earth-accent);
-      }
-      .dark .struktur-highlight {
-        color: var(--earth-dark-terracotta);
-        text-decoration-color: var(--earth-dark-terracotta);
-      }
-      ::-webkit-scrollbar-thumb {
-        background: rgba(107, 127, 91, .55);
-      }
-      .dark ::-webkit-scrollbar-thumb {
-        background: rgba(168, 185, 154, .55);
-      }
-
-      /* Match the Earthy Minimal palette in the standalone HTML UI. */
-      .bg-brand-800, .bg-brand-900 { background-color: var(--earth-primary) !important; }
-      .bg-brand-700, .bg-brand-600 { background-color: var(--earth-secondary) !important; }
-      .bg-amber-500 { background-color: var(--earth-accent) !important; }
-      .bg-teal-600 { background-color: var(--earth-secondary) !important; }
-      .text-amber-300, .text-amber-400 { color: #F0C5B4 !important; }
-      .border-brand-700, .border-brand-600 { border-color: var(--earth-secondary) !important; }
-      .dark .bg-slate-950, .dark .bg-slate-900 { background-color: var(--earth-dark-background) !important; }
-      .dark .border-slate-800, .dark .border-slate-700 { border-color: var(--earth-dark-border) !important; }
-
-      /* DARK MODE — requested forest / sage / clay palette.
-         These overrides are intentionally scoped to .dark so Light Mode stays unchanged. */
-      .dark body,
-      .dark #mainWorkspace,
-      .dark #mainContentArea,
-      .dark #contentViewport {
-        background-color: var(--earth-dark-background) !important;
-        color: var(--earth-dark-text) !important;
-      }
-
-      .dark header.no-print,
-      .dark #sidebarNav,
-      .dark #sidebarFooter,
-      .dark #singleChapterPrintRoot {
-        background-color: var(--earth-dark-background) !important;
-        color: var(--earth-dark-text) !important;
-        border-color: var(--earth-dark-border) !important;
-      }
-
-      .dark .book-page,
-      .dark .bg-white,
-      .dark .bg-slate-50,
-      .dark .bg-slate-100,
-      .dark .bg-slate-800,
-      .dark .bg-slate-800\/60,
-      .dark .bg-slate-900,
-      .dark .bg-slate-900\/60,
-      .dark .bg-slate-950,
-      .dark .grammar-explanation-card,
-      .dark .shortcut-card,
-      .dark .rule-shortcut-card,
-      .dark .dialogue-print-card,
-      .dark .redemittel-print-row {
-        background-color: var(--earth-dark-surface) !important;
-        color: var(--earth-dark-text) !important;
-        border-color: var(--earth-dark-border) !important;
-      }
-
-      .dark .bg-brand-800,
-      .dark .bg-brand-900,
-      .dark .bg-brand-700,
-      .dark .bg-brand-600,
-      .dark .bg-teal-600 {
-        background-color: var(--earth-dark-raised) !important;
-        color: var(--earth-dark-text) !important;
-      }
-
-      .dark .text-slate-900,
-      .dark .text-slate-800,
-      .dark .text-slate-700,
-      .dark .text-slate-600,
-      .dark .text-gray-900,
-      .dark .text-gray-800,
-      .dark .text-gray-700,
-      .dark .text-brand-800 {
-        color: var(--earth-dark-text) !important;
-      }
-
-      .dark .text-slate-500,
-      .dark .text-slate-400,
-      .dark .text-gray-500,
-      .dark .text-gray-400,
-      .dark .text-slate-300,
-      .dark .text-teal-700,
-      .dark .text-teal-600 {
-        color: var(--earth-dark-muted) !important;
-      }
-
-      .dark .text-amber-300,
-      .dark .text-amber-400,
-      .dark .text-orange-400,
-      .dark .text-orange-500,
-      .dark .struktur-highlight {
-        color: var(--earth-dark-terracotta) !important;
-        text-decoration-color: var(--earth-dark-terracotta) !important;
-      }
-
-      .dark .border,
-      .dark [class*="border-slate-"],
-      .dark [class*="border-gray-"],
-      .dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
-        border-color: var(--earth-dark-border) !important;
-      }
-
-      .dark button,
-      .dark a,
-      .dark [role="button"] {
-        -webkit-tap-highlight-color: transparent;
-      }
-
-      .dark ::-webkit-scrollbar-thumb {
-        background: var(--earth-dark-muted) !important;
-      }
-
-      @media print {
-        :root {
-          color-scheme: light;
-        }
-        html, body {
-          background: var(--earth-background) !important;
-          color: var(--earth-text) !important;
-          print-color-adjust: exact !important;
-          -webkit-print-color-adjust: exact !important;
-        }
-        body, #mainContentArea, #singleChapterPrintRoot {
-          background: var(--earth-background) !important;
-          color: var(--earth-text) !important;
-        }
-        #singleChapterPrintRoot .book-page,
-        #singleChapterPrintRoot .bg-white,
-        #singleChapterPrintRoot .bg-slate-50,
-        #mainContentArea .book-page,
-        #mainContentArea .bg-white,
-        #mainContentArea .bg-slate-50 {
-          background: #fffefa !important;
-          color: var(--earth-text) !important;
-          print-color-adjust: exact !important;
-          -webkit-print-color-adjust: exact !important;
-        }
-        #singleChapterPrintRoot .struktur-highlight,
-        #mainContentArea .struktur-highlight {
-          color: var(--earth-accent) !important;
-          text-decoration-color: var(--earth-accent) !important;
-        }
-        #singleChapterPrintRoot th,
-        #singleChapterPrintRoot td,
-        #mainContentArea th,
-        #mainContentArea td {
-          border-color: var(--earth-border) !important;
-          color: var(--earth-text) !important;
-          print-color-adjust: exact !important;
-          -webkit-print-color-adjust: exact !important;
-        }
-        #singleChapterPrintRoot thead,
-        #mainContentArea thead {
-          background: #F0EEE5 !important;
-          color: var(--earth-primary) !important;
-          print-color-adjust: exact !important;
-          -webkit-print-color-adjust: exact !important;
-        }
-        #singleChapterPrintRoot a,
-        #mainContentArea a {
-          color: var(--earth-primary) !important;
-        }
-        #singleChapterPrintRoot .bg-brand-800,
-        #singleChapterPrintRoot .bg-brand-900,
-        #mainContentArea .bg-brand-800,
-        #mainContentArea .bg-brand-900 {
-          background: var(--earth-primary) !important;
-          color: #fffefa !important;
-        }
-        #singleChapterPrintRoot .bg-brand-700,
-        #singleChapterPrintRoot .bg-brand-600,
-        #singleChapterPrintRoot .bg-teal-600,
-        #mainContentArea .bg-brand-700,
-        #mainContentArea .bg-brand-600,
-        #mainContentArea .bg-teal-600 {
-          background: var(--earth-secondary) !important;
-          color: #ffffff !important;
-        }
-        #singleChapterPrintRoot .bg-amber-500,
-        #mainContentArea .bg-amber-500 {
-          background: var(--earth-accent) !important;
-          color: #ffffff !important;
-        }
-      }
-
-      /* Legacy Midnight Slate theme removed: Earthy Minimal is the single active theme. */
-    </style>
-
-    <!-- EARTHY MINIMAL — final theme layer. The legacy Midnight Slate override has been removed. -->
-    <style id="spektrum-earthy-final-theme">
-      :root {
-        --sp-hero-start: #2E3A2F;
-        --sp-hero-mid: #465B45;
-        --sp-hero-end: #6B7F5B;
-        --sp-hero-title: #FFFDF7;
-        --sp-hero-subtitle: #F0EEE5;
-        --sp-hero-muted: #E0E5D8;
-        --sp-hero-chip-bg: rgba(255,253,247,.13);
-        --sp-hero-chip-border: rgba(255,253,247,.28);
-        --sp-hero-button-bg: #D9C9B2;
-        --sp-hero-button-text: #2E3A2F;
-        --sp-hero-button-hover: #E8DCCB;
-        --sp-hero-border: rgba(46,58,47,.22);
-        --sp-hero-shadow: 0 8px 24px rgba(26,38,28,.16);
-      }
+    <style id="spektrum-midnight-slate-dark-theme">
+      /* MIDNIGHT SLATE — Dark Mode only. Light Mode remains untouched. */
       html.dark,
-      .dark {
-        --sp-hero-start: #172019;
-        --sp-hero-mid: #263629;
-        --sp-hero-end: #405642;
-        --sp-hero-title: #F5F2E9;
-        --sp-hero-subtitle: #E8E5D9;
-        --sp-hero-muted: #C5D0BB;
-        --sp-hero-chip-bg: rgba(232,229,217,.09);
-        --sp-hero-chip-border: rgba(197,208,187,.25);
-        --sp-hero-button-bg: #A8B99A;
-        --sp-hero-button-text: #172019;
-        --sp-hero-button-hover: #BDCCB0;
-        --sp-hero-border: rgba(197,208,187,.2);
-        --sp-hero-shadow: 0 8px 26px rgba(0,0,0,.28);
+      html.dark body,
+      html.dark #mainWorkspace,
+      html.dark #mainContentArea,
+      html.dark #contentViewport {
+        color-scheme: dark;
+        background-color: #0B0F13 !important;
+        color: #E2E8F0 !important;
       }
-
-      /* Main theme surfaces */
-      body { background: #F8F6EE !important; color: #2E3A2F !important; }
-      html.dark body, .dark body {
-        background: #172019 !important;
-        color: #F2F1E9 !important;
+      html.dark header.no-print,
+      html.dark #sidebarNav,
+      html.dark #sidebarAccountActions,
+      html.dark #sidebarFooter,
+      html.dark #redesignMobileMenu {
+        background-color: #0E1319 !important;
+        color: #E2E8F0 !important;
+        border-color: #212933 !important;
       }
-      #sidebarNav, #sidebarAccountActions, #sidebarFooter {
-        background: #FFFDF7 !important;
-        border-color: #D9C9B2 !important;
+      html.dark .book-page,
+      html.dark #contentViewport .bg-white,
+      html.dark #contentViewport .bg-slate-50,
+      html.dark #contentViewport .bg-slate-100,
+      html.dark #contentViewport .bg-slate-800,
+      html.dark #contentViewport .bg-slate-800\\/60,
+      html.dark #contentViewport .bg-slate-900,
+      html.dark #contentViewport .bg-slate-900\\/60,
+      html.dark #contentViewport .bg-slate-950,
+      html.dark #contentViewport .grammar-explanation-card,
+      html.dark #contentViewport .shortcut-card,
+      html.dark #contentViewport .rule-shortcut-card,
+      html.dark #contentViewport .dialogue-print-card,
+      html.dark #contentViewport .redemittel-print-row,
+      html.dark #contentViewport .exam-index-card {
+        background-color: #141A22 !important;
+        color: #E2E8F0 !important;
+        border-color: #212933 !important;
       }
-      html.dark #sidebarNav, html.dark #sidebarAccountActions,
-      html.dark #sidebarFooter, .dark #sidebarNav,
-      .dark #sidebarAccountActions, .dark #sidebarFooter {
-        background: #202B22 !important;
-        border-color: #405044 !important;
+      html.dark #contentViewport .bg-slate-900,
+      html.dark #contentViewport .bg-slate-950 {
+        background-color: #0E1319 !important;
       }
-      header.no-print {
-        background: #2E3A2F !important;
-        border-color: #6B7F5B !important;
+      html.dark #contentViewport [class*="text-slate-"],
+      html.dark #contentViewport [class*="text-gray-"],
+      html.dark #contentViewport .text-brand-800,
+      html.dark #contentViewport .text-brand-700,
+      html.dark #sidebarNav,
+      html.dark #sidebarAccountActions,
+      html.dark #sidebarFooter {
+        color: #E2E8F0 !important;
       }
-      html.dark header.no-print, .dark header.no-print {
-        background: #172019 !important;
-        border-color: #405044 !important;
+      html.dark #contentViewport .text-slate-400,
+      html.dark #contentViewport .text-slate-500,
+      html.dark #contentViewport .text-slate-600,
+      html.dark #contentViewport .text-gray-400,
+      html.dark #contentViewport .text-gray-500,
+      html.dark #contentViewport .text-gray-600,
+      html.dark .redesign-nav-label,
+      html.dark #sidebarAccountActions #syncStatus {
+        color: #8A9CAE !important;
       }
-
-      /* All major top-of-view banners, independent of their old Tailwind gradient. */
-      #contentViewport .chapter-hero,
-      #contentViewport .lesson-hero,
-      #contentViewport > .space-y-6 > div[class*="bg-gradient"],
-      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] {
-        background-color: var(--sp-hero-start) !important;
-        background-image: linear-gradient(112deg,
-          var(--sp-hero-start) 0%, var(--sp-hero-mid) 54%,
-          var(--sp-hero-end) 100%) !important;
-        color: var(--sp-hero-title) !important;
-        border: 1px solid var(--sp-hero-border) !important;
-        box-shadow: var(--sp-hero-shadow) !important;
+      html.dark #contentViewport input,
+      html.dark #contentViewport textarea,
+      html.dark #contentViewport select,
+      html.dark #globalSearchInput {
+        background-color: #0B0F13 !important;
+        color: #E2E8F0 !important;
+        border-color: #212933 !important;
       }
-      #contentViewport .chapter-hero *,
-      #contentViewport .lesson-hero *,
-      #contentViewport > .space-y-6 > div[class*="bg-gradient"] *,
-      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] * {
-        color: var(--sp-hero-title) !important;
+      html.dark #contentViewport input::placeholder,
+      html.dark #contentViewport textarea::placeholder,
+      html.dark #globalSearchInput::placeholder {
+        color: #8A9CAE !important;
       }
-      #contentViewport .chapter-hero p,
-      #contentViewport .lesson-hero p,
-      #contentViewport > .space-y-6 > div[class*="bg-gradient"] p,
-      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] p {
-        color: var(--sp-hero-subtitle) !important;
+      html.dark #contentViewport table,
+      html.dark #contentViewport th,
+      html.dark #contentViewport td,
+      html.dark #contentViewport [class*="border-"],
+      html.dark #sidebarNav,
+      html.dark #sidebarFooter {
+        border-color: #212933 !important;
       }
-      #contentViewport .lesson-hero-kicker,
-      #contentViewport .chapter-curriculum,
-      #contentViewport > .space-y-6 > div[class*="bg-gradient"] span[class*="rounded-full"],
-      #contentViewport > .space-y-6 > .book-page[class*="bg-gradient"] span[class*="rounded-full"] {
-        background-color: var(--sp-hero-chip-bg) !important;
-        border-color: var(--sp-hero-chip-border) !important;
-        color: var(--sp-hero-title) !important;
+      html.dark header.no-print,
+      html.dark #contentViewport .header-banner,
+      html.dark #contentViewport .hero-banner,
+      html.dark #contentViewport .chapter-hero,
+      html.dark #contentViewport .lesson-hero,
+      html.dark #contentViewport .home-hero,
+      html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+      html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient"] {
+        background: linear-gradient(135deg, #0B0F13 0%, #1C2735 100%) !important;
+        color: #E2E8F0 !important;
+        border-color: #212933 !important;
       }
-      #contentViewport .lesson-hero button {
-        background: var(--sp-hero-button-bg) !important;
-        color: var(--sp-hero-button-text) !important;
-        border-color: var(--sp-hero-chip-border) !important;
+      html.dark #contentViewport .chapter-hero h1,
+      html.dark #contentViewport .chapter-hero h2,
+      html.dark #contentViewport .lesson-hero h1,
+      html.dark #contentViewport .lesson-hero h2,
+      html.dark #contentViewport .home-hero h1,
+      html.dark #contentViewport .home-hero h2,
+      html.dark #contentViewport .chapter-hero p,
+      html.dark #contentViewport .lesson-hero p,
+      html.dark #contentViewport .home-hero p {
+        color: #E2E8F0 !important;
+        -webkit-text-fill-color: #E2E8F0 !important;
       }
-      #contentViewport .lesson-hero button:hover {
-        background: var(--sp-hero-button-hover) !important;
-        color: var(--sp-hero-button-text) !important;
+      html.dark #contentViewport .chapter-hero button,
+      html.dark #contentViewport .lesson-hero button,
+      html.dark #contentViewport .home-hero button,
+      html.dark .btn-primary,
+      html.dark #sidebarAccountActions #loginBtn,
+      html.dark #sidebarFooter button,
+      html.dark #homeLoginBtn,
+      html.dark .badge-gold,
+      html.dark #contentViewport .bg-amber-500,
+      html.dark #contentViewport .bg-amber-600 {
+        background-color: #E2B25B !important;
+        color: #0B0F13 !important;
+        border-color: #E2B25B !important;
+        font-weight: 600;
       }
+      html.dark .highlight-tag,
+      html.dark #contentViewport .text-amber-300,
+      html.dark #contentViewport .text-amber-400,
+      html.dark #contentViewport .text-amber-500,
+      html.dark #contentViewport .text-amber-600,
+      html.dark .struktur-highlight {
+        color: #E2B25B !important;
+        text-decoration-color: #E2B25B !important;
+      }
+      html.dark .highlight-tag { border-color: #E2B25B !important; }
+      html.dark .redesign-nav-btn { color: #E2E8F0 !important; }
+      html.dark .redesign-nav-btn i,
+      html.dark .redesign-nav-btn.is-active i { color: #E2B25B !important; }
+      html.dark .redesign-nav-btn:hover,
+      html.dark .redesign-nav-btn.is-active {
+        background: #1C2735 !important;
+        color: #E2E8F0 !important;
+        border-color: #212933 !important;
+      }
+      html.dark #siteLogo {
+        background: #E2B25B !important;
+        color: #0B0F13 !important;
+      }
+      html.dark #siteBadge,
+      html.dark #visitCounterBadge,
+      html.dark .exam-index-count {
+        background: #1C2735 !important;
+        color: #E2B25B !important;
+      }
+      html.dark #redesignMobileDock {
+        background: rgba(11,15,19,.98) !important;
+        color: #E2E8F0 !important;
+        border-color: #212933 !important;
+      }
+      html.dark ::-webkit-scrollbar-track { background: #0E1319; }
+      html.dark ::-webkit-scrollbar-thumb { background: #1C2735; }
     </style>
   </head>
 
