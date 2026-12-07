@@ -2,18 +2,27 @@
 /* Spektrum Deutsch A1 — independent redesign layer.
    Keep A1's green / warm-neutral identity; do not import A2 palette values. */
 :root {
-  --a1-brand: #007a3d;
-  --a1-brand-deep: #064e3b;
-  --a1-brand-soft: #d1fae5;
-  --a1-accent: #ea580c;
-  --a1-accent-soft: #fff7ed;
-  --a1-paper: #faf7f6;
-  --a1-ink: #1e293b;
-  --a1-line: #e7e5e4;
-  --a1-surface: #ffffff;
-  --a1-dark-bg: #0f172a;
-  --a1-dark-surface: #1e293b;
-  --a1-dark-raised: #273449;
+  /* Premium Forest / Emerald + Warm Champagne Gold */
+  --a1-forest: #051F20;
+  --a1-emerald-deep: #0B2826;
+  --a1-emerald: #163832;
+  --a1-emerald-warm: #235347;
+  --a1-sage: #8EB69B;
+  --a1-mint: #DAF1DE;
+  --a1-gold: #D4AF37;
+  --a1-gold-bright: #E5C158;
+  --a1-brand: #163832;
+  --a1-brand-deep: #0B2826;
+  --a1-brand-soft: #DAF1DE;
+  --a1-accent: #D4AF37;
+  --a1-accent-soft: #F5EBC8;
+  --a1-paper: #F4F9F5;
+  --a1-ink: #051F20;
+  --a1-line: rgba(142,182,155,.42);
+  --a1-surface: #FFFFFF;
+  --a1-dark-bg: #051F20;
+  --a1-dark-surface: #0B2826;
+  --a1-dark-raised: #163832;
   --a1-ease: cubic-bezier(.22,.8,.25,1);
 }
 html { scroll-behavior: smooth; }
@@ -280,4 +289,145 @@ header button:focus-visible {
 @media print {
   #sidebarNav, #sidebarBackdrop, header.no-print { display:none !important; }
   #mainContentArea { padding:0 !important; }
+}
+
+
+/* Premium palette application — visual layer only; A1 content and behavior stay intact. */
+body { background:var(--a1-paper) !important; color:var(--a1-forest) !important; }
+header.no-print,
+#sidebarNav > div:first-child { background:linear-gradient(115deg,var(--a1-emerald),var(--a1-emerald-deep)) !important; }
+header.no-print { border-color:rgba(142,182,155,.24) !important; }
+header.no-print { box-shadow:0 8px 28px rgba(5,31,32,.14) !important; }
+#siteLogo {
+  background:var(--a1-gold) !important;
+  color:var(--a1-forest) !important;
+  box-shadow:0 5px 16px rgba(212,175,55,.22) !important;
+}
+#siteBadge {
+  background:var(--a1-gold) !important;
+  color:var(--a1-forest) !important;
+  border:1px solid rgba(229,193,88,.75) !important;
+}
+#siteSubtitle { color:var(--a1-mint) !important; }
+#globalSearchInput {
+  background:rgba(5,31,32,.58) !important;
+  border-color:rgba(142,182,155,.38) !important;
+  color:var(--a1-mint) !important;
+}
+#globalSearchInput::placeholder { color:rgba(218,241,222,.72) !important; }
+#globalSearchInput:focus {
+  border-color:var(--a1-gold-bright) !important;
+  box-shadow:0 0 0 3px rgba(212,175,55,.2) !important;
+}
+header #themeIcon { color:var(--a1-gold-bright) !important; }
+header button[onclick="toggleDarkMode()"] { border-color:rgba(229,193,88,.35) !important; }
+#sidebarNav {
+  background:#fff !important;
+  border-color:rgba(142,182,155,.4) !important;
+}
+#sidebarAccountActions, #sidebarFooter {
+  background:#F4F9F5 !important;
+  border-color:rgba(142,182,155,.42) !important;
+}
+#sidebarAccountActions #loginBtn {
+  background:var(--a1-emerald) !important;
+  color:var(--a1-mint) !important;
+}
+#sidebarAccountActions #penAdminBtn {
+  background:var(--a1-gold) !important;
+  color:var(--a1-forest) !important;
+}
+#sidebarNav .grid.grid-cols-2 {
+  background:#F4F9F5 !important;
+  border-color:rgba(142,182,155,.4) !important;
+}
+#sidebarNav button:hover { border-color:rgba(142,182,155,.65); }
+#contentViewport .book-page,
+#contentViewport .bg-white,
+#contentViewport .overflow-hidden.bg-white {
+  border-color:rgba(142,182,155,.34) !important;
+}
+#contentViewport button:focus-visible,
+#sidebarNav button:focus-visible,
+header button:focus-visible {
+  outline-color:rgba(212,175,55,.62) !important;
+}
+#contentViewport input:focus,
+#contentViewport textarea:focus,
+#contentViewport select:focus,
+#adminPasscodeBox input:focus {
+  border-color:var(--a1-emerald-warm) !important;
+  box-shadow:0 0 0 3px rgba(142,182,155,.24) !important;
+}
+#mainContentArea .grammar-rule-card:hover,
+#mainContentArea .dialogue-print-card:hover {
+  border-color:rgba(35,83,71,.48) !important;
+}
+.dark body { background:var(--a1-forest) !important; color:var(--a1-mint) !important; }
+.dark header.no-print,
+.dark #sidebarNav > div:first-child {
+  background:linear-gradient(115deg,var(--a1-emerald-warm),var(--a1-emerald-deep)) !important;
+}
+.dark #sidebarNav,
+.dark #sidebarAccountActions,
+.dark #sidebarFooter {
+  background:var(--a1-emerald-deep) !important;
+  border-color:rgba(142,182,155,.28) !important;
+  color:var(--a1-mint) !important;
+}
+.dark #sidebarAccountActions,
+.dark #sidebarFooter { background:var(--a1-emerald-deep) !important; }
+.dark #sidebarNav .grid.grid-cols-2 {
+  background:var(--a1-forest) !important;
+  border-color:rgba(142,182,155,.25) !important;
+}
+.dark #sidebarNav button { color:var(--a1-mint); }
+.dark #sidebarNav button:hover { background:rgba(142,182,155,.12) !important; }
+.dark #sidebarAccountActions #loginBtn {
+  background:var(--a1-emerald-warm) !important;
+  color:var(--a1-mint) !important;
+}
+.dark #sidebarAccountActions #penAdminBtn,
+.dark #siteLogo,
+.dark #siteBadge {
+  background:var(--a1-gold-bright) !important;
+  color:var(--a1-forest) !important;
+}
+.dark #contentViewport .book-page,
+.dark #contentViewport .bg-white,
+.dark #contentViewport .bg-slate-50,
+.dark #contentViewport .bg-slate-100,
+.dark #contentViewport .overflow-hidden.bg-white {
+  background-color:var(--a1-emerald-deep) !important;
+  color:var(--a1-mint) !important;
+  border-color:rgba(142,182,155,.28) !important;
+}
+.dark #contentViewport .bg-slate-900,
+.dark #contentViewport .bg-slate-800\\/60 {
+  background-color:var(--a1-emerald) !important;
+}
+.dark #contentViewport .text-slate-900,
+.dark #contentViewport .text-slate-800,
+.dark #contentViewport .text-slate-700 { color:var(--a1-mint) !important; }
+.dark #contentViewport .text-slate-600,
+.dark #contentViewport .text-slate-500 { color:rgba(218,241,222,.78) !important; }
+.dark #contentViewport .border-slate-200,
+.dark #contentViewport .border-slate-700 { border-color:rgba(142,182,155,.28) !important; }
+.dark #contentViewport input,
+.dark #contentViewport textarea,
+.dark #contentViewport select {
+  background:var(--a1-forest) !important;
+  color:var(--a1-mint) !important;
+  border-color:rgba(142,182,155,.4) !important;
+}
+.dark #globalSearchInput {
+  background:rgba(5,31,32,.9) !important;
+  border-color:rgba(142,182,155,.4) !important;
+  color:var(--a1-mint) !important;
+}
+.dark #adminPasscodeBox,
+.dark #adminDropdownMenu {
+  background:var(--a1-emerald-deep) !important;
+  border-color:rgba(142,182,155,.35) !important;
+  color:var(--a1-mint) !important;
 }
