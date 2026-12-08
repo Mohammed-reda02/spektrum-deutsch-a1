@@ -1,0 +1,2433 @@
+
+/* SPEKTRUM DEUTSCH A1+ — layout and component structure */
+
+html { scroll-behavior: smooth; }
+
+body, button, input { -webkit-font-smoothing: antialiased; }
+
+header.no-print > div { max-width: none !important; padding-inline: clamp(14px,2vw,28px) !important; }
+
+
+header button[onclick="toggleSidebar()"] { display: none !important; }
+
+#sidebarNav {
+  width: 17.5rem !important;
+  flex: 0 0 17.5rem !important;
+  
+
+  
+  transition: width .28s cubic-bezier(.22,.8,.25,1), flex-basis .28s cubic-bezier(.22,.8,.25,1), transform .28s cubic-bezier(.22,.8,.25,1) !important;
+}
+#sidebarNav > div:has(#modeBookBtn),
+#chapterListContainer { display: none !important; }
+#redesignSidebarNav { display: flex; flex-direction: column; gap: 6px; padding: 18px 12px; flex: 1 1 auto; min-height: 0; }
+.redesign-nav-label {
+  display:block; padding: 0 12px 8px;  font-size:10px;
+  font-weight:800; letter-spacing:.12em; text-transform:uppercase;
+}
+.redesign-nav-btn {
+  width:100%; display:flex; align-items:center; gap:12px; min-height:46px;
+  padding:10px 13px; border-radius:14px; border:1px solid transparent;  text-align:left; font-size:13px;
+  font-weight:700; transition:background .18s ease,color .18s ease,transform .18s ease,border-color .18s ease;
+}
+.redesign-nav-btn i { width:19px; text-align:center;  font-size:15px; }
+.redesign-nav-btn:hover {  ; transform:translateX(2px); }
+.redesign-nav-btn:focus-visible {  outline-offset:2px; }
+
+
+.redesign-nav-btn .nav-chevron { margin-left:auto; width:auto; font-size:11px;  transition:transform .2s ease; }
+.redesign-nav-btn[aria-expanded="true"] .nav-chevron { transform:rotate(180deg); }
+.redesign-submenu { display:grid; gap:4px; padding:5px 0 8px 14px; }
+.redesign-submenu[hidden] { display:none !important; }
+.redesign-submenu .redesign-nav-btn { min-height:40px; padding:8px 12px; font-size:12px; }
+.redesign-submenu .redesign-nav-btn i { font-size:13px; }
+#sidebarAccountActions {
+  order: 4; margin-top:auto; padding:12px 14px !important;
+   justify-content:space-between !important;
+}
+#sidebarAccountActions #loginBtn {
+   ; border-radius:12px !important;
+  min-height:40px; padding-inline:14px !important;
+}
+
+
+#sidebarFooter {
+  order:5; max-height:110px !important; padding:12px 14px 16px !important;
+}
+#sidebarFooter > div:first-child { display:none !important; }
+#sidebarFooter button {
+  min-height:42px;
+  border-radius:12px !important; font-weight:750 !important; border:0 !important;
+}
+
+#desktopSidebarToggle {
+  width:38px; height:38px; flex:0 0 38px; display:inline-flex; align-items:center; justify-content:center;
+   border-radius:12px; transition:background .18s ease,transform .18s ease;
+}
+#desktopSidebarToggle:hover {  transform:translateY(-1px); }
+body.redesign-sidebar-collapsed #sidebarNav {
+  width:0 !important; flex-basis:0 !important; min-width:0 !important; overflow:hidden !important; transform:translateX(-100%);
+}
+#mainContentArea { padding:clamp(16px,2.5vw,36px) !important; }
+#contentViewport { max-width:1200px; margin-inline:auto; }
+#contentViewport .book-page { border-radius:20px; }
+#contentViewport .book-page h1 { letter-spacing:-.025em; }
+#homeLoginBtn {
+  display:inline-flex; align-items:center; gap:8px; margin:10px 0 0 12px;
+  padding:9px 15px; border-radius:12px;
+  font-size:12px; font-weight:800; 
+}
+
+#redesignMobileDock, #redesignMobileMenu { display:none; }
+#themeReveal {
+  position:fixed; inset:0; z-index:99999; pointer-events:none;
+  clip-path:circle(0 at 50% 50%); will-change:clip-path;
+}
+.exam-index-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:14px; }
+.exam-index-card {
+  display:flex; align-items:center; justify-content:space-between; gap:14px;
+  width:100%; padding:18px;  border-radius:18px;
+   text-align:left; 
+  transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.exam-index-card:hover { transform:translateY(-2px); }
+.exam-index-count { flex:0 0 auto; padding:7px 10px; border-radius:10px; font-size:11px; font-weight:800; }
+
+
+@media (max-width:767px) {
+  header.no-print button[onclick="toggleDarkMode()"] { display:none !important; }
+  #sidebarNav, #sidebarBackdrop { display:none !important; }
+  #desktopSidebarToggle { display:none !important; }
+  header.no-print > div { padding:10px 14px !important; }
+  #globalSearchContainer { max-width:none !important; order:3; flex-basis:100%; margin:0 !important; }
+  #visitCounterBadge { display:none !important; }
+  /* Keep the edit/admin button available on mobile. */
+  #redesignMobileDock {
+    position:fixed; z-index:9990; left:50%;
+    bottom:calc(10px + env(safe-area-inset-bottom));
+    transform:translateX(-50%); display:flex; align-items:center; justify-content:space-around;
+    width:min(480px,calc(100vw - 24px)); min-height:64px; padding:7px;
+     border-radius:22px;
+    
+    backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+    transition:transform .26s cubic-bezier(.22,.8,.25,1),opacity .2s ease;
+  }
+  #redesignMobileDock.dock-hidden { transform:translate(-50%,120%); opacity:0; pointer-events:none; }
+  .dock-action {
+    width:48px; height:48px; flex:0 0 48px; display:flex; align-items:center; justify-content:center;
+    border-radius:16px; border:0; 
+    font-size:18px; transition:background .18s ease,color .18s ease,transform .18s ease;
+  }
+  .dock-action:active { transform:scale(.92); }
+
+
+  #redesignMobileMenu {
+    position:fixed; z-index:9989; left:50%; bottom:calc(84px + env(safe-area-inset-bottom));
+    transform:translate(-50%,10px) scale(.98); width:min(340px,calc(100vw - 30px));
+    display:grid; gap:5px; padding:10px; border-radius:20px;
+     opacity:0; pointer-events:none;
+    transition:opacity .18s ease,transform .22s cubic-bezier(.22,.8,.25,1);
+    backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+  }
+  #redesignMobileMenu.menu-open { opacity:1; pointer-events:auto; transform:translate(-50%,0) scale(1); }
+
+
+  #mainContentArea { padding:14px 14px 104px !important; }
+  #contentViewport { padding-bottom:12px; }
+}
+@media (min-width:768px) {
+  #redesignMobileDock, #redesignMobileMenu { display:none !important; }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
+}
+
+
+html, body, #mainContentArea, #contentViewport,
+#contentViewport .book-page, #contentViewport .bg-white,
+#contentViewport .bg-slate-50, #contentViewport .bg-slate-100,
+#contentViewport .border-slate-200, #contentViewport table,
+#contentViewport th, #contentViewport td,
+#adminPasscodeBox, #adminDropdownMenu,
+#quizModalBackdrop > div, #addLessonModalBackdrop > div,
+#deleteChapterModalBackdrop > div, #deleteQuestionsModalBackdrop > div {
+  transition: background-color .38s ease, color .38s ease,
+              border-color .38s ease, box-shadow .38s ease;
+}
+/* Keep the admin action in the sidebar, but show its popovers as focused,
+   centered dialogs with a dimmed, softly blurred page behind them. */
+#adminPasscodeBox,
+#adminDropdownMenu {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  right: auto !important;
+  margin: 0 !important;
+  width: min( min(92vw, 390px), calc(100vw - 28px) ) !important;
+  max-height: min(82vh, 680px);
+  overflow-y: auto;
+  transform: translate(-50%, -50%);
+  z-index: 10002 !important;
+}
+body:has(#adminPasscodeBox:not(.hidden))::before,
+body:has(#adminDropdownMenu:not(.hidden))::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 10001;
+  
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+#adminPasscodeBox:not(.hidden),
+#adminDropdownMenu:not(.hidden) {
+  animation: spektrum-dialog-in .22s cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes spektrum-dialog-in {
+  from { opacity: 0; transform: translate(-50%, -47%) scale(.97); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+@media (max-width: 767px) {
+  #redesignMobileMenu { grid-template-columns: 1fr; }
+}
+
+/* The admin popover lives inside the transformed sidebar. Lift that sidebar
+   above the backdrop and remove its transform while the dialog is open, so
+   the fixed dialog is centered against the actual viewport. */
+body:has(#adminPasscodeBox:not(.hidden)) #sidebarNav,
+body:has(#adminDropdownMenu:not(.hidden)) #sidebarNav {
+  z-index: 10000 !important;
+  transform: none !important;
+  
+}
+body:has(#adminPasscodeBox:not(.hidden))::before,
+body:has(#adminDropdownMenu:not(.hidden))::before {
+  z-index: 9999;
+}
+body:has(#adminPasscodeBox:not(.hidden)) #sidebarNav > *:not(#sidebarAccountActions),
+body:has(#adminDropdownMenu:not(.hidden)) #sidebarNav > *:not(#sidebarAccountActions),
+body:has(#adminPasscodeBox:not(.hidden)) #sidebarAccountActions > *:not(#adminMenuContainer),
+body:has(#adminDropdownMenu:not(.hidden)) #sidebarAccountActions > *:not(#adminMenuContainer) {
+  filter: blur(3px);
+  opacity: .28;
+  pointer-events: none;
+}
+#adminPasscodeBox,
+#adminDropdownMenu { z-index: 10002 !important; }
+
+
+/* Expandable lesson and exam indexes in desktop sidebar and mobile menu. */
+.redesign-section-group { display:flex; flex-direction:column; gap:3px; }
+.redesign-section-row { display:flex; align-items:center; gap:4px; }
+.redesign-section-main { flex:1 1 auto; min-width:0; }
+.redesign-nav-arrow {
+  flex:0 0 36px; width:36px; height:42px; display:flex; align-items:center; justify-content:center;
+   border-radius:12px;
+  transition:background .18s ease,transform .2s ease,color .18s ease;
+}
+
+
+.redesign-nav-arrow[aria-expanded="true"] i { transform:rotate(180deg); }
+.redesign-nav-arrow i { transition:transform .2s ease; font-size:11px; }
+.redesign-section-submenu {
+  display:flex; flex-direction:column; gap:5px; padding:7px 6px 9px 12px;
+  margin:0 0 4px 7px; 
+}
+.redesign-section-submenu[hidden] { display:none !important; }
+.redesign-chapter-group {
+  display:flex; flex-direction:column; gap:2px;
+  padding:5px 6px 6px;  border-radius:12px;
+  
+}
+.redesign-index-link {
+  display:flex; align-items:center; justify-content:space-between; width:100%; min-width:0;
+  padding:8px 9px; border:1px solid transparent; border-radius:11px; text-align:left; font-size:11px; line-height:1.4;
+  transition:background .16s ease,border-color .16s ease,color .16s ease;
+}
+
+.redesign-index-link-main { display:flex; align-items:flex-start; gap:8px; min-width:0; }
+.redesign-index-link-main > i { width:15px; margin-top:2px;  text-align:center; flex:0 0 15px; }
+.redesign-index-link-text { display:flex; flex-direction:column; min-width:0; }
+.redesign-index-link-title { font-weight:750; overflow-wrap:anywhere; }
+.redesign-index-link-meta { margin-top:2px;  font-size:10px; }
+.redesign-chapter-title {
+
+  font-size:11px; padding:5px 4px 3px;
+}
+.redesign-chapter-topics { display:grid; gap:2px; padding-left:14px; }
+.redesign-chapter-topics .redesign-index-link { padding:6px 8px; }
+
+.redesign-exam-link .redesign-index-link { flex:1; }
+.redesign-index-empty { padding:10px;  font-size:11px; }
+#redesignMobileMenu .redesign-section-submenu { max-height:42vh; overflow-y:auto; }
+
+
+@media (max-width:767px) {
+  #redesignMobileMenu { grid-template-columns:1fr; max-height:min(72vh,620px); overflow-y:auto; }
+  #redesignMobileMenu .redesign-section-submenu { max-height:38vh; }
+}
+
+
+/* Refined reading palette: true near-black typography on clean white / warm ivory cards. */
+
+#contentViewport .grammar-rule-heading { direction:ltr; justify-content:space-between; }
+#contentViewport .grammar-rule-title-group { direction:ltr; justify-content:flex-start; min-width:0; }
+#contentViewport .grammar-rule-title-stack { direction:rtl; text-align:left; min-width:0; flex:1 1 auto; }
+#contentViewport .grammar-rule-title-ar { direction:rtl; text-align:left; unicode-bidi:plaintext;  font-weight:850; font-size:clamp(1rem,2.2vw,1.15rem); line-height:1.65; overflow-wrap:anywhere; }
+#contentViewport .grammar-rule-title-de { direction:ltr; text-align:left; unicode-bidi:isolate;  font-size:.82rem; font-weight:750; line-height:1.55; margin-top:2px; overflow-wrap:anywhere; }
+
+
+/* Lesson index: counts are informational labels, never navigation controls. */
+.redesign-chapter-metrics {
+  display:flex; flex-wrap:wrap; align-items:center; gap:12px;
+  padding:1px 8px 3px 31px;
+}
+.redesign-chapter-metric {
+  display:inline-flex; align-items:center; gap:4px;
+  padding:0; border:0; border-radius:0; font-size:10px; line-height:1.4;
+  white-space:nowrap; pointer-events:none; cursor:default;
+}
+.redesign-chapter-metric i {  font-size:10px; }
+.redesign-chapter-metric strong {  font-weight:850; }
+
+
+/* Restore reliable vertical scrolling in the content viewport, including touch devices. */
+#mainWorkspace { min-height:0 !important; }
+#mainContentShell {
+  display:flex !important; flex:1 1 0% !important;
+  min-width:0 !important; min-height:0 !important; height:100% !important;
+  overflow:hidden !important;
+}
+#mainContentArea {
+  display:block !important; flex:1 1 auto !important;
+  width:100% !important; height:100% !important; min-height:0 !important;
+  overflow-x:hidden !important; overflow-y:auto !important;
+  -webkit-overflow-scrolling:touch !important;
+  touch-action:pan-y !important;
+  overscroll-behavior-y:contain !important;
+}
+
+
+/* Restore scrolling for the redesigned lesson/exam navigation lists.
+   The original chapter list is intentionally hidden; #redesignSidebarNav is
+   the active desktop navigation scroll container. */
+#sidebarNav {
+  min-height:0 !important;
+  height:100% !important;
+  overflow:hidden !important;
+}
+#redesignSidebarNav {
+  display:flex !important;
+  flex:1 1 0% !important;
+  min-height:0 !important;
+  height:0 !important;
+  overflow-x:hidden !important;
+  overflow-y:auto !important;
+  -webkit-overflow-scrolling:touch !important;
+  overscroll-behavior-y:contain !important;
+  touch-action:pan-y !important;
+  scrollbar-gutter:stable;
+  padding-bottom:18px !important;
+}
+#redesignSidebarNav .redesign-section-submenu {
+  max-height:min(48vh,420px);
+  overflow-x:hidden;
+  overflow-y:auto;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-y:contain;
+  touch-action:pan-y;
+}
+#redesignMobileMenu {
+  max-height:calc(100dvh - 120px) !important;
+  overflow-x:hidden !important;
+  overflow-y:auto !important;
+  -webkit-overflow-scrolling:touch !important;
+  overscroll-behavior-y:contain !important;
+  touch-action:pan-y !important;
+  scrollbar-gutter:stable;
+}
+#redesignMobileMenu .redesign-section-submenu {
+  max-height:min(42dvh,320px) !important;
+  overflow-x:hidden !important;
+  overflow-y:auto !important;
+  -webkit-overflow-scrolling:touch !important;
+  overscroll-behavior-y:contain !important;
+  touch-action:pan-y !important;
+}
+@media (max-width:767px) {
+  #redesignMobileMenu { max-height:calc(100dvh - 120px) !important; }
+}
+
+
+/* Typography: Cairo for Arabic UI, Inter for German text. */
+html, body, button, input, textarea, select {
+  font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif !important;
+}
+.de-text, [lang="de"], .grammar-rule-title-de {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif !important;
+}
+
+/* Light surfaces and readable near-black typography. */
+
+
+/* Page transitions: soft focus + subtle scale, with a short settle.
+   The motion starts from the content's own visual center, not from below.
+   Keep it quick, interruptible, and restrained so navigation feels responsive. */
+#contentViewport.sp-page-enter > :first-child {
+  transform-origin: 50% 14%;
+  backface-visibility: hidden;
+  will-change: opacity, transform, filter;
+  animation: sp-page-enter .44s cubic-bezier(.22,.68,.2,1) both;
+}
+@keyframes sp-page-enter {
+  0% {
+    opacity: 0;
+    filter: blur(3px);
+    transform: translate3d(0, 4px, 0) scale(.992);
+  }
+  62% {
+    opacity: 1;
+    filter: blur(.35px);
+    transform: translate3d(0, 0, 0) scale(1.002);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+.redesign-section-submenu:not([hidden]) {
+  animation:sp-menu-enter .2s ease-out both;
+}
+@keyframes sp-menu-enter {
+  from { opacity:0; transform:translateY(-5px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+#contentViewport .exam-index-card,
+#contentViewport .redesign-nav-btn,
+#contentViewport button,
+#contentViewport a {
+  transition-duration:.2s !important;
+  transition-timing-function:cubic-bezier(.22,.7,.25,1) !important;
+}
+@media (prefers-reduced-motion:reduce) {
+  #contentViewport.sp-page-enter > :first-child,
+  .redesign-section-submenu:not([hidden]) { animation:none !important; }
+  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; }
+}
+
+/* Search results use the same restrained palette and a very short entrance. */
+
+
+#contentViewport.sp-search-enter > :first-child {
+  animation:sp-search-enter .14s ease-out both;
+}
+@keyframes sp-search-enter {
+  from { opacity:.55; transform:translateY(4px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+
+/* Mobile + Google Sites iframe navigation reliability.
+   Keep the dock attached to the embedded viewport and make both the label and
+   chevron open the lesson/exam submenus. */
+@media (max-width:767px) {
+  #redesignMobileDock {
+    position:fixed !important;
+    z-index:2147483000 !important;
+    left:50% !important;
+    bottom:calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+    display:flex !important;
+    visibility:visible !important;
+    opacity:1;
+    pointer-events:auto;
+  }
+  #redesignMobileDock.dock-hidden {
+    transform:translate(-50%, 0) !important;
+    opacity:1 !important;
+    pointer-events:auto !important;
+  }
+  #redesignMobileMenu {
+    position:fixed !important;
+    z-index:2147482999 !important;
+    bottom:calc(84px + env(safe-area-inset-bottom, 0px)) !important;
+    max-height:calc(100dvh - 112px) !important;
+    overflow-x:hidden !important;
+    overflow-y:auto !important;
+    -webkit-overflow-scrolling:touch !important;
+    overscroll-behavior:contain !important;
+  }
+  #redesignMobileMenu .redesign-section-row { min-height:48px; }
+  #redesignMobileMenu .redesign-section-main {
+    min-height:46px;
+    flex:1 1 auto;
+    touch-action:manipulation;
+  }
+  #redesignMobileMenu .redesign-nav-arrow {
+    flex:0 0 46px;
+    width:46px;
+    height:46px;
+    touch-action:manipulation;
+  }
+  #redesignMobileMenu .redesign-section-submenu {
+    display:flex !important;
+    flex-direction:column !important;
+    max-height:min(44dvh,360px) !important;
+    overflow-x:hidden !important;
+    overflow-y:auto !important;
+    -webkit-overflow-scrolling:touch !important;
+    touch-action:pan-y !important;
+  }
+  #redesignMobileMenu .redesign-section-submenu[hidden] {
+    display:none !important;
+  }
+}
+.spektrum-embedded #redesignMobileDock {
+  position:fixed !important;
+  z-index:2147483000 !important;
+}
+.spektrum-embedded #redesignMobileMenu {
+  position:fixed !important;
+  z-index:2147482999 !important;
+}
+
+
+/* Robust touch behavior for expandable navigation inside mobile embeds. */
+@media (max-width:767px) {
+  #redesignMobileMenu .redesign-section-row {
+    display:flex !important;
+    align-items:stretch !important;
+    gap:6px !important;
+  }
+  #redesignMobileMenu .redesign-section-main,
+  #redesignMobileMenu .redesign-nav-arrow {
+    position:relative !important;
+    z-index:2 !important;
+    pointer-events:auto !important;
+    -webkit-tap-highlight-color:transparent;
+    touch-action:manipulation !important;
+    user-select:none;
+  }
+  #redesignMobileMenu .redesign-section-main {
+    min-height:48px !important;
+    flex:1 1 0 !important;
+  }
+  #redesignMobileMenu .redesign-nav-arrow {
+    min-width:48px !important;
+    min-height:48px !important;
+    flex:0 0 48px !important;
+  }
+  #redesignMobileMenu .redesign-section-submenu:not([hidden]) {
+    display:flex !important;
+    visibility:visible !important;
+    opacity:1 !important;
+    position:relative !important;
+    pointer-events:auto !important;
+  }
+  #redesignMobileMenu .redesign-section-submenu[hidden] {
+    display:none !important;
+    visibility:hidden !important;
+    pointer-events:none !important;
+  }
+}
+
+
+/* Flat mobile content menu: lesson and exam entries are all directly visible. */
+@media (max-width:767px) {
+  #redesignMobileMenu .redesign-mobile-group-title {
+    display:flex !important;
+    align-items:center !important;
+    gap:9px !important;
+    margin:8px 2px 2px !important;
+    padding:8px 10px 5px !important;
+    
+    font-size:11px !important;
+    font-weight:900 !important;
+    letter-spacing:.04em !important;
+    
+  }
+  #redesignMobileMenu .redesign-mobile-group-title i {
+    
+    width:16px !important;
+    text-align:center !important;
+  }
+  #redesignMobileMenu .redesign-mobile-direct-link {
+    display:flex !important;
+    width:100% !important;
+    min-height:46px !important;
+    align-items:center !important;
+    padding:9px 11px !important;
+    
+    border-radius:12px !important;
+    
+
+    text-align:start !important;
+  }
+  #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-main {
+    display:flex !important;
+    align-items:center !important;
+    gap:10px !important;
+    width:100% !important;
+  }
+  #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-text {
+    display:flex !important;
+    flex-direction:column !important;
+    min-width:0 !important;
+  }
+  #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-title {
+    
+    font-size:13px !important;
+    font-weight:800 !important;
+  }
+  #redesignMobileMenu .redesign-mobile-direct-link .redesign-index-link-meta {
+    
+    font-size:10px !important;
+  }
+}
+
+
+/* Tablets use the same desktop workspace and sidebar as laptops. */
+@media (min-width:768px) and (max-width:1023px) {
+  header.no-print > div { flex-wrap:wrap !important; }
+  #sidebarNav {
+    display:flex !important;
+    position:sticky !important;
+    top:0 !important;
+    left:auto !important;
+    height:100% !important;
+    min-height:0 !important;
+    flex:0 0 17.5rem !important;
+    width:17.5rem !important;
+    transform:none !important;
+    visibility:visible !important;
+    z-index:30 !important;
+  }
+  #sidebarNav > div:first-child { display:none !important; }
+  #sidebarBackdrop { display:none !important; }
+  #mainWorkspace { flex-direction:row !important; }
+  #mainContentShell { min-width:0 !important; flex:1 1 auto !important; }
+  #redesignMobileDock, #redesignMobileMenu { display:none !important; }
+}
+
+
+
+
+/* Restore the grammar typography accents from the original main-branch lesson UI.
+   Keep body copy dark/readable, but do not flatten semantic heading colors. */
+#contentViewport .grammar-rule-card .grammar-rule-title-ar,
+
+#contentViewport .grammar-rule-card .grammar-rule-title-de,
+
+
+#contentViewport .grammar-rule-card .grammar-rule-title-ar {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+}
+#contentViewport .grammar-rule-card .grammar-rule-title-de {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+#contentViewport .grammar-rule-card .grammar-explanation-label {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: right;
+}
+#contentViewport .grammar-rule-card .satzbau-part-legend {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+#contentViewport .grammar-rule-card .satzbau-part-label {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: isolate;
+  font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif !important;
+}
+#contentViewport .grammar-rule-card .sb-tok-1 {  font-weight: 800; }
+#contentViewport .grammar-rule-card .sb-tok-2 {  font-weight: 800; }
+#contentViewport .grammar-rule-card .sb-tok-3 {  font-weight: 800; }
+#contentViewport .grammar-rule-card .sb-tok-4 {  font-weight: 800; }
+/* Header brand blocks: remove the amber/teal clash and use a crisp wine treatment. */
+
+header.no-print #siteBadge {
+  
+
+  
+  border-radius: 7px !important;
+  padding: 4px 9px !important;
+  letter-spacing: .01em;
+  
+}
+
+/* A quiet green counterpoint across navigation and small interface accents. */
+@media (max-width:767px) {
+  header.no-print { position:relative !important; }
+  header.no-print button:has(#themeIcon) {
+    position:absolute !important;
+    left:50% !important;
+    top:8px !important;
+    transform:translateX(-50%) !important;
+    z-index:20 !important;
+    width:38px !important;
+    height:38px !important;
+    
+
+    
+
+  }
+
+  #redesignMobileDock {
+    width:calc(100vw - 12px) !important;
+    max-width:520px !important;
+    min-height:58px !important;
+    padding:5px 4px !important;
+    gap:1px !important;
+    justify-content:space-between !important;
+    border-radius:19px !important;
+    transform:translate(-50%,0) !important;
+    transition:transform .24s ease,opacity .2s ease !important;
+  }
+  #redesignMobileDock.dock-hidden {
+    transform:translate(-50%,135%) !important;
+    opacity:0 !important;
+    pointer-events:none !important;
+  }
+  #redesignMobileDock .dock-action {
+    width:clamp(36px,12vw,46px) !important;
+    height:44px !important;
+    min-width:0 !important;
+    flex:1 1 0 !important;
+    padding:0 !important;
+    border-radius:13px !important;
+    font-size:17px !important;
+  }
+  #redesignMobileDock .dock-home-action {
+    flex:1.12 1 0 !important;
+    height:48px !important;
+    border-radius:15px !important;
+    
+
+    
+  }
+  #redesignMobileDock .dock-home-action i { font-size:19px !important; }
+  #redesignMobileMenu {
+    bottom:calc(78px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+
+:root {
+  /* Light mode: warm ivory, premium forest green, olive and sage. */
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  /* Dark mode: deep deep forest with softened forest green and sage. */
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+}
+
+
+header.no-print #siteLogo,
+
+
+header.no-print button[onclick="toggleSidebar()"] {
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  
+
+  
+}
+
+
+/* Phone: open the exact same sidebar navigation used on desktop. */
+@media (max-width:767px) {
+  header.no-print { position:relative !important; }
+  header.no-print > div { align-items:center !important; flex-wrap:wrap !important; }
+  header.no-print > div > div:first-child { flex:1 1 auto !important; min-width:0 !important; }
+  header.no-print button[onclick="toggleSidebar()"] {
+    display:inline-flex !important;
+    width:38px !important; height:38px !important;
+    flex:0 0 38px !important;
+    margin-right:2px !important;
+  }
+  /* Keep the desktop-only collapse control out of the phone header.
+     The original HTML hamburger above is the single mobile menu button. */
+  #desktopSidebarToggle { display:none !important; }
+  header.no-print #siteTitle { font-size:14px !important; white-space:nowrap !important; }
+  header.no-print #siteLogo { width:34px !important; height:34px !important; }
+  header.no-print button:has(#themeIcon) {
+    display:inline-flex !important;
+    position:static !important;
+    transform:none !important;
+    width:38px !important; height:38px !important;
+    flex:0 0 38px !important;
+    margin-left:auto !important;
+  }
+  #sidebarNav {
+    display:flex !important;
+    position:fixed !important;
+    inset:0 auto 0 0 !important;
+    width:min(19rem,88vw) !important;
+    height:100dvh !important;
+    max-height:100dvh !important;
+    min-height:0 !important;
+    z-index:10000 !important;
+    transform:translateX(-100%);
+    transition:transform .28s cubic-bezier(.22,.8,.25,1) !important;
+    
+
+  }
+  #sidebarNav:not(.-translate-x-full) { transform:translateX(0) !important; }
+  #sidebarNav > div:first-child {
+    display:flex !important;
+    
+
+  }
+
+  #redesignSidebarNav {
+    flex:1 1 auto !important;
+    min-height:0 !important;
+    overflow-y:auto !important;
+    overscroll-behavior:contain !important;
+    padding:14px 12px !important;
+  }
+  #sidebarAccountActions {
+    order:4 !important;
+    flex:0 0 auto !important;
+    margin-top:auto !important;
+    display:flex !important;
+    flex-wrap:wrap !important;
+    gap:8px !important;
+    padding:12px !important;
+  }
+  #sidebarFooter {
+    order:5 !important;
+    display:block !important;
+    flex:0 0 auto !important;
+    max-height:none !important;
+    padding:10px 12px max(14px,env(safe-area-inset-bottom)) !important;
+  }
+  #sidebarFooter button { width:100% !important; }
+  #sidebarBackdrop {
+    display:block !important;
+    position:fixed !important;
+    inset:0 !important;
+    z-index:9999 !important;
+    
+    opacity:0 !important;
+    pointer-events:none !important;
+    transition:opacity .2s ease !important;
+  }
+  #sidebarBackdrop:not(.hidden) { opacity:1 !important; pointer-events:auto !important; }
+  #redesignMobileDock, #redesignMobileMenu { display:none !important; }
+  #mainContentArea { padding:14px 14px 28px !important; }
+}
+@media (min-width:768px) {
+  #redesignMobileDock, #redesignMobileMenu { display:none !important; }
+}
+
+/* Circular theme reveal: the new color scheme grows outward from the
+   dark-mode control on both desktop and mobile. */
+@supports (view-transition-name: root) {
+  ::view-transition-old(root) {
+    animation: none;
+    z-index: 0;
+  }
+  ::view-transition-new(root) {
+    animation: spektrum-theme-circle .72s cubic-bezier(.2,.78,.18,1) both;
+    z-index: 1;
+  }
+}
+@keyframes spektrum-theme-circle {
+  from {
+    clip-path: circle(0px at var(--theme-x, 50vw) var(--theme-y, 50vh));
+  }
+  to {
+    clip-path: circle(var(--theme-radius, 150vmax) at var(--theme-x, 50vw) var(--theme-y, 50vh));
+  }
+}
+
+/* Heading gradient follows the active theme instead of remaining forest-green. */
+#contentViewport .sp-gradient-heading {
+  display: inline-block;
+  
+  -webkit-background-clip: text;
+  background-clip: text;
+  
+}
+
+
+/* Keep the guest navigation comfortably separated from the lesson title card. */
+#contentViewport > nav + article {
+  margin-top: 1.5rem !important;
+}
+
+/* The original header hamburger is the only sidebar control on every screen.
+   The redesign-injected duplicate is intentionally disabled. */
+#desktopSidebarToggle { display:none !important; }
+header.no-print button[onclick="toggleSidebar()"] {
+  cursor:pointer;
+}
+
+/* Home book title: show the book name once, directly on the hero card. */
+#contentViewport .chapter-hero .home-book-title {
+  display:block; margin-top:0;
+}
+
+/* Chapter hero: put the wine-to-green gradient on the whole card, not the
+   German heading. Keep the two titles distinct and all supporting copy unified. */
+
+
+
+
+/* Lesson title card: vivid forest-green to fresh green gradient. */
+
+#contentViewport .lesson-hero .lesson-hero-kicker {
+  display:inline-block;
+  
+
+  
+  border-radius:999px;
+  padding:.35rem .8rem;
+}
+
+
+
+
+
+
+/* Metric labels have no individual chip padding or background. */
+.redesign-chapter-metric,
+.redesign-chapter-metric i,
+.redesign-chapter-metric strong {
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+
+/* Satzbau word colors: clear red, green and blue; a lighter purple for the
+   optional fourth segment. The four-part first example keeps all four colors,
+   while three-part rules naturally use only the first three. */
+#contentViewport .grammar-rule-card .sb-tok-1 {
+  color: #DC2626 !important;
+  font-weight: 800;
+}
+#contentViewport .grammar-rule-card .sb-tok-2 {
+  color: #16A34A !important;
+  font-weight: 800;
+}
+#contentViewport .grammar-rule-card .sb-tok-3 {
+  color: #2563EB !important;
+  font-weight: 800;
+}
+#contentViewport .grammar-rule-card .sb-tok-4 {
+  color: #C084FC !important;
+  font-weight: 800;
+}
+.dark #contentViewport .grammar-rule-card .sb-tok-1 {
+  color: #F87171 !important;
+}
+.dark #contentViewport .grammar-rule-card .sb-tok-2 {
+  color: #4ADE80 !important;
+}
+.dark #contentViewport .grammar-rule-card .sb-tok-3 {
+  color: #93C5FD !important;
+}
+.dark #contentViewport .grammar-rule-card .sb-tok-4 {
+  color: #D8B4FE !important;
+}
+
+
+#sidebarAccountActions #penAdminBtn:hover {
+  filter: brightness(1.07);
+}
+
+@media (max-width: 767px) {
+  #visitCounterBadge { display: flex !important; }
+}
+
+/* === A1 reading cards, shortcuts and print layout refinements === */
+
+/* Grammar-rule cards: improve reading size while retaining the existing palette. */
+#contentViewport .grammar-rule-card {
+  height: auto !important;
+  min-height: 0 !important;
+}
+#contentViewport .grammar-rule-title-ar {
+  font-size: clamp(1.15rem, 2.5vw, 1.3rem) !important;
+  line-height: 1.7 !important;
+}
+#contentViewport .grammar-rule-title-de {
+  font-size: .95rem !important;
+  line-height: 1.6 !important;
+}
+#contentViewport .grammar-rule-card .mixed-content {
+  font-size: 1rem !important;
+  line-height: 1.85 !important;
+}
+
+/* Explanation is a distinct, complete card, visually related to Grammatikregel. */
+#contentViewport .grammar-explanation-card {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: .9rem 1rem;
+
+  border-radius: .85rem;
+
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+#contentViewport .grammar-explanation-card .grammar-explanation-label {
+
+  font-size: .95rem;
+  font-weight: 850;
+}
+
+
+
+/* Shortcut cards grow naturally with their own content. */
+#contentViewport .shortcut-card {
+  box-sizing: border-box;
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: start;
+  overflow: visible;
+}
+#contentViewport .shortcut-card > p,
+#contentViewport .shortcut-card .mixed-content {
+  min-height: 0 !important;
+  height: auto !important;
+}
+
+/* Stable mixed Arabic/German direction and alignment. */
+#contentViewport .mixed-content {
+  unicode-bidi: plaintext;
+  overflow-wrap: anywhere;
+}
+#contentViewport .mixed-content [dir="ltr"],
+#printContent .mixed-content [dir="ltr"],
+#contentViewport .de-text,
+#printContent .de-text {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+#contentViewport .ar-text,
+#printContent .ar-text {
+  direction: rtl;
+  unicode-bidi: isolate;
+  text-align: right;
+}
+
+/* Stats pairs keep German on one side and Arabic on the other. */
+#contentViewport .stats-bar .stats-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  direction: ltr;
+}
+#contentViewport .stats-bar .stats-label-row > :first-child {
+  direction: ltr;
+  text-align: left;
+}
+#contentViewport .stats-bar .stats-label-row > :last-child {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Print rules are repeated in the print snapshot; these also improve browser print. */
+@media print {
+  .grammar-rule-card,
+  .grammar-explanation-card,
+  .shortcut-card,
+  .stats-bar,
+  .print-keep-together,
+  .print-rule-break,
+  .dialogue-print-card,
+  .redemittel-print-row {
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
+  }
+
+  .book-page,
+  .grammar-rule-card {
+
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  table {
+    width: 100% !important;
+    max-width: 100% !important;
+    table-layout: auto !important;
+    border-collapse: collapse !important;
+  }
+  th, td {
+    font-size: 8pt !important;
+    line-height: 1.2 !important;
+    padding: 3px 4px !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    vertical-align: top !important;
+  }
+  tr, thead, tbody {
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
+  }
+}
+/* The German Grammatikregel explanation box should be easier to read. */
+#contentViewport .grammar-rule-card .grammatikregel-box {
+  font-size: .98rem !important;
+  line-height: 1.8 !important;
+  padding: 1rem 1.1rem !important;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box > span {
+  font-size: 1rem !important;
+}
+@media print {
+  #printContent .grammatikregel-box {
+    font-size: 8.5pt !important;
+    line-height: 1.35 !important;
+  }
+}
+
+
+/* === Live lesson UI refinements: mixed Arabic/German, explanation, Satzbau, shortcuts and search === */
+/* Keep embedded German phrases as inline LTR runs inside Arabic paragraphs. */
+#contentViewport .mixed-content {
+  direction: rtl;
+  text-align: right;
+  unicode-bidi: plaintext;
+  line-height: 1.9;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#contentViewport .mixed-content bdi,
+#contentViewport .mixed-content bdi.mixed-ltr,
+#contentViewport .mixed-content .mixed-ltr {
+  display: inline;
+  direction: ltr;
+  unicode-bidi: isolate;
+  white-space: normal;
+  vertical-align: baseline;
+}
+
+/* Explanation: its own muted-green surface, clearly different from Grammatikregel. */
+
+
+
+
+
+/* Satzbau: a separate cool-blue panel, with matching rounded token outlines. */
+#contentViewport .satzbau-card {
+  background: #EEF2FA !important;
+  border-color: #C8D3E6 !important;
+  color: #263629 !important;
+}
+.dark #contentViewport .satzbau-card {
+  background: #252E3D !important;
+  border-color: #46566F !important;
+  color: #E6EDF8 !important;
+}
+#contentViewport .satzbau-card .satzbau-example-token {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .18rem .55rem;
+  border: 1.5px solid currentColor;
+  border-radius: .65rem;
+  font-weight: 800;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+#contentViewport .satzbau-card .satzbau-example-token.sb-tok-1 {
+  color: #465B45 !important;
+  background: #EEE7D9;
+  border-color: #465B45;
+}
+#contentViewport .satzbau-card .satzbau-example-token.sb-tok-2 {
+  color: #6B7F5B !important;
+  background: #E5F2EE;
+  border-color: #6B7F5B;
+}
+#contentViewport .satzbau-card .satzbau-example-token.sb-tok-3 {
+  color: #2563EB !important;
+  background: #EAF1FE;
+  border-color: #2563EB;
+}
+#contentViewport .satzbau-card .satzbau-example-token.sb-tok-4 {
+  color: #7C3AED !important;
+  background: #F1EBFC;
+  border-color: #7C3AED;
+}
+.dark #contentViewport .satzbau-card .satzbau-example-token.sb-tok-1 {
+  color: #FDBAAB !important; background: #482D31; border-color: #D58B7C;
+}
+.dark #contentViewport .satzbau-card .satzbau-example-token.sb-tok-2 {
+  color: #8DD4C3 !important; background: #203D38; border-color: #65B7A2;
+}
+.dark #contentViewport .satzbau-card .satzbau-example-token.sb-tok-3 {
+  color: #A9C7FF !important; background: #263B5D; border-color: #7EA8F5;
+}
+.dark #contentViewport .satzbau-card .satzbau-example-token.sb-tok-4 {
+  color: #D0B7FF !important; background: #392D53; border-color: #B69AEF;
+}
+
+/* Keep each German token and its Arabic meaning together on one line. */
+#contentViewport .satzbau-part-legend {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: .4rem;
+  white-space: nowrap;
+  max-width: 100%;
+}
+#contentViewport .satzbau-part-legend .satzbau-part-label {
+  white-space: nowrap;
+}
+
+/* The rule-level Shortcut panel grows only to the height of its own content. */
+#contentViewport .rule-shortcut-card,
+#contentViewport .shortcut-card {
+  box-sizing: border-box;
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: start;
+}
+#contentViewport .rule-shortcut-card > div:last-child,
+#contentViewport .rule-shortcut-card .mixed-content {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+/* Center the global search field in the visible site header on desktop/tablet. */
+@media (min-width: 768px) {
+  header.no-print #globalSearchContainer {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: min(360px, 30vw) !important;
+    max-width: 360px !important;
+    margin: 0 !important;
+    z-index: 2;
+  }
+}
+@media (max-width: 767px) {
+  header.no-print #globalSearchContainer {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+}
+
+
+/* Live UI: compact Erklärung spacing and let Shortcut panels size to content. */
+#contentViewport .grammar-explanation-card {
+  padding: .45rem .75rem !important;
+  line-height: 1.55 !important;
+  margin-block: .45rem !important;
+}
+#contentViewport .grammar-explanation-card .grammar-explanation-label {
+  margin: 0 0 .15rem !important;
+  line-height: 1.35 !important;
+}
+#contentViewport .grammar-explanation-card > :not(.grammar-explanation-label) {
+  margin-block: .12rem !important;
+}
+#contentViewport .rule-shortcut-card,
+#contentViewport .shortcut-card {
+  display: flow-root !important;
+  box-sizing: border-box !important;
+  height: fit-content !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  align-self: start !important;
+  justify-self: stretch !important;
+  flex: 0 0 auto !important;
+  overflow: visible !important;
+}
+#contentViewport .rule-shortcut-card > *,
+#contentViewport .shortcut-card > * {
+  min-height: 0 !important;
+  max-height: none !important;
+}
+#contentViewport .rule-shortcut-card .mixed-content,
+#contentViewport .shortcut-card > p,
+#contentViewport .shortcut-card > div {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+
+/* Live UI only: remove excess vertical space from the Erklärung card. */
+#contentViewport .grammar-rule-card > .grammar-explanation-card {
+  margin-block: 0 !important;
+  padding: .25rem .6rem !important;
+  min-height: 0 !important;
+  height: auto !important;
+  line-height: 1.4 !important;
+}
+#contentViewport .grammar-rule-card > .grammar-explanation-card > .grammar-explanation-label {
+  display: block;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.25 !important;
+}
+#contentViewport .grammar-rule-card > .grammar-explanation-card > :not(.grammar-explanation-label) {
+  margin-block: 0 !important;
+  padding-block: 0 !important;
+}
+
+
+/* Live UI only: compact the Shortcut panel inside each grammar rule. */
+#contentViewport .grammar-rule-card > .rule-shortcut-card {
+  display: block !important;
+  box-sizing: border-box !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: .55rem .75rem !important;
+  margin-block: .35rem !important;
+  line-height: 1.45 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:first-child {
+  margin: 0 0 .2rem !important;
+  padding: 0 !important;
+  line-height: 1.3 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:last-child {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.45 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card .mixed-content p {
+  margin-block: .15rem !important;
+}
+
+
+/* Live mixed Arabic/German text: preserve the natural direction of each script. */
+#contentViewport bdi.mixed-ltr,
+#contentViewport .mixed-content bdi.mixed-ltr,
+#contentViewport .de-text bdi.mixed-ltr {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  display: inline;
+}
+#contentViewport bdi.mixed-rtl,
+#contentViewport .mixed-content bdi.mixed-rtl,
+#contentViewport .de-text bdi.mixed-rtl {
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  display: inline;
+}
+#contentViewport .de-text[dir="auto"] {
+  direction: initial !important;
+  unicode-bidi: plaintext !important;
+  text-align: start;
+}
+
+/* Compact only the Shortcut panel inside the grammar lessons.
+   The Erklärung and Satzbau panels are intentionally untouched. */
+#contentViewport .grammar-rule-card > .rule-shortcut-card {
+  padding: .4rem .6rem !important;
+  margin-block: .25rem !important;
+  font-size: .78rem !important;
+  line-height: 1.35 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:first-child {
+  margin: 0 0 .15rem !important;
+  font-size: .76rem !important;
+  line-height: 1.25 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:last-child {
+  font-size: inherit !important;
+  line-height: 1.35 !important;
+}
+
+
+/* Honor Arabic direction on bilingual nodes originally marked as de-text. */
+#contentViewport .de-text[dir="rtl"] {
+  direction: rtl !important;
+  unicode-bidi: plaintext !important;
+  text-align: right !important;
+}
+#contentViewport .de-text[dir="ltr"] {
+  direction: ltr !important;
+  unicode-bidi: plaintext !important;
+}
+
+
+/* Restore a clear, consistent gap between the German Grammatikregel box
+   and the following Arabic Erklärung card in the live lesson layout. */
+#contentViewport .grammar-rule-card > .grammatikregel-box + .grammar-explanation-card {
+  margin-top: .75rem !important;
+}
+
+
+/* Shortcut bilingual text: keep the whole Arabic-led paragraph RTL.
+   German fragments remain isolated LTR runs inside the RTL sentence. */
+#contentViewport .shortcut-card .mixed-content,
+#contentViewport .rule-shortcut-card .mixed-content,
+#contentViewport .rule-shortcut-card > div:last-child {
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  text-align: right !important;
+  text-align-last: right !important;
+  writing-mode: horizontal-tb !important;
+  line-height: 1.7 !important;
+}
+#contentViewport .shortcut-card .mixed-content bdi.mixed-ltr,
+#contentViewport .rule-shortcut-card .mixed-content bdi.mixed-ltr,
+#contentViewport .rule-shortcut-card > div:last-child bdi.mixed-ltr {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  display: inline !important;
+}
+#contentViewport .shortcut-card .mixed-content bdi.mixed-rtl,
+#contentViewport .rule-shortcut-card .mixed-content bdi.mixed-rtl,
+#contentViewport .rule-shortcut-card > div:last-child bdi.mixed-rtl {
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+  display: inline !important;
+}
+
+/* Slightly enlarge only the Shortcut content inside grammar lessons.
+   Explanation, Satzbau, and the standalone Shortcuts page stay unchanged. */
+#contentViewport .grammar-rule-card > .rule-shortcut-card {
+  font-size: .92rem !important;
+  line-height: 1.65 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:first-child {
+  font-size: .84rem !important;
+  line-height: 1.45 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:last-child {
+  font-size: .92rem !important;
+  line-height: 1.7 !important;
+}
+#contentViewport .grammar-rule-card > .rule-shortcut-card .mixed-content p {
+  font-size: inherit !important;
+  line-height: inherit !important;
+  margin-block: .2rem !important;
+}
+
+
+/* Automatic bilingual direction for all lesson content.
+   Arabic-led blocks stay RTL; German/Latin-led blocks stay LTR.
+   Inline opposite-direction runs are isolated by the content normalizer. */
+#contentViewport [dir="rtl"],
+#singleChapterPrintRoot [dir="rtl"] {
+  direction: rtl !important;
+  text-align: right !important;
+  unicode-bidi: plaintext !important;
+}
+#contentViewport [dir="ltr"],
+#singleChapterPrintRoot [dir="ltr"] {
+  direction: ltr !important;
+  unicode-bidi: plaintext !important;
+}
+#contentViewport bdi[dir="rtl"],
+#singleChapterPrintRoot bdi[dir="rtl"] {
+  direction: rtl !important;
+  unicode-bidi: isolate !important;
+}
+#contentViewport bdi[dir="ltr"],
+#singleChapterPrintRoot bdi[dir="ltr"] {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}
+@media print {
+  #mainContentArea [dir="rtl"],
+  #singleChapterPrintRoot [dir="rtl"] {
+    direction: rtl !important;
+    text-align: right !important;
+    unicode-bidi: plaintext !important;
+  }
+  #mainContentArea [dir="ltr"],
+  #singleChapterPrintRoot [dir="ltr"] {
+    direction: ltr !important;
+    unicode-bidi: plaintext !important;
+  }
+  #mainContentArea bdi[dir="rtl"],
+  #singleChapterPrintRoot bdi[dir="rtl"] {
+    direction: rtl !important;
+    unicode-bidi: isolate !important;
+  }
+  #mainContentArea bdi[dir="ltr"],
+  #singleChapterPrintRoot bdi[dir="ltr"] {
+    direction: ltr !important;
+    unicode-bidi: isolate !important;
+  }
+}
+
+
+/* Shortcut text: each source line has its own Arabic/German direction. */
+.shortcut-body .shortcut-line,
+.shortcut-example .shortcut-line {
+  display: block;
+  text-align: start;
+  unicode-bidi: plaintext;
+}
+.shortcut-body .shortcut-line + .shortcut-line,
+.shortcut-example .shortcut-line + .shortcut-line {
+  margin-top: 0.2rem;
+}
+.shortcut-body .shortcut-line-spacer,
+.shortcut-example .shortcut-line-spacer {
+  min-height: 0.45rem;
+}
+
+
+/* =========================================================
+   SPEKTRUM A1 — SINGLE SOURCE OF TRUTH
+   Light: Forest / Emerald + Champagne Gold
+   Dark: Midnight Slate
+   ========================================================= */
+
+:root {
+  --sp-primary: #163832;
+  --sp-primary-deep: #0B2826;
+  --sp-secondary: #235347;
+  --sp-accent: #8EB69B;
+  --sp-gold: #D4AF37;
+  --sp-gold-muted: #C5A059;
+  --sp-page: #F4F9F5;
+  --sp-surface: #FFFFFF;
+  --sp-text: #051F20;
+  --sp-muted: #52756B;
+  --sp-border: #D7E6DC;
+  --sp-soft: #DAF1DE;
+
+  /* Compatibility aliases used by retained component/layout rules. */
+  --sp-wine: var(--sp-primary);
+  --sp-crimson: var(--sp-secondary);
+  --sp-coral: var(--sp-gold);
+  --sp-bright: var(--sp-gold-muted);
+  --sp-light: var(--sp-soft);
+  --sp-pink: #EAF4EC;
+  --sp-paper: var(--sp-page);
+  --sp-ink: var(--sp-text);
+  --sp-dark-bg: #0B0F13;
+  --sp-dark-surface: #141A22;
+  --sp-dark-surface-raised: #0E1319;
+  --sp-border-color: var(--sp-border);
+}
+
+html:not(.dark),
+html:not(.dark) body,
+html:not(.dark) #mainWorkspace,
+html:not(.dark) #mainContentShell,
+html:not(.dark) #mainContentArea,
+html:not(.dark) #contentViewport {
+  background: var(--sp-page) !important;
+  color: var(--sp-text) !important;
+}
+
+
+html:not(.dark) header.no-print #siteLogo,
+html:not(.dark) header.no-print #siteBadge {
+  border: 1px solid var(--sp-gold-muted) !important;
+}
+html:not(.dark) header.no-print #globalSearchInput {
+  border: 1px solid rgba(218,241,222,.38) !important;
+}
+html:not(.dark) #sidebarNav {
+  border-right: 1px solid var(--sp-border) !important;
+}
+html:not(.dark) #sidebarAccountActions {
+  border-top: 1px solid var(--sp-border) !important;
+}
+html:not(.dark) #sidebarFooter {
+  border-top: 1px solid var(--sp-border) !important;
+}
+html:not(.dark) .redesign-nav-arrow {
+  border: 1px solid var(--sp-border) !important;
+}
+html:not(.dark) .redesign-chapter-title,
+html:not(.dark) #redesignSidebarNav .redesign-chapter-title,
+html:not(.dark) #redesignMobileMenu .redesign-chapter-title {
+  border: 1px solid var(--sp-primary) !important;
+}
+html:not(.dark) .redesign-exam-link,
+html:not(.dark) .exam-index-card {
+  border: 1px solid var(--sp-border) !important;
+}
+html:not(.dark) #redesignMobileDock,
+html:not(.dark) #redesignMobileMenu {
+  border: 1px solid rgba(142,182,155,.42) !important;
+}
+html:not(.dark) #desktopSidebarToggle {
+  border: 1px solid rgba(218,241,222,.35) !important;
+}
+html:not(.dark) #sidebarAccountActions #penAdminBtn {
+  border: 1px solid var(--sp-gold-muted) !important;
+}
+html:not(.dark) header.no-print {
+  background: var(--sp-primary) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(212,175,55,.42) !important;
+  box-shadow: 0 8px 26px rgba(5,31,32,.12) !important;
+}
+html:not(.dark) header.no-print #siteLogo,
+html:not(.dark) header.no-print #siteBadge {
+  background: var(--sp-gold) !important;
+  color: #051F20 !important;
+  border-color: var(--sp-gold-muted) !important;
+}
+html:not(.dark) header.no-print #globalSearchInput {
+  background: rgba(5,31,32,.28) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(218,241,222,.38) !important;
+}
+html:not(.dark) header.no-print #globalSearchInput::placeholder {
+  color: rgba(218,241,222,.78) !important;
+}
+html:not(.dark) header.no-print #themeIcon {
+  color: #DAF1DE !important;
+}
+html:not(.dark) header.no-print button[onclick="toggleSidebar()"],
+html:not(.dark) header.no-print button:has(#themeIcon) {
+  background: var(--sp-secondary) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(218,241,222,.35) !important;
+}
+html:not(.dark) header.no-print #visitCounterBadge {
+  background: rgba(212,175,55,.16) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(212,175,55,.55) !important;
+}
+
+html:not(.dark) #sidebarNav,
+html:not(.dark) #sidebarAccountActions,
+html:not(.dark) #sidebarFooter,
+html:not(.dark) #redesignMobileMenu {
+  background: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html:not(.dark) #sidebarNav {
+  box-shadow: 8px 0 28px rgba(5,31,32,.06) !important;
+}
+html:not(.dark) .redesign-nav-label {
+  color: var(--sp-muted) !important;
+}
+html:not(.dark) .redesign-nav-btn,
+html:not(.dark) .redesign-index-link {
+  color: var(--sp-primary) !important;
+}
+html:not(.dark) .redesign-nav-btn i,
+html:not(.dark) .redesign-index-link-main > i,
+html:not(.dark) .redesign-chapter-metric i {
+  color: var(--sp-secondary) !important;
+}
+html:not(.dark) .redesign-nav-btn:hover,
+html:not(.dark) .redesign-nav-btn.is-active,
+html:not(.dark) .redesign-index-link:hover,
+html:not(.dark) .redesign-nav-arrow:hover,
+html:not(.dark) .redesign-nav-arrow[aria-expanded="true"] {
+  background: var(--sp-soft) !important;
+  color: var(--sp-primary) !important;
+  border-color: var(--sp-accent) !important;
+}
+html:not(.dark) .redesign-nav-arrow {
+  background: #FFFFFF !important;
+  color: var(--sp-secondary) !important;
+  border-color: var(--sp-border) !important;
+}
+html:not(.dark) .redesign-section-submenu {
+  border-left-color: var(--sp-accent) !important;
+}
+html:not(.dark) .redesign-index-link-meta,
+html:not(.dark) .redesign-index-empty {
+  color: var(--sp-muted) !important;
+}
+html:not(.dark) .redesign-chapter-title,
+html:not(.dark) #redesignSidebarNav .redesign-chapter-title,
+html:not(.dark) #redesignMobileMenu .redesign-chapter-title {
+  background: var(--sp-primary) !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border-color: var(--sp-primary) !important;
+}
+html:not(.dark) .redesign-chapter-title *,
+html:not(.dark) #redesignSidebarNav .redesign-chapter-title *,
+html:not(.dark) #redesignMobileMenu .redesign-chapter-title * {
+  color: #FFFFFF !important;
+}
+html:not(.dark) .redesign-chapter-metric {
+  background: transparent !important;
+  color: var(--sp-primary) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html:not(.dark) .redesign-chapter-metric strong {
+  color: var(--sp-primary) !important;
+}
+html:not(.dark) .redesign-chapter-group {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html:not(.dark) .redesign-exam-link {
+  background: #FFFFFF !important;
+  color: var(--sp-primary) !important;
+  border-color: var(--sp-border) !important;
+}
+
+html:not(.dark) #contentViewport .book-page:not(.chapter-hero):not(.lesson-hero),
+html:not(.dark) #contentViewport .bg-white,
+html:not(.dark) #contentViewport .bg-slate-50,
+html:not(.dark) #contentViewport .overflow-hidden.bg-white,
+html:not(.dark) .exam-index-card {
+  background: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html:not(.dark) #contentViewport .book-page:not(.chapter-hero):not(.lesson-hero) {
+  border-left-color: #007A3D !important;
+}
+html:not(.dark) #contentViewport .bg-slate-100 {
+  background: var(--sp-page) !important;
+  color: var(--sp-text) !important;
+}
+html:not(.dark) #contentViewport .text-slate-900,
+html:not(.dark) #contentViewport .text-slate-800,
+html:not(.dark) #contentViewport .text-slate-700,
+html:not(.dark) #contentViewport .text-gray-900,
+html:not(.dark) #contentViewport .text-gray-800 {
+  color: var(--sp-text) !important;
+}
+html:not(.dark) #contentViewport .text-slate-600,
+html:not(.dark) #contentViewport .text-slate-500,
+html:not(.dark) #contentViewport .text-gray-600,
+html:not(.dark) #contentViewport .text-gray-500 {
+  color: var(--sp-muted) !important;
+}
+html:not(.dark) #contentViewport .text-brand-800,
+html:not(.dark) #contentViewport .text-brand-700,
+html:not(.dark) #contentViewport .text-emerald-900,
+html:not(.dark) #contentViewport .text-emerald-800 {
+  color: var(--sp-primary) !important;
+}
+html:not(.dark) #contentViewport .bg-brand-800,
+html:not(.dark) #contentViewport .bg-brand-700 {
+  background: var(--sp-primary) !important;
+  color: #FFFFFF !important;
+}
+html:not(.dark) #contentViewport .bg-emerald-600,
+html:not(.dark) #contentViewport .bg-emerald-700,
+html:not(.dark) #contentViewport .bg-green-600,
+html:not(.dark) #contentViewport .bg-green-700 {
+  background: var(--sp-secondary) !important;
+  color: #FFFFFF !important;
+}
+html:not(.dark) #contentViewport .border-slate-200,
+html:not(.dark) #contentViewport .border-slate-300,
+html:not(.dark) #contentViewport .border-gray-200,
+html:not(.dark) #contentViewport .border-gray-300 {
+  border-color: var(--sp-border) !important;
+}
+
+html:not(.dark) .exam-index-card:hover {
+  border-color: var(--sp-accent) !important;
+  box-shadow: 0 10px 24px rgba(5,31,32,.08) !important;
+}
+html:not(.dark) .exam-index-count {
+  background: var(--sp-soft) !important;
+  color: var(--sp-primary) !important;
+}
+html:not(.dark) #sidebarAccountActions #loginBtn,
+html:not(.dark) #sidebarFooter button,
+html:not(.dark) #homeLoginBtn,
+html:not(.dark) .btn-primary {
+  background: var(--sp-primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--sp-primary) !important;
+}
+html:not(.dark) #sidebarAccountActions #loginBtn:hover,
+html:not(.dark) #sidebarFooter button:hover,
+html:not(.dark) #homeLoginBtn:hover,
+html:not(.dark) .btn-primary:hover {
+  background: var(--sp-secondary) !important;
+  border-color: var(--sp-secondary) !important;
+}
+html:not(.dark) #sidebarAccountActions #penAdminBtn {
+  background: var(--sp-gold) !important;
+  color: #051F20 !important;
+  border-color: var(--sp-gold-muted) !important;
+}
+html:not(.dark) #redesignMobileDock {
+  background: rgba(11,40,38,.98) !important;
+  color: #DAF1DE !important;
+  border-color: rgba(142,182,155,.42) !important;
+}
+html:not(.dark) #redesignMobileDock .dock-action {
+  color: #DAF1DE !important;
+}
+html:not(.dark) #redesignMobileDock .dock-action:hover,
+html:not(.dark) #redesignMobileDock .dock-action[aria-expanded="true"],
+html:not(.dark) #redesignMobileDock .dock-action.dock-active,
+html:not(.dark) #redesignMobileDock .dock-home-action {
+  background: var(--sp-secondary) !important;
+  color: #FFFFFF !important;
+}
+html:not(.dark) #redesignMobileMenu {
+  background: rgba(11,40,38,.985) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(142,182,155,.32) !important;
+}
+html:not(.dark) #redesignMobileMenu .redesign-nav-btn,
+html:not(.dark) #redesignMobileMenu .redesign-index-link {
+  color: #FFFFFF !important;
+}
+html:not(.dark) #redesignMobileMenu .redesign-nav-btn i,
+html:not(.dark) #redesignMobileMenu .redesign-index-link-main > i {
+  color: var(--sp-accent) !important;
+}
+html:not(.dark) #redesignMobileMenu .redesign-nav-btn:hover,
+html:not(.dark) #redesignMobileMenu .redesign-index-link:hover {
+  background: var(--sp-secondary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--sp-accent) !important;
+}
+
+
+html:not(.dark) #contentViewport .grammar-explanation-card {
+  background: #DAF1DE !important;
+  color: #051F20 !important;
+  border: 1px solid #8EB69B !important;
+  border-right: 5px solid #235347 !important;
+}
+html:not(.dark) #contentViewport .grammar-explanation-card .grammar-explanation-label {
+  color: #163832 !important;
+}
+html:not(.dark) #contentViewport .shortcut-card,
+html:not(.dark) #contentViewport .rule-shortcut-card {
+  background: #FFFFFF !important;
+  color: #051F20 !important;
+  border-color: #D7E6DC !important;
+}
+html.dark #contentViewport .grammar-explanation-card {
+  background: #1C2735 !important;
+  color: #E2E8F0 !important;
+  border: 1px solid #212933 !important;
+  border-right: 5px solid #4A607A !important;
+}
+html.dark #contentViewport .grammar-explanation-card .grammar-explanation-label {
+  color: #E2B25B !important;
+}
+html.dark #contentViewport .shortcut-card,
+html.dark #contentViewport .rule-shortcut-card {
+  background: #141A22 !important;
+  color: #E2E8F0 !important;
+  border-color: #212933 !important;
+}
+/* Redemittel hero follows the same Forest / Emerald banner identity. */
+html:not(.dark) #contentViewport .redemittel-hero {
+  background: linear-gradient(112deg, #163832 0%, #0B2826 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(212,175,55,.45) !important;
+  box-shadow: 0 12px 28px rgba(5,31,32,.14) !important;
+}
+html:not(.dark) #contentViewport .redemittel-hero h1,
+html:not(.dark) #contentViewport .redemittel-hero h2,
+html:not(.dark) #contentViewport .redemittel-hero h3 {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+html:not(.dark) #contentViewport .redemittel-hero p {
+  color: #DAF1DE !important;
+  -webkit-text-fill-color: #DAF1DE !important;
+}
+html:not(.dark) #contentViewport .redemittel-hero button {
+  background: #8EB69B !important;
+  color: #051F20 !important;
+  border-color: #D4AF37 !important;
+}
+html:not(.dark) #contentViewport .book-page.chapter-hero,
+html:not(.dark) #contentViewport .book-page.lesson-hero,
+html:not(.dark) #contentViewport .home-hero,
+html:not(.dark) #contentViewport .header-banner,
+html:not(.dark) #contentViewport .hero-banner,
+html:not(.dark) #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html:not(.dark) #contentViewport > .space-y-6 > div[class*="bg-gradient"] {
+  background: linear-gradient(112deg, #163832 0%, #0B2826 100%) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(212,175,55,.45) !important;
+}
+html:not(.dark) #contentViewport .chapter-hero h1,
+html:not(.dark) #contentViewport .chapter-hero h2,
+html:not(.dark) #contentViewport .lesson-hero h1,
+html:not(.dark) #contentViewport .lesson-hero h2,
+html:not(.dark) #contentViewport .home-hero h1,
+html:not(.dark) #contentViewport .home-hero h2 {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+html:not(.dark) #contentViewport .chapter-hero p,
+html:not(.dark) #contentViewport .lesson-hero p,
+html:not(.dark) #contentViewport .home-hero p {
+  color: #DAF1DE !important;
+  -webkit-text-fill-color: #DAF1DE !important;
+}
+html:not(.dark) #contentViewport .chapter-hero button,
+html:not(.dark) #contentViewport .lesson-hero button,
+html:not(.dark) #contentViewport .home-hero button {
+  background: #8EB69B !important;
+  color: #051F20 !important;
+  border-color: #D4AF37 !important;
+}
+html:not(.dark) #contentViewport .chapter-hero .chapter-title-ar,
+html:not(.dark) #contentViewport .lesson-hero .lesson-title-ar {
+  color: #DAF1DE !important;
+  -webkit-text-fill-color: #DAF1DE !important;
+}
+html:not(.dark) #contentViewport .chapter-hero .chapter-curriculum {
+  border-top-color: rgba(218,241,222,.28) !important;
+}
+
+html:not(.dark) .gold-highlight,
+html:not(.dark) .premium-badge,
+html:not(.dark) .membership-badge {
+  color: var(--sp-gold-muted) !important;
+  border-color: rgba(197,160,89,.48) !important;
+}
+
+/* Dark mode: Midnight Slate is the only dark palette. */
+html.dark {
+  color-scheme: dark;
+  --bg-main: #0B0F13;
+  --bg-card: #141A22;
+  --bg-sidebar: #0E1319;
+  --banner-end: #1C2735;
+  --border-color: #212933;
+  --text-main: #E2E8F0;
+  --text-muted: #8A9CAE;
+  --brand-primary: #1C355E;
+  --brand-secondary: #4A607A;
+  --brand-tertiary: #2D3D52;
+  --brand-accent: #E2B25B;
+  --btn-pill: #DFA53B;
+
+  --sp-primary: var(--brand-primary);
+  --sp-primary-deep: var(--bg-sidebar);
+  --sp-secondary: var(--brand-secondary);
+  --sp-accent: var(--brand-tertiary);
+  --sp-gold: var(--brand-accent);
+  --sp-gold-muted: var(--btn-pill);
+  --sp-page: var(--bg-main);
+  --sp-surface: var(--bg-card);
+  --sp-text: var(--text-main);
+  --sp-muted: var(--text-muted);
+  --sp-border: var(--border-color);
+  --sp-soft: var(--banner-end);
+
+  --sp-wine: var(--brand-primary);
+  --sp-crimson: var(--brand-secondary);
+  --sp-coral: var(--brand-accent);
+  --sp-bright: var(--btn-pill);
+  --sp-light: var(--text-main);
+  --sp-pink: var(--banner-end);
+  --sp-paper: var(--bg-main);
+  --sp-ink: var(--text-main);
+  --sp-dark-bg: var(--bg-main);
+  --sp-dark-surface: var(--bg-card);
+  --sp-dark-surface-raised: var(--bg-sidebar);
+}
+
+html.dark,
+html.dark body,
+html.dark #mainWorkspace,
+html.dark #mainContentShell,
+html.dark #mainContentArea,
+html.dark #contentViewport {
+  background: var(--bg-main) !important;
+  color: var(--text-main) !important;
+}
+
+html.dark header.no-print #siteLogo,
+html.dark header.no-print #siteBadge,
+html.dark header.no-print #globalSearchInput,
+html.dark #contentViewport input,
+html.dark #contentViewport textarea,
+html.dark #contentViewport select {
+  border-width: 1px !important;
+  border-style: solid !important;
+}
+html.dark #sidebarNav {
+  border-right: 1px solid var(--border-color) !important;
+}
+html.dark #sidebarAccountActions,
+html.dark #sidebarFooter {
+  border-top: 1px solid var(--border-color) !important;
+}
+html.dark .redesign-nav-arrow,
+html.dark .redesign-chapter-title,
+html.dark .redesign-exam-link,
+html.dark .exam-index-card,
+html.dark #redesignMobileDock,
+html.dark #redesignMobileMenu,
+html.dark #sidebarAccountActions #penAdminBtn {
+  border: 1px solid var(--border-color) !important;
+}
+html.dark header.no-print,
+html.dark #sidebarNav,
+html.dark #sidebarAccountActions,
+html.dark #sidebarFooter,
+html.dark #redesignMobileMenu {
+  background: var(--bg-sidebar) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark header.no-print #siteLogo,
+html.dark header.no-print #siteBadge {
+  background: var(--brand-accent) !important;
+  color: var(--bg-main) !important;
+  border-color: var(--brand-accent) !important;
+}
+html.dark header.no-print #globalSearchInput,
+html.dark #contentViewport input,
+html.dark #contentViewport textarea,
+html.dark #contentViewport select {
+  background: var(--bg-main) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark header.no-print #globalSearchInput::placeholder,
+html.dark #contentViewport input::placeholder,
+html.dark #contentViewport textarea::placeholder {
+  color: var(--text-muted) !important;
+}
+html.dark header.no-print #themeIcon {
+  color: var(--brand-accent) !important;
+}
+html.dark header.no-print button[onclick="toggleSidebar()"],
+html.dark header.no-print button:has(#themeIcon) {
+  background: var(--brand-tertiary) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark #contentViewport .book-page:not(.chapter-hero):not(.lesson-hero),
+html.dark #contentViewport .bg-white,
+html.dark #contentViewport .bg-slate-50,
+html.dark #contentViewport .bg-slate-100,
+html.dark #contentViewport .bg-slate-800,
+html.dark #contentViewport .bg-slate-800\/60,
+html.dark #contentViewport .bg-slate-900,
+html.dark #contentViewport .bg-slate-950,
+html.dark #contentViewport .overflow-hidden.bg-white,
+html.dark #contentViewport .exam-index-card,
+html.dark #contentViewport .dialogue-print-card,
+html.dark #contentViewport .redemittel-print-row,
+html.dark #contentViewport .redemittel-print-row > td {
+  background: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark #contentViewport .bg-slate-900,
+html.dark #contentViewport .bg-slate-950 {
+  background: var(--bg-sidebar) !important;
+}
+
+
+/* Tailwind dark: variants use escaped class names; map neutral slate surfaces
+   to Midnight Slate while leaving semantic amber/red/green/blue states intact. */
+html.dark #contentViewport .dark\:bg-slate-700,
+html.dark #contentViewport .dark\:bg-slate-700\/70 {
+  background: #1C2735 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-slate-800,
+html.dark #contentViewport .dark\:bg-slate-800\/40,
+html.dark #contentViewport .dark\:bg-slate-800\/50,
+html.dark #contentViewport .dark\:bg-slate-800\/60,
+html.dark #contentViewport .dark\:bg-slate-800\/80 {
+  background: #141A22 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-slate-900,
+html.dark #contentViewport .dark\:bg-slate-950 {
+  background: #0E1319 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-slate-900\/40,
+html.dark #contentViewport .dark\:bg-slate-900\/50,
+html.dark #contentViewport .dark\:bg-slate-900\/60,
+html.dark #contentViewport .dark\:bg-slate-900\/70,
+html.dark #contentViewport .dark\:bg-slate-900\/80,
+html.dark #contentViewport .dark\:bg-slate-900\/90 {
+  background: #141A22 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-brand-600 {
+  background: #1C355E !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:bg-brand-900\/40,
+html.dark #contentViewport .dark\:bg-brand-900\/50 {
+  background: #1C2735 !important;
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:border-slate-600,
+html.dark #contentViewport .dark\:border-slate-700,
+html.dark #contentViewport .dark\:border-slate-700\/60,
+html.dark #contentViewport .dark\:border-slate-700\/70,
+html.dark #contentViewport .dark\:border-slate-700\/80,
+html.dark #contentViewport .dark\:border-slate-800 {
+  border-color: #212933 !important;
+}
+html.dark #contentViewport .dark\:text-slate-100,
+html.dark #contentViewport .dark\:text-slate-200,
+html.dark #contentViewport .dark\:text-slate-300 {
+  color: #E2E8F0 !important;
+}
+html.dark #contentViewport .dark\:text-slate-400,
+html.dark #contentViewport .dark\:text-slate-500 {
+  color: #8A9CAE !important;
+}
+html.dark #contentViewport .text-slate-900,
+html.dark #contentViewport .text-slate-800,
+html.dark #contentViewport .text-slate-700,
+html.dark #contentViewport .text-gray-900,
+html.dark #contentViewport .text-gray-800 {
+  color: var(--text-main) !important;
+}
+html.dark #contentViewport .text-slate-400,
+html.dark #contentViewport .text-slate-500,
+html.dark #contentViewport .text-slate-600,
+html.dark #contentViewport .text-gray-400,
+html.dark #contentViewport .text-gray-500,
+html.dark #contentViewport .text-gray-600 {
+  color: var(--text-muted) !important;
+}
+html.dark #contentViewport .text-brand-800,
+html.dark #contentViewport .text-brand-700 {
+  color: var(--brand-accent) !important;
+}
+html.dark #contentViewport .bg-brand-800,
+html.dark #contentViewport .bg-brand-700,
+html.dark #sidebarAccountActions #loginBtn,
+html.dark #sidebarFooter button,
+html.dark #homeLoginBtn,
+html.dark .btn-primary {
+  background: var(--btn-pill) !important;
+  color: var(--bg-main) !important;
+  border-color: var(--btn-pill) !important;
+}
+html.dark #contentViewport .border-slate-200,
+html.dark #contentViewport .border-slate-300,
+html.dark #contentViewport .border-slate-700,
+html.dark #contentViewport [class*="border-"],
+html.dark #sidebarNav,
+html.dark #sidebarFooter {
+  border-color: var(--border-color) !important;
+}
+html.dark #contentViewport .book-page:not(.chapter-hero):not(.lesson-hero) {
+  border-left-color: #10B981 !important;
+}
+/* Redemittel hero follows Midnight Slate without recoloring orange semantic content. */
+html.dark #contentViewport .redemittel-hero {
+  background: linear-gradient(135deg, #0B0F13 0%, #1C2735 100%) !important;
+  color: #E2E8F0 !important;
+  border: 1px solid #212933 !important;
+  box-shadow: 0 12px 28px rgba(0,0,0,.24) !important;
+}
+html.dark #contentViewport .redemittel-hero h1,
+html.dark #contentViewport .redemittel-hero h2,
+html.dark #contentViewport .redemittel-hero h3 {
+  color: #E2E8F0 !important;
+  -webkit-text-fill-color: #E2E8F0 !important;
+}
+html.dark #contentViewport .redemittel-hero p {
+  color: #8A9CAE !important;
+  -webkit-text-fill-color: #8A9CAE !important;
+}
+html.dark #contentViewport .redemittel-hero button {
+  background: #DFA53B !important;
+  color: #0B0F13 !important;
+  border-color: #E2B25B !important;
+}
+html.dark #contentViewport .book-page.chapter-hero,
+html.dark #contentViewport .book-page.lesson-hero,
+html.dark #contentViewport .home-hero,
+html.dark #contentViewport .header-banner,
+html.dark #contentViewport .hero-banner,
+html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient"] {
+  background: linear-gradient(135deg, #0B0F13 0%, #1C2735 100%) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark #contentViewport .chapter-hero h1,
+html.dark #contentViewport .chapter-hero h2,
+html.dark #contentViewport .lesson-hero h1,
+html.dark #contentViewport .lesson-hero h2,
+html.dark #contentViewport .home-hero h1,
+html.dark #contentViewport .home-hero h2 {
+  color: var(--text-main) !important;
+  -webkit-text-fill-color: var(--text-main) !important;
+}
+html.dark #contentViewport .chapter-hero p,
+html.dark #contentViewport .lesson-hero p,
+html.dark #contentViewport .home-hero p {
+  color: var(--text-muted) !important;
+  -webkit-text-fill-color: var(--text-muted) !important;
+}
+html.dark #contentViewport .chapter-hero button,
+html.dark #contentViewport .lesson-hero button,
+html.dark #contentViewport .home-hero button {
+  background: var(--btn-pill) !important;
+  color: var(--bg-main) !important;
+  border-color: var(--brand-accent) !important;
+}
+html.dark #contentViewport .chapter-hero .chapter-title-ar,
+html.dark #contentViewport .lesson-hero .lesson-title-ar {
+  color: var(--text-main) !important;
+  -webkit-text-fill-color: var(--text-main) !important;
+}
+html.dark .redesign-nav-label,
+html.dark .redesign-nav-btn,
+html.dark .redesign-index-link,
+html.dark .redesign-index-link-meta,
+html.dark .redesign-index-empty {
+  color: var(--text-main) !important;
+}
+html.dark .redesign-nav-btn i,
+html.dark .redesign-index-link-main > i,
+html.dark .redesign-chapter-metric i {
+  color: var(--brand-accent) !important;
+}
+html.dark .redesign-nav-btn:hover,
+html.dark .redesign-nav-btn.is-active,
+html.dark .redesign-index-link:hover,
+html.dark .redesign-nav-arrow:hover,
+html.dark .redesign-nav-arrow[aria-expanded="true"] {
+  background: var(--banner-end) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark .redesign-nav-arrow,
+html.dark .redesign-exam-link {
+  background: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark .redesign-chapter-group {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html.dark .redesign-chapter-title,
+html.dark #redesignSidebarNav .redesign-chapter-title,
+html.dark #redesignMobileMenu .redesign-chapter-title {
+  background: var(--brand-tertiary) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark .redesign-chapter-title *,
+html.dark #redesignSidebarNav .redesign-chapter-title *,
+html.dark #redesignMobileMenu .redesign-chapter-title * {
+  color: var(--text-main) !important;
+}
+html.dark .redesign-chapter-metric {
+  background: transparent !important;
+  color: var(--brand-accent) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html.dark .exam-index-count {
+  background: var(--banner-end) !important;
+  color: var(--brand-accent) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark .exam-index-card:hover {
+  border-color: var(--brand-accent) !important;
+}
+html.dark #sidebarAccountActions #penAdminBtn {
+  background: var(--brand-accent) !important;
+  color: var(--bg-main) !important;
+  border-color: var(--brand-accent) !important;
+}
+html.dark #redesignMobileDock {
+  background: rgba(11,15,19,.98) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+}
+html.dark #redesignMobileDock .dock-action {
+  color: var(--text-main) !important;
+}
+html.dark #redesignMobileDock .dock-action:hover,
+html.dark #redesignMobileDock .dock-action[aria-expanded="true"],
+html.dark #redesignMobileDock .dock-action.dock-active,
+html.dark #redesignMobileDock .dock-home-action {
+  background: var(--brand-secondary) !important;
+  color: var(--text-main) !important;
+}
+html.dark #redesignMobileMenu {
+  background: var(--bg-sidebar) !important;
+  color: var(--text-main) !important;
+}
+html.dark .gold-highlight,
+html.dark .premium-badge,
+html.dark .membership-badge,
+html.dark .highlight-tag,
+html.dark .dark-mode-accent {
+  color: var(--brand-accent) !important;
+  border-color: rgba(226,178,91,.42) !important;
+}
+
+
+/* Preserved initial A1 utility accents — intentionally outside the palette. */
+::-webkit-scrollbar-track {
+  background: rgba(148,163,184,.10);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30,58,138,.35);
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: rgba(148,163,184,.40);
+}
+[contenteditable="true"] {
+  outline-color: #F59E0B !important;
+}
+
+/* Preserve the initial A1 semantic colors: structure highlighting stays orange. */
+html:not(.dark) .struktur-highlight {
+  color: #9A3412 !important;
+  text-decoration-color: #EA580C !important;
+}
+html.dark .struktur-highlight {
+  color: #FDBA74 !important;
+  text-decoration-color: #FB923C !important;
+}
+
+
+/* =========================================================
+   SPEKTRUM A1 — THEME COMPONENT TOKENS
+   Edit these values here to update grammar headings, stats,
+   and shortcut surfaces in both light and dark themes.
+   ========================================================= */
+
+:root {
+  /* Grammar heading hierarchy: German is the main title; Arabic is the subtitle. */
+  --sp-rule-title-ar: #78988B;
+  --sp-rule-title-de: #163832;
+  --sp-rule-title-ar-size: .82rem;
+  --sp-rule-title-de-size: 1.12rem;
+
+  /* Warm champagne surface for progress/statistics cards. */
+  --sp-stats-surface: #F7F2E8;
+  --sp-stats-border: #E5D8BE;
+  --sp-stats-text: #3E493F;
+
+  /* Soft blue surface for shortcuts, balancing the forest-green palette. */
+  --sp-shortcut-surface: #EFF6FF;
+  --sp-shortcut-border: #C9DCF5;
+  --sp-shortcut-text: #1E3A5F;
+}
+
+html.dark {
+  --sp-rule-title-ar: #9FB5AA;
+  --sp-rule-title-de: #E2B25B;
+
+  --sp-stats-surface: #202833;
+  --sp-stats-border: #3A4655;
+  --sp-stats-text: #E2E8F0;
+
+  --sp-shortcut-surface: #17263A;
+  --sp-shortcut-border: #34506E;
+  --sp-shortcut-text: #DBEAFE;
+}
+
+/* Grammar rule title: smaller Arabic label + larger German heading. */
+#contentViewport .grammar-rule-card .grammar-rule-title-ar {
+  color: var(--sp-rule-title-ar) !important;
+  font-size: var(--sp-rule-title-ar-size) !important;
+  font-weight: 750 !important;
+  line-height: 1.55 !important;
+}
+
+#contentViewport .grammar-rule-card .grammar-rule-title-de {
+  color: var(--sp-rule-title-de) !important;
+  font-size: var(--sp-rule-title-de-size) !important;
+  font-weight: 850 !important;
+  line-height: 1.45 !important;
+  margin-top: 3px !important;
+}
+
+/* Progress/statistics cards use a warm neutral surface, not another green. */
+html:not(.dark) #contentViewport .stats-bar > .book-page,
+html.dark #contentViewport .stats-bar > .book-page {
+  background: var(--sp-stats-surface) !important;
+  background-color: var(--sp-stats-surface) !important;
+  border-color: var(--sp-stats-border) !important;
+  border-left-color: var(--sp-stats-border) !important;
+  color: var(--sp-stats-text) !important;
+}
+
+/* Shortcut cards use a restrained blue accent in both themes. */
+html:not(.dark) #contentViewport .shortcut-card,
+html:not(.dark) #contentViewport .rule-shortcut-card,
+html.dark #contentViewport .shortcut-card,
+html.dark #contentViewport .rule-shortcut-card {
+  background: var(--sp-shortcut-surface) !important;
+  background-color: var(--sp-shortcut-surface) !important;
+  border-color: var(--sp-shortcut-border) !important;
+  color: var(--sp-shortcut-text) !important;
+}
+
+/* Chapter statistics stay directly on the native navigation surface. */
+.redesign-chapter-group,
+.redesign-chapter-metrics,
+.redesign-chapter-metric,
+.redesign-chapter-metric i,
+.redesign-chapter-metric strong {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+.redesign-chapter-metric { padding: 0 !important; }
