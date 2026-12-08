@@ -2431,3 +2431,39 @@ html.dark #contentViewport .rule-shortcut-card {
   outline: 0 !important;
 }
 .redesign-chapter-metric { padding: 0 !important; }
+
+
+/* Chapter index badges — Midnight Slate / Forest theme integration. */
+#contentViewport .chapter-index-action,
+#contentViewport .chapter-count-badge {
+  background:var(--sp-primary)!important;
+  color:#fff!important;
+  border:1px solid var(--sp-primary)!important;
+}
+#contentViewport .chapter-index-action:hover { background:var(--sp-secondary)!important;border-color:var(--sp-secondary)!important; }
+html.dark #contentViewport .chapter-index-action,
+html.dark #contentViewport .chapter-count-badge {
+  background:var(--sp-primary)!important;
+  color:var(--text-main)!important;
+  border-color:var(--brand-accent)!important;
+}
+html.dark #contentViewport .chapter-index-action:hover { background:var(--brand-secondary)!important; }
+#contentViewport .chapter-metric { border:1px solid transparent!important; }
+html:not(.dark) #contentViewport .chapter-metric-grammar {
+  background:#EAF1F8!important;color:#1E3A5F!important;border-color:#C9DCF5!important;
+}
+html:not(.dark) #contentViewport .chapter-metric-structures {
+  background:#DAF1DE!important;color:#163832!important;border-color:#8EB69B!important;
+}
+html:not(.dark) #contentViewport .chapter-metric-dialogues {
+  background:#F7F2E8!important;color:#66502A!important;border-color:#E5D8BE!important;
+}
+html.dark #contentViewport .chapter-metric-grammar {
+  background:#1C2735!important;color:#DBEAFE!important;border-color:#4A607A!important;
+}
+html.dark #contentViewport .chapter-metric-structures {
+  background:#1D3B2D!important;color:#D1FAE5!important;border-color:#356B4A!important;
+}
+html.dark #contentViewport .chapter-metric-dialogues {
+  background:#302A20!important;color:#FDE7B0!important;border-color:#8B7040!important;
+}
