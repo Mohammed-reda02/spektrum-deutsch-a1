@@ -45,6 +45,7 @@
     const viewport = document.getElementById("contentViewport");
     if (!viewport) return;
     enhanceCards(viewport);
+    requestAnimationFrame(animateView);
     if ("MutationObserver" in window) {
       let queued = false;
       const observer = new MutationObserver(() => {
