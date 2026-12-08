@@ -4315,3 +4315,16 @@ html.dark #contentViewport .chapter-metric-dialogues {
   unicode-bidi: isolate !important;
   font-synthesis: none;
 }
+
+
+/* Explicit language-marked German fragments inside bilingual paragraphs. */
+#contentViewport .mixed-content [lang="de"],
+#printContent .mixed-content [lang="de"],
+#singleChapterPrintRoot .mixed-content [lang="de"],
+#contentViewport .ar-text [lang="de"],
+#printContent .ar-text [lang="de"],
+#singleChapterPrintRoot .ar-text [lang="de"] {
+  font-family: "ADLaM Display", cursive !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}
