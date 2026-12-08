@@ -25,12 +25,13 @@
   text-wrap:balance;
 }
 #contentViewport p { text-wrap:pretty; }
-#redesignSidebarNav .redesign-nav-btn,
-#redesignSidebarNav .redesign-index-link {
+#sidebarNav button,
+#sidebarNav a {
   position:relative;
   overflow:hidden;
 }
-#redesignSidebarNav .redesign-nav-btn::after {
+#sidebarNav button::after,
+#sidebarNav a::after {
   content:"";
   position:absolute;
   inset:0;
@@ -40,7 +41,8 @@
   pointer-events:none;
 }
 @media (hover:hover) and (pointer:fine) {
-  #redesignSidebarNav .redesign-nav-btn:hover::after { transform:translateX(120%); }
+  #sidebarNav button:hover::after,
+  #sidebarNav a:hover::after { transform:translateX(120%); }
   #contentViewport .sp-premium-hover {
     transition:transform .3s var(--sp-ease-premium),box-shadow .3s var(--sp-ease-premium);
   }
@@ -65,4 +67,24 @@
 }
 @media (max-width:767px) {
   #contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.exam-index-card) { transform:none!important; }
+}
+
+
+/* Visible touch feedback and card polish on phones/tablets. */
+#contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.redemittel-hero) {
+  box-shadow:0 5px 18px rgba(15,45,38,.055);
+}
+@media (hover:none), (pointer:coarse) {
+  #contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.redemittel-hero) {
+    -webkit-tap-highlight-color:transparent;
+    transition:box-shadow .18s ease,border-color .18s ease,filter .18s ease;
+  }
+  #contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.redemittel-hero):active {
+    box-shadow:0 8px 22px rgba(15,45,38,.12);
+    filter:brightness(.985);
+  }
+  #sidebarNav button:active,
+  #sidebarNav a:active {
+    filter:brightness(.96);
+  }
 }
