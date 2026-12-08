@@ -1,0 +1,68 @@
+/* Premium UI layer — additive, theme-aware, and intentionally non-destructive. */
+:root {
+  --sp-ease-premium: cubic-bezier(.2,.75,.25,1);
+  --sp-shadow-soft: 0 12px 34px rgba(15, 45, 38, .08);
+}
+#contentViewport { isolation:isolate; }
+#contentViewport :is(.book-page,.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.exam-index-card,.redemittel-hero) {
+  transform: translateZ(0);
+  backface-visibility:hidden;
+}
+#contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.exam-index-card,.redemittel-hero) {
+  transition: transform .28s var(--sp-ease-premium), box-shadow .28s var(--sp-ease-premium), border-color .22s ease;
+}
+#contentViewport :is(button,a,[role="button"]):focus-visible,
+#redesignSidebarNav button:focus-visible {
+  outline:3px solid color-mix(in srgb, #36a985 72%, transparent);
+  outline-offset:3px;
+}
+#contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.exam-index-card):hover {
+  box-shadow:var(--sp-shadow-soft);
+}
+#contentViewport .book-page h1,
+#contentViewport .book-page h2,
+#contentViewport .book-page h3 {
+  text-wrap:balance;
+}
+#contentViewport p { text-wrap:pretty; }
+#redesignSidebarNav .redesign-nav-btn,
+#redesignSidebarNav .redesign-index-link {
+  position:relative;
+  overflow:hidden;
+}
+#redesignSidebarNav .redesign-nav-btn::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(110deg,transparent,rgba(255,255,255,.09),transparent);
+  transform:translateX(-120%);
+  transition:transform .55s var(--sp-ease-premium);
+  pointer-events:none;
+}
+@media (hover:hover) and (pointer:fine) {
+  #redesignSidebarNav .redesign-nav-btn:hover::after { transform:translateX(120%); }
+  #contentViewport .sp-premium-hover {
+    transition:transform .3s var(--sp-ease-premium),box-shadow .3s var(--sp-ease-premium);
+  }
+  #contentViewport .sp-premium-hover:hover { transform:translateY(-3px); }
+  #contentViewport button:not(:disabled):active { transform:scale(.985); }
+}
+.sp-premium-enter { animation:sp-premium-enter .52s var(--sp-ease-premium) both; }
+.sp-reveal {
+  opacity:0;
+  transform:translate3d(0,16px,0);
+  transition:opacity .48s ease,transform .55s var(--sp-ease-premium);
+  transition-delay:var(--sp-reveal-delay,0ms);
+}
+.sp-reveal.is-visible { opacity:1; transform:translate3d(0,0,0); }
+@keyframes sp-premium-enter {
+  from { opacity:0; transform:translate3d(0,12px,0); }
+  to { opacity:1; transform:translate3d(0,0,0); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .sp-premium-enter,.sp-reveal { animation:none!important; transition:none!important; opacity:1!important; transform:none!important; }
+  #contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.exam-index-card,.redemittel-hero) { transition:none!important; }
+}
+@media (max-width:767px) {
+  #contentViewport :is(.grammar-explanation-card,.satzbau-card,.shortcut-card,.rule-shortcut-card,.exam-index-card) { transform:none!important; }
+}
