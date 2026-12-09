@@ -443,3 +443,11 @@ html.sp-theme-changing * {
     padding: 5pt !important;
   }
 }
+
+
+/* Use the already-loaded ADLaM Display font for all Markdown-bold emphasis. */
+#contentViewport .sp-markdown-bold {
+  font-family: "ADLaM Display", "Cairo", sans-serif !important;
+  font-weight: 700 !important;
+  font-synthesis: weight;
+}
