@@ -6527,15 +6527,15 @@
         "shortcut": "مع werden في المضارع: du wirst و er wird؛ وفي الماضي دائماً مع sein: ist geworden.",
         "examples": [
           {
-            "de": "Am 12. Januar werde ich wieder ein Jahr älter.",
+            "de": "Am 12. Januar **werde** ich wieder ein Jahr älter.",
             "ar": "في الثاني عشر من يناير سأكبر عاماً إضافياً."
           },
           {
-            "de": "Klaus wird heute 35 und gestern ist er 35 geworden.",
+            "de": "Klaus **wird** heute 35 und gestern **ist** er 35 **geworden**.",
             "ar": "كلاوس يتم اليوم 35 عاماً، وبالأمس أتم 35 عاماً."
           },
           {
-            "de": "Er ist Arzt geworden.",
+            "de": "Er **ist** Arzt **geworden**.",
             "ar": "لقد أصبح طبيباً."
           }
         ]
@@ -6635,15 +6635,15 @@
         "shortcut": "في ماضي الأفعال الناقصة: احذف الـ Umlaut فوراً (konnte, musste, durfte)، وتذكّر أن ich و er/sie/es تأخذان نفس الصيغة (-te)، والمصدر في آخر الجملة.",
         "examples": [
           {
-            "de": "Es tut mir leid, aber ich musste an diesem Abend arbeiten.",
+            "de": "Es tut mir leid, aber ich **musste** an diesem Abend **arbeiten**.",
             "ar": "يؤسفني ذلك، لكني كان يجب أن أعمل في ذلك المساء."
           },
           {
-            "de": "Früher konnte ich nicht so gut Deutsch sprechen.",
+            "de": "Früher **konnte** ich nicht so gut Deutsch **sprechen**.",
             "ar": "في السابق لم أكن أستطيع التحدث بالألمانية بهذا الشكل الجيد."
           },
           {
-            "de": "Wir wollten am Wochenende das Museum besuchen, aber wir durften nicht hinein.",
+            "de": "Wir **wollten** am Wochenende das Museum **besuchen**, aber wir **durften** nicht **hinein**.",
             "ar": "أردنا زيارة المتحف في عطلة نهاية الأسبوع، لكن لم يُسمح لنا بالدخول."
           }
         ]
@@ -6736,15 +6736,15 @@
         "shortcut": "einladen -> lädst/lädt ein (hat eingeladen)؛ teilnehmen -> nimmst/nimmt teil (hat teilgenommen).",
         "examples": [
           {
-            "de": "Ich lade dich zu meiner Party ein und habe dich eingeladen.",
+            "de": "Ich **lade** dich zu meiner Party **ein** und **habe** dich **eingeladen**.",
             "ar": "أنا أدعوك إلى حفلتي ولقد وجهتُ لك الدعوة."
           },
           {
-            "de": "Es nehmen 100 000 Menschen teil und rund 5 000 Menschen haben teilgenommen.",
+            "de": "Es **nehmen** 100 000 Menschen **teil** und rund 5 000 Menschen **haben** **teilgenommen**.",
             "ar": "يشارك 100,000 إنسان وشارك نحو 5000 إنسان."
           },
           {
-            "de": "Die Hersteller laden zum Essen ein.",
+            "de": "Die Hersteller **laden** zum Essen **ein**.",
             "ar": "الشركات المنتجة تدعو لتناول الطعام."
           }
         ]
@@ -6818,15 +6818,15 @@
         "shortcut": "مفتوح = geöffnet sein، مغلق = geschlossen sein؛ gegen يأخذ Akkusativ دائماً، و zu يأخذ Dativ دائماً (zu + dem = zum).",
         "examples": [
           {
-            "de": "Wann ist das Museum geöffnet? – Montags ist das Museum geschlossen.",
+            "de": "Wann **ist** das Museum **geöffnet**? – Montags **ist** das Museum **geschlossen**.",
             "ar": "متى يكون المتحف مفتوحاً؟ – أيام الاثنين يكون المتحف مغلقاً."
           },
           {
-            "de": "Die Piloten der Lufthansa sind gegen die Veränderungen.",
+            "de": "Die Piloten der Lufthansa **sind gegen** die Veränderungen.",
             "ar": "طيارو لوفتهانزا ضد التغييرات."
           },
           {
-            "de": "Herzlichen Glückwunsch zum Geburtstag! Ich gratuliere dir zum Geburtstag.",
+            "de": "Herzlichen Glückwunsch **zum Geburtstag**! Ich **gratuliere** dir **zum Geburtstag**.",
             "ar": "أطيب التهاني بمناسبة عيد الميلاد! أهنئك بعيد ميلادك."
           }
         ]
