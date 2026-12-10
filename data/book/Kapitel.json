@@ -5545,15 +5545,15 @@
         "shortcut": "sollen = توجيه أو نصيحة من الغير (ich/er soll + مصدر في النهاية)؛ وunternehmen غير منفصل ويصبح unternimmst / unternimmt مع du وer/sie/es.",
         "examples": [
           {
-            "de": "Der Arzt sagt, Ralf soll viel schlafen.",
+            "de": "Der Arzt sagt, Ralf **soll** viel **schlafen**.",
             "ar": "يقول الطبيب إن رالف يجب أن ينام كثيراً."
           },
           {
-            "de": "Martin unternimmt etwas mit der Familie und hat etwas mit der Familie unternommen.",
+            "de": "Martin **unternimmt** etwas mit der Familie und **hat** etwas mit der Familie **unternommen**.",
             "ar": "مارتن يقوم بنشاط مع العائلة وقد قام بنشاط مع العائلة."
           },
           {
-            "de": "Ich soll heute nicht so viel im Internet surfen.",
+            "de": "Ich **soll** heute **nicht** so viel im Internet **surfen**.",
             "ar": "يُطلب مني اليوم ألا أتصفح الإنترنت كثيراً."
           }
         ]
@@ -5634,15 +5634,15 @@
         "shortcut": "مع Sie: فعل + Sie؛ مع ihr: صيغة ihr بلا ihr؛ مع du: صيغة du بلا st وبلا du مع الحفاظ على تغير الجذر (Iss / Nimm / Fahr / Sei).",
         "examples": [
           {
-            "de": "Bleiben Sie zwei Tage zu Hause und essen Sie mehr Obst!",
+            "de": "**Bleiben Sie** zwei Tage zu Hause und **essen Sie** mehr Obst!",
             "ar": "ابقَ في المنزل لمدة يومين وتناول فاكهة أكثر!"
           },
           {
-            "de": "Steh früh auf, iss ein gesundes Frühstück und vergiss dein Handy nicht!",
+            "de": "**Steh** früh **auf**, **iss** ein gesundes Frühstück und **vergiss** dein Handy nicht!",
             "ar": "استيقظ مبكراً، وتناول فطوراً صحياً، ولا تنسَ هاتفك!"
           },
           {
-            "de": "Ruf mich an und mach bitte die Tür zu!",
+            "de": "**Ruf** mich **an** und **mach** bitte die Tür **zu**!",
             "ar": "اتصل بي وأغلق الباب من فضلك!"
           }
         ]
@@ -5704,11 +5704,11 @@
         "shortcut": "oder = أو (بديل)؛ aber = لكن (تضاد)؛ وفي كليهما تبقى الجملة التالية بترتيبها الأساسي (فاعل ثم فعل في Pos. 2).",
         "examples": [
           {
-            "de": "Die Deutschen sitzen auf der Couch oder sie surfen im Internet.",
+            "de": "Die Deutschen sitzen auf der Couch **oder** sie surfen im Internet.",
             "ar": "يجلس الألمان على الأريكة أو يتصفحون الإنترنت."
           },
           {
-            "de": "Früher haben die Menschen im Garten gearbeitet, aber heute sitzen sie nur noch auf der Couch.",
+            "de": "Früher haben die Menschen im Garten gearbeitet, **aber** heute sitzen sie nur noch auf der Couch.",
             "ar": "في السابق كان الناس يعملون في الحديقة، ولكن اليوم يجلسون فقط على الأريكة."
           }
         ]
@@ -5776,15 +5776,15 @@
         "shortcut": "bei + dem = beim (عند الطبيب / أثناء الجري) + Dativ؛ mit + Dativ؛ durch + Akkusativ (den Park).",
         "examples": [
           {
-            "de": "Ich war beim Arzt und habe beim Laufen starke Schmerzen.",
+            "de": "Ich war **beim Arzt** und habe **beim Laufen** starke Schmerzen.",
             "ar": "كنتُ عند الطبيب وأشعر بآلام شديدة أثناء الجري."
           },
           {
-            "de": "Wir unternehmen etwas mit der Familie.",
+            "de": "Wir unternehmen etwas **mit der Familie**.",
             "ar": "نقوم بنشاط ما مع العائلة."
           },
           {
-            "de": "Juan läuft jeden Morgen durch den Park.",
+            "de": "Juan läuft jeden Morgen **durch den Park**.",
             "ar": "يركض خوان كل صباح عبر الحديقة."
           }
         ]
