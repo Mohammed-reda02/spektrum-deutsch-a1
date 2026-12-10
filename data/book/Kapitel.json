@@ -3889,15 +3889,15 @@
         "shortcut": "في الـ Dativ: المذكر والمحايد يأخذان dem (أو einem)؛ المؤنث يأخذ der (أو einer)؛ والجمع يأخذ den + n على الاسم.",
         "examples": [
           {
-            "de": "Wir fahren mit dem Zug und mit der Bahn.",
+            "de": "Wir fahren **mit dem Zug** und **mit der Bahn**.",
             "ar": "نحن نسافر بالقطار وبالترام/مترو الضواحي."
           },
           {
-            "de": "Ich fahre mit einem Auto und Peter hilft den Kindern.",
+            "de": "Ich fahre **mit einem Auto** und Peter hilft **den Kindern**.",
             "ar": "أنا أسافر بسيارة وبيتر يساعد الأطفال."
           },
           {
-            "de": "Die Menschen stehen mit ihren Autos im Stau.",
+            "de": "Die Menschen stehen **mit ihren Autos** im Stau.",
             "ar": "يقف الناس بسياراتهم في الازدحام المروري."
           }
         ]
@@ -3999,15 +3999,15 @@
         "shortcut": "ضمائر Dativ الملكية: المذكر والمحايد ينتهيان بـ -em (مثل dem)، المؤنث ينتهي بـ -er (مثل der)، والجمع ينتهي بـ -en + n على الاسم.",
         "examples": [
           {
-            "de": "Ich helfe meinem Bruder und danke dir für die Hilfe.",
+            "de": "Ich helfe **meinem Bruder** und danke **dir** für die Hilfe.",
             "ar": "أنا أساعد أخي وأشكرك على المساعدة."
           },
           {
-            "de": "Fahrt ihr mit euren Fahrrädern? – Ja, Susi fährt mit ihrem Motorrad.",
+            "de": "Fahrt ihr **mit euren Fahrrädern**? – Ja, Susi fährt **mit ihrem Motorrad**.",
             "ar": "هل تسافرون بدراجاتكم؟ – نعم، وزوزي تسافر بدراجتها النارية."
           },
           {
-            "de": "Das Auto gehört meinem Vater und das Buch gefällt mir.",
+            "de": "Das Auto gehört **meinem Vater** und das Buch gefällt **mir**.",
             "ar": "السيارة ملك لأبي والكتاب يعجبني."
           }
         ]
@@ -4093,15 +4093,15 @@
         "shortcut": "مواصلات = mit dem/der؛ مدن ودول بلا أداة = nach؛ أشخاص ومحطات = zum/zur؛ دول ذات أداة = in die؛ فصول وشهور ومكان القطار = im.",
         "examples": [
           {
-            "de": "Wir fahren mit dem Zug nach Österreich und im Sommer in die Schweiz.",
+            "de": "Wir fahren **mit dem Zug nach Österreich** und **im Sommer in die Schweiz**.",
             "ar": "نحن نسافر بالقطار إلى النمسا وفي الصيف إلى سويسرا."
           },
           {
-            "de": "Ich fahre zur Arbeit und danach zum Bahnhof.",
+            "de": "Ich fahre **zur Arbeit** und danach **zum Bahnhof**.",
             "ar": "أنا أسافر إلى العمل وبعد ذلك إلى محطة القطار."
           },
           {
-            "de": "Ich lese in der S-Bahn und im Januar schneit es.",
+            "de": "Ich lese **in der S-Bahn** und **im Januar** schneit es.",
             "ar": "أنا أقرأ في قطار الضواحي وفي يناير تتساقط الثلوج."
           }
         ]
@@ -4187,15 +4187,15 @@
         "shortcut": "مع wollen: ich will و er will بدون نهاية؛ والمصدر في آخر الجملة. ومع weiterfahren في الماضي: ist weitergefahren مع sein.",
         "examples": [
           {
-            "de": "Wohin willst du fahren? – Ich will nach Italien fahren.",
+            "de": "**Wohin willst** du **fahren**? – Ich **will** nach Italien **fahren**.",
             "ar": "إلى أين تريد أن تسافر؟ – أريد السفر إلى إيطاليا."
           },
           {
-            "de": "Der Bus fährt nicht weiter, alle Fahrgäste müssen aussteigen.",
+            "de": "Der Bus **fährt** nicht **weiter**, alle Fahrgäste müssen **aussteigen**.",
             "ar": "الحافلة لن تواصل السير، ويجب على جميع الركاب النزول."
           },
           {
-            "de": "Wie lange wollt ihr in Bayern bleiben?",
+            "de": "Wie lange **wollt** ihr in Bayern **bleiben**?",
             "ar": "كم من الوقت تريدون البقاء في بافاريا؟"
           }
         ]
@@ -4275,15 +4275,15 @@
         "shortcut": "شهور وفصول السنة تأخذ im دائماً (im Sommer / im Januar)؛ وأفعال المطر والثلج تأخذ hat geregnet / hat geschneit في الماضي.",
         "examples": [
           {
-            "de": "Im Sommer scheint die Sonne und es ist warm.",
+            "de": "**Im Sommer** scheint die Sonne und es ist warm.",
             "ar": "في الصيف تشرق الشمس ويكون الجو دافئاً."
           },
           {
-            "de": "Im Januar ist es sehr kalt, es regnet viel und es schneit.",
+            "de": "**Im Januar** ist es sehr kalt, es regnet viel und es schneit.",
             "ar": "في يناير يكون الجو بارداً جداً، وتمطر كثيراً وتتساقط الثلوج."
           },
           {
-            "de": "Das Wetter war sehr schön und die Sonne hat geschienen.",
+            "de": "Das Wetter **war** sehr schön und die Sonne **hat geschienen**.",
             "ar": "كان الطقس جميلاً جداً والشمس أشرقت."
           }
         ]
