@@ -2762,7 +2762,7 @@
         "shortcut": "مع mögen: احفظ أن ich و er/sie/es يأخذان صيغة mag بدون نهاية؛ والطلب المهذب في المطعم دائماً: Ich hätte gern + Akkusativ.",
         "examples": [
           {
-            "de": "Ich **mag** **keinen** Spinat und ich trinke gern Saft.",
+            "de": "Ich **mag** keinen Spinat und ich trinke gern Saft.",
             "ar": "أنا لا أحب السبانخ وأشرب العصير بسرور."
           },
           {
@@ -3541,7 +3541,7 @@
         "shortcut": "في الحديث اليومي: تحدث عن كل الأفعال بـ Perfekt، لكن مع haben و sein استخدم فوراً: hatte و war.",
         "examples": [
           {
-            "de": "Ich **hatte** keinen Hunger, denn ich **hatte** schon in der Kantine **gegessen**.",
+            "de": "Ich **hatte** keinen Hunger, denn ich hatte schon in der Kantine gegessen.",
             "ar": "لم أكن جائعاً، لأنني كنت قد أكلت بالفعل في مقصف الكانتين."
           },
           {
@@ -4191,7 +4191,7 @@
             "ar": "إلى أين تريد أن تسافر؟ – أريد السفر إلى إيطاليا."
           },
           {
-            "de": "Der Bus **fährt** nicht **weiter**, alle Fahrgäste müssen **aussteigen**.",
+            "de": "Der Bus **fährt** nicht **weiter**, alle Fahrgäste müssen aussteigen.",
             "ar": "الحافلة لن تواصل السير، ويجب على جميع الركاب النزول."
           },
           {
@@ -4800,7 +4800,7 @@
             "ar": "بدون واقي شمس لا أسافر في الإجازة."
           },
           {
-            "de": "Ich habe eine Jacke **mitgenommen**, **weil** es kalt war.",
+            "de": "Ich habe eine Jacke mitgenommen, weil es kalt war.",
             "ar": "لقد أخذت معي سترة، لأن الجو كان بارداً."
           }
         ]
@@ -5553,7 +5553,7 @@
             "ar": "مارتن يقوم بنشاط مع العائلة وقد قام بنشاط مع العائلة."
           },
           {
-            "de": "Ich **soll** heute **nicht** so viel im Internet **surfen**.",
+            "de": "Ich **soll** heute nicht so viel im Internet **surfen**.",
             "ar": "يُطلب مني اليوم ألا أتصفح الإنترنت كثيراً."
           }
         ]
