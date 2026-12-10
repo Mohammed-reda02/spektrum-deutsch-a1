@@ -4812,3 +4812,38 @@ html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-f
   background:#48292B !important;
   border-color:#B96767 !important;
 }
+
+
+/* Grammar emphasis colors matched to the A1 theme. */
+#contentViewport .grammatikregel-box .grammar-de-example,
+#printContent .grammatikregel-box .grammar-de-example,
+#singleChapterPrintRoot .grammatikregel-box .grammar-de-example,
+#contentViewport .grammar-rule-card .de-text strong,
+#contentViewport .grammar-rule-card .de-text mark,
+#printContent .grammar-rule-card .de-text strong,
+#printContent .grammar-rule-card .de-text mark,
+#singleChapterPrintRoot .grammar-rule-card .de-text strong,
+#singleChapterPrintRoot .grammar-rule-card .de-text mark {
+  color:#235347 !important;
+  background:#DAF1DE !important;
+  border:1px solid #8EB69B !important;
+  border-radius:.38em;
+  padding:.04em .22em;
+  font-weight:800 !important;
+  text-decoration:none !important;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammatikregel-box .grammar-de-example,
+html:is(.dark,[data-theme="dark"]) #printContent .grammatikregel-box .grammar-de-example,
+html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammatikregel-box .grammar-de-example,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .de-text strong,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .de-text mark,
+html:is(.dark,[data-theme="dark"]) #printContent .grammar-rule-card .de-text strong,
+html:is(.dark,[data-theme="dark"]) #printContent .grammar-rule-card .de-text mark,
+html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .de-text strong,
+html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .de-text mark {
+  color:#BFE8CB !important;
+  background:#19362D !important;
+  border-color:#4C806A !important;
+}
