@@ -847,19 +847,19 @@
         "shortcut": "احفظ الاسم دائماً مع أداته (der/die/das)، وتذكّر أن أداة التنكير ein وأداة النفي kein تأخذان -e في المؤنث المفرد (eine / keine) وفي الجمع للنفي (keine).",
         "examples": [
           {
-            "de": "Der Drucker, der Stuhl und der Tisch sind im Büro.",
+            "de": "**Der Drucker**, **der Stuhl** und **der Tisch** sind im Büro.",
             "ar": "الطابعة والكرسي والطاولة موجودون في المكتب."
           },
           {
-            "de": "Das ist eine Tasche und das ist ein Auto.",
+            "de": "Das ist **eine** Tasche und das ist **ein** Auto.",
             "ar": "هذه حقيبة وهذه سيارة."
           },
           {
-            "de": "Peter hat keine Kinder.",
+            "de": "Peter hat **keine** Kinder.",
             "ar": "بيتر ليس لديه أطفال."
           },
           {
-            "de": "Ich habe keinen Beruf.",
+            "de": "Ich habe **keinen** Beruf.",
             "ar": "ليس لديّ مهنة."
           }
         ]
@@ -978,19 +978,19 @@
         "shortcut": "مفرد مذكر أو محايد = بدون e (mein Stift / mein Auto)؛ مفرد مؤنث أو جمع = مع e (meine Tasche / meine Bücher)، ومع euer تصبح eure.",
         "examples": [
           {
-            "de": "Mein Bruder ist Lehrer.",
+            "de": "**Mein** Bruder ist Lehrer.",
             "ar": "أخي معلم."
           },
           {
-            "de": "Seine Schwester wohnt in Berlin.",
+            "de": "**Seine** Schwester wohnt in Berlin.",
             "ar": "أخته تسكن في برلين."
           },
           {
-            "de": "Eure Lehrerin ist nett.",
+            "de": "**Eure** Lehrerin ist nett.",
             "ar": "معلمتكم لطيفة."
           },
           {
-            "de": "Sein Studium ist auf Deutsch.",
+            "de": "**Sein** Studium ist auf Deutsch.",
             "ar": "دراسته باللغة الألمانية."
           }
         ]
@@ -1059,19 +1059,19 @@
         "shortcut": "كل جمع في nominativ يبدأ بـ die، وتعلّم كل اسم جديد مع أداة المفرد وشكل الجمع معاً.",
         "examples": [
           {
-            "de": "Die Lampen und die Zeitungen liegen auf dem Tisch.",
+            "de": "**Die Lampen** und **die Zeitungen** liegen auf dem Tisch.",
             "ar": "المصابيح والصحف موضوعة على الطاولة."
           },
           {
-            "de": "Der Künstler malt Bilder.",
+            "de": "Der Künstler malt **Bilder**.",
             "ar": "الفنان يرسم لوحات."
           },
           {
-            "de": "Er liest viele Bücher auf Englisch.",
+            "de": "Er liest viele **Bücher** auf Englisch.",
             "ar": "هو يقرأ كتباً كثيرة باللغة الإنجليزية."
           },
           {
-            "de": "Manager haben viele Besprechungen.",
+            "de": "**Manager** haben viele **Besprechungen**.",
             "ar": "المديرون لديهم اجتماعات كثيرة."
           }
         ]
@@ -1174,19 +1174,19 @@
         "shortcut": "مع arbeiten و unterrichten أضف e قبل st/t مع du/er/ihr لسهولة النطق؛ ومع entwickeln قل ich entwickle و wir entwickeln؛ ومع haben احفظ hast / hat / habt.",
         "examples": [
           {
-            "de": "Ben arbeitet als Kommissar bei der Polizei.",
+            "de": "Ben **arbeitet** als Kommissar bei der Polizei.",
             "ar": "بن يعمل مفوضاً في الشرطة."
           },
           {
-            "de": "Frau Keller unterrichtet Kinder.",
+            "de": "Frau Keller **unterrichtet** Kinder.",
             "ar": "السيدة كيلر تُدرّس الأطفال."
           },
           {
-            "de": "Paul entwickelt Computerspiele.",
+            "de": "Paul **entwickelt** Computerspiele.",
             "ar": "باول يطوّر ألعاب كمبيوتر."
           },
           {
-            "de": "Die Schweiz hat 8,4 Millionen Einwohner.",
+            "de": "Die Schweiz **hat** 8,4 Millionen Einwohner.",
             "ar": "سويسرا لديها 8.4 مليون نسمة."
           }
         ]
@@ -1250,19 +1250,19 @@
         "shortcut": "اللغة = auf Deutsch؛ الوظيفة = als Manager؛ الملكية مع الأسماء = von Gabi.",
         "examples": [
           {
-            "de": "Die Vorwahl für Deutschland ist 0049.",
+            "de": "Die Vorwahl **für** Deutschland ist 0049.",
             "ar": "رمز الاتصال الدولي لألمانيا هو 0049."
           },
           {
-            "de": "Das ist die Tasche von Gabi.",
+            "de": "Das ist die Tasche **von** Gabi.",
             "ar": "هذه حقيبة غابي."
           },
           {
-            "de": "Peter arbeitet als Manager.",
+            "de": "Peter arbeitet **als** Manager.",
             "ar": "بيتر يعمل مديراً."
           },
           {
-            "de": "Sein Studium ist auf Deutsch.",
+            "de": "Sein Studium ist **auf** Deutsch.",
             "ar": "دراسته باللغة الألمانية."
           }
         ]
@@ -1325,15 +1325,15 @@
         "shortcut": "المقارنة المتساوية = so + الصفة + wie؛ وتدرّج مستوى اللغة = ein bisschen -> gut -> sehr gut -> perfekt.",
         "examples": [
           {
-            "de": "Ich bin beruflich oft in Polen.",
+            "de": "Ich bin beruflich **oft** in Polen.",
             "ar": "أنا أسافر كثيراً إلى بولندا بدافع العمل."
           },
           {
-            "de": "Ich spreche ein bisschen/gut/sehr gut/perfekt Deutsch.",
+            "de": "Ich spreche **ein bisschen/gut/sehr gut/perfekt** Deutsch.",
             "ar": "أنا أتحدث الألمانية قليلاً / جيداً / جيداً جداً / بشكل ممتاز."
           },
           {
-            "de": "Die Schweiz ist so groß wie die Niederlande.",
+            "de": "Die Schweiz ist **so groß wie** die Niederlande.",
             "ar": "سويسرا كبيرة مثل هولندا."
           }
         ]
