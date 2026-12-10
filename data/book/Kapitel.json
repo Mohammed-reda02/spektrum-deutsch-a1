@@ -4436,15 +4436,15 @@
         "shortcut": "dieser وwelcher يشبهان أداة التعريف (der/die/das/die)، وفي Akkusativ المذكر يصبح diesen / welchen.",
         "examples": [
           {
-            "de": "Ich finde diesen schwarzen Anzug sehr schick.",
+            "de": "Ich finde **diesen** schwarzen Anzug sehr schick.",
             "ar": "أجد هذه البدلة السوداء أنيقة جداً."
           },
           {
-            "de": "Ich hätte gern diesen bunten Schal und probiere dieses Hemd an.",
+            "de": "Ich hätte gern **diesen** bunten Schal und probiere **dieses** Hemd an.",
             "ar": "أودّ الحصول على هذا الوشاح الملون وأجرب هذا القميص."
           },
           {
-            "de": "Welche Farbe magst du? – Ich mag blau und grün.",
+            "de": "**Welche** Farbe magst du? – Ich mag blau und grün.",
             "ar": "أي لون تحب؟ – أحب الأزرق والأخضر."
           }
         ]
@@ -4544,15 +4544,15 @@
         "shortcut": "في Akkusativ للمذكر: الصفة تأخذ -en دائماً (den schwarzen / einen schwarzen / meinen schwarzen / guten Wein)، والصفة بعد sein/werden/bleiben تبقى دون نهاية (Mein T-Shirt ist rot).",
         "examples": [
           {
-            "de": "Deine grünen Schuhe sehen toll aus!",
+            "de": "Deine **grünen** Schuhe sehen toll aus!",
             "ar": "حذاؤك الأخضر يبدو رائعاً!"
           },
           {
-            "de": "Sie mag gelbe Pullover und er kombiniert verschiedene Farben.",
+            "de": "Sie mag **gelbe** Pullover und er kombiniert verschiedene Farben.",
             "ar": "هي تحب الكنزات الصفراء وهو ينسق ألواناً مختلفة."
           },
           {
-            "de": "Ich trage ein weißes Hemd und sie trägt eine graue Hose.",
+            "de": "Ich trage ein **weißes** Hemd und sie trägt eine **graue** Hose.",
             "ar": "أنا أرتدي قميصاً أبيض وهي ترتدي بنطالاً رمادياً."
           }
         ]
@@ -4621,15 +4621,15 @@
         "shortcut": "teuer -> teurer؛ alt/groß/warm تأخذ Umlaut؛ والشواذ الثلاثة: gut -> besser، gern -> lieber، viel -> mehr.",
         "examples": [
           {
-            "de": "Haben Sie die Bluse auch in einer Nummer größer/kleiner?",
+            "de": "Haben Sie die Bluse auch in einer Nummer **größer/kleiner**?",
             "ar": "هل البلوزة متوفرة لديكم أيضاً بمقاس أكبر / أصغر؟"
           },
           {
-            "de": "Ich kaufe lieber im Geschäft, aber online ist es oft billiger.",
+            "de": "Ich kaufe **lieber** im Geschäft, aber online ist es oft **billiger**.",
             "ar": "أفضل الشراء في المتجر، ولكن عبر الإنترنت يكون الأمر غالباً أرخص."
           },
           {
-            "de": "Dieses Kleid ist schöner und das andere ist teurer.",
+            "de": "Dieses Kleid ist **schöner** und das andere ist **teurer**.",
             "ar": "هذا الفستان أجمل والآخر أغلى."
           }
         ]
@@ -4722,15 +4722,15 @@
         "shortcut": "مع müssen: المفرد بدون Umlaut (ich muss, du musst, er muss)، والجمع بـ ü (wir müssen, ihr müsst, sie müssen)؛ ومع tragen/fahren/waschen: الـ ä تظهر مع du و er/sie/es فقط.",
         "examples": [
           {
-            "de": "Wir müssen morgen Vormittag in die Stadt gehen.",
+            "de": "Wir **müssen** morgen Vormittag in die Stadt **gehen**.",
             "ar": "يجب أن نذهب غداً قبل الظهر إلى المدينة."
           },
           {
-            "de": "Du trägst eine blaue Hose und sie trägt einen Rucksack.",
+            "de": "Du **trägst** eine blaue Hose und sie **trägt** einen Rucksack.",
             "ar": "أنت ترتدي بنطالاً أزرق وهي ترتدي حقيبة ظهر."
           },
           {
-            "de": "Du wäschst deine Hände und er schläft acht Stunden.",
+            "de": "Du **wäschst** deine Hände und er **schläft** acht Stunden.",
             "ar": "أنت تغسل يديك وهو ينام ثماني ساعات."
           }
         ]
@@ -4792,15 +4792,15 @@
         "shortcut": "denn تحافظ على ترتيب الفاعل ثم الفعل في الجملة التالية؛ وohne تأتي مع Akkusativ (غالباً بدون أداة مثل ohne Sonnencreme).",
         "examples": [
           {
-            "de": "Ich nehme immer Medikamente mit, denn ich habe oft Kopfschmerzen.",
+            "de": "Ich nehme immer Medikamente mit, **denn** ich habe oft Kopfschmerzen.",
             "ar": "آخذ دائماً أدوية معي، لأنني غالباً ما أشعر بالصداع."
           },
           {
-            "de": "Ohne Sonnencreme fahre ich nicht in den Urlaub.",
+            "de": "**Ohne** Sonnencreme fahre ich **nicht** in den Urlaub.",
             "ar": "بدون واقي شمس لا أسافر في الإجازة."
           },
           {
-            "de": "Ich habe eine Jacke mitgenommen, weil es kalt war.",
+            "de": "Ich habe eine Jacke **mitgenommen**, **weil** es kalt war.",
             "ar": "لقد أخذت معي سترة، لأن الجو كان بارداً."
           }
         ]
