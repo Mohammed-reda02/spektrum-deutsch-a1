@@ -2187,15 +2187,15 @@
         "shortcut": "halb acht = 07:30 (نصف الطريق نحو الثامنة)؛ um = وقت محدد؛ gegen = تقريباً؛ von ... bis ... = من ... إلى ....",
         "examples": [
           {
-            "de": "Wie spät ist es? – Es ist Viertel vor zehn.",
+            "de": "Wie spät ist es? – Es ist **Viertel vor zehn**.",
             "ar": "كم الساعة؟ – الساعة العاشرة إلا ربعاً."
           },
           {
-            "de": "Ich arbeite von 9.00 bis 17.30 Uhr.",
+            "de": "Ich arbeite **von 9.00 bis 17.30 Uhr**.",
             "ar": "أعمل من الساعة 9:00 إلى الساعة 17:30."
           },
           {
-            "de": "Wir treffen uns gegen 15 Uhr und ich komme gegen halb acht.",
+            "de": "Wir treffen uns **gegen 15 Uhr** und ich komme **gegen halb acht**.",
             "ar": "نلتقي حوالي الساعة 15 وأنا آتي حوالي الساعة السابعة والنصف مساءً."
           }
         ]
@@ -2259,15 +2259,15 @@
         "shortcut": "am Montag = يوم الاثنين؛ montags / abends (بـ s) = تكرار معتاد؛ meistens > oft > manchmal من حيث التكرار.",
         "examples": [
           {
-            "de": "Hast du am Freitag Zeit? – Am Freitag kann ich leider nicht.",
+            "de": "Hast du **am Freitag** Zeit? – **Am Freitag** kann ich leider nicht.",
             "ar": "هل لديك وقت يوم الجمعة؟ – يوم الجمعة لا أستطيع للأسف."
           },
           {
-            "de": "Wir haben montags um 15.00 Uhr eine Besprechung und abends geht Jonas aus.",
+            "de": "Wir haben **montags** um 15.00 Uhr eine Besprechung und **abends** geht Jonas aus.",
             "ar": "لدينا أيام الاثنين في الساعة 15:00 اجتماع، ومساءً يخرج يوناس."
           },
           {
-            "de": "Manchmal schreibt Martina Berichte. Sie telefoniert oft mit Kollegen. Sie fährt meistens mit dem Motorroller ins Büro.",
+            "de": "**Manchmal** schreibt Martina Berichte. Sie telefoniert **oft** mit Kollegen. Sie fährt **meistens** mit dem Motorroller ins Büro.",
             "ar": "أحياناً تكتب مارتينا تقارير. هي تتحدث هاتفياً كثيراً مع الزملاء. وهي تقود في الغالب السكوتر إلى المكتب."
           }
         ]
@@ -2329,15 +2329,15 @@
         "shortcut": "الفعل المنفصل في المضارع: الفعل في Pos. 2 والبادئة في النهاية (aufstehen -> stehe ... auf)؛ وبعد können/möchte يبقى متصلاً في النهاية.",
         "examples": [
           {
-            "de": "Martina ruft manchmal Kollegen an und kauft dort ein.",
+            "de": "Martina **ruft** manchmal Kollegen **an** und **kauft** dort **ein**.",
             "ar": "تتصل مارتينا أحياناً بالزملاء وتتسوق هناك."
           },
           {
-            "de": "Ich möchte heute fernsehen und wir müssen um 8 Uhr aufstehen.",
+            "de": "Ich möchte heute **fernsehen** und wir müssen um 8 Uhr **aufstehen**.",
             "ar": "أريد اليوم أن أشاهد التلفاز ويجب أن نستيقظ في الساعة 8."
           },
           {
-            "de": "Ich verstehe dich und der Lehrer erklärt die Aufgabe.",
+            "de": "Ich **verstehe** dich und der Lehrer **erklärt** die Aufgabe.",
             "ar": "أنا أفهمك والمعلم يشرح المهمة."
           }
         ]
@@ -2437,15 +2437,15 @@
         "shortcut": "مع können: ich kann / er kann (بدون نهاية في المفرد)؛ والفعل الأساسي يأتي في المصدر بنهاية الجملة.",
         "examples": [
           {
-            "de": "Vielleicht können wir am Mittwoch ins Museum gehen.",
+            "de": "Vielleicht **können** wir am Mittwoch ins Museum **gehen**.",
             "ar": "ربما يمكننا أن نذهب يوم الأربعاء إلى المتحف."
           },
           {
-            "de": "Andreas kann heute nicht ins Museum gehen.",
+            "de": "Andreas **kann** heute nicht ins Museum **gehen**.",
             "ar": "لا يستطيع أندرياس الذهاب اليوم إلى المتحف."
           },
           {
-            "de": "Ein Mensch schläft etwa 24 Jahre und 4 Monate.",
+            "de": "Ein Mensch **schläft** etwa 24 Jahre und 4 Monate.",
             "ar": "ينام الإنسان نحو 24 عاماً و4 أشهر."
           }
         ]
@@ -2519,15 +2519,15 @@
         "shortcut": "zu + dem = zum؛ für = لأجل/لمدة؛ durch = عبر/بسبب؛ ohne = بدون؛ entlang = على طول.",
         "examples": [
           {
-            "de": "Peter lernt für die Prüfung.",
+            "de": "Peter lernt **für** die Prüfung.",
             "ar": "بيتر يذاكر من أجل الامتحان."
           },
           {
-            "de": "Wir gehen durch den Park und spazieren den Fluss entlang.",
+            "de": "Wir gehen **durch** den Park und spazieren den Fluss **entlang**.",
             "ar": "نحن نمشي عبر الحديقة ونتنزه على طول النهر."
           },
           {
-            "de": "Er geht, ohne etwas zu sagen.",
+            "de": "Er geht, **ohne** etwas zu sagen.",
             "ar": "هو يذهب دون أن يقول شيئاً."
           }
         ]
@@ -2595,19 +2595,19 @@
         "shortcut": "بعد weil و dass و wenn يذهب الفعل المصرف إلى آخر الجملة الفرعية؛ وإذا جاء wenn أولاً فالفعل في الجملة الثانية يأتي مباشرة بعد الفاصلة.",
         "examples": [
           {
-            "de": "Ich lerne Deutsch, weil ich in Deutschland lebe.",
+            "de": "Ich lerne Deutsch, **weil** ich in Deutschland **lebe**.",
             "ar": "أتعلم الألمانية لأنني أعيش في ألمانيا."
           },
           {
-            "de": "Er sagt, dass er morgen keine Zeit hat.",
+            "de": "Er sagt, **dass** er morgen keine Zeit **hat**.",
             "ar": "هو يقول إنه لا يملك وقتاً غداً."
           },
           {
-            "de": "Wenn es nicht regnet, machen wir einen Ausflug.",
+            "de": "**Wenn** es nicht **regnet**, machen wir einen Ausflug.",
             "ar": "إذا لم تمطر، نقوم برحلة."
           },
           {
-            "de": "Wenn ich müde bin, trinke ich Kaffee.",
+            "de": "**Wenn** ich müde **bin**, trinke ich Kaffee.",
             "ar": "عندما أكون متعباً، أشرب قهوة."
           }
         ]
