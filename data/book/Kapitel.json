@@ -4957,15 +4957,15 @@
         "shortcut": "مع التاريخ بعد am: من 1 إلى 19 ينتهي بـ -ten (am 5. = am fünften)؛ ومن 20 فما فوق ينتهي بـ -sten (am 20. = am zwanzigsten).",
         "examples": [
           {
-            "de": "Ich erwarte den Monteur am fünften April.",
+            "de": "Ich erwarte den Monteur **am fünften April**.",
             "ar": "أنا أنتظر الفني في الخامس من أبريل."
           },
           {
-            "de": "Der Monteur kann erst am elften Mai vorbeikommen.",
+            "de": "Der Monteur kann erst **am elften Mai** vorbeikommen.",
             "ar": "لا يمكن للفني أن يمر إلا في الحادي عشر من مايو."
           },
           {
-            "de": "Geht es vielleicht auch am zwölften Mai?",
+            "de": "Geht es vielleicht auch **am zwölften Mai**?",
             "ar": "هل يناسب الأمر ربما أيضاً في الثاني عشر من مايو؟"
           }
         ]
@@ -5069,15 +5069,15 @@
         "shortcut": "في اتصالات المكتب: mich (حوّلني/أبلغني)، ihn (هو كمفعول به)، uns (نحن كمفعول)، Sie (لحضرتك).",
         "examples": [
           {
-            "de": "Können Sie mich bitte mit Frau Müller verbinden?",
+            "de": "Können Sie **mich** bitte mit Frau Müller verbinden?",
             "ar": "هل يمكنك من فضلك توصيلي بالسيدة مولر؟"
           },
           {
-            "de": "Bitte informieren Sie mich über die Preise.",
+            "de": "Bitte informieren Sie **mich** über die Preise.",
             "ar": "رجاءً أبلغني بالأسعار."
           },
           {
-            "de": "Bitte rufen Sie mich morgen an.",
+            "de": "Bitte rufen Sie **mich** morgen an.",
             "ar": "رجاءً اتصل بي غداً."
           }
         ]
@@ -5164,19 +5164,19 @@
         "shortcut": "الساعات = um؛ الأيام والتواريخ = am؛ الشهور والفصول = im؛ قبل وبعد = vor/nach + dem؛ بين تاريخين = zwischen dem ... und ...؛ والمدة = von ... bis / seit.",
         "examples": [
           {
-            "de": "Der Kurs ist am Montag und im Moment habe ich keine Zeit.",
+            "de": "Der Kurs ist **am Montag** und **im Moment** habe ich keine Zeit.",
             "ar": "الدورة يوم الاثنين، وفي هذه اللحظة ليس لديّ وقت."
           },
           {
-            "de": "Die Besprechung ist vor/nach dem Mittagessen.",
+            "de": "Die Besprechung ist **vor/nach dem Mittagessen**.",
             "ar": "الاجتماع يكون قبل/بعد وجبة الغداء."
           },
           {
-            "de": "Der neue Drucker kommt zwischen dem 3. und 5. Mai.",
+            "de": "Der neue Drucker kommt **zwischen dem 3. und 5. Mai**.",
             "ar": "ستصل الطابعة الجديدة بين 3 و5 مايو."
           },
           {
-            "de": "Die Besprechung dauert von 11.00 bis 12.00 Uhr.",
+            "de": "Die Besprechung dauert **von 11.00 bis 12.00 Uhr**.",
             "ar": "يستمر الاجتماع من الساعة 11:00 حتى الساعة 12:00."
           }
         ]
@@ -5274,15 +5274,15 @@
         "shortcut": "halten -> hält / laufen -> läuft (مع du و er/sie/es)؛ ومعظم أفعال المواعيد تأخذ haben، بينما vorbeikommen و schiefgehen تأخذان sein.",
         "examples": [
           {
-            "de": "Martin hält einen Vortrag und hat ihn erfolgreich gehalten.",
+            "de": "Martin **hält** einen Vortrag und **hat** ihn erfolgreich **gehalten**.",
             "ar": "مارتن يلقي محاضرة وقد ألقاها بنجاح."
           },
           {
-            "de": "Wie läuft es bei der Arbeit? – Gestern ist leider alles schiefgegangen.",
+            "de": "Wie **läuft** es bei der Arbeit? – Gestern **ist** leider alles **schiefgegangen**.",
             "ar": "كيف تسير الأمور في العمل؟ – بالأمس سارت كل الأمور بشكل خاطئ للأسف."
           },
           {
-            "de": "Der Monteur ist am Mittwoch vorbeigekommen und hat die Technik kontrolliert.",
+            "de": "Der Monteur **ist** am Mittwoch **vorbeigekommen** und **hat** die Technik **kontrolliert**.",
             "ar": "حضر الفني يوم الأربعاء وفحص المعدات والتقنية."
           }
         ]
@@ -5372,15 +5372,15 @@
         "shortcut": "مع weil: الفاعل بعد weil مباشرة، والفعل المصرف (stand / war / hatte / hat) يطير إلى آخر كلمة في الجملة.",
         "examples": [
           {
-            "de": "Wir haben keine E-Mails beantwortet, weil wir keine Internetverbindung hatten.",
+            "de": "Wir **haben** keine E-Mails **beantwortet**, **weil** wir keine Internetverbindung **hatten**.",
             "ar": "لم نجب على رسائل البريد الإلكتروني لأننا لم نكن نملك اتصالاً بالإنترنت."
           },
           {
-            "de": "Martin hat das Projekt nicht präsentiert, weil die Technik nicht funktioniert hat.",
+            "de": "Martin **hat** das Projekt nicht **präsentiert**, **weil** die Technik nicht **funktioniert hat**.",
             "ar": "لم يقدم مارتن المشروع لأن التقنية لم تكن تعمل."
           },
           {
-            "de": "Frau Müller hat keinen Termin vereinbart, weil Frau Kaufmann nicht im Büro war.",
+            "de": "Frau Müller **hat** keinen Termin **vereinbart**, **weil** Frau Kaufmann nicht im Büro **war**.",
             "ar": "لم تحدد السيدة مولر موعداً لأن السيدة كاوفمان لم تكن في المكتب."
           }
         ]
