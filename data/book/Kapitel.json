@@ -3270,15 +3270,15 @@
         "shortcut": "الفعل المساعد (haben/sein) دائماً في الموضع الثاني (Pos. 2)، واسم المفعول (Partizip II) يرمى دائماً في آخر كلمة في الجملة.",
         "examples": [
           {
-            "de": "Ich habe für die Prüfung gelernt.",
+            "de": "Ich **habe** für die Prüfung **gelernt**.",
             "ar": "لقد ذاكرتُ من أجل الامتحان."
           },
           {
-            "de": "Martina ist um 7.00 Uhr aufgestanden.",
+            "de": "Martina **ist** um 7.00 Uhr **aufgestanden**.",
             "ar": "استيقظت مارتينا في الساعة 7:00."
           },
           {
-            "de": "Gestern habe ich viele E-Mails geschrieben.",
+            "de": "Gestern **habe** ich viele E-Mails **geschrieben**.",
             "ar": "بالأمس كتبتُ رسائل بريد إلكتروني كثيرة."
           }
         ]
@@ -3352,15 +3352,15 @@
         "shortcut": "حركة من أ إلى ب (gehen/fahren) أو تغير في الحالة (aufstehen/einschlafen) أو bleiben/sein = خذ sein؛ غير ذلك = خذ haben.",
         "examples": [
           {
-            "de": "Jonas ist in die Universität gegangen und danach ist er ausgegangen.",
+            "de": "Jonas **ist** in die Universität **gegangen** und danach **ist** er **ausgegangen**.",
             "ar": "ذهب يوناس إلى الجامعة وبعد ذلك خرج للتنزه."
           },
           {
-            "de": "Um 8.00 Uhr ist Martina ins Büro gefahren.",
+            "de": "Um 8.00 Uhr **ist** Martina ins Büro **gefahren**.",
             "ar": "في الساعة 8:00 ذهبت مارتينا بالسيارة إلى المكتب."
           },
           {
-            "de": "Paul hat Kaffee gekocht und einen Krimi gelesen.",
+            "de": "Paul **hat** Kaffee **gekocht** und einen Krimi **gelesen**.",
             "ar": "باول أعد القهوة وقرأ رواية بوليسية."
           }
         ]
@@ -3452,15 +3452,15 @@
         "shortcut": "كلمة سر Partizip II: أفعال -ieren لا تأخذ ge؛ البادئة المنفصلة تضع ge في بطنها (eingekauft)؛ البادئة غير المنفصلة تطرد ge تماماً (besucht).",
         "examples": [
           {
-            "de": "Ich habe mein Studium abgeschlossen und eine gute Note bekommen.",
+            "de": "Ich **habe** mein Studium **abgeschlossen** und eine gute Note **bekommen**.",
             "ar": "لقد أتممت دراستي الجامعية وحصلت على علامة جيدة."
           },
           {
-            "de": "In der Bibliothek haben die Studenten Bücher ausgeliehen.",
+            "de": "In der Bibliothek **haben** die Studenten Bücher **ausgeliehen**.",
             "ar": "استعار الطلاب كتباً في المكتبة."
           },
           {
-            "de": "Elvira hat die Schule beendet und Max hat ein Dokument kopiert.",
+            "de": "Elvira **hat** die Schule **beendet** und Max **hat** ein Dokument **kopiert**.",
             "ar": "أنهت إلفيرا المدرسة وماكس نسخ وثيقة."
           }
         ]
@@ -3541,15 +3541,15 @@
         "shortcut": "في الحديث اليومي: تحدث عن كل الأفعال بـ Perfekt، لكن مع haben و sein استخدم فوراً: hatte و war.",
         "examples": [
           {
-            "de": "Ich hatte keinen Hunger, denn ich hatte schon in der Kantine gegessen.",
+            "de": "Ich **hatte** keinen Hunger, denn ich **hatte** schon in der Kantine **gegessen**.",
             "ar": "لم أكن جائعاً، لأنني كنت قد أكلت بالفعل في مقصف الكانتين."
           },
           {
-            "de": "Mein Studium war sehr interessant und wir hatten praktische Projekte.",
+            "de": "Mein Studium **war** sehr interessant und wir **hatten** praktische Projekte.",
             "ar": "كانت دراستي الجامعية ممتعة للغاية وكان لدينا مشاريع عملية."
           },
           {
-            "de": "Wir waren 60 Studenten im Studienjahr.",
+            "de": "Wir **waren** 60 Studenten im Studienjahr.",
             "ar": "كنا 60 طالباً في السنة الدراسية."
           }
         ]
@@ -3644,15 +3644,15 @@
         "shortcut": "روابط الموقع صفر (ADUSO: aber, denn, und, sondern, oder) لا تغير الترتيب إطلاقاً: الرابط + الفاعل (1) + الفعل (2).",
         "examples": [
           {
-            "de": "Ich suche ein neues Studienfach und du studierst weiter in Dortmund.",
+            "de": "Ich suche ein neues Studienfach **und** du studierst weiter in Dortmund.",
             "ar": "أنا أبحث عن تخصص دراسي جديد وأنت تواصل دراستك في دورتموند."
           },
           {
-            "de": "Ich bleibe zu Hause, denn ich bin krank.",
+            "de": "Ich bleibe zu Hause, **denn** ich bin krank.",
             "ar": "أنا أبقى في المنزل لأنني مريض."
           },
           {
-            "de": "Er ist nicht Lehrer, sondern Student.",
+            "de": "Er ist **nicht** Lehrer, **sondern** Student.",
             "ar": "هو ليس معلماً، بل طالب جامعي."
           }
         ]
@@ -3731,15 +3731,15 @@
         "shortcut": "انتبه للفرق القاتل: denn تأخذ بعدها (فاعل + فعل)، أما deshalb / deswegen / danach فيأتي بعدها مباشرة (فعل + فاعل).",
         "examples": [
           {
-            "de": "Ich habe morgen eine Prüfung. Deshalb lerne ich heute den ganzen Tag.",
+            "de": "Ich habe morgen eine Prüfung. **Deshalb lerne** ich heute den ganzen Tag.",
             "ar": "لديّ امتحان غداً، ولهذا السبب أذاكر اليوم طوال النهار."
           },
           {
-            "de": "Er ist krank. Deswegen geht er nicht ins Büro.",
+            "de": "Er ist krank. **Deswegen geht** er nicht ins Büro.",
             "ar": "هو مريض، ولذلك لا يذهب إلى المكتب."
           },
           {
-            "de": "Ich habe zweimal Gymnastik gemacht und danach habe ich geduscht.",
+            "de": "Ich habe **zweimal** Gymnastik gemacht und **danach habe** ich geduscht.",
             "ar": "مارستُ التمارين الرياضية مرتين وبعد ذلك استحممت."
           }
         ]
