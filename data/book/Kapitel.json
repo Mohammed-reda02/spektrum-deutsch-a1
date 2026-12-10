@@ -5969,15 +5969,15 @@
         "shortcut": "am + -sten (am schönsten)؛ ومع أداة التعريف die/das/der + -ste (die teuerste Stadt)؛ وشواذ التفضيل: gut -> am besten، viel -> am meisten، hoch -> am höchsten.",
         "examples": [
           {
-            "de": "München ist die teuerste Stadt in Deutschland, dort zahlt man die höchsten Mieten.",
+            "de": "München ist **die teuerste Stadt** in Deutschland, dort zahlt man **die höchsten Mieten**.",
             "ar": "ميونخ هي أغلى مدينة في ألمانيا، وهناك يدفع المرء أعلى الإيجارات."
           },
           {
-            "de": "Die meisten Haushalte bestehen aus zwei oder drei Personen.",
+            "de": "**Die meisten** Haushalte bestehen aus zwei oder drei Personen.",
             "ar": "معظم الأسر المعيشية تتكون من شخصين أو ثلاثة أشخاص."
           },
           {
-            "de": "Im Osten von Deutschland sind die Wohnungen preiswerter als im Westen.",
+            "de": "Im Osten von Deutschland sind die Wohnungen **preiswerter als** im Westen.",
             "ar": "في شرق ألمانيا تكون الشقق أنسب سعراً وأرخص من الغرب."
           }
         ]
@@ -6076,15 +6076,15 @@
         "shortcut": "أين؟ (Wo) = ثبات وموقع -> Dativ (dem/der/dem/den)؛ إلى أين؟ (Wohin) = حركة ونقل -> Akkusativ (den/die/das/die).",
         "examples": [
           {
-            "de": "Wo steht die Waschmaschine? – An der Wand.",
+            "de": "Wo steht die Waschmaschine? – **An der Wand**.",
             "ar": "أين تقف الغسالة؟ – بجانب الحائط."
           },
           {
-            "de": "Wohin stellt ihr die Waschmaschine? – An die Wand.",
+            "de": "Wohin stellt ihr die Waschmaschine? – **An die Wand**.",
             "ar": "إلى أين تضعون الغسالة؟ – إلى جانب الحائط."
           },
           {
-            "de": "Der Spiegel hängt über dem Waschbecken und der Schrank steht unter dem Waschbecken.",
+            "de": "Der Spiegel hängt **über dem Waschbecken** und der Schrank steht **unter dem Waschbecken**.",
             "ar": "المرآة معلقة فوق حوض الغسيل والخزانة موضوعة تحت حوض الغسيل."
           }
         ]
@@ -6170,15 +6170,15 @@
         "shortcut": "dürfen = مسموح به؛ nicht dürfen = ممنوع ومحظور تماماً؛ وتذكّر: ich darf و er darf بدون حرف t وبدون Umlaut.",
         "examples": [
           {
-            "de": "Erika darf in der Wohnung nicht rauchen.",
+            "de": "Erika **darf** in der Wohnung **nicht rauchen**.",
             "ar": "لا يُسمح لإريكا بالتدخين في الشقة."
           },
           {
-            "de": "Man darf keine Haustiere mitbringen und keine lauten Partys feiern.",
+            "de": "Man **darf** **keine Haustiere mitbringen** und **keine lauten Partys feiern**.",
             "ar": "لا يُسمح بإحضار حيوانات أليفة ولا بإقامة حفلات صاخبة."
           },
           {
-            "de": "Hier darf man parken, aber dort darf man nicht halten.",
+            "de": "Hier **darf** man **parken**, aber dort **darf** man **nicht halten**.",
             "ar": "هنا يُسمح بركن السيارة، ولكن هناك لا يُسمح بالتوقف."
           }
         ]
@@ -6270,15 +6270,15 @@
         "shortcut": "أفعال لا تنسى تأخذ Dativ دائماً: helfen, danken, gehören, gratulieren, passen ومعها Wie geht's dir? و Es tut mir leid.",
         "examples": [
           {
-            "de": "Kannst du mir beim Haushalt helfen?",
+            "de": "Kannst du **mir** beim Haushalt **helfen**?",
             "ar": "هل يمكنك مساعدتي في أعمال المنزل؟"
           },
           {
-            "de": "Das Auto gehört mir und der Termin passt mir ausgezeichnet.",
+            "de": "Das Auto **gehört mir** und der Termin **passt mir** ausgezeichnet.",
             "ar": "السيارة ملكي والموعد يناسبني بشكل ممتاز."
           },
           {
-            "de": "Wie geht es dir? – Es tut mir leid, ich habe heute keine Zeit.",
+            "de": "Wie **geht es dir**? – Es **tut mir leid**, ich habe heute keine Zeit.",
             "ar": "كيف حالك؟ – يؤسفني ذلك، ليس لديّ وقت اليوم."
           }
         ]
@@ -6359,15 +6359,15 @@
         "shortcut": "للاتجاهات: geradeaus (سيدة/على طول)، nach links/rechts (شمال/يمين)، an der Kreuzung (عند التقاطع)، bis zur Ampel (لحد الإشارة).",
         "examples": [
           {
-            "de": "Nehmen Sie am Bahnhof am besten den Bus Richtung Grünwald.",
+            "de": "Nehmen Sie am Bahnhof am besten den Bus **Richtung Grünwald**.",
             "ar": "استقل في محطة القطار من الأفضل الحافلة باتجاه غرينفالد."
           },
           {
-            "de": "Steigen Sie an der fünften Haltestelle aus und gehen Sie nach rechts.",
+            "de": "**Steigen Sie** an der fünften Haltestelle **aus** und **gehen Sie nach rechts**.",
             "ar": "انزل عند الموقف الخامس واتجه إلى اليمين."
           },
           {
-            "de": "An der Kreuzung gehen Sie nach links bis zur ersten Ampel.",
+            "de": "**An der Kreuzung** **gehen Sie nach links** **bis zur ersten Ampel**.",
             "ar": "عند التقاطع اتجه يساراً حتى تصل إلى أول إشارة مرور."
           }
         ]
