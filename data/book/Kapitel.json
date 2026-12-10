@@ -96,15 +96,15 @@
         "shortcut": "تذكّر: (ie) = ياء طويلة، (ei) = آي، (äu و eu) = أوي، و(sp / st) في أول الكلمة أو المقطع = شپ / شت. انتبه ألا تخلط بين (ei) و (ie) فهما يغيران المعنى.",
         "examples": [
           {
-            "de": "Das Eis ist kalt und das Auto ist neu.",
+            "de": "Das **Ei**s ist kalt und das **Au**to ist **neu**.",
             "ar": "المثلجات باردة والسيارة جديدة."
           },
           {
-            "de": "Er spielt gern Fußball auf der Straße.",
+            "de": "Er **sp**ielt gern Fußball auf der **St**raße.",
             "ar": "هو يحب لعب كرة القدم في الشارع."
           },
           {
-            "de": "Ich sehe ein Buch und fahre im Jahr nach Deutschland.",
+            "de": "I**ch** s**eh**e **ei**n Bu**ch** und fahre im J**ah**r nach D**eu**t**sch**land.",
             "ar": "أنا أرى كتاباً وأسافر في السنة إلى ألمانيا."
           }
         ]
@@ -203,15 +203,15 @@
         "shortcut": "فرق بين sie الصغيرة: (هي للمفرد المؤنث) تأخذ تصريف المفرد er/sie/es، بينما (هم/هن للجمع) تأخذ تصريف الجمع مثل wir/sie. أما Sie الكبيرة فهي دائماً للاحترام الرسمي.",
         "examples": [
           {
-            "de": "Das ist Erik. Er kommt aus Dänemark.",
+            "de": "Das ist Erik. **Er** kommt aus Dänemark.",
             "ar": "هذا إريك. هو يأتي من الدنمارك."
           },
           {
-            "de": "Das ist Paola. Sie kommt aus Italien.",
+            "de": "Das ist Paola. **Sie** kommt aus Italien.",
             "ar": "هذه باولا. هي تأتي من إيطاليا."
           },
           {
-            "de": "Das sind Erik und Paola. Sie kommen aus Dänemark und Italien.",
+            "de": "Das sind Erik und Paola. **Sie** kommen aus Dänemark und Italien.",
             "ar": "هؤلاء إريك وباولا. هم يأتون من الدنمارك وإيطاليا."
           }
         ]
@@ -313,15 +313,15 @@
         "shortcut": "النهايات الأساسية: ich (-e)، du (-st)، er/sie/es (-t)، wir (-en)، ihr (-t)، sie/Sie (-en). مع d/t في الجذر أضف حرف e قبل st و t لسهولة النطق، ومع sprechen يتحول e إلى i مع du و er/sie/es.",
         "examples": [
           {
-            "de": "Ich lerne Deutsch und du sprichst sehr gut Englisch.",
+            "de": "Ich **lerne** Deutsch und du **sprichst** sehr gut Englisch.",
             "ar": "أنا أتعلم الألمانية وأنت تتحدث الإنجليزية جيداً جداً."
           },
           {
-            "de": "Du arbeitest viel und er redet viel.",
+            "de": "Du **arbeitest** viel und er **redet** viel.",
             "ar": "أنت تعمل كثيراً وهو يتحدث كثيراً."
           },
           {
-            "de": "Ich bin Peter und ich habe ein Auto.",
+            "de": "Ich **bin** Peter und ich **habe** ein Auto.",
             "ar": "أنا بيتر ولديّ سيارة."
           }
         ]
@@ -395,15 +395,15 @@
         "shortcut": "قاعدة الموضع الثاني الذهبية: في الجملة الخبرية والسؤال بـ W، الفعل رقم 2 دائماً. إذا بدأنا بـ Jetzt مثلاً، ينتقل الفاعل ich بعد الفعل مباشرة.",
         "examples": [
           {
-            "de": "Mein Name ist Mario Martinez.",
+            "de": "Mein Name **ist** Mario Martinez.",
             "ar": "اسمي ماريو مارتينيث."
           },
           {
-            "de": "Wo wohnst du? – Ich wohne in Berlin.",
+            "de": "**Wo** **wohnst** du? – Ich **wohne** in Berlin.",
             "ar": "أين تسكن؟ – أنا أسكن في برلين."
           },
           {
-            "de": "Wohnst du in Deutschland? – Ja, ich wohne in Deutschland.",
+            "de": "**Wohnst** du in Deutschland? – Ja, ich **wohne** in Deutschland.",
             "ar": "هل تسكن في ألمانيا؟ – نعم، أنا أسكن في ألمانيا."
           }
         ]
@@ -492,15 +492,15 @@
         "shortcut": "لا تخلط بين wo و woher و wohin: (wo) أين توجد/تسكن، (woher) من أين جئت، و(wohin) إلى أين تذهب.",
         "examples": [
           {
-            "de": "Wer ist das? – Das ist Ali.",
+            "de": "**Wer** ist das? – Das ist Ali.",
             "ar": "مَن هذا؟ – هذا علي."
           },
           {
-            "de": "Wohin gehst du? – Ich gehe nach Hause.",
+            "de": "**Wohin** gehst du? – Ich gehe nach Hause.",
             "ar": "إلى أين تذهب؟ – أنا أذهب إلى المنزل."
           },
           {
-            "de": "Warum lernst du Deutsch? – Ich brauche es für die Arbeit.",
+            "de": "**Warum** lernst du Deutsch? – Ich brauche es für die Arbeit.",
             "ar": "لماذا تتعلم الألمانية؟ – أنا أحتاجها للعمل."
           }
         ]
@@ -569,15 +569,15 @@
         "shortcut": "في حالة الرفع (Nominativ)، يتشابه (ein) مع المذكر (der) والمحايد (das)، بينما يأخذ المؤنث (die) الأداة (eine).",
         "examples": [
           {
-            "de": "Der Mann ist nett und die Frau ist Lehrerin.",
+            "de": "**Der** Mann ist nett und **die** Frau ist Lehrerin.",
             "ar": "الرجل لطيف والسيدة معلمة."
           },
           {
-            "de": "Das Kind spielt und ein Auto ist neu.",
+            "de": "**Das** Kind spielt und **ein** Auto ist neu.",
             "ar": "الطفل يلعب والسيارة جديدة."
           },
           {
-            "de": "Die Kinder sind laut.",
+            "de": "**Die** Kinder sind laut.",
             "ar": "الأطفال مزعجون."
           }
         ]
@@ -658,15 +658,15 @@
         "shortcut": "إذا أردت نفي اسم يمكن أن يأخذ (ein/eine أو جمعاً بلا أداة) فاختر (kein/keine)، أما إذا كنت تنفي فعلاً أو صفة أو عبارة فاختر (nicht).",
         "examples": [
           {
-            "de": "Ich komme aus Ägypten und wohne in Kairo.",
+            "de": "Ich komme **aus** Ägypten und wohne **in** Kairo.",
             "ar": "أنا آتي من مصر وأسكن في القاهرة."
           },
           {
-            "de": "Nein, ich habe kein Auto und keine Brille.",
+            "de": "Nein, ich habe **kein** Auto und **keine** Brille.",
             "ar": "لا، ليس لديّ سيارة وليس لديّ نظارة."
           },
           {
-            "de": "Ich spreche Englisch und Französisch.",
+            "de": "Ich spreche Englisch **und** Französisch.",
             "ar": "أنا أتحدث الإنجليزية والفرنسية."
           }
         ]
