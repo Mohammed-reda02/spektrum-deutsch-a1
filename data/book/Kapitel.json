@@ -2762,15 +2762,15 @@
         "shortcut": "مع mögen: احفظ أن ich و er/sie/es يأخذان صيغة mag بدون نهاية؛ والطلب المهذب في المطعم دائماً: Ich hätte gern + Akkusativ.",
         "examples": [
           {
-            "de": "Ich mag keinen Spinat und ich trinke gern Saft.",
+            "de": "Ich **mag** **keinen** Spinat und ich trinke gern Saft.",
             "ar": "أنا لا أحب السبانخ وأشرب العصير بسرور."
           },
           {
-            "de": "Ich hätte gern ein Wiener Schnitzel und ein Glas Weißwein.",
+            "de": "Ich **hätte gern** ein Wiener Schnitzel und ein Glas Weißwein.",
             "ar": "أودّ الحصول على شنيتزل فيينا وكأس نبيذ أبيض."
           },
           {
-            "de": "Österreicher mögen Kaffee und Tee.",
+            "de": "Österreicher **mögen** Kaffee und Tee.",
             "ar": "النمساويون يحبون القهوة والشاي."
           }
         ]
@@ -2851,15 +2851,15 @@
         "shortcut": "العين دائماً على الكلمة الأخيرة: جنسها وأداتها هما جنس وأداة الكلمة المركبة كاملة.",
         "examples": [
           {
-            "de": "die Tomate + der Saft = der Tomatensaft",
+            "de": "die Tomate + der Saft = der **Tomatensaft**",
             "ar": "طماطم + عصير = عصير الطماطم."
           },
           {
-            "de": "der Käse + der Kuchen = der Käsekuchen",
+            "de": "der Käse + der Kuchen = der **Käsekuchen**",
             "ar": "جبن + كيك = كيك الجبن."
           },
           {
-            "de": "der Schinken + das Brötchen = das Schinkenbrötchen",
+            "de": "der Schinken + das Brötchen = das **Schinkenbrötchen**",
             "ar": "لانشون/لحم مقدد + خبز صغير = ساندوتش صمولي باللحم."
           }
         ]
@@ -2926,15 +2926,15 @@
         "shortcut": "بدون أداة: الصفة ترتدي نهاية أداة التعريف المقابلة (der -> -er، das -> -es، die -> -e)، وفي Akkusativ المذكر يصبح -en (مثل den).",
         "examples": [
           {
-            "de": "Hier gibt es französischen Käse und deutsches Brot.",
+            "de": "Hier gibt es **französischen** Käse und **deutsches** Brot.",
             "ar": "يوجد هنا جبن فرنسي وخبز ألماني."
           },
           {
-            "de": "Ein Glas italienischer Weißwein kostet 4,20 Euro.",
+            "de": "Ein Glas **italienischer** Weißwein kostet 4,20 Euro.",
             "ar": "كأس من النبيذ الأبيض الإيطالي يكلف 4.20 يورو."
           },
           {
-            "de": "Wir bestellen ungarische Salami und italienische Gerichte.",
+            "de": "Wir bestellen **ungarische** Salami und **italienische** Gerichte.",
             "ar": "نحن نطلب سلامي مجرية وأطباقاً إيطالية."
           }
         ]
@@ -3014,15 +3014,15 @@
         "shortcut": "اسم نكرة أو غير معرّف = kein-؛ فعل أو صفة أو مكان أو اسم معرّف بـ der/die/das = nicht.",
         "examples": [
           {
-            "de": "Ich trinke keinen Alkohol, aber ich trinke den Kaffee nicht.",
+            "de": "Ich trinke **keinen** Alkohol, aber ich trinke den Kaffee **nicht**.",
             "ar": "أنا لا أشرب الكحول، لكنني لن أشرب هذه القهوة."
           },
           {
-            "de": "Der Salat ist nicht lecker und Süßwaren sind nicht gesund.",
+            "de": "Der Salat ist **nicht lecker** und Süßwaren sind **nicht gesund**.",
             "ar": "السلطة ليست لذيذة والحلويات ليست صحية."
           },
           {
-            "de": "Ich kann heute nicht kochen, wir fahren nicht nach Köln.",
+            "de": "Ich kann heute **nicht** kochen, wir fahren **nicht** nach Köln.",
             "ar": "لا يمكنني الطبخ اليوم، ونحن لن نسافر إلى كولونيا."
           }
         ]
@@ -3102,15 +3102,15 @@
         "shortcut": "seit = منذ (المضارع مستمر)؛ ومع sein: معروف بـ = bekannt für، محبوب = beliebt، مفتوح = geöffnet، صحي = gesund.",
         "examples": [
           {
-            "de": "Toblerone gibt es seit 1908.",
+            "de": "Toblerone gibt es **seit 1908**.",
             "ar": "توبليرون موجودة منذ عام 1908."
           },
           {
-            "de": "Gummibärchen sind in Deutschland sehr beliebt.",
+            "de": "Gummibärchen sind in Deutschland **sehr beliebt**.",
             "ar": "حلوى الجيلي (الدببة المطاطية) محبوبة جداً في ألمانيا."
           },
           {
-            "de": "Das Restaurant ist dienstags bis sonntags geöffnet.",
+            "de": "Das Restaurant ist dienstags bis sonntags **geöffnet**.",
             "ar": "المطعم مفتوح من الثلاثاء إلى الأحد."
           }
         ]
