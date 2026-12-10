@@ -7424,3 +7424,21 @@ html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option][cla
 html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-feedback-correct { color:#bbf7d0 !important;background:#14532d !important;border-color:#4ade80 !important; }
 html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-feedback-wrong { color:#fecaca !important;background:#7f1d1d !important;border-color:#f87171 !important; }
 
+
+
+
+/* A1 theme compatibility tokens: prevent burgundy defaults from leaking through shared A2 components. */
+:root {
+  --sp-primary-soft:#EAF4EC;
+  --sp-secondary-soft:#E5F2EE;
+  --sp-accent-soft:#F4F9F5;
+  --sp-dark-primary:#8EB69B;
+  --sp-dark-secondary:#6FA58A;
+  --sp-dark-page:#0B0F13;
+  --sp-dark-surface:#141A22;
+  --sp-dark-text:#EAF4EC;
+  --sp-dark-primary-soft:#20382D;
+  --sp-dark-secondary-soft:#26372F;
+  --sp-dark-accent-soft:#1B2D26;
+  --sp-dark-border:#31443D;
+}
