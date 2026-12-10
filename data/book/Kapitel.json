@@ -1495,19 +1495,19 @@
         "shortcut": "في الـ Akkusativ غيّر المذكر فقط: der -> den، ein -> einen، kein -> keinen (مثال: einen Kaffee / einen Parkplatz / einen Rabatt). المؤنث والمحايد والجمع يبقون دون تغيير في شكل الأداة.",
         "examples": [
           {
-            "de": "Ich möchte bitte einen Orangensaft und einen Kaffee.",
+            "de": "Ich möchte bitte **einen** Orangensaft und **einen** Kaffee.",
             "ar": "أريد من فضلك عصير برتقال وقهوة."
           },
           {
-            "de": "Er sucht einen Parkplatz und kauft Medikamente.",
+            "de": "Er sucht **einen** Parkplatz und kauft Medikamente.",
             "ar": "هو يبحث عن موقف سيارات ويشتري أدوية."
           },
           {
-            "de": "Es gibt einen Tisch und einen Rabatt darauf.",
+            "de": "Es gibt **einen** Tisch und **einen** Rabatt darauf.",
             "ar": "توجد طاولة / يوجد خصم على ذلك."
           },
           {
-            "de": "Möchtest du wirklich keinen Schokoladenkuchen? – Doch, ich nehme ein Stück.",
+            "de": "Möchtest du wirklich **keinen** Schokoladenkuchen? – Doch, ich nehme ein Stück.",
             "ar": "هل تريد حقاً قطعة كيك شوكولاتة؟ – بلى، سآخذ قطعة."
           }
         ]
@@ -1600,15 +1600,15 @@
         "shortcut": "احفظ الضمائر المتغيرة في Akkusativ كزوجين: ich -> mich، du -> dich، er -> ihn، wir -> uns، ihr -> euch.",
         "examples": [
           {
-            "de": "Ich liebe dich und du siehst mich.",
+            "de": "Ich liebe **dich** und du siehst **mich**.",
             "ar": "أنا أحبك وأنت تراني."
           },
           {
-            "de": "Sie kennt ihn und wir hören euch.",
+            "de": "Sie kennt **ihn** und wir hören **euch**.",
             "ar": "هي تعرفه ونحن نسمعكم."
           },
           {
-            "de": "Du rufst mich an und ihr kennt uns.",
+            "de": "Du rufst **mich** an und ihr kennt **uns**.",
             "ar": "أنت تتصل بي وأنتم تعرفوننا."
           }
         ]
@@ -1727,19 +1727,19 @@
         "shortcut": "مع nehmen تذكّر: du nimmst / er nimmt (حرف m مزدوج بدون h)، ومع möchte تذكّر أن ich وer/sie/es يشتركان في الشكل möchte.",
         "examples": [
           {
-            "de": "Isst du auch ein Stück Käsekuchen?",
+            "de": "**Isst** du auch ein Stück Käsekuchen?",
             "ar": "هل تأكل أنت أيضاً قطعة من كيك الجبن؟"
           },
           {
-            "de": "Ich nehme einen Tee und was möchten Sie trinken?",
+            "de": "Ich **nehme** einen Tee und was **möchten** Sie trinken?",
             "ar": "أنا أتناول شاياً وماذا تحبون أن تشربوا؟"
           },
           {
-            "de": "In Frankfurt landen und starten viele Flugzeuge.",
+            "de": "In Frankfurt **landen** und **starten** viele Flugzeuge.",
             "ar": "في فرانكفورت تهبط وتقلع طائرات كثيرة."
           },
           {
-            "de": "Im Städel Museum sehen die Besucher über 1 000 Gemälde.",
+            "de": "Im Städel Museum **sehen** die Besucher über 1 000 Gemälde.",
             "ar": "في متحف شتيدل يرى الزوار أكثر من 1000 لوحة فنية."
           }
         ]
@@ -1834,15 +1834,15 @@
         "shortcut": "مع sein في الماضي: ich/er war، du warst، wir/sie waren، ihr wart. ومع haben في الماضي: ich/er hatte، du hattest، wir/sie hatten، ihr hattet.",
         "examples": [
           {
-            "de": "Warst du schon mal in München? – Ja, da war ich schon.",
+            "de": "**Warst** du schon mal in München? – Ja, da **war** ich schon.",
             "ar": "هل سبق لك أن ذهبت إلى ميونخ؟ – نعم، كنت هناك من قبل."
           },
           {
-            "de": "Das war doch früher dein Lieblingsmaler.",
+            "de": "Das **war** doch früher dein Lieblingsmaler.",
             "ar": "كان هذا سابقاً رسامك المفضل."
           },
           {
-            "de": "Wir waren in Deutschland und hatten ein Haus.",
+            "de": "Wir **waren** in Deutschland und **hatten** ein Haus.",
             "ar": "كنا في ألمانيا وكان لدينا منزل."
           }
         ]
@@ -1921,15 +1921,15 @@
         "shortcut": "في الخبر والسؤال بأداة استفهام: الفعل المصرف في Pos. 2 والمصدر في النهاية؛ وفي سؤال نعم/لا: الفعل المصرف في Pos. 1.",
         "examples": [
           {
-            "de": "Ich möchte gern einen Kaffee trinken.",
+            "de": "Ich **möchte** gern einen Kaffee **trinken**.",
             "ar": "أحب أن أشرب قهوة."
           },
           {
-            "de": "Was möchten Sie trinken?",
+            "de": "**Was möchten** Sie **trinken**?",
             "ar": "ماذا تحبون أن تشربوا؟"
           },
           {
-            "de": "Möchten Sie einen Kaffee trinken?",
+            "de": "**Möchten** Sie einen Kaffee **trinken**?",
             "ar": "هل تحبون أن تشربوا قهوة؟"
           }
         ]
@@ -2022,19 +2022,19 @@
         "shortcut": "ins = in das، im = in dem، nach + مدينة (nach Berlin)، ohne = بدون، über = عن.",
         "examples": [
           {
-            "de": "Ich möchte einen Kaffee ohne Milch und Zucker.",
+            "de": "Ich möchte einen Kaffee **ohne** Milch und Zucker.",
             "ar": "أريد قهوة بدون حليب وسكر."
           },
           {
-            "de": "Petra und Andreas reden über ihre Arbeit.",
+            "de": "Petra und Andreas reden **über** ihre Arbeit.",
             "ar": "بترا وأندرياس يتحدثان عن عملهما."
           },
           {
-            "de": "Ich bin heute in Frankfurt. Ich fahre morgen nach Basel.",
+            "de": "Ich bin **heute** in Frankfurt. Ich fahre **morgen nach** Basel.",
             "ar": "أنا اليوم في فرانكفورت. وأسافر غداً إلى بازل."
           },
           {
-            "de": "Was machst du hier (in Frankfurt)? Meine Frau arbeitet dort (in Basel) als Ärztin.",
+            "de": "Was machst du **hier** (in Frankfurt)? Meine Frau arbeitet **dort** (in Basel) als Ärztin.",
             "ar": "ماذا تفعل هنا (في فرانكفورت)؟ زوجتي تعمل هناك (في بازل) طبيبة."
           }
         ]
