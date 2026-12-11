@@ -7442,3 +7442,43 @@ html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-f
   --sp-dark-accent-soft:#1B2D26;
   --sp-dark-border:#31443D;
 }
+
+
+/* Print colors: retain the same educational surfaces used in the live lesson. */
+@media print {
+  #contentViewport .grammar-rule-card .grammatikregel-box,
+  #printContent .grammar-rule-card .grammatikregel-box {
+    background: rgba(239, 246, 255, .7) !important;
+    background-color: rgba(239, 246, 255, .7) !important;
+    color: #1E293B !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  #contentViewport .satzbau-card,
+  #printContent .satzbau-card {
+    background: #EEF2FA !important;
+    background-color: #EEF2FA !important;
+    border-color: #C8D3E6 !important;
+    color: #26364D !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  #contentViewport .satzbau-card .satzbau-example-token,
+  #printContent .satzbau-card .satzbau-example-token {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .dark #contentViewport .grammar-rule-card .grammatikregel-box,
+  .dark #printContent .grammar-rule-card .grammatikregel-box {
+    background: rgba(15, 23, 42, .8) !important;
+    background-color: rgba(15, 23, 42, .8) !important;
+    color: #E2E8F0 !important;
+  }
+  .dark #contentViewport .satzbau-card,
+  .dark #printContent .satzbau-card {
+    background: #252E3D !important;
+    background-color: #252E3D !important;
+    border-color: #46566F !important;
+    color: #E6EDF8 !important;
+  }
+}
