@@ -9026,7 +9026,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           currentChapterId = bookData[0]?.id || null;
           selectedQuizChapter = currentChapterId || "k1";
           refreshChapterSelectDropdowns();
+          renderSidebarChapters();
           restoreNavigationState();
+          switchViewMode(currentViewMode, true);
           publicContentLoaded = true;
         } catch (error) {
           console.error("Public visitor content failed to load:", error);
@@ -9245,17 +9247,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           authenticatedContentLoading = false;
           publicContentLoaded = false;
           publicContentLoading = false;
-          bookData = [];
-          quizBank = {};
-          shortcutsBank = { general: [] };
-          customChapterHTML = {};
-          currentChapterId = null;
-          selectedQuizChapter = null;
           const sidebar = document.getElementById("sidebarNav");
           const search = document.getElementById("globalSearchInput");
           if (sidebar) sidebar.style.display = "";
-          if (search && search.parentElement) search.parentElement.style.display = "none";
-          renderPublicAuthGate("SIGNED_OUT");
+          if (search && search.parentElement) search.parentElement.style.display = "";
+          if (spektrumAppInitialized) loadPublicVisitorContent();
           return;
         }
         loadAuthenticatedAppContent();
@@ -9365,7 +9361,7 @@ var QUIZ_ADMIN_MENU = (function () {
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
           await loadAuthenticatedAppContent();
         } else {
-          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
+          await loadPublicVisitorContent();
         }
       }
 
