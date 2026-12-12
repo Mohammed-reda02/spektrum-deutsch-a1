@@ -108,9 +108,7 @@
           color: #051F20 !important;
         }
 
-        .no-print {
-          display: none !important;
-        }
+        
 
         .print-page-break {
           break-before: page;
