@@ -96,15 +96,15 @@
         "shortcut": "تذكّر: (ie) = ياء طويلة، (ei) = آي، (äu و eu) = أوي، و(sp / st) في أول الكلمة أو المقطع = شپ / شت. انتبه ألا تخلط بين (ei) و (ie) فهما يغيران المعنى.",
         "examples": [
           {
-            "de": "Das Eis ist kalt und das Auto ist neu.",
+            "de": "Das **Ei**s ist kalt und das **Au**to ist **neu**.",
             "ar": "المثلجات باردة والسيارة جديدة."
           },
           {
-            "de": "Er spielt gern Fußball auf der Straße.",
+            "de": "Er **sp**ielt gern Fußball auf der **St**raße.",
             "ar": "هو يحب لعب كرة القدم في الشارع."
           },
           {
-            "de": "Ich sehe ein Buch und fahre im Jahr nach Deutschland.",
+            "de": "I**ch** s**eh**e **ei**n Bu**ch** und fahre im J**ah**r nach D**eu**t**sch**land.",
             "ar": "أنا أرى كتاباً وأسافر في السنة إلى ألمانيا."
           }
         ]
@@ -203,15 +203,15 @@
         "shortcut": "فرق بين sie الصغيرة: (هي للمفرد المؤنث) تأخذ تصريف المفرد er/sie/es، بينما (هم/هن للجمع) تأخذ تصريف الجمع مثل wir/sie. أما Sie الكبيرة فهي دائماً للاحترام الرسمي.",
         "examples": [
           {
-            "de": "Das ist Erik. Er kommt aus Dänemark.",
+            "de": "Das ist Erik. **Er** kommt aus Dänemark.",
             "ar": "هذا إريك. هو يأتي من الدنمارك."
           },
           {
-            "de": "Das ist Paola. Sie kommt aus Italien.",
+            "de": "Das ist Paola. **Sie** kommt aus Italien.",
             "ar": "هذه باولا. هي تأتي من إيطاليا."
           },
           {
-            "de": "Das sind Erik und Paola. Sie kommen aus Dänemark und Italien.",
+            "de": "Das sind Erik und Paola. **Sie** kommen aus Dänemark und Italien.",
             "ar": "هؤلاء إريك وباولا. هم يأتون من الدنمارك وإيطاليا."
           }
         ]
@@ -313,15 +313,15 @@
         "shortcut": "النهايات الأساسية: ich (-e)، du (-st)، er/sie/es (-t)، wir (-en)، ihr (-t)، sie/Sie (-en). مع d/t في الجذر أضف حرف e قبل st و t لسهولة النطق، ومع sprechen يتحول e إلى i مع du و er/sie/es.",
         "examples": [
           {
-            "de": "Ich lerne Deutsch und du sprichst sehr gut Englisch.",
+            "de": "Ich **lerne** Deutsch und du **sprichst** sehr gut Englisch.",
             "ar": "أنا أتعلم الألمانية وأنت تتحدث الإنجليزية جيداً جداً."
           },
           {
-            "de": "Du arbeitest viel und er redet viel.",
+            "de": "Du **arbeitest** viel und er **redet** viel.",
             "ar": "أنت تعمل كثيراً وهو يتحدث كثيراً."
           },
           {
-            "de": "Ich bin Peter und ich habe ein Auto.",
+            "de": "Ich **bin** Peter und ich **habe** ein Auto.",
             "ar": "أنا بيتر ولديّ سيارة."
           }
         ]
@@ -395,15 +395,15 @@
         "shortcut": "قاعدة الموضع الثاني الذهبية: في الجملة الخبرية والسؤال بـ W، الفعل رقم 2 دائماً. إذا بدأنا بـ Jetzt مثلاً، ينتقل الفاعل ich بعد الفعل مباشرة.",
         "examples": [
           {
-            "de": "Mein Name ist Mario Martinez.",
+            "de": "Mein Name **ist** Mario Martinez.",
             "ar": "اسمي ماريو مارتينيث."
           },
           {
-            "de": "Wo wohnst du? – Ich wohne in Berlin.",
+            "de": "**Wo** **wohnst** du? – Ich **wohne** in Berlin.",
             "ar": "أين تسكن؟ – أنا أسكن في برلين."
           },
           {
-            "de": "Wohnst du in Deutschland? – Ja, ich wohne in Deutschland.",
+            "de": "**Wohnst** du in Deutschland? – Ja, ich **wohne** in Deutschland.",
             "ar": "هل تسكن في ألمانيا؟ – نعم، أنا أسكن في ألمانيا."
           }
         ]
@@ -492,15 +492,15 @@
         "shortcut": "لا تخلط بين wo و woher و wohin: (wo) أين توجد/تسكن، (woher) من أين جئت، و(wohin) إلى أين تذهب.",
         "examples": [
           {
-            "de": "Wer ist das? – Das ist Ali.",
+            "de": "**Wer** ist das? – Das ist Ali.",
             "ar": "مَن هذا؟ – هذا علي."
           },
           {
-            "de": "Wohin gehst du? – Ich gehe nach Hause.",
+            "de": "**Wohin** gehst du? – Ich gehe nach Hause.",
             "ar": "إلى أين تذهب؟ – أنا أذهب إلى المنزل."
           },
           {
-            "de": "Warum lernst du Deutsch? – Ich brauche es für die Arbeit.",
+            "de": "**Warum** lernst du Deutsch? – Ich brauche es für die Arbeit.",
             "ar": "لماذا تتعلم الألمانية؟ – أنا أحتاجها للعمل."
           }
         ]
@@ -569,15 +569,15 @@
         "shortcut": "في حالة الرفع (Nominativ)، يتشابه (ein) مع المذكر (der) والمحايد (das)، بينما يأخذ المؤنث (die) الأداة (eine).",
         "examples": [
           {
-            "de": "Der Mann ist nett und die Frau ist Lehrerin.",
+            "de": "**Der** Mann ist nett und **die** Frau ist Lehrerin.",
             "ar": "الرجل لطيف والسيدة معلمة."
           },
           {
-            "de": "Das Kind spielt und ein Auto ist neu.",
+            "de": "**Das** Kind spielt und **ein** Auto ist neu.",
             "ar": "الطفل يلعب والسيارة جديدة."
           },
           {
-            "de": "Die Kinder sind laut.",
+            "de": "**Die** Kinder sind laut.",
             "ar": "الأطفال مزعجون."
           }
         ]
@@ -658,15 +658,15 @@
         "shortcut": "إذا أردت نفي اسم يمكن أن يأخذ (ein/eine أو جمعاً بلا أداة) فاختر (kein/keine)، أما إذا كنت تنفي فعلاً أو صفة أو عبارة فاختر (nicht).",
         "examples": [
           {
-            "de": "Ich komme aus Ägypten und wohne in Kairo.",
+            "de": "Ich komme **aus** Ägypten und wohne **in** Kairo.",
             "ar": "أنا آتي من مصر وأسكن في القاهرة."
           },
           {
-            "de": "Nein, ich habe kein Auto und keine Brille.",
+            "de": "Nein, ich habe **kein** Auto und **keine** Brille.",
             "ar": "لا، ليس لديّ سيارة وليس لديّ نظارة."
           },
           {
-            "de": "Ich spreche Englisch und Französisch.",
+            "de": "Ich spreche Englisch **und** Französisch.",
             "ar": "أنا أتحدث الإنجليزية والفرنسية."
           }
         ]
@@ -847,19 +847,19 @@
         "shortcut": "احفظ الاسم دائماً مع أداته (der/die/das)، وتذكّر أن أداة التنكير ein وأداة النفي kein تأخذان -e في المؤنث المفرد (eine / keine) وفي الجمع للنفي (keine).",
         "examples": [
           {
-            "de": "Der Drucker, der Stuhl und der Tisch sind im Büro.",
+            "de": "**Der Drucker**, **der Stuhl** und **der Tisch** sind im Büro.",
             "ar": "الطابعة والكرسي والطاولة موجودون في المكتب."
           },
           {
-            "de": "Das ist eine Tasche und das ist ein Auto.",
+            "de": "Das ist **eine** Tasche und das ist **ein** Auto.",
             "ar": "هذه حقيبة وهذه سيارة."
           },
           {
-            "de": "Peter hat keine Kinder.",
+            "de": "Peter hat **keine** Kinder.",
             "ar": "بيتر ليس لديه أطفال."
           },
           {
-            "de": "Ich habe keinen Beruf.",
+            "de": "Ich habe **keinen** Beruf.",
             "ar": "ليس لديّ مهنة."
           }
         ]
@@ -978,19 +978,19 @@
         "shortcut": "مفرد مذكر أو محايد = بدون e (mein Stift / mein Auto)؛ مفرد مؤنث أو جمع = مع e (meine Tasche / meine Bücher)، ومع euer تصبح eure.",
         "examples": [
           {
-            "de": "Mein Bruder ist Lehrer.",
+            "de": "**Mein** Bruder ist Lehrer.",
             "ar": "أخي معلم."
           },
           {
-            "de": "Seine Schwester wohnt in Berlin.",
+            "de": "**Seine** Schwester wohnt in Berlin.",
             "ar": "أخته تسكن في برلين."
           },
           {
-            "de": "Eure Lehrerin ist nett.",
+            "de": "**Eure** Lehrerin ist nett.",
             "ar": "معلمتكم لطيفة."
           },
           {
-            "de": "Sein Studium ist auf Deutsch.",
+            "de": "**Sein** Studium ist auf Deutsch.",
             "ar": "دراسته باللغة الألمانية."
           }
         ]
@@ -1059,19 +1059,19 @@
         "shortcut": "كل جمع في nominativ يبدأ بـ die، وتعلّم كل اسم جديد مع أداة المفرد وشكل الجمع معاً.",
         "examples": [
           {
-            "de": "Die Lampen und die Zeitungen liegen auf dem Tisch.",
+            "de": "**Die Lampen** und **die Zeitungen** liegen auf dem Tisch.",
             "ar": "المصابيح والصحف موضوعة على الطاولة."
           },
           {
-            "de": "Der Künstler malt Bilder.",
+            "de": "Der Künstler malt **Bilder**.",
             "ar": "الفنان يرسم لوحات."
           },
           {
-            "de": "Er liest viele Bücher auf Englisch.",
+            "de": "Er liest viele **Bücher** auf Englisch.",
             "ar": "هو يقرأ كتباً كثيرة باللغة الإنجليزية."
           },
           {
-            "de": "Manager haben viele Besprechungen.",
+            "de": "**Manager** haben viele **Besprechungen**.",
             "ar": "المديرون لديهم اجتماعات كثيرة."
           }
         ]
@@ -1174,19 +1174,19 @@
         "shortcut": "مع arbeiten و unterrichten أضف e قبل st/t مع du/er/ihr لسهولة النطق؛ ومع entwickeln قل ich entwickle و wir entwickeln؛ ومع haben احفظ hast / hat / habt.",
         "examples": [
           {
-            "de": "Ben arbeitet als Kommissar bei der Polizei.",
+            "de": "Ben **arbeitet** als Kommissar bei der Polizei.",
             "ar": "بن يعمل مفوضاً في الشرطة."
           },
           {
-            "de": "Frau Keller unterrichtet Kinder.",
+            "de": "Frau Keller **unterrichtet** Kinder.",
             "ar": "السيدة كيلر تُدرّس الأطفال."
           },
           {
-            "de": "Paul entwickelt Computerspiele.",
+            "de": "Paul **entwickelt** Computerspiele.",
             "ar": "باول يطوّر ألعاب كمبيوتر."
           },
           {
-            "de": "Die Schweiz hat 8,4 Millionen Einwohner.",
+            "de": "Die Schweiz **hat** 8,4 Millionen Einwohner.",
             "ar": "سويسرا لديها 8.4 مليون نسمة."
           }
         ]
@@ -1250,19 +1250,19 @@
         "shortcut": "اللغة = auf Deutsch؛ الوظيفة = als Manager؛ الملكية مع الأسماء = von Gabi.",
         "examples": [
           {
-            "de": "Die Vorwahl für Deutschland ist 0049.",
+            "de": "Die Vorwahl **für** Deutschland ist 0049.",
             "ar": "رمز الاتصال الدولي لألمانيا هو 0049."
           },
           {
-            "de": "Das ist die Tasche von Gabi.",
+            "de": "Das ist die Tasche **von** Gabi.",
             "ar": "هذه حقيبة غابي."
           },
           {
-            "de": "Peter arbeitet als Manager.",
+            "de": "Peter arbeitet **als** Manager.",
             "ar": "بيتر يعمل مديراً."
           },
           {
-            "de": "Sein Studium ist auf Deutsch.",
+            "de": "Sein Studium ist **auf** Deutsch.",
             "ar": "دراسته باللغة الألمانية."
           }
         ]
@@ -1325,15 +1325,15 @@
         "shortcut": "المقارنة المتساوية = so + الصفة + wie؛ وتدرّج مستوى اللغة = ein bisschen -> gut -> sehr gut -> perfekt.",
         "examples": [
           {
-            "de": "Ich bin beruflich oft in Polen.",
+            "de": "Ich bin beruflich **oft** in Polen.",
             "ar": "أنا أسافر كثيراً إلى بولندا بدافع العمل."
           },
           {
-            "de": "Ich spreche ein bisschen/gut/sehr gut/perfekt Deutsch.",
+            "de": "Ich spreche **ein bisschen/gut/sehr gut/perfekt** Deutsch.",
             "ar": "أنا أتحدث الألمانية قليلاً / جيداً / جيداً جداً / بشكل ممتاز."
           },
           {
-            "de": "Die Schweiz ist so groß wie die Niederlande.",
+            "de": "Die Schweiz ist **so groß wie** die Niederlande.",
             "ar": "سويسرا كبيرة مثل هولندا."
           }
         ]
@@ -1495,19 +1495,19 @@
         "shortcut": "في الـ Akkusativ غيّر المذكر فقط: der -> den، ein -> einen، kein -> keinen (مثال: einen Kaffee / einen Parkplatz / einen Rabatt). المؤنث والمحايد والجمع يبقون دون تغيير في شكل الأداة.",
         "examples": [
           {
-            "de": "Ich möchte bitte einen Orangensaft und einen Kaffee.",
+            "de": "Ich möchte bitte **einen** Orangensaft und **einen** Kaffee.",
             "ar": "أريد من فضلك عصير برتقال وقهوة."
           },
           {
-            "de": "Er sucht einen Parkplatz und kauft Medikamente.",
+            "de": "Er sucht **einen** Parkplatz und kauft Medikamente.",
             "ar": "هو يبحث عن موقف سيارات ويشتري أدوية."
           },
           {
-            "de": "Es gibt einen Tisch und einen Rabatt darauf.",
+            "de": "Es gibt **einen** Tisch und **einen** Rabatt darauf.",
             "ar": "توجد طاولة / يوجد خصم على ذلك."
           },
           {
-            "de": "Möchtest du wirklich keinen Schokoladenkuchen? – Doch, ich nehme ein Stück.",
+            "de": "Möchtest du wirklich **keinen** Schokoladenkuchen? – Doch, ich nehme ein Stück.",
             "ar": "هل تريد حقاً قطعة كيك شوكولاتة؟ – بلى، سآخذ قطعة."
           }
         ]
@@ -1600,15 +1600,15 @@
         "shortcut": "احفظ الضمائر المتغيرة في Akkusativ كزوجين: ich -> mich، du -> dich، er -> ihn، wir -> uns، ihr -> euch.",
         "examples": [
           {
-            "de": "Ich liebe dich und du siehst mich.",
+            "de": "Ich liebe **dich** und du siehst **mich**.",
             "ar": "أنا أحبك وأنت تراني."
           },
           {
-            "de": "Sie kennt ihn und wir hören euch.",
+            "de": "Sie kennt **ihn** und wir hören **euch**.",
             "ar": "هي تعرفه ونحن نسمعكم."
           },
           {
-            "de": "Du rufst mich an und ihr kennt uns.",
+            "de": "Du rufst **mich** an und ihr kennt **uns**.",
             "ar": "أنت تتصل بي وأنتم تعرفوننا."
           }
         ]
@@ -1727,19 +1727,19 @@
         "shortcut": "مع nehmen تذكّر: du nimmst / er nimmt (حرف m مزدوج بدون h)، ومع möchte تذكّر أن ich وer/sie/es يشتركان في الشكل möchte.",
         "examples": [
           {
-            "de": "Isst du auch ein Stück Käsekuchen?",
+            "de": "**Isst** du auch ein Stück Käsekuchen?",
             "ar": "هل تأكل أنت أيضاً قطعة من كيك الجبن؟"
           },
           {
-            "de": "Ich nehme einen Tee und was möchten Sie trinken?",
+            "de": "Ich **nehme** einen Tee und was **möchten** Sie trinken?",
             "ar": "أنا أتناول شاياً وماذا تحبون أن تشربوا؟"
           },
           {
-            "de": "In Frankfurt landen und starten viele Flugzeuge.",
+            "de": "In Frankfurt **landen** und **starten** viele Flugzeuge.",
             "ar": "في فرانكفورت تهبط وتقلع طائرات كثيرة."
           },
           {
-            "de": "Im Städel Museum sehen die Besucher über 1 000 Gemälde.",
+            "de": "Im Städel Museum **sehen** die Besucher über 1 000 Gemälde.",
             "ar": "في متحف شتيدل يرى الزوار أكثر من 1000 لوحة فنية."
           }
         ]
@@ -1834,15 +1834,15 @@
         "shortcut": "مع sein في الماضي: ich/er war، du warst، wir/sie waren، ihr wart. ومع haben في الماضي: ich/er hatte، du hattest، wir/sie hatten، ihr hattet.",
         "examples": [
           {
-            "de": "Warst du schon mal in München? – Ja, da war ich schon.",
+            "de": "**Warst** du schon mal in München? – Ja, da **war** ich schon.",
             "ar": "هل سبق لك أن ذهبت إلى ميونخ؟ – نعم، كنت هناك من قبل."
           },
           {
-            "de": "Das war doch früher dein Lieblingsmaler.",
+            "de": "Das **war** doch früher dein Lieblingsmaler.",
             "ar": "كان هذا سابقاً رسامك المفضل."
           },
           {
-            "de": "Wir waren in Deutschland und hatten ein Haus.",
+            "de": "Wir **waren** in Deutschland und **hatten** ein Haus.",
             "ar": "كنا في ألمانيا وكان لدينا منزل."
           }
         ]
@@ -1921,15 +1921,15 @@
         "shortcut": "في الخبر والسؤال بأداة استفهام: الفعل المصرف في Pos. 2 والمصدر في النهاية؛ وفي سؤال نعم/لا: الفعل المصرف في Pos. 1.",
         "examples": [
           {
-            "de": "Ich möchte gern einen Kaffee trinken.",
+            "de": "Ich **möchte** gern einen Kaffee **trinken**.",
             "ar": "أحب أن أشرب قهوة."
           },
           {
-            "de": "Was möchten Sie trinken?",
+            "de": "**Was möchten** Sie **trinken**?",
             "ar": "ماذا تحبون أن تشربوا؟"
           },
           {
-            "de": "Möchten Sie einen Kaffee trinken?",
+            "de": "**Möchten** Sie einen Kaffee **trinken**?",
             "ar": "هل تحبون أن تشربوا قهوة؟"
           }
         ]
@@ -2022,19 +2022,19 @@
         "shortcut": "ins = in das، im = in dem، nach + مدينة (nach Berlin)، ohne = بدون، über = عن.",
         "examples": [
           {
-            "de": "Ich möchte einen Kaffee ohne Milch und Zucker.",
+            "de": "Ich möchte einen Kaffee **ohne** Milch und Zucker.",
             "ar": "أريد قهوة بدون حليب وسكر."
           },
           {
-            "de": "Petra und Andreas reden über ihre Arbeit.",
+            "de": "Petra und Andreas reden **über** ihre Arbeit.",
             "ar": "بترا وأندرياس يتحدثان عن عملهما."
           },
           {
-            "de": "Ich bin heute in Frankfurt. Ich fahre morgen nach Basel.",
+            "de": "Ich bin **heute** in Frankfurt. Ich fahre **morgen nach** Basel.",
             "ar": "أنا اليوم في فرانكفورت. وأسافر غداً إلى بازل."
           },
           {
-            "de": "Was machst du hier (in Frankfurt)? Meine Frau arbeitet dort (in Basel) als Ärztin.",
+            "de": "Was machst du **hier** (in Frankfurt)? Meine Frau arbeitet **dort** (in Basel) als Ärztin.",
             "ar": "ماذا تفعل هنا (في فرانكفورت)؟ زوجتي تعمل هناك (في بازل) طبيبة."
           }
         ]
@@ -2187,15 +2187,15 @@
         "shortcut": "halb acht = 07:30 (نصف الطريق نحو الثامنة)؛ um = وقت محدد؛ gegen = تقريباً؛ von ... bis ... = من ... إلى ....",
         "examples": [
           {
-            "de": "Wie spät ist es? – Es ist Viertel vor zehn.",
+            "de": "Wie spät ist es? – Es ist **Viertel vor zehn**.",
             "ar": "كم الساعة؟ – الساعة العاشرة إلا ربعاً."
           },
           {
-            "de": "Ich arbeite von 9.00 bis 17.30 Uhr.",
+            "de": "Ich arbeite **von 9.00 bis 17.30 Uhr**.",
             "ar": "أعمل من الساعة 9:00 إلى الساعة 17:30."
           },
           {
-            "de": "Wir treffen uns gegen 15 Uhr und ich komme gegen halb acht.",
+            "de": "Wir treffen uns **gegen 15 Uhr** und ich komme **gegen halb acht**.",
             "ar": "نلتقي حوالي الساعة 15 وأنا آتي حوالي الساعة السابعة والنصف مساءً."
           }
         ]
@@ -2259,15 +2259,15 @@
         "shortcut": "am Montag = يوم الاثنين؛ montags / abends (بـ s) = تكرار معتاد؛ meistens > oft > manchmal من حيث التكرار.",
         "examples": [
           {
-            "de": "Hast du am Freitag Zeit? – Am Freitag kann ich leider nicht.",
+            "de": "Hast du **am Freitag** Zeit? – **Am Freitag** kann ich leider nicht.",
             "ar": "هل لديك وقت يوم الجمعة؟ – يوم الجمعة لا أستطيع للأسف."
           },
           {
-            "de": "Wir haben montags um 15.00 Uhr eine Besprechung und abends geht Jonas aus.",
+            "de": "Wir haben **montags** um 15.00 Uhr eine Besprechung und **abends** geht Jonas aus.",
             "ar": "لدينا أيام الاثنين في الساعة 15:00 اجتماع، ومساءً يخرج يوناس."
           },
           {
-            "de": "Manchmal schreibt Martina Berichte. Sie telefoniert oft mit Kollegen. Sie fährt meistens mit dem Motorroller ins Büro.",
+            "de": "**Manchmal** schreibt Martina Berichte. Sie telefoniert **oft** mit Kollegen. Sie fährt **meistens** mit dem Motorroller ins Büro.",
             "ar": "أحياناً تكتب مارتينا تقارير. هي تتحدث هاتفياً كثيراً مع الزملاء. وهي تقود في الغالب السكوتر إلى المكتب."
           }
         ]
@@ -2329,15 +2329,15 @@
         "shortcut": "الفعل المنفصل في المضارع: الفعل في Pos. 2 والبادئة في النهاية (aufstehen -> stehe ... auf)؛ وبعد können/möchte يبقى متصلاً في النهاية.",
         "examples": [
           {
-            "de": "Martina ruft manchmal Kollegen an und kauft dort ein.",
+            "de": "Martina **ruft** manchmal Kollegen **an** und **kauft** dort **ein**.",
             "ar": "تتصل مارتينا أحياناً بالزملاء وتتسوق هناك."
           },
           {
-            "de": "Ich möchte heute fernsehen und wir müssen um 8 Uhr aufstehen.",
+            "de": "Ich möchte heute **fernsehen** und wir müssen um 8 Uhr **aufstehen**.",
             "ar": "أريد اليوم أن أشاهد التلفاز ويجب أن نستيقظ في الساعة 8."
           },
           {
-            "de": "Ich verstehe dich und der Lehrer erklärt die Aufgabe.",
+            "de": "Ich **verstehe** dich und der Lehrer **erklärt** die Aufgabe.",
             "ar": "أنا أفهمك والمعلم يشرح المهمة."
           }
         ]
@@ -2437,15 +2437,15 @@
         "shortcut": "مع können: ich kann / er kann (بدون نهاية في المفرد)؛ والفعل الأساسي يأتي في المصدر بنهاية الجملة.",
         "examples": [
           {
-            "de": "Vielleicht können wir am Mittwoch ins Museum gehen.",
+            "de": "Vielleicht **können** wir am Mittwoch ins Museum **gehen**.",
             "ar": "ربما يمكننا أن نذهب يوم الأربعاء إلى المتحف."
           },
           {
-            "de": "Andreas kann heute nicht ins Museum gehen.",
+            "de": "Andreas **kann** heute nicht ins Museum **gehen**.",
             "ar": "لا يستطيع أندرياس الذهاب اليوم إلى المتحف."
           },
           {
-            "de": "Ein Mensch schläft etwa 24 Jahre und 4 Monate.",
+            "de": "Ein Mensch **schläft** etwa 24 Jahre und 4 Monate.",
             "ar": "ينام الإنسان نحو 24 عاماً و4 أشهر."
           }
         ]
@@ -2519,15 +2519,15 @@
         "shortcut": "zu + dem = zum؛ für = لأجل/لمدة؛ durch = عبر/بسبب؛ ohne = بدون؛ entlang = على طول.",
         "examples": [
           {
-            "de": "Peter lernt für die Prüfung.",
+            "de": "Peter lernt **für** die Prüfung.",
             "ar": "بيتر يذاكر من أجل الامتحان."
           },
           {
-            "de": "Wir gehen durch den Park und spazieren den Fluss entlang.",
+            "de": "Wir gehen **durch** den Park und spazieren den Fluss **entlang**.",
             "ar": "نحن نمشي عبر الحديقة ونتنزه على طول النهر."
           },
           {
-            "de": "Er geht, ohne etwas zu sagen.",
+            "de": "Er geht, **ohne** etwas zu sagen.",
             "ar": "هو يذهب دون أن يقول شيئاً."
           }
         ]
@@ -2595,19 +2595,19 @@
         "shortcut": "بعد weil و dass و wenn يذهب الفعل المصرف إلى آخر الجملة الفرعية؛ وإذا جاء wenn أولاً فالفعل في الجملة الثانية يأتي مباشرة بعد الفاصلة.",
         "examples": [
           {
-            "de": "Ich lerne Deutsch, weil ich in Deutschland lebe.",
+            "de": "Ich lerne Deutsch, **weil** ich in Deutschland **lebe**.",
             "ar": "أتعلم الألمانية لأنني أعيش في ألمانيا."
           },
           {
-            "de": "Er sagt, dass er morgen keine Zeit hat.",
+            "de": "Er sagt, **dass** er morgen keine Zeit **hat**.",
             "ar": "هو يقول إنه لا يملك وقتاً غداً."
           },
           {
-            "de": "Wenn es nicht regnet, machen wir einen Ausflug.",
+            "de": "**Wenn** es nicht **regnet**, machen wir einen Ausflug.",
             "ar": "إذا لم تمطر، نقوم برحلة."
           },
           {
-            "de": "Wenn ich müde bin, trinke ich Kaffee.",
+            "de": "**Wenn** ich müde **bin**, trinke ich Kaffee.",
             "ar": "عندما أكون متعباً، أشرب قهوة."
           }
         ]
@@ -2762,15 +2762,15 @@
         "shortcut": "مع mögen: احفظ أن ich و er/sie/es يأخذان صيغة mag بدون نهاية؛ والطلب المهذب في المطعم دائماً: Ich hätte gern + Akkusativ.",
         "examples": [
           {
-            "de": "Ich mag keinen Spinat und ich trinke gern Saft.",
+            "de": "Ich **mag** keinen Spinat und ich trinke gern Saft.",
             "ar": "أنا لا أحب السبانخ وأشرب العصير بسرور."
           },
           {
-            "de": "Ich hätte gern ein Wiener Schnitzel und ein Glas Weißwein.",
+            "de": "Ich **hätte gern** ein Wiener Schnitzel und ein Glas Weißwein.",
             "ar": "أودّ الحصول على شنيتزل فيينا وكأس نبيذ أبيض."
           },
           {
-            "de": "Österreicher mögen Kaffee und Tee.",
+            "de": "Österreicher **mögen** Kaffee und Tee.",
             "ar": "النمساويون يحبون القهوة والشاي."
           }
         ]
@@ -2851,15 +2851,15 @@
         "shortcut": "العين دائماً على الكلمة الأخيرة: جنسها وأداتها هما جنس وأداة الكلمة المركبة كاملة.",
         "examples": [
           {
-            "de": "die Tomate + der Saft = der Tomatensaft",
+            "de": "die Tomate + der Saft = der **Tomatensaft**",
             "ar": "طماطم + عصير = عصير الطماطم."
           },
           {
-            "de": "der Käse + der Kuchen = der Käsekuchen",
+            "de": "der Käse + der Kuchen = der **Käsekuchen**",
             "ar": "جبن + كيك = كيك الجبن."
           },
           {
-            "de": "der Schinken + das Brötchen = das Schinkenbrötchen",
+            "de": "der Schinken + das Brötchen = das **Schinkenbrötchen**",
             "ar": "لانشون/لحم مقدد + خبز صغير = ساندوتش صمولي باللحم."
           }
         ]
@@ -2926,15 +2926,15 @@
         "shortcut": "بدون أداة: الصفة ترتدي نهاية أداة التعريف المقابلة (der -> -er، das -> -es، die -> -e)، وفي Akkusativ المذكر يصبح -en (مثل den).",
         "examples": [
           {
-            "de": "Hier gibt es französischen Käse und deutsches Brot.",
+            "de": "Hier gibt es **französischen** Käse und **deutsches** Brot.",
             "ar": "يوجد هنا جبن فرنسي وخبز ألماني."
           },
           {
-            "de": "Ein Glas italienischer Weißwein kostet 4,20 Euro.",
+            "de": "Ein Glas **italienischer** Weißwein kostet 4,20 Euro.",
             "ar": "كأس من النبيذ الأبيض الإيطالي يكلف 4.20 يورو."
           },
           {
-            "de": "Wir bestellen ungarische Salami und italienische Gerichte.",
+            "de": "Wir bestellen **ungarische** Salami und **italienische** Gerichte.",
             "ar": "نحن نطلب سلامي مجرية وأطباقاً إيطالية."
           }
         ]
@@ -3014,15 +3014,15 @@
         "shortcut": "اسم نكرة أو غير معرّف = kein-؛ فعل أو صفة أو مكان أو اسم معرّف بـ der/die/das = nicht.",
         "examples": [
           {
-            "de": "Ich trinke keinen Alkohol, aber ich trinke den Kaffee nicht.",
+            "de": "Ich trinke **keinen** Alkohol, aber ich trinke den Kaffee **nicht**.",
             "ar": "أنا لا أشرب الكحول، لكنني لن أشرب هذه القهوة."
           },
           {
-            "de": "Der Salat ist nicht lecker und Süßwaren sind nicht gesund.",
+            "de": "Der Salat ist **nicht lecker** und Süßwaren sind **nicht gesund**.",
             "ar": "السلطة ليست لذيذة والحلويات ليست صحية."
           },
           {
-            "de": "Ich kann heute nicht kochen, wir fahren nicht nach Köln.",
+            "de": "Ich kann heute **nicht** kochen, wir fahren **nicht** nach Köln.",
             "ar": "لا يمكنني الطبخ اليوم، ونحن لن نسافر إلى كولونيا."
           }
         ]
@@ -3102,15 +3102,15 @@
         "shortcut": "seit = منذ (المضارع مستمر)؛ ومع sein: معروف بـ = bekannt für، محبوب = beliebt، مفتوح = geöffnet، صحي = gesund.",
         "examples": [
           {
-            "de": "Toblerone gibt es seit 1908.",
+            "de": "Toblerone gibt es **seit 1908**.",
             "ar": "توبليرون موجودة منذ عام 1908."
           },
           {
-            "de": "Gummibärchen sind in Deutschland sehr beliebt.",
+            "de": "Gummibärchen sind in Deutschland **sehr beliebt**.",
             "ar": "حلوى الجيلي (الدببة المطاطية) محبوبة جداً في ألمانيا."
           },
           {
-            "de": "Das Restaurant ist dienstags bis sonntags geöffnet.",
+            "de": "Das Restaurant ist dienstags bis sonntags **geöffnet**.",
             "ar": "المطعم مفتوح من الثلاثاء إلى الأحد."
           }
         ]
@@ -3270,15 +3270,15 @@
         "shortcut": "الفعل المساعد (haben/sein) دائماً في الموضع الثاني (Pos. 2)، واسم المفعول (Partizip II) يرمى دائماً في آخر كلمة في الجملة.",
         "examples": [
           {
-            "de": "Ich habe für die Prüfung gelernt.",
+            "de": "Ich **habe** für die Prüfung **gelernt**.",
             "ar": "لقد ذاكرتُ من أجل الامتحان."
           },
           {
-            "de": "Martina ist um 7.00 Uhr aufgestanden.",
+            "de": "Martina **ist** um 7.00 Uhr **aufgestanden**.",
             "ar": "استيقظت مارتينا في الساعة 7:00."
           },
           {
-            "de": "Gestern habe ich viele E-Mails geschrieben.",
+            "de": "Gestern **habe** ich viele E-Mails **geschrieben**.",
             "ar": "بالأمس كتبتُ رسائل بريد إلكتروني كثيرة."
           }
         ]
@@ -3352,15 +3352,15 @@
         "shortcut": "حركة من أ إلى ب (gehen/fahren) أو تغير في الحالة (aufstehen/einschlafen) أو bleiben/sein = خذ sein؛ غير ذلك = خذ haben.",
         "examples": [
           {
-            "de": "Jonas ist in die Universität gegangen und danach ist er ausgegangen.",
+            "de": "Jonas **ist** in die Universität **gegangen** und danach **ist** er **ausgegangen**.",
             "ar": "ذهب يوناس إلى الجامعة وبعد ذلك خرج للتنزه."
           },
           {
-            "de": "Um 8.00 Uhr ist Martina ins Büro gefahren.",
+            "de": "Um 8.00 Uhr **ist** Martina ins Büro **gefahren**.",
             "ar": "في الساعة 8:00 ذهبت مارتينا بالسيارة إلى المكتب."
           },
           {
-            "de": "Paul hat Kaffee gekocht und einen Krimi gelesen.",
+            "de": "Paul **hat** Kaffee **gekocht** und einen Krimi **gelesen**.",
             "ar": "باول أعد القهوة وقرأ رواية بوليسية."
           }
         ]
@@ -3452,15 +3452,15 @@
         "shortcut": "كلمة سر Partizip II: أفعال -ieren لا تأخذ ge؛ البادئة المنفصلة تضع ge في بطنها (eingekauft)؛ البادئة غير المنفصلة تطرد ge تماماً (besucht).",
         "examples": [
           {
-            "de": "Ich habe mein Studium abgeschlossen und eine gute Note bekommen.",
+            "de": "Ich **habe** mein Studium **abgeschlossen** und eine gute Note **bekommen**.",
             "ar": "لقد أتممت دراستي الجامعية وحصلت على علامة جيدة."
           },
           {
-            "de": "In der Bibliothek haben die Studenten Bücher ausgeliehen.",
+            "de": "In der Bibliothek **haben** die Studenten Bücher **ausgeliehen**.",
             "ar": "استعار الطلاب كتباً في المكتبة."
           },
           {
-            "de": "Elvira hat die Schule beendet und Max hat ein Dokument kopiert.",
+            "de": "Elvira **hat** die Schule **beendet** und Max **hat** ein Dokument **kopiert**.",
             "ar": "أنهت إلفيرا المدرسة وماكس نسخ وثيقة."
           }
         ]
@@ -3541,15 +3541,15 @@
         "shortcut": "في الحديث اليومي: تحدث عن كل الأفعال بـ Perfekt، لكن مع haben و sein استخدم فوراً: hatte و war.",
         "examples": [
           {
-            "de": "Ich hatte keinen Hunger, denn ich hatte schon in der Kantine gegessen.",
+            "de": "Ich **hatte** keinen Hunger, denn ich hatte schon in der Kantine gegessen.",
             "ar": "لم أكن جائعاً، لأنني كنت قد أكلت بالفعل في مقصف الكانتين."
           },
           {
-            "de": "Mein Studium war sehr interessant und wir hatten praktische Projekte.",
+            "de": "Mein Studium **war** sehr interessant und wir **hatten** praktische Projekte.",
             "ar": "كانت دراستي الجامعية ممتعة للغاية وكان لدينا مشاريع عملية."
           },
           {
-            "de": "Wir waren 60 Studenten im Studienjahr.",
+            "de": "Wir **waren** 60 Studenten im Studienjahr.",
             "ar": "كنا 60 طالباً في السنة الدراسية."
           }
         ]
@@ -3644,15 +3644,15 @@
         "shortcut": "روابط الموقع صفر (ADUSO: aber, denn, und, sondern, oder) لا تغير الترتيب إطلاقاً: الرابط + الفاعل (1) + الفعل (2).",
         "examples": [
           {
-            "de": "Ich suche ein neues Studienfach und du studierst weiter in Dortmund.",
+            "de": "Ich suche ein neues Studienfach **und** du studierst weiter in Dortmund.",
             "ar": "أنا أبحث عن تخصص دراسي جديد وأنت تواصل دراستك في دورتموند."
           },
           {
-            "de": "Ich bleibe zu Hause, denn ich bin krank.",
+            "de": "Ich bleibe zu Hause, **denn** ich bin krank.",
             "ar": "أنا أبقى في المنزل لأنني مريض."
           },
           {
-            "de": "Er ist nicht Lehrer, sondern Student.",
+            "de": "Er ist **nicht** Lehrer, **sondern** Student.",
             "ar": "هو ليس معلماً، بل طالب جامعي."
           }
         ]
@@ -3731,15 +3731,15 @@
         "shortcut": "انتبه للفرق القاتل: denn تأخذ بعدها (فاعل + فعل)، أما deshalb / deswegen / danach فيأتي بعدها مباشرة (فعل + فاعل).",
         "examples": [
           {
-            "de": "Ich habe morgen eine Prüfung. Deshalb lerne ich heute den ganzen Tag.",
+            "de": "Ich habe morgen eine Prüfung. **Deshalb lerne** ich heute den ganzen Tag.",
             "ar": "لديّ امتحان غداً، ولهذا السبب أذاكر اليوم طوال النهار."
           },
           {
-            "de": "Er ist krank. Deswegen geht er nicht ins Büro.",
+            "de": "Er ist krank. **Deswegen geht** er nicht ins Büro.",
             "ar": "هو مريض، ولذلك لا يذهب إلى المكتب."
           },
           {
-            "de": "Ich habe zweimal Gymnastik gemacht und danach habe ich geduscht.",
+            "de": "Ich habe **zweimal** Gymnastik gemacht und **danach habe** ich geduscht.",
             "ar": "مارستُ التمارين الرياضية مرتين وبعد ذلك استحممت."
           }
         ]
@@ -3889,15 +3889,15 @@
         "shortcut": "في الـ Dativ: المذكر والمحايد يأخذان dem (أو einem)؛ المؤنث يأخذ der (أو einer)؛ والجمع يأخذ den + n على الاسم.",
         "examples": [
           {
-            "de": "Wir fahren mit dem Zug und mit der Bahn.",
+            "de": "Wir fahren **mit dem Zug** und **mit der Bahn**.",
             "ar": "نحن نسافر بالقطار وبالترام/مترو الضواحي."
           },
           {
-            "de": "Ich fahre mit einem Auto und Peter hilft den Kindern.",
+            "de": "Ich fahre **mit einem Auto** und Peter hilft **den Kindern**.",
             "ar": "أنا أسافر بسيارة وبيتر يساعد الأطفال."
           },
           {
-            "de": "Die Menschen stehen mit ihren Autos im Stau.",
+            "de": "Die Menschen stehen **mit ihren Autos** im Stau.",
             "ar": "يقف الناس بسياراتهم في الازدحام المروري."
           }
         ]
@@ -3999,15 +3999,15 @@
         "shortcut": "ضمائر Dativ الملكية: المذكر والمحايد ينتهيان بـ -em (مثل dem)، المؤنث ينتهي بـ -er (مثل der)، والجمع ينتهي بـ -en + n على الاسم.",
         "examples": [
           {
-            "de": "Ich helfe meinem Bruder und danke dir für die Hilfe.",
+            "de": "Ich helfe **meinem Bruder** und danke **dir** für die Hilfe.",
             "ar": "أنا أساعد أخي وأشكرك على المساعدة."
           },
           {
-            "de": "Fahrt ihr mit euren Fahrrädern? – Ja, Susi fährt mit ihrem Motorrad.",
+            "de": "Fahrt ihr **mit euren Fahrrädern**? – Ja, Susi fährt **mit ihrem Motorrad**.",
             "ar": "هل تسافرون بدراجاتكم؟ – نعم، وزوزي تسافر بدراجتها النارية."
           },
           {
-            "de": "Das Auto gehört meinem Vater und das Buch gefällt mir.",
+            "de": "Das Auto gehört **meinem Vater** und das Buch gefällt **mir**.",
             "ar": "السيارة ملك لأبي والكتاب يعجبني."
           }
         ]
@@ -4093,15 +4093,15 @@
         "shortcut": "مواصلات = mit dem/der؛ مدن ودول بلا أداة = nach؛ أشخاص ومحطات = zum/zur؛ دول ذات أداة = in die؛ فصول وشهور ومكان القطار = im.",
         "examples": [
           {
-            "de": "Wir fahren mit dem Zug nach Österreich und im Sommer in die Schweiz.",
+            "de": "Wir fahren **mit dem Zug nach Österreich** und **im Sommer in die Schweiz**.",
             "ar": "نحن نسافر بالقطار إلى النمسا وفي الصيف إلى سويسرا."
           },
           {
-            "de": "Ich fahre zur Arbeit und danach zum Bahnhof.",
+            "de": "Ich fahre **zur Arbeit** und danach **zum Bahnhof**.",
             "ar": "أنا أسافر إلى العمل وبعد ذلك إلى محطة القطار."
           },
           {
-            "de": "Ich lese in der S-Bahn und im Januar schneit es.",
+            "de": "Ich lese **in der S-Bahn** und **im Januar** schneit es.",
             "ar": "أنا أقرأ في قطار الضواحي وفي يناير تتساقط الثلوج."
           }
         ]
@@ -4187,15 +4187,15 @@
         "shortcut": "مع wollen: ich will و er will بدون نهاية؛ والمصدر في آخر الجملة. ومع weiterfahren في الماضي: ist weitergefahren مع sein.",
         "examples": [
           {
-            "de": "Wohin willst du fahren? – Ich will nach Italien fahren.",
+            "de": "**Wohin willst** du **fahren**? – Ich **will** nach Italien **fahren**.",
             "ar": "إلى أين تريد أن تسافر؟ – أريد السفر إلى إيطاليا."
           },
           {
-            "de": "Der Bus fährt nicht weiter, alle Fahrgäste müssen aussteigen.",
+            "de": "Der Bus **fährt** nicht **weiter**, alle Fahrgäste müssen aussteigen.",
             "ar": "الحافلة لن تواصل السير، ويجب على جميع الركاب النزول."
           },
           {
-            "de": "Wie lange wollt ihr in Bayern bleiben?",
+            "de": "Wie lange **wollt** ihr in Bayern **bleiben**?",
             "ar": "كم من الوقت تريدون البقاء في بافاريا؟"
           }
         ]
@@ -4275,15 +4275,15 @@
         "shortcut": "شهور وفصول السنة تأخذ im دائماً (im Sommer / im Januar)؛ وأفعال المطر والثلج تأخذ hat geregnet / hat geschneit في الماضي.",
         "examples": [
           {
-            "de": "Im Sommer scheint die Sonne und es ist warm.",
+            "de": "**Im Sommer** scheint die Sonne und es ist warm.",
             "ar": "في الصيف تشرق الشمس ويكون الجو دافئاً."
           },
           {
-            "de": "Im Januar ist es sehr kalt, es regnet viel und es schneit.",
+            "de": "**Im Januar** ist es sehr kalt, es regnet viel und es schneit.",
             "ar": "في يناير يكون الجو بارداً جداً، وتمطر كثيراً وتتساقط الثلوج."
           },
           {
-            "de": "Das Wetter war sehr schön und die Sonne hat geschienen.",
+            "de": "Das Wetter **war** sehr schön und die Sonne **hat geschienen**.",
             "ar": "كان الطقس جميلاً جداً والشمس أشرقت."
           }
         ]
@@ -4436,15 +4436,15 @@
         "shortcut": "dieser وwelcher يشبهان أداة التعريف (der/die/das/die)، وفي Akkusativ المذكر يصبح diesen / welchen.",
         "examples": [
           {
-            "de": "Ich finde diesen schwarzen Anzug sehr schick.",
+            "de": "Ich finde **diesen** schwarzen Anzug sehr schick.",
             "ar": "أجد هذه البدلة السوداء أنيقة جداً."
           },
           {
-            "de": "Ich hätte gern diesen bunten Schal und probiere dieses Hemd an.",
+            "de": "Ich hätte gern **diesen** bunten Schal und probiere **dieses** Hemd an.",
             "ar": "أودّ الحصول على هذا الوشاح الملون وأجرب هذا القميص."
           },
           {
-            "de": "Welche Farbe magst du? – Ich mag blau und grün.",
+            "de": "**Welche** Farbe magst du? – Ich mag blau und grün.",
             "ar": "أي لون تحب؟ – أحب الأزرق والأخضر."
           }
         ]
@@ -4544,15 +4544,15 @@
         "shortcut": "في Akkusativ للمذكر: الصفة تأخذ -en دائماً (den schwarzen / einen schwarzen / meinen schwarzen / guten Wein)، والصفة بعد sein/werden/bleiben تبقى دون نهاية (Mein T-Shirt ist rot).",
         "examples": [
           {
-            "de": "Deine grünen Schuhe sehen toll aus!",
+            "de": "Deine **grünen** Schuhe sehen toll aus!",
             "ar": "حذاؤك الأخضر يبدو رائعاً!"
           },
           {
-            "de": "Sie mag gelbe Pullover und er kombiniert verschiedene Farben.",
+            "de": "Sie mag **gelbe** Pullover und er kombiniert verschiedene Farben.",
             "ar": "هي تحب الكنزات الصفراء وهو ينسق ألواناً مختلفة."
           },
           {
-            "de": "Ich trage ein weißes Hemd und sie trägt eine graue Hose.",
+            "de": "Ich trage ein **weißes** Hemd und sie trägt eine **graue** Hose.",
             "ar": "أنا أرتدي قميصاً أبيض وهي ترتدي بنطالاً رمادياً."
           }
         ]
@@ -4621,15 +4621,15 @@
         "shortcut": "teuer -> teurer؛ alt/groß/warm تأخذ Umlaut؛ والشواذ الثلاثة: gut -> besser، gern -> lieber، viel -> mehr.",
         "examples": [
           {
-            "de": "Haben Sie die Bluse auch in einer Nummer größer/kleiner?",
+            "de": "Haben Sie die Bluse auch in einer Nummer **größer/kleiner**?",
             "ar": "هل البلوزة متوفرة لديكم أيضاً بمقاس أكبر / أصغر؟"
           },
           {
-            "de": "Ich kaufe lieber im Geschäft, aber online ist es oft billiger.",
+            "de": "Ich kaufe **lieber** im Geschäft, aber online ist es oft **billiger**.",
             "ar": "أفضل الشراء في المتجر، ولكن عبر الإنترنت يكون الأمر غالباً أرخص."
           },
           {
-            "de": "Dieses Kleid ist schöner und das andere ist teurer.",
+            "de": "Dieses Kleid ist **schöner** und das andere ist **teurer**.",
             "ar": "هذا الفستان أجمل والآخر أغلى."
           }
         ]
@@ -4722,15 +4722,15 @@
         "shortcut": "مع müssen: المفرد بدون Umlaut (ich muss, du musst, er muss)، والجمع بـ ü (wir müssen, ihr müsst, sie müssen)؛ ومع tragen/fahren/waschen: الـ ä تظهر مع du و er/sie/es فقط.",
         "examples": [
           {
-            "de": "Wir müssen morgen Vormittag in die Stadt gehen.",
+            "de": "Wir **müssen** morgen Vormittag in die Stadt **gehen**.",
             "ar": "يجب أن نذهب غداً قبل الظهر إلى المدينة."
           },
           {
-            "de": "Du trägst eine blaue Hose und sie trägt einen Rucksack.",
+            "de": "Du **trägst** eine blaue Hose und sie **trägt** einen Rucksack.",
             "ar": "أنت ترتدي بنطالاً أزرق وهي ترتدي حقيبة ظهر."
           },
           {
-            "de": "Du wäschst deine Hände und er schläft acht Stunden.",
+            "de": "Du **wäschst** deine Hände und er **schläft** acht Stunden.",
             "ar": "أنت تغسل يديك وهو ينام ثماني ساعات."
           }
         ]
@@ -4792,11 +4792,11 @@
         "shortcut": "denn تحافظ على ترتيب الفاعل ثم الفعل في الجملة التالية؛ وohne تأتي مع Akkusativ (غالباً بدون أداة مثل ohne Sonnencreme).",
         "examples": [
           {
-            "de": "Ich nehme immer Medikamente mit, denn ich habe oft Kopfschmerzen.",
+            "de": "Ich nehme immer Medikamente mit, **denn** ich habe oft Kopfschmerzen.",
             "ar": "آخذ دائماً أدوية معي، لأنني غالباً ما أشعر بالصداع."
           },
           {
-            "de": "Ohne Sonnencreme fahre ich nicht in den Urlaub.",
+            "de": "**Ohne** Sonnencreme fahre ich **nicht** in den Urlaub.",
             "ar": "بدون واقي شمس لا أسافر في الإجازة."
           },
           {
@@ -4957,15 +4957,15 @@
         "shortcut": "مع التاريخ بعد am: من 1 إلى 19 ينتهي بـ -ten (am 5. = am fünften)؛ ومن 20 فما فوق ينتهي بـ -sten (am 20. = am zwanzigsten).",
         "examples": [
           {
-            "de": "Ich erwarte den Monteur am fünften April.",
+            "de": "Ich erwarte den Monteur **am fünften April**.",
             "ar": "أنا أنتظر الفني في الخامس من أبريل."
           },
           {
-            "de": "Der Monteur kann erst am elften Mai vorbeikommen.",
+            "de": "Der Monteur kann erst **am elften Mai** vorbeikommen.",
             "ar": "لا يمكن للفني أن يمر إلا في الحادي عشر من مايو."
           },
           {
-            "de": "Geht es vielleicht auch am zwölften Mai?",
+            "de": "Geht es vielleicht auch **am zwölften Mai**?",
             "ar": "هل يناسب الأمر ربما أيضاً في الثاني عشر من مايو؟"
           }
         ]
@@ -5069,15 +5069,15 @@
         "shortcut": "في اتصالات المكتب: mich (حوّلني/أبلغني)، ihn (هو كمفعول به)، uns (نحن كمفعول)، Sie (لحضرتك).",
         "examples": [
           {
-            "de": "Können Sie mich bitte mit Frau Müller verbinden?",
+            "de": "Können Sie **mich** bitte mit Frau Müller verbinden?",
             "ar": "هل يمكنك من فضلك توصيلي بالسيدة مولر؟"
           },
           {
-            "de": "Bitte informieren Sie mich über die Preise.",
+            "de": "Bitte informieren Sie **mich** über die Preise.",
             "ar": "رجاءً أبلغني بالأسعار."
           },
           {
-            "de": "Bitte rufen Sie mich morgen an.",
+            "de": "Bitte rufen Sie **mich** morgen an.",
             "ar": "رجاءً اتصل بي غداً."
           }
         ]
@@ -5164,19 +5164,19 @@
         "shortcut": "الساعات = um؛ الأيام والتواريخ = am؛ الشهور والفصول = im؛ قبل وبعد = vor/nach + dem؛ بين تاريخين = zwischen dem ... und ...؛ والمدة = von ... bis / seit.",
         "examples": [
           {
-            "de": "Der Kurs ist am Montag und im Moment habe ich keine Zeit.",
+            "de": "Der Kurs ist **am Montag** und **im Moment** habe ich keine Zeit.",
             "ar": "الدورة يوم الاثنين، وفي هذه اللحظة ليس لديّ وقت."
           },
           {
-            "de": "Die Besprechung ist vor/nach dem Mittagessen.",
+            "de": "Die Besprechung ist **vor/nach dem Mittagessen**.",
             "ar": "الاجتماع يكون قبل/بعد وجبة الغداء."
           },
           {
-            "de": "Der neue Drucker kommt zwischen dem 3. und 5. Mai.",
+            "de": "Der neue Drucker kommt **zwischen dem 3. und 5. Mai**.",
             "ar": "ستصل الطابعة الجديدة بين 3 و5 مايو."
           },
           {
-            "de": "Die Besprechung dauert von 11.00 bis 12.00 Uhr.",
+            "de": "Die Besprechung dauert **von 11.00 bis 12.00 Uhr**.",
             "ar": "يستمر الاجتماع من الساعة 11:00 حتى الساعة 12:00."
           }
         ]
@@ -5274,15 +5274,15 @@
         "shortcut": "halten -> hält / laufen -> läuft (مع du و er/sie/es)؛ ومعظم أفعال المواعيد تأخذ haben، بينما vorbeikommen و schiefgehen تأخذان sein.",
         "examples": [
           {
-            "de": "Martin hält einen Vortrag und hat ihn erfolgreich gehalten.",
+            "de": "Martin **hält** einen Vortrag und **hat** ihn erfolgreich **gehalten**.",
             "ar": "مارتن يلقي محاضرة وقد ألقاها بنجاح."
           },
           {
-            "de": "Wie läuft es bei der Arbeit? – Gestern ist leider alles schiefgegangen.",
+            "de": "Wie **läuft** es bei der Arbeit? – Gestern **ist** leider alles **schiefgegangen**.",
             "ar": "كيف تسير الأمور في العمل؟ – بالأمس سارت كل الأمور بشكل خاطئ للأسف."
           },
           {
-            "de": "Der Monteur ist am Mittwoch vorbeigekommen und hat die Technik kontrolliert.",
+            "de": "Der Monteur **ist** am Mittwoch **vorbeigekommen** und **hat** die Technik **kontrolliert**.",
             "ar": "حضر الفني يوم الأربعاء وفحص المعدات والتقنية."
           }
         ]
@@ -5372,15 +5372,15 @@
         "shortcut": "مع weil: الفاعل بعد weil مباشرة، والفعل المصرف (stand / war / hatte / hat) يطير إلى آخر كلمة في الجملة.",
         "examples": [
           {
-            "de": "Wir haben keine E-Mails beantwortet, weil wir keine Internetverbindung hatten.",
+            "de": "Wir **haben** keine E-Mails **beantwortet**, **weil** wir keine Internetverbindung **hatten**.",
             "ar": "لم نجب على رسائل البريد الإلكتروني لأننا لم نكن نملك اتصالاً بالإنترنت."
           },
           {
-            "de": "Martin hat das Projekt nicht präsentiert, weil die Technik nicht funktioniert hat.",
+            "de": "Martin **hat** das Projekt nicht **präsentiert**, **weil** die Technik nicht **funktioniert hat**.",
             "ar": "لم يقدم مارتن المشروع لأن التقنية لم تكن تعمل."
           },
           {
-            "de": "Frau Müller hat keinen Termin vereinbart, weil Frau Kaufmann nicht im Büro war.",
+            "de": "Frau Müller **hat** keinen Termin **vereinbart**, **weil** Frau Kaufmann nicht im Büro **war**.",
             "ar": "لم تحدد السيدة مولر موعداً لأن السيدة كاوفمان لم تكن في المكتب."
           }
         ]
@@ -5545,15 +5545,15 @@
         "shortcut": "sollen = توجيه أو نصيحة من الغير (ich/er soll + مصدر في النهاية)؛ وunternehmen غير منفصل ويصبح unternimmst / unternimmt مع du وer/sie/es.",
         "examples": [
           {
-            "de": "Der Arzt sagt, Ralf soll viel schlafen.",
+            "de": "Der Arzt sagt, Ralf **soll** viel **schlafen**.",
             "ar": "يقول الطبيب إن رالف يجب أن ينام كثيراً."
           },
           {
-            "de": "Martin unternimmt etwas mit der Familie und hat etwas mit der Familie unternommen.",
+            "de": "Martin **unternimmt** etwas mit der Familie und **hat** etwas mit der Familie **unternommen**.",
             "ar": "مارتن يقوم بنشاط مع العائلة وقد قام بنشاط مع العائلة."
           },
           {
-            "de": "Ich soll heute nicht so viel im Internet surfen.",
+            "de": "Ich **soll** heute nicht so viel im Internet **surfen**.",
             "ar": "يُطلب مني اليوم ألا أتصفح الإنترنت كثيراً."
           }
         ]
@@ -5634,15 +5634,15 @@
         "shortcut": "مع Sie: فعل + Sie؛ مع ihr: صيغة ihr بلا ihr؛ مع du: صيغة du بلا st وبلا du مع الحفاظ على تغير الجذر (Iss / Nimm / Fahr / Sei).",
         "examples": [
           {
-            "de": "Bleiben Sie zwei Tage zu Hause und essen Sie mehr Obst!",
+            "de": "**Bleiben Sie** zwei Tage zu Hause und **essen Sie** mehr Obst!",
             "ar": "ابقَ في المنزل لمدة يومين وتناول فاكهة أكثر!"
           },
           {
-            "de": "Steh früh auf, iss ein gesundes Frühstück und vergiss dein Handy nicht!",
+            "de": "**Steh** früh **auf**, **iss** ein gesundes Frühstück und **vergiss** dein Handy nicht!",
             "ar": "استيقظ مبكراً، وتناول فطوراً صحياً، ولا تنسَ هاتفك!"
           },
           {
-            "de": "Ruf mich an und mach bitte die Tür zu!",
+            "de": "**Ruf** mich **an** und **mach** bitte die Tür **zu**!",
             "ar": "اتصل بي وأغلق الباب من فضلك!"
           }
         ]
@@ -5704,11 +5704,11 @@
         "shortcut": "oder = أو (بديل)؛ aber = لكن (تضاد)؛ وفي كليهما تبقى الجملة التالية بترتيبها الأساسي (فاعل ثم فعل في Pos. 2).",
         "examples": [
           {
-            "de": "Die Deutschen sitzen auf der Couch oder sie surfen im Internet.",
+            "de": "Die Deutschen sitzen auf der Couch **oder** sie surfen im Internet.",
             "ar": "يجلس الألمان على الأريكة أو يتصفحون الإنترنت."
           },
           {
-            "de": "Früher haben die Menschen im Garten gearbeitet, aber heute sitzen sie nur noch auf der Couch.",
+            "de": "Früher haben die Menschen im Garten gearbeitet, **aber** heute sitzen sie nur noch auf der Couch.",
             "ar": "في السابق كان الناس يعملون في الحديقة، ولكن اليوم يجلسون فقط على الأريكة."
           }
         ]
@@ -5776,15 +5776,15 @@
         "shortcut": "bei + dem = beim (عند الطبيب / أثناء الجري) + Dativ؛ mit + Dativ؛ durch + Akkusativ (den Park).",
         "examples": [
           {
-            "de": "Ich war beim Arzt und habe beim Laufen starke Schmerzen.",
+            "de": "Ich war **beim Arzt** und habe **beim Laufen** starke Schmerzen.",
             "ar": "كنتُ عند الطبيب وأشعر بآلام شديدة أثناء الجري."
           },
           {
-            "de": "Wir unternehmen etwas mit der Familie.",
+            "de": "Wir unternehmen etwas **mit der Familie**.",
             "ar": "نقوم بنشاط ما مع العائلة."
           },
           {
-            "de": "Juan läuft jeden Morgen durch den Park.",
+            "de": "Juan läuft jeden Morgen **durch den Park**.",
             "ar": "يركض خوان كل صباح عبر الحديقة."
           }
         ]
@@ -5969,15 +5969,15 @@
         "shortcut": "am + -sten (am schönsten)؛ ومع أداة التعريف die/das/der + -ste (die teuerste Stadt)؛ وشواذ التفضيل: gut -> am besten، viel -> am meisten، hoch -> am höchsten.",
         "examples": [
           {
-            "de": "München ist die teuerste Stadt in Deutschland, dort zahlt man die höchsten Mieten.",
+            "de": "München ist **die teuerste Stadt** in Deutschland, dort zahlt man **die höchsten Mieten**.",
             "ar": "ميونخ هي أغلى مدينة في ألمانيا، وهناك يدفع المرء أعلى الإيجارات."
           },
           {
-            "de": "Die meisten Haushalte bestehen aus zwei oder drei Personen.",
+            "de": "**Die meisten** Haushalte bestehen aus zwei oder drei Personen.",
             "ar": "معظم الأسر المعيشية تتكون من شخصين أو ثلاثة أشخاص."
           },
           {
-            "de": "Im Osten von Deutschland sind die Wohnungen preiswerter als im Westen.",
+            "de": "Im Osten von Deutschland sind die Wohnungen **preiswerter als** im Westen.",
             "ar": "في شرق ألمانيا تكون الشقق أنسب سعراً وأرخص من الغرب."
           }
         ]
@@ -6076,15 +6076,15 @@
         "shortcut": "أين؟ (Wo) = ثبات وموقع -> Dativ (dem/der/dem/den)؛ إلى أين؟ (Wohin) = حركة ونقل -> Akkusativ (den/die/das/die).",
         "examples": [
           {
-            "de": "Wo steht die Waschmaschine? – An der Wand.",
+            "de": "Wo steht die Waschmaschine? – **An der Wand**.",
             "ar": "أين تقف الغسالة؟ – بجانب الحائط."
           },
           {
-            "de": "Wohin stellt ihr die Waschmaschine? – An die Wand.",
+            "de": "Wohin stellt ihr die Waschmaschine? – **An die Wand**.",
             "ar": "إلى أين تضعون الغسالة؟ – إلى جانب الحائط."
           },
           {
-            "de": "Der Spiegel hängt über dem Waschbecken und der Schrank steht unter dem Waschbecken.",
+            "de": "Der Spiegel hängt **über dem Waschbecken** und der Schrank steht **unter dem Waschbecken**.",
             "ar": "المرآة معلقة فوق حوض الغسيل والخزانة موضوعة تحت حوض الغسيل."
           }
         ]
@@ -6170,15 +6170,15 @@
         "shortcut": "dürfen = مسموح به؛ nicht dürfen = ممنوع ومحظور تماماً؛ وتذكّر: ich darf و er darf بدون حرف t وبدون Umlaut.",
         "examples": [
           {
-            "de": "Erika darf in der Wohnung nicht rauchen.",
+            "de": "Erika **darf** in der Wohnung **nicht rauchen**.",
             "ar": "لا يُسمح لإريكا بالتدخين في الشقة."
           },
           {
-            "de": "Man darf keine Haustiere mitbringen und keine lauten Partys feiern.",
+            "de": "Man **darf** **keine Haustiere mitbringen** und **keine lauten Partys feiern**.",
             "ar": "لا يُسمح بإحضار حيوانات أليفة ولا بإقامة حفلات صاخبة."
           },
           {
-            "de": "Hier darf man parken, aber dort darf man nicht halten.",
+            "de": "Hier **darf** man **parken**, aber dort **darf** man **nicht halten**.",
             "ar": "هنا يُسمح بركن السيارة، ولكن هناك لا يُسمح بالتوقف."
           }
         ]
@@ -6270,15 +6270,15 @@
         "shortcut": "أفعال لا تنسى تأخذ Dativ دائماً: helfen, danken, gehören, gratulieren, passen ومعها Wie geht's dir? و Es tut mir leid.",
         "examples": [
           {
-            "de": "Kannst du mir beim Haushalt helfen?",
+            "de": "Kannst du **mir** beim Haushalt **helfen**?",
             "ar": "هل يمكنك مساعدتي في أعمال المنزل؟"
           },
           {
-            "de": "Das Auto gehört mir und der Termin passt mir ausgezeichnet.",
+            "de": "Das Auto **gehört mir** und der Termin **passt mir** ausgezeichnet.",
             "ar": "السيارة ملكي والموعد يناسبني بشكل ممتاز."
           },
           {
-            "de": "Wie geht es dir? – Es tut mir leid, ich habe heute keine Zeit.",
+            "de": "Wie **geht es dir**? – Es **tut mir leid**, ich habe heute keine Zeit.",
             "ar": "كيف حالك؟ – يؤسفني ذلك، ليس لديّ وقت اليوم."
           }
         ]
@@ -6359,15 +6359,15 @@
         "shortcut": "للاتجاهات: geradeaus (سيدة/على طول)، nach links/rechts (شمال/يمين)، an der Kreuzung (عند التقاطع)، bis zur Ampel (لحد الإشارة).",
         "examples": [
           {
-            "de": "Nehmen Sie am Bahnhof am besten den Bus Richtung Grünwald.",
+            "de": "Nehmen Sie am Bahnhof am besten den Bus **Richtung Grünwald**.",
             "ar": "استقل في محطة القطار من الأفضل الحافلة باتجاه غرينفالد."
           },
           {
-            "de": "Steigen Sie an der fünften Haltestelle aus und gehen Sie nach rechts.",
+            "de": "**Steigen Sie** an der fünften Haltestelle **aus** und **gehen Sie nach rechts**.",
             "ar": "انزل عند الموقف الخامس واتجه إلى اليمين."
           },
           {
-            "de": "An der Kreuzung gehen Sie nach links bis zur ersten Ampel.",
+            "de": "**An der Kreuzung** **gehen Sie nach links** **bis zur ersten Ampel**.",
             "ar": "عند التقاطع اتجه يساراً حتى تصل إلى أول إشارة مرور."
           }
         ]
@@ -6527,15 +6527,15 @@
         "shortcut": "مع werden في المضارع: du wirst و er wird؛ وفي الماضي دائماً مع sein: ist geworden.",
         "examples": [
           {
-            "de": "Am 12. Januar werde ich wieder ein Jahr älter.",
+            "de": "Am 12. Januar **werde** ich wieder ein Jahr älter.",
             "ar": "في الثاني عشر من يناير سأكبر عاماً إضافياً."
           },
           {
-            "de": "Klaus wird heute 35 und gestern ist er 35 geworden.",
+            "de": "Klaus **wird** heute 35 und gestern **ist** er 35 **geworden**.",
             "ar": "كلاوس يتم اليوم 35 عاماً، وبالأمس أتم 35 عاماً."
           },
           {
-            "de": "Er ist Arzt geworden.",
+            "de": "Er **ist** Arzt **geworden**.",
             "ar": "لقد أصبح طبيباً."
           }
         ]
@@ -6635,15 +6635,15 @@
         "shortcut": "في ماضي الأفعال الناقصة: احذف الـ Umlaut فوراً (konnte, musste, durfte)، وتذكّر أن ich و er/sie/es تأخذان نفس الصيغة (-te)، والمصدر في آخر الجملة.",
         "examples": [
           {
-            "de": "Es tut mir leid, aber ich musste an diesem Abend arbeiten.",
+            "de": "Es tut mir leid, aber ich **musste** an diesem Abend **arbeiten**.",
             "ar": "يؤسفني ذلك، لكني كان يجب أن أعمل في ذلك المساء."
           },
           {
-            "de": "Früher konnte ich nicht so gut Deutsch sprechen.",
+            "de": "Früher **konnte** ich nicht so gut Deutsch **sprechen**.",
             "ar": "في السابق لم أكن أستطيع التحدث بالألمانية بهذا الشكل الجيد."
           },
           {
-            "de": "Wir wollten am Wochenende das Museum besuchen, aber wir durften nicht hinein.",
+            "de": "Wir **wollten** am Wochenende das Museum **besuchen**, aber wir **durften** nicht **hinein**.",
             "ar": "أردنا زيارة المتحف في عطلة نهاية الأسبوع، لكن لم يُسمح لنا بالدخول."
           }
         ]
@@ -6736,15 +6736,15 @@
         "shortcut": "einladen -> lädst/lädt ein (hat eingeladen)؛ teilnehmen -> nimmst/nimmt teil (hat teilgenommen).",
         "examples": [
           {
-            "de": "Ich lade dich zu meiner Party ein und habe dich eingeladen.",
+            "de": "Ich **lade** dich zu meiner Party **ein** und **habe** dich **eingeladen**.",
             "ar": "أنا أدعوك إلى حفلتي ولقد وجهتُ لك الدعوة."
           },
           {
-            "de": "Es nehmen 100 000 Menschen teil und rund 5 000 Menschen haben teilgenommen.",
+            "de": "Es **nehmen** 100 000 Menschen **teil** und rund 5 000 Menschen **haben** **teilgenommen**.",
             "ar": "يشارك 100,000 إنسان وشارك نحو 5000 إنسان."
           },
           {
-            "de": "Die Hersteller laden zum Essen ein.",
+            "de": "Die Hersteller **laden** zum Essen **ein**.",
             "ar": "الشركات المنتجة تدعو لتناول الطعام."
           }
         ]
@@ -6818,15 +6818,15 @@
         "shortcut": "مفتوح = geöffnet sein، مغلق = geschlossen sein؛ gegen يأخذ Akkusativ دائماً، و zu يأخذ Dativ دائماً (zu + dem = zum).",
         "examples": [
           {
-            "de": "Wann ist das Museum geöffnet? – Montags ist das Museum geschlossen.",
+            "de": "Wann **ist** das Museum **geöffnet**? – Montags **ist** das Museum **geschlossen**.",
             "ar": "متى يكون المتحف مفتوحاً؟ – أيام الاثنين يكون المتحف مغلقاً."
           },
           {
-            "de": "Die Piloten der Lufthansa sind gegen die Veränderungen.",
+            "de": "Die Piloten der Lufthansa **sind gegen** die Veränderungen.",
             "ar": "طيارو لوفتهانزا ضد التغييرات."
           },
           {
-            "de": "Herzlichen Glückwunsch zum Geburtstag! Ich gratuliere dir zum Geburtstag.",
+            "de": "Herzlichen Glückwunsch **zum Geburtstag**! Ich **gratuliere** dir **zum Geburtstag**.",
             "ar": "أطيب التهاني بمناسبة عيد الميلاد! أهنئك بعيد ميلادك."
           }
         ]
