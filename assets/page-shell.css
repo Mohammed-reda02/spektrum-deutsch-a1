@@ -1427,17 +1427,12 @@ html, body, .print-document, #contentViewport, #printContent,
 }
 
 
-/* Android edge-to-edge: keep the actual page canvas in the theme color
-   so the gesture-navigation inset does not expose the generic blue shell color. */
-html {
+/* Android edge-to-edge: match both system-bar insets to the actual site header. */
+html,
+body {
   background-color: #163832 !important;
 }
-body {
-  background-color: #F4F9F5 !important;
-}
-.dark html {
-  background-color: #0B0F13 !important;
-}
-.dark body {
-  background-color: #0B0F13 !important;
+html.dark,
+html.dark body {
+  background-color: #020617 !important;
 }
