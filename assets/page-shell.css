@@ -1427,12 +1427,3 @@ html, body, .print-document, #contentViewport, #printContent,
 }
 
 
-/* Android edge-to-edge: match both system-bar insets to the actual site header. */
-html,
-body {
-  background-color: #163832 !important;
-}
-html.dark,
-html.dark body {
-  background-color: #020617 !important;
-}
