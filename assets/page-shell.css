@@ -1425,3 +1425,12 @@ html, body, .print-document, #contentViewport, #printContent,
     display: block !important;
   }
 }
+
+
+/* PWA system-bar integration: keep the bottom safe area on the app canvas. */
+html {
+  background-color: var(--site-bg, #FBF9F5);
+}
+body {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
