@@ -1427,10 +1427,17 @@ html, body, .print-document, #contentViewport, #printContent,
 }
 
 
-/* Android edge-to-edge system areas follow this project's actual brand palette. */
+/* Android edge-to-edge: keep the actual page canvas in the theme color
+   so the gesture-navigation inset does not expose the generic blue shell color. */
 html {
-  background-color: var(--sp-primary, #163832) !important;
+  background-color: #163832 !important;
+}
+body {
+  background-color: #F4F9F5 !important;
 }
 .dark html {
-  background-color: var(--sp-dark-primary, #0B0F13) !important;
+  background-color: #0B0F13 !important;
+}
+.dark body {
+  background-color: #0B0F13 !important;
 }
