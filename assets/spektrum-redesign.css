@@ -6672,9 +6672,9 @@ html:not(.dark) #sidebarAccountActions #penAdminBtn {
   border-color: var(--sp-gold-muted) !important;
 }
 html:not(.dark) #redesignMobileDock {
-  background: rgba(11,40,38,.98) !important;
-  color: #DAF1DE !important;
-  border-color: rgba(142,182,155,.42) !important;
+  background: var(--sp-primary) !important;
+  color: #FFFFFF !important;
+  border-color: var(--sp-secondary) !important;
 }
 html:not(.dark) #redesignMobileDock .dock-action {
   color: #DAF1DE !important;
@@ -7164,9 +7164,9 @@ html.dark #sidebarAccountActions #penAdminBtn {
   border-color: var(--brand-accent) !important;
 }
 html.dark #redesignMobileDock {
-  background: rgba(11,15,19,.98) !important;
-  color: var(--text-main) !important;
-  border-color: var(--border-color) !important;
+  background: var(--sp-dark-page) !important;
+  color: var(--sp-dark-text) !important;
+  border-color: var(--sp-dark-border) !important;
 }
 html.dark #redesignMobileDock .dock-action {
   color: var(--text-main) !important;
