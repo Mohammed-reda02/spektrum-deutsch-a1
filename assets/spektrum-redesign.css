@@ -6426,6 +6426,17 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .d
   --sp-dark-surface: #141A22;
   --sp-dark-surface-raised: #0E1319;
   --sp-border-color: var(--sp-border);
+
+  /* Map shared legacy semantic tokens to the A1 Forest palette. */
+  --header-bg: var(--sp-primary);
+  --banner-bg: var(--sp-primary);
+  --accent-gold: var(--sp-gold);
+  --accent-gold-hover: var(--sp-gold-muted);
+  --site-bg: var(--sp-page);
+  --card-bg: var(--sp-surface);
+  --text-main: var(--sp-text);
+  --text-muted: var(--sp-muted);
+  --ui-border: var(--sp-border);
 }
 
 html:not(.dark),
@@ -6848,6 +6859,17 @@ html.dark {
   --sp-dark-bg: var(--bg-main);
   --sp-dark-surface: var(--bg-card);
   --sp-dark-surface-raised: var(--bg-sidebar);
+
+  /* Map shared dark semantic tokens to the A1 Midnight Slate palette. */
+  --dark-header-bg: var(--bg-sidebar);
+  --dark-banner-bg: var(--banner-end);
+  --dark-accent-gold: var(--sp-gold);
+  --dark-accent-gold-hover: var(--sp-gold-muted);
+  --dark-site-bg: var(--sp-dark-page);
+  --dark-card-bg: var(--sp-dark-surface);
+  --dark-text-main: var(--sp-dark-text);
+  --dark-text-muted: var(--text-muted);
+  --dark-ui-border: var(--sp-dark-border);
 }
 
 html.dark,
