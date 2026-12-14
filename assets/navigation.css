@@ -263,21 +263,3 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
     transition: none !important;
   }
 }
- 
-/* Keep the floating lesson/exam index above the page surface.
-   The submenu lives inside the sidebar, so its parent stacking layer
-   must also be raised while the submenu is open. */
-.redesign-section-submenu.is-open {
-  z-index: 10002 !important;
-}
-
-
-/* System-bar canvas follows the exact colors used by this project's header. */
-html,
-body {
-  background-color: var(--sp-primary, #163832) !important;
-}
-html.dark,
-html.dark body {
-  background-color: var(--sp-dark-page, #0B0F13) !important;
-}
