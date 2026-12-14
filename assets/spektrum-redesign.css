@@ -6409,9 +6409,10 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .d
   --text-main: var(--sp-text);
   --text-muted: var(--sp-muted);
   --ui-border: var(--sp-border);
-  --dark-header-bg: var(--sp-dark-page);
-  --dark-banner-bg: var(--sp-dark-page);
-  --dark-site-bg: var(--sp-dark-page);
+  --sp-dark-page: var(--sp-dark-bg);
+  --dark-header-bg: var(--sp-dark-bg);
+  --dark-banner-bg: var(--sp-dark-bg);
+  --dark-site-bg: var(--sp-dark-bg);
   --dark-card-bg: var(--sp-dark-surface);
   --dark-text-main: var(--sp-dark-text);
   --dark-text-muted: var(--sp-muted);
