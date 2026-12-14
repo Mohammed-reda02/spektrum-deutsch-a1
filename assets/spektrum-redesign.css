@@ -6870,6 +6870,17 @@ html.dark {
   --dark-text-main: var(--sp-dark-text);
   --dark-text-muted: var(--text-muted);
   --dark-ui-border: var(--sp-dark-border);
+
+  /* Dark-mode aliases used by legacy shared component selectors. */
+  --header-bg: var(--dark-header-bg);
+  --banner-bg: var(--dark-banner-bg);
+  --accent-gold: var(--dark-accent-gold);
+  --accent-gold-hover: var(--dark-accent-gold-hover);
+  --site-bg: var(--dark-site-bg);
+  --card-bg: var(--dark-card-bg);
+  --text-main: var(--dark-text-main);
+  --text-muted: var(--dark-text-muted);
+  --ui-border: var(--dark-ui-border);
 }
 
 html.dark,
