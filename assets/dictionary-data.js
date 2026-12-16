@@ -34,10 +34,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "heißen"
+            "heißen",
+            "genannt werden"
           ],
-          "meaning": "genannt werden",
-          "ar": "يُسمّى / يُطلق عليه"
+          "meaning": "eine Person oder Sache mit einem Namen bezeichnen",
+          "ar": "يُسمّي شخصًا أو شيئًا أو يُطلق عليه اسمًا"
         }
       ]
     },
@@ -74,10 +75,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "der Beruf"
+            "der Beruf",
+            "die Tätigkeit"
           ],
-          "meaning": "die Arbeit",
-          "ar": "المهنة / العمل"
+          "meaning": "eine berufliche Arbeit oder Aufgabe",
+          "ar": "المهنة أو النشاط الذي يقوم به الشخص في عمله"
         }
       ]
     },
@@ -114,10 +116,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "das Restaurant"
+            "das Restaurant",
+            "das Lokal"
           ],
-          "meaning": "das Lokal",
-          "ar": "مطعم / مكان لتقديم الطعام"
+          "meaning": "ein Ort, an dem man Essen und Getränke bestellen kann",
+          "ar": "مكان يمكن فيه طلب الطعام والمشروبات"
         }
       ]
     },
@@ -154,10 +157,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "beginnen"
+            "beginnen",
+            "anfangen"
           ],
-          "meaning": "anfangen",
-          "ar": "يبدأ"
+          "meaning": "mit einer Handlung oder einem Zeitraum starten",
+          "ar": "يبدأ فعلًا أو فترة زمنية"
         }
       ]
     },
@@ -194,10 +198,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "lecker"
+            "lecker",
+            "schmackhaft"
           ],
-          "meaning": "schmackhaft",
-          "ar": "لذيذ / طيب المذاق"
+          "meaning": "einen angenehmen und guten Geschmack haben",
+          "ar": "يكون مذاقه طيبًا ومستساغًا"
         }
       ]
     },
@@ -234,10 +239,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "die Ausbildung"
+            "die Ausbildung",
+            "die Lehre"
           ],
-          "meaning": "die Lehre",
-          "ar": "التدريب المهني / التلمذة المهنية"
+          "meaning": "eine berufliche Qualifizierung durch Lernen und Praxis",
+          "ar": "تأهيل مهني يجمع بين التعلم والتدريب العملي"
         }
       ]
     },
@@ -274,10 +280,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "die Reise"
+            "die Reise",
+            "der Ausflug"
           ],
-          "meaning": "der Ausflug",
-          "ar": "رحلة / نزهة"
+          "meaning": "eine Fahrt oder Unternehmung an einen anderen Ort",
+          "ar": "رحلة أو انتقال إلى مكان آخر"
         }
       ]
     },
@@ -314,10 +321,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "kaufen"
+            "die Kleidung",
+            "die Mode"
           ],
-          "meaning": "einkaufen",
-          "ar": "يشتري / يتسوّق"
+          "meaning": "Kleidungsstücke und der Stil, den man trägt",
+          "ar": "الملابس أو نمط اللباس"
         }
       ]
     },
@@ -354,10 +362,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "absagen"
+            "absagen",
+            "stornieren"
           ],
-          "meaning": "stornieren",
-          "ar": "يلغي موعدًا أو حجزًا"
+          "meaning": "einen vereinbarten Termin oder eine Buchung zurücknehmen",
+          "ar": "يلغي موعدًا متفقًا عليه أو حجزًا"
         }
       ]
     },
@@ -394,10 +403,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "krank"
+            "krank",
+            "nicht gesund"
           ],
-          "meaning": "nicht gesund",
-          "ar": "مريض / غير صحيح"
+          "meaning": "einen schlechten gesundheitlichen Zustand haben",
+          "ar": "يكون في حالة صحية غير جيدة"
         }
       ]
     },
@@ -434,10 +444,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "die Wohnung"
+            "die Wohnung",
+            "das Apartment"
           ],
-          "meaning": "das Apartment",
-          "ar": "شقة / مسكن"
+          "meaning": "Räume, in denen eine Person oder Familie wohnt",
+          "ar": "مكان أو شقة يسكن فيها شخص أو أسرة"
         }
       ]
     },
@@ -474,10 +485,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "das Fest"
+            "das Fest",
+            "die Feier"
           ],
-          "meaning": "die Feier",
-          "ar": "احتفال / مناسبة"
+          "meaning": "eine besondere Veranstaltung mit Gästen",
+          "ar": "مناسبة أو احتفال يضم ضيوفًا"
         }
       ]
     }
