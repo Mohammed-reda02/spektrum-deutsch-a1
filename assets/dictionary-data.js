@@ -385,6 +385,19 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "يسبب ألمًا في التعبير „weh tun“"
             }
           ]
+        },
+        {
+          "word": "sollen",
+          "meanings": [
+            {
+              "de": "eine Pflicht oder Notwendigkeit ausdrücken",
+              "ar": "يعبّر عن واجب أو ضرورة"
+            },
+            {
+              "de": "einen Rat oder eine Empfehlung ausdrücken",
+              "ar": "يعبّر عن نصيحة أو توصية"
+            }
+          ]
         }
       ],
       "synonymGroups": [
