@@ -2844,14 +2844,14 @@ header.no-print #siteBadge {
 }
 
 /* SPEKTRUM THEME 5 — final palette normalization.
-   All general UI uses burgundy / sage / champagne / warm ivory.
+   All general UI uses forest green / sage / champagne / warm ivory.
    Grammar explanation, Satzbau and token colors are preserved as teaching exceptions. */
 :root {
   color-scheme: light;
 
-  /* Ocean blue, forest green and warm amber — Light */
-  --header-bg:#0B3D91;
-  --banner-bg:#0B3D91;
+  /* Forest green, blue grammar, and warm amber — Light */
+  --header-bg:#163832;
+  --banner-bg:#163832;
   --accent-gold:#E2B25B;
   --accent-gold-hover:#C99A46;
   --rule-bg:#E3F2FD;
@@ -2862,15 +2862,15 @@ header.no-print #siteBadge {
   --structure-border:#16A34A;
   --badge-pink-bg:#FFEEEA;
   --badge-pink-text:#C93B2B;
-  --site-bg:#E8F6FF;
+  --site-bg:#FBF9F5;
   --card-bg:#FFFFFF;
-  --text-main:#051B40;
-  --text-muted:#5C7CA6;
-  --ui-border:#D1E5F7;
+  --text-main:#26332E;
+  --text-muted:#64756D;
+  --ui-border:#DCE6DF;
 
   /* Dark-mode semantic counterparts */
-  --dark-header-bg:#0F2B5B;
-  --dark-banner-bg:#0F2B5B;
+  --dark-header-bg:#0B2826;
+  --dark-banner-bg:#0B2826;
   --dark-accent-gold:#E2B25B;
   --dark-accent-gold-hover:#F0C879;
   --dark-rule-bg:#132E4F;
@@ -2881,35 +2881,35 @@ header.no-print #siteBadge {
   --dark-structure-border:#4ADE80;
   --dark-badge-pink-bg:#3B181A;
   --dark-badge-pink-text:#FFB6A7;
-  --dark-site-bg:#0B132B;
-  --dark-card-bg:#1C2541;
-  --dark-text-main:#F1F5F9;
-  --dark-text-muted:#94A3B8;
-  --dark-ui-border:#2A3759;
+  --dark-site-bg:#0B0F13;
+  --dark-card-bg:#18231F;
+  --dark-text-main:#EAF2ED;
+  --dark-text-muted:#B4C5BB;
+  --dark-ui-border:#33483D;
 
   /* Backwards-compatible tokens used by the existing redesign layers */
-  --sp-primary:#0B3D91;
-  --sp-secondary:#15803D;
+  --sp-primary:#163832;
+  --sp-secondary:#3D6B54;
   --sp-accent:#D97706;
   --sp-premium:#E2B25B;
-  --sp-page:#E8F6FF;
+  --sp-page:#FBF9F5;
   --sp-surface:#FFFFFF;
-  --sp-text:#051B40;
-  --sp-primary-soft:#E3F2FD;
-  --sp-secondary-soft:#E6F4EA;
+  --sp-text:#26332E;
+  --sp-primary-soft:#E5F0E9;
+  --sp-secondary-soft:#EAF2EC;
   --sp-accent-soft:#FFF9C4;
-  --sp-border:#D1E5F7;
-  --sp-dark-primary:#60A5FA;
-  --sp-dark-secondary:#4ADE80;
+  --sp-border:#DCE6DF;
+  --sp-dark-primary:#7CBFA0;
+  --sp-dark-secondary:#D09A64;
   --sp-dark-accent:#F2B84B;
   --sp-dark-premium:#E2B25B;
-  --sp-dark-page:#0B132B;
-  --sp-dark-surface:#1C2541;
-  --sp-dark-text:#F1F5F9;
-  --sp-dark-primary-soft:#132E4F;
-  --sp-dark-secondary-soft:#123324;
+  --sp-dark-page:#0B0F13;
+  --sp-dark-surface:#18231F;
+  --sp-dark-text:#EAF2ED;
+  --sp-dark-primary-soft:#173329;
+  --sp-dark-secondary-soft:#332A1C;
   --sp-dark-accent-soft:#332A15;
-  --sp-dark-border:#2A3759;
+  --sp-dark-border:#33483D;
   --sp-wine:var(--sp-primary);
   --sp-crimson:var(--sp-primary);
   --sp-coral:var(--badge-pink-text);
@@ -2919,7 +2919,7 @@ header.no-print #siteBadge {
   --sp-paper:var(--site-bg);
   --sp-ink:var(--text-main);
   --sp-dark-bg:var(--dark-site-bg);
-  --sp-dark-surface-raised:#263454;
+  --sp-dark-surface-raised:#24342D;
 
   /* Repair legacy references to previously undefined tokens */
   --sp-reading-ivory:var(--site-bg);
@@ -3268,7 +3268,7 @@ header.no-print #visitCounterBadge { background:rgba(255,255,255,.12)!important;
 
 
 /* =========================================================
-   FINAL THEME AUTHORITY — Rich Luxury Burgundy & Educational Pastels
+   FINAL THEME AUTHORITY — Forest Green & Educational Pastels
    Appended intentionally after legacy overrides so this palette
    wins without deleting or restructuring existing layout rules.
    ========================================================= */
