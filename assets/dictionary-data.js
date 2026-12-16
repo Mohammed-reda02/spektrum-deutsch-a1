@@ -116,11 +116,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "das Restaurant",
-            "das Lokal"
+            "zahlen",
+            "bezahlen"
           ],
-          "meaning": "ein Ort, an dem man Essen und Getränke bestellen kann",
-          "ar": "مكان يمكن فيه طلب الطعام والمشروبات"
+          "meaning": "Geld für etwas geben",
+          "ar": "يدفع المال مقابل شيء"
         }
       ]
     },
@@ -377,25 +377,12 @@ window.SPEKTRUM_DICTIONARY = {
           "word": "tun",
           "meanings": [
             {
-              "de": "eine Handlung ausführen",
-              "ar": "يفعل / يقوم بتصرف"
+              "de": "eine Handlung ausführen oder etwas machen",
+              "ar": "يقوم بفعل أو نشاط"
             },
             {
-              "de": "jemandem oder etwas etwas Gutes/Schlechtes antun",
-              "ar": "يلحق بشخص أو شيء خيرًا أو ضررًا"
-            }
-          ]
-        },
-        {
-          "word": "weh tun",
-          "meanings": [
-            {
-              "de": "Schmerzen verursachen",
-              "ar": "يسبب ألمًا"
-            },
-            {
-              "de": "jemanden emotional verletzen",
-              "ar": "يجرح مشاعر شخص"
+              "de": "in der Wendung „weh tun“ Schmerzen verursachen",
+              "ar": "يسبب ألمًا في التعبير „weh tun“"
             }
           ]
         }
