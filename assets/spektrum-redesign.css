@@ -2847,6 +2847,11 @@ header.no-print #siteBadge {
    All general UI uses forest green / sage / champagne / warm ivory.
    Grammar explanation, Satzbau and token colors are preserved as teaching exceptions. */
 :root {
+/* Project primary tokens: A1 forest-green identity. */
+  --primary-ocean: #163832;
+  --secondary-sky: #8EB69B;
+  --dark-primary-ocean: #1C355E;
+  --dark-secondary-sky: #4A607A;
   color-scheme: light;
 
   /* Forest green, blue grammar, and warm amber — Light */
