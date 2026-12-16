@@ -404,7 +404,9 @@ html.dark #contentViewport .exam-index-card-detail,
 html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e1 !important; }
 
 /* The dictionary uses the site canvas directly; do not paint a second panel behind its banner. */
-#contentViewport:has(> .dictionary-page) {
+html:not(.dark) #contentViewport:has(> .dictionary-page),
+html.dark #contentViewport:has(> .dictionary-page),
+html[data-theme="dark"] #contentViewport:has(> .dictionary-page) {
   background: transparent !important;
   background-color: transparent !important;
   background-image: none !important;
