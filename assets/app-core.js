@@ -2258,14 +2258,23 @@ function normalizeMixedDirectionSubtree(root) {
         const chapterDictionary = (window.SPEKTRUM_DICTIONARY?.chapters || []).find((item) => item.id === ch.id);
         const dictionaryHTML = chapterDictionary ? `
           <section class="chapter-dictionary-section book-page rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
-            <h3 class="font-extrabold text-base sm:text-lg">Wörterbuch • Mehrere Bedeutungen & Synonyme</h3>
+            <h3 class="font-extrabold text-base sm:text-lg">Wörterbuch • Mehrere Bedeutungen & ähnliche Wörter</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               ${(chapterDictionary.words || []).map(entry => `
                 <article class="dictionary-word-card rounded-xl p-3.5">
                   <h4 class="dictionary-word-term font-extrabold" dir="ltr" lang="de">${entry.word}</h4>
-                  <ol class="dictionary-meanings-list mt-2 space-y-2">${entry.meanings.map((meaning,index)=>`
-                    <li class="dictionary-meaning-item"><p class="dictionary-meaning-de" dir="ltr" lang="de">${index+1}. ${meaning.de}</p><p class="dictionary-meaning-ar" dir="rtl" lang="ar">${meaning.ar}</p></li>
+                  <ol class="dictionary-meanings-list mt-2 space-y-2">${(entry.meanings || []).map((meaning,index)=>`
+                    <li class="dictionary-meaning-item">
+                      <p class="dictionary-meaning-de" dir="ltr" lang="de">${index+1}. ${meaning.de}</p>
+                      <p class="dictionary-meaning-ar" dir="rtl" lang="ar">${meaning.ar}</p>
+                      ${meaning.exampleDe ? `<div class="dictionary-meaning-example mt-2"><span class="dictionary-example-label">Beispiel • مثال</span><p class="dictionary-example-de" dir="ltr" lang="de">${meaning.exampleDe}</p>${meaning.exampleAr ? `<p class="dictionary-example-ar" dir="rtl" lang="ar">${meaning.exampleAr}</p>` : ""}</div>` : ""}
+                    </li>
                   `).join("")}</ol>
+                  ${Array.isArray(entry.similarWords) && entry.similarWords.length ? `
+                    <div class="mt-3">
+                      <p class="dictionary-example-label">Ähnliche Wörter • كلمات ألمانية مشابهة</p>
+                      <div class="dictionary-synonym-terms mt-1">${entry.similarWords.map(term => `<span class="dictionary-synonym-chip" dir="ltr" lang="de">${term}</span>`).join("")}</div>
+                    </div>` : ""}
                   ${(entry.examples || []).length ? `<div class="mt-2 space-y-1">${entry.examples.map(example => `<p class="dictionary-meaning-de text-xs" dir="ltr" lang="de">${example.de}</p>${example.ar ? `<p class="dictionary-meaning-ar text-xs" dir="rtl" lang="ar">${example.ar}</p>` : ""}`).join("")}</div>` : ""}
                 </article>`).join("")}
             </div>
@@ -2312,9 +2321,9 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
 
           <div class="space-y-2">${rulesHTML}</div>
-          ${dictionaryHTML}
           ${dialoguesHTML}
           ${structuresHTML}
+          ${dictionaryHTML}
 
           <div class="no-print pt-4 flex flex-wrap items-center justify-between gap-3">
             ${
