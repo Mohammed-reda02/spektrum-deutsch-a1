@@ -6365,7 +6365,6 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .d
   --sp-soft: #DAF1DE;
 
   /* Compatibility aliases used by retained component/layout rules. */
-  --sp-primary: var(--sp-primary);
   --sp-crimson: var(--sp-secondary);
   --sp-coral: var(--sp-gold);
   --sp-bright: var(--sp-gold-muted);
