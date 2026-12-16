@@ -23,7 +23,6 @@ window.SPEKTRUM_DICTIONARY = {
           "similarWords": [
             "genannt werden",
             "einen Namen haben",
-            "heißen",
             "so genannt werden"
           ]
         },
@@ -155,8 +154,7 @@ window.SPEKTRUM_DICTIONARY = {
           "similarWords": [
             "berufstätig sein",
             "tätig sein",
-            "beschäftigt sein",
-            "arbeiten"
+            "beschäftigt sein"
           ]
         },
         {
@@ -568,8 +566,7 @@ window.SPEKTRUM_DICTIONARY = {
           "similarWords": [
             "erhalten",
             "kriegen",
-            "empfangen",
-            "bekommen"
+            "empfangen"
           ]
         },
         {
@@ -1113,8 +1110,7 @@ window.SPEKTRUM_DICTIONARY = {
           "similarWords": [
             "sich befinden",
             "ruhen",
-            "sich erstrecken",
-            "liegen"
+            "sich erstrecken"
           ]
         },
         {
