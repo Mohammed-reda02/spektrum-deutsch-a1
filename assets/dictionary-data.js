@@ -199,10 +199,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "lecker",
-            "schmackhaft"
+            "ausgezeichnet"
           ],
-          "meaning": "einen angenehmen und guten Geschmack haben",
-          "ar": "يكون مذاقه طيبًا ومستساغًا"
+          "meaning": "einen sehr guten Geschmack haben oder sehr gut sein",
+          "ar": "لذيذ جدًا أو ممتاز"
         }
       ]
     },
@@ -280,11 +280,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "die Reise",
-            "der Ausflug"
+            "fahren",
+            "reisen"
           ],
-          "meaning": "eine Fahrt oder Unternehmung an einen anderen Ort",
-          "ar": "رحلة أو انتقال إلى مكان آخر"
+          "meaning": "mit einem Verkehrsmittel oder allgemein an einen anderen Ort unterwegs sein",
+          "ar": "ينتقل بوسيلة مواصلات أو يسافر إلى مكان آخر"
         }
       ]
     },
@@ -322,10 +322,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "die Kleidung",
-            "die Mode"
+            "das Kleidungsstück"
           ],
-          "meaning": "Kleidungsstücke und der Stil, den man trägt",
-          "ar": "الملابس أو نمط اللباس"
+          "meaning": "etwas, das man am Körper trägt",
+          "ar": "شيء يرتديه الشخص"
         }
       ]
     },
@@ -363,10 +363,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "absagen",
-            "stornieren"
+            "nicht kommen"
           ],
-          "meaning": "einen vereinbarten Termin oder eine Buchung zurücknehmen",
-          "ar": "يلغي موعدًا متفقًا عليه أو حجزًا"
+          "meaning": "einen vereinbarten Termin nicht wahrnehmen",
+          "ar": "لا يحضر موعدًا تم الاتفاق عليه"
         }
       ]
     },
@@ -431,11 +431,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "die Wohnung",
-            "das Apartment"
+            "wohnen",
+            "leben"
           ],
-          "meaning": "Räume, in denen eine Person oder Familie wohnt",
-          "ar": "مكان أو شقة يسكن فيها شخص أو أسرة"
+          "meaning": "seinen Wohnort haben und dort den Alltag verbringen",
+          "ar": "يسكن في مكان ويعيش حياته اليومية فيه"
         }
       ]
     },
@@ -472,10 +472,10 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "das Fest",
+            "die Party",
             "die Feier"
           ],
-          "meaning": "eine besondere Veranstaltung mit Gästen",
+          "meaning": "eine Veranstaltung mit Gästen zu einem besonderen Anlass",
           "ar": "مناسبة أو احتفال يضم ضيوفًا"
         }
       ]
