@@ -2847,6 +2847,11 @@ header.no-print #siteBadge {
    All general UI uses forest green / sage / champagne / warm ivory.
    Grammar explanation, Satzbau and token colors are preserved as teaching exceptions. */
 :root {
+/* Project primary tokens: A1 forest-green identity. */
+  --primary-ocean: #163832;
+  --secondary-sky: #8EB69B;
+  --dark-primary-ocean: #1C355E;
+  --dark-secondary-sky: #4A607A;
   color-scheme: light;
 
   /* Forest green, blue grammar, and warm amber — Light */
@@ -3197,7 +3202,7 @@ header.no-print #visitCounterBadge { background:rgba(255,255,255,.12)!important;
 .dark #contentViewport button[class*="bg-teal-600"],
 .dark #contentViewport button[class*="bg-purple-700"] {
   background:var(--sp-dark-secondary) !important;
-  color:#0B132B !important;
+  color:var(--dark-banner-bg) !important;
   border-color:var(--sp-dark-secondary) !important;
 }
 .dark #contentViewport button[class*="bg-amber-500"],
@@ -3376,11 +3381,11 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
   border-color:var(--ui-border);
 }
 
-/* Main banners use the shared ocean-blue theme; primary CTAs use warm gold. */
+/* Main banners follow the A1 theme tokens; primary CTAs use warm gold. */
 #contentViewport .chapter-hero,
 #contentViewport .lesson-hero,
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:linear-gradient(112deg,#0B3D91 0%,#1768B5 62%,#3BA7F2 100%) !important;
+  background:linear-gradient(112deg,var(--sp-primary) 0%,var(--sp-secondary) 62%,var(--sp-accent) 100%) !important;
   color:#FFFFFF !important;
   border-color:rgba(226,178,91,.52) !important;
 }
@@ -3590,7 +3595,7 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
 .dark #contentViewport .chapter-hero,
 .dark #contentViewport .lesson-hero,
 .dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:linear-gradient(112deg,#0B132B 0%,#0F2B5B 62%,#17427D 100%) !important;
+  background:linear-gradient(112deg,var(--dark-banner-bg) 0%,var(--dark-primary-ocean) 62%,var(--dark-secondary-sky) 100%) !important;
   color:#FFFFFF !important;
   border-color:rgba(226,178,91,.42) !important;
 }
@@ -3703,7 +3708,7 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
    ========================================================= */
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
   background-color:var(--header-bg) !important;
-  background-image:linear-gradient(112deg,#0B3D91 0%,#1768B5 58%,#3BA7F2 100%) !important;
+  background-image:linear-gradient(112deg,var(--sp-primary) 0%,var(--sp-secondary) 58%,var(--sp-accent) 100%) !important;
   color:#FFFFFF !important;
   border:1px solid rgba(226,178,91,.48) !important;
 }
@@ -3737,8 +3742,8 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
   background:#E2B25B !important;
-  color:#0B3D91 !important;
-  -webkit-text-fill-color:#0B3D91 !important;
+  color:var(--sp-primary) !important;
+  -webkit-text-fill-color:var(--sp-primary) !important;
 }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
   background:rgba(226,178,91,.17) !important;
@@ -3757,7 +3762,7 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
 /* Matching banner treatment in Dark Mode: deep ocean blue, restrained gold. */
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
   background-color:var(--dark-header-bg) !important;
-  background-image:linear-gradient(112deg,#0B132B 0%,#351722 58%,var(--sp-primary) 100%) !important;
+  background-image:linear-gradient(112deg,var(--dark-banner-bg) 0%,var(--dark-primary-ocean) 58%,var(--dark-secondary-sky) 100%) !important;
   color:var(--dark-text-main) !important;
   border-color:rgba(226,178,91,.4) !important;
 }
@@ -3783,8 +3788,8 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
   background:#E2B25B !important;
-  color:#0B132B !important;
-  -webkit-text-fill-color:#0B132B !important;
+  color:var(--dark-banner-bg) !important;
+  -webkit-text-fill-color:var(--dark-banner-bg) !important;
 }
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
   background:rgba(226,178,91,.14) !important;
