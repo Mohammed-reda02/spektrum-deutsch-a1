@@ -411,7 +411,8 @@ html[data-theme="dark"] #contentViewport:has(> .dictionary-page) {
   background-color: transparent !important;
   background-image: none !important;
 }
-#contentViewport .dictionary-page {
+#contentViewport .dictionary-page,
+#contentViewport .dictionary-chapter-section {
   --dict-surface: var(--sp-surface, var(--bg-card, #ffffff));
   --dict-card: var(--sp-reading-white, var(--bg-card, #ffffff));
   --dict-text: var(--sp-text, var(--text-main, #1f2937));
@@ -670,7 +671,9 @@ html[data-theme="dark"] #contentViewport:has(> .dictionary-page) {
 }
 
 html.dark #contentViewport .dictionary-page,
-html[data-theme="dark"] #contentViewport .dictionary-page {
+html[data-theme="dark"] #contentViewport .dictionary-page,
+html.dark #contentViewport .dictionary-chapter-section,
+html[data-theme="dark"] #contentViewport .dictionary-chapter-section {
   --dict-surface: var(--sp-dark-surface, #1c2541);
   --dict-card: var(--sp-dark-surface-raised, #263454);
   --dict-text: var(--sp-dark-text, #f1f5f9);
