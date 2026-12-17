@@ -2375,9 +2375,9 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
 
           <div class="space-y-2">${rulesHTML}</div>
+          ${dictionaryHTML}
           ${dialoguesHTML}
           ${structuresHTML}
-          ${dictionaryHTML}
 
           <div class="no-print pt-4 flex flex-wrap items-center justify-between gap-3">
             ${
