@@ -146,7 +146,10 @@
 
   // In icon-only mode, the lesson and exam icons open their existing indexes.
   nav.addEventListener("click", (event) => {
-    if (!mobileQuery.matches || mobileState !== "compact") return;
+    const compact = mobileQuery.matches
+      ? mobileState === "compact"
+      : sidebar.classList.contains("sp-nav-rail");
+    if (!compact) return;
     const mainButton = event.target.closest(".redesign-section-main");
     if (!mainButton) return;
     const arrow = mainButton.parentElement && mainButton.parentElement.querySelector(".redesign-nav-arrow");
@@ -158,10 +161,14 @@
 
   // Keep the existing global search implementation; only its location changes.
   search.addEventListener("click", (event) => {
-    if (!mobileQuery.matches || mobileState !== "compact") return;
-    if (event.target.closest("input")) return;
+    const compact = mobileQuery.matches
+      ? mobileState === "compact"
+      : sidebar.classList.contains("sp-nav-rail");
+    if (!compact || event.target.closest("input")) return;
+    if (mobileQuery.matches) setMobileState("expanded");
+    else setDesktopRail(false);
     const input = $("globalSearchInput");
-    if (input) input.focus();
+    if (input) window.requestAnimationFrame(() => input.focus());
   });
 
   function syncViewportMode() {
