@@ -1361,17 +1361,91 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         reader.onerror = () => showToast("تعذر قراءة الملف.");
         reader.readAsText(file); event.target.value = "";
       }
+      function refreshDictionaryChapterOptions(resetSelection) {
+        const select = document.getElementById("dictionaryLinkedChapters");
+        if (!select) return;
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const target = document.getElementById("addTargetChapterSelect")?.value || "";
+        select.innerHTML = bookData.map((chapter) => {
+          const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
+          return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
+        }).join("");
+        refreshDictionaryRuleOptions();
+      }
+
+      function refreshDictionaryRuleOptions(resetSelection) {
+        const select = document.getElementById("dictionaryLinkedRules");
+        if (!select) return;
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const chapterSelect = document.getElementById("dictionaryLinkedChapters");
+        const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value) : [];
+        const chapters = chapterIds.length ? bookData.filter((chapter) => chapterIds.includes(chapter.id)) : [];
+        select.innerHTML = chapters.flatMap((chapter) => (chapter.rules || []).map((rule, index) => {
+          const value = chapter.id + "::" + index;
+          const label = (chapter.code || chapter.id) + " · " + (rule.titleDe || rule.titleAr || ("Regel " + (index + 1)));
+          return '<option value="' + value + '"' + (previous.has(value) ? " selected" : "") + '>' + label + '</option>';
+        })).join("");
+      }
+
+      function getSelectedDictionaryRuleLinks() {
+        const select = document.getElementById("dictionaryLinkedRules");
+        return select ? Array.from(select.selectedOptions).map((option) => {
+          const parts = option.value.split("::");
+          return { chapterId: parts[0], ruleIndex: Number(parts[1]) };
+        }).filter((link) => link.chapterId && Number.isInteger(link.ruleIndex) && link.ruleIndex >= 0) : [];
+      }
+
+      function refreshShortcutChapterOptions(resetSelection) {
+        const select = document.getElementById("shortcutLinkedChapters");
+        if (!select) return;
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const target = document.getElementById("addTargetChapterSelect")?.value || "";
+        select.innerHTML = bookData.map((chapter) => {
+          const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
+          return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
+        }).join("");
+        renderShortcutGrammarPlacementControls();
+      }
+
+      function renderShortcutGrammarPlacementControls() {
+        const select = document.getElementById("shortcutLinkedChapters");
+        const wrap = document.getElementById("shortcutGrammarPlacementControls");
+        if (!select || !wrap) return;
+        const selectedIds = Array.from(select.selectedOptions).map((option) => option.value);
+        const previous = window.__editingShortcutPlacements || {};
+        wrap.innerHTML = selectedIds.map((chapterId) => {
+          const chapter = bookData.find((item) => item.id === chapterId);
+          const rules = (chapter && chapter.rules) || [];
+          const options = ['<option value="after_grammar">بعد قسم Grammar مباشرةً</option>'].concat(
+            rules.map((rule, index) => '<option value="rule:' + index + '">نهاية القاعدة: ' + (rule.titleDe || rule.titleAr || ("Regel " + (index + 1))) + '</option>')
+          ).join("");
+          return '<label class="block rounded-lg border border-slate-200 dark:border-slate-700 p-2 text-xs"><span class="font-bold block mb-1">' + (chapter?.code || chapterId) + ' — مواضع الظهور (يمكن اختيار أكثر من قاعدة)</span><select multiple size="4" id="shortcutPlacement_' + chapterId + '" class="w-full p-2 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">' + options + '</select></label>';
+        }).join("");
+        selectedIds.forEach((chapterId) => {
+          const placement = document.getElementById("shortcutPlacement_" + chapterId);
+          if (!placement) return;
+          const raw = previous[chapterId];
+          const values = Array.isArray(raw) ? raw : raw ? [raw] : ["after_grammar"];
+          Array.from(placement.options).forEach((option) => option.selected = values.includes(option.value));
+        });
+      }
+
       function previewDictionaryImport() {
         const raw = document.getElementById("dictionaryImportInput").value.trim();
         const target = document.getElementById("addTargetChapterSelect").value;
         const preview = document.getElementById("dictionaryImportPreview");
         try {
-          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target);
-          const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === parsed.chapterId);
-          const existing = new Set((chapter?.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de")));
+          const linkedSelect = document.getElementById("dictionaryLinkedChapters");
+          const chapterIds = linkedSelect ? Array.from(linkedSelect.selectedOptions).map((option) => option.value) : [target];
+          const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
+          const ruleLinks = getSelectedDictionaryRuleLinks();
+          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target, { chapterIds, isGeneral, ruleLinks });
+          const linkedChapters = (window.SPEKTRUM_DICTIONARY.chapters || []).filter((item) => parsed.chapterIds.includes(item.id));
+          const existing = new Set(linkedChapters.flatMap((chapter) => (chapter.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de"))));
           const duplicates = parsed.dictionary.words.filter((item) => existing.has(String(item.word || "").trim().toLocaleLowerCase("de"))).length;
+          const linkedLabel = parsed.chapterIds.length ? parsed.chapterIds.join("، ") : "بدون درس";
           preview.classList.remove("hidden");
-          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>Kapitel: <b dir="ltr">' + parsed.chapterId + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
+          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>الدروس: <b dir="ltr">' + linkedLabel + '</b>' + (parsed.isGeneral ? ' + القسم العام' : '') + '</p><p>القواعد المرتبطة: <b>' + ruleLinks.length + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
           return true;
         } catch (error) {
           preview.classList.remove("hidden");
@@ -1387,12 +1461,27 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const dictionary = { words: [{ word, partOfSpeech: document.getElementById("dictionaryManualPos").value.trim(), meanings, examples }], synonymGroups: [] };
         const synonyms = document.getElementById("dictionaryManualSynonyms").value.split(",").map((item) => item.trim()).filter(Boolean);
         const synonymDe = document.getElementById("dictionaryManualSynonymDe").value.trim(), synonymAr = document.getElementById("dictionaryManualSynonymAr").value.trim();
-        if (synonyms.length) {
-          if (synonyms.length < 1 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
-          dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+        if (synonyms.length && (!synonymDe || !synonymAr)) return showToast("مجموعة المرادفات تحتاج معنى ألمانيًا وعربيًا.");
+        if (synonyms.length) dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+
+        const input = document.getElementById("dictionaryImportInput");
+        let payload = { schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary: { words: [], synonymGroups: [] } };
+        const existingRaw = input.value.trim();
+        if (existingRaw) {
+          try {
+            const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(existingRaw, payload.chapterId);
+            payload.chapterId = parsed.chapterId;
+            payload.dictionary.words.push(...parsed.dictionary.words);
+            payload.dictionary.synonymGroups.push(...parsed.dictionary.synonymGroups);
+          } catch (error) {
+            return showToast("راجع بيانات المعاينة الحالية قبل إضافة كلمة أخرى: " + (error.message || ""));
+          }
         }
-        document.getElementById("dictionaryImportInput").value = JSON.stringify({ schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary }, null, 2);
-        previewDictionaryImport(); showToast("اتضافت للمعاينة فقط؛ اضغط حفظ بعد المراجعة.");
+        payload.dictionary.words.push(...dictionary.words);
+        payload.dictionary.synonymGroups.push(...dictionary.synonymGroups);
+        input.value = JSON.stringify(payload, null, 2);
+        previewDictionaryImport();
+        showToast("اتضافت للمعاينة مع الحفاظ على الكلمات السابقة؛ اضغط حفظ بعد المراجعة.");
       }
 
       function toggleAddContentType() {
@@ -1423,6 +1512,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           targetWrap.classList.remove("hidden");
           posWrap.classList.add("hidden");
           refreshAddTargetSelectForType();
+          refreshDictionaryChapterOptions();
         } else if (type === "question") {
           targetWrap.classList.remove("hidden");
           posWrap.classList.add("hidden");
@@ -1431,6 +1521,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           targetWrap.classList.remove("hidden");
           posWrap.classList.remove("hidden");
           refreshAddTargetSelectForType();
+          if (type === "shortcut") refreshShortcutChapterOptions();
         }
       }
 
