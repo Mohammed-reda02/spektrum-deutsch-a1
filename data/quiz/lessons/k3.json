@@ -13,7 +13,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي einen لأن Tee اسم مذكر مفرد (der Tee) ويقع هنا مفعولاً به منصوباً (Akkusativ) بعد الفعل nehmen، وفي حالة Akkusativ تتغير أداة التنكير للمذكر من ein إلى einen. اختيار ein خطأ لأنه لحالة Nominativ أو للمحايد، وeine خطأ لأنه للمؤنث المفرد. القاعدة: في الـ Akkusativ يصبح المذكر einen.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Ich möchte bitte ___ Orangensaft.",
@@ -25,7 +26,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي einen لأن Orangensaft اسم مذكر مفرد ويأتي مفعولاً به في حالة Akkusativ بعد möchte، فتأخذ أداة التنكير للمذكر الصيغة einen. اختيار ein خطأ لأنه لا يظهر تغير المذكر في Akkusativ، وeine خاص بالمؤنث المفرد. تذكّر أن المذكر في Akkusativ يأخذ einen/den/keinen.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k3"
     },
     {
       "q": "Sie geht zusammen ___ Museum.",
@@ -37,7 +39,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي ins لأنها اندماج حرف الجر in مع أداة التعريف المحايدة das (in + das = ins) مع الفعل gehen للدلالة على التوجه إلى مكان (das Museum). اختيار im خطأ لأنه يعني (in dem = في المكان الثابت) وليس الاتجاه هنا، وnach يُستخدم مع أسماء المدن والدول الخالية من أداة. احفظ: in + das = ins.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Ich wohne ___ Zentrum.",
@@ -49,7 +52,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي im لأنها اندماج حرف الجر in مع أداة التعريف المحايدة dem (in + dem = im) لوصف مكان السكن الثابت (das Zentrum). اختيار ins خطأ لأنه (in das)، وohne تعني «بدون». تذكّر: im = in dem مع مكان السكن أو الوجود الثابت.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k3"
     },
     {
       "q": "Ich liebe ___.",
@@ -61,7 +65,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي dich لأن الضمير du يتحول إلى ضمير المفعول به في حالة Akkusativ وهو dich بعد الفعل lieben. اختيار du خطأ لأنه في حالة Nominativ (الفاعل)، وdir ليس من ضمائر Akkusativ المقررة هنا. القاعدة: du في Akkusativ تصبح dich.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Du siehst ___.",
@@ -73,7 +78,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي mich لأن الضمير ich يصبح في حالة Akkusativ (مفعول به للفعل sehen) صيغة mich. اختيار ich خطأ لأنه في حالة Nominativ، وuns يعود على wir. احفظ تحول الضمائر في Akkusativ: ich -> mich.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k3"
     },
     {
       "q": "Er ___ ein Stück Käsekuchen.",
@@ -85,7 +91,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي isst لأن الفاعل Er يعادل المفرد المذكر، والفعل essen يغير حرف العلة (e -> i) ويضاعف s مع er/sie/es في المضارع فيصبح isst. اختيار esse خاص بـ ich، وesst خاص بـ ihr. تذكّر تصريف essen مع du وer/sie/es: isst.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Was ___ Sie trinken?",
@@ -97,7 +104,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي möchten لأن الفاعل هو ضمير الاحترام Sie، وتصريف möchte مع Sie (وكذلك wir وsie الجمع) في المضارع هو möchten. اختيار möchte خاص بـ ich وer/sie/es، وmöchtest خاص بـ du. راجع جدول تصريف möchte مع جميع الضمائر.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k3"
     },
     {
       "q": "Ich ___ gestern im Kino.",
@@ -109,7 +117,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي war لأن الجملة تتحدث عن الماضي (gestern = أمس) وتصف الوجود في مكان باستخدام صيغة Präteritum لفعل sein مع الضمير ich وهي war. اختيار bin مضارع، وhatte ماضي فعل haben بمعنى «كان لديه». احفظ: sein في الماضي مع ich/er/sie/es = war.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Was bedeutet „Ich zahle bar“?",
@@ -121,7 +130,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «أدفع نقداً (كاش)» لأن التعبير zahle bar يُستخدم في المقهى أو الفندق للدلالة على الدفع النقدي مقابل mit Kreditkarte (ببطاقة الائتمان). الخيار الثاني يقابل mit Kreditkarte، والثالث لا علاقة له بالدفع. ميّز بين طرق الدفع في الدرس.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k3"
     },
     {
       "q": "Was fragt man mit „Wie viel kostet ein Stück Käsekuchen?“",
@@ -133,7 +143,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «كم تكلف قطعة كيك الجبن؟» لأن السؤال بـ Wie viel kostet ...? يُستخدم للسؤال عن سعر أو تكلفة شيء ما. الخياران الآخران يسألان عن موقع أو وقت وليس عن السعر. احفظ صيغ السؤال عن السعر مثل Wie viel kostet...؟.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k3"
     },
     {
       "q": "Welches Getränk steht im Abschnitt „Einige Getränke und Speisen“?",
@@ -145,7 +156,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي die Limonade لأنها من المشروبات المذكورة في قسم المشروبات والمأكولات (إلى جانب der Kaffee وder Tee وdas Wasser). اختيار das Hotel وdie Reservierung خطأ لأنهما من مفردات الفندق وليس المشروبات. صنّف المفردات حسب سياقها في الدرس.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k3"
     },
     {
       "q": "Ich trinke meinen Kaffee immer schwarz, also möchte ich einen Kaffee ___ Milch und Zucker.",
@@ -157,7 +169,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي ohne لأنها تعني «بدون»، والجملة توضح أن المتحدث يشرب القهوة سادة (schwarz)، أي بدون حليب أو سكر. mit تعني «مع»، وüber تعني «عن/حول» ولا تناسب المعنى. وجود سياق شرب القهوة سادة يجعل الاختيار واضحًا.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k3"
     },
     {
       "q": "Morgen fahre ich ___ Berlin.",
@@ -169,7 +182,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي nach لأننا نستخدم حرف الجر nach مع أسماء المدن (مثل nach Berlin أو nach Basel) عند السفر أو التوجه إليها. اختيار im يُستخدم مع مكان ثابت مدمج بـ dem، وohne يعني «بدون». القاعدة: nach + اسم مدينة عند السفر أو التوجه.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Petra und Andreas reden ___ ihre Arbeit.",
@@ -181,7 +195,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي über لأن الفعل reden مع موضوع الحديث يأتي مع حرف الجر über بمعنى «يتحدثان عن عملهما». اختيار für وnach لا يناسبان هذا التركيب في الدرس. احفظ التعبير: reden über + الموضوع.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k3"
     },
     {
       "q": "Du ___ den Schlüssel und sie ___ ihn.",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «nimmst / sieht» لأن الفعل nehmen مع du يصبح nimmst، والفعل sehen مع sie (المفرد المؤنث) يصبح sieht. الخيار الثاني يخطئ في تصريف sehen مع sie، والثالث يخطئ في تصريف nehmen مع du. انتبه لتوافق كل فعل مع فاعله الخاص.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Wähle den richtigen Satzbau für einen Fragesatz mit Fragewort:",
@@ -205,7 +221,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Was möchten Sie trinken?» لأن أداة الاستفهام (Was) تحتل Position 1، والفعل المصرف (möchten) يحتل Position 2، والفاعل (Sie) في Mittelfeld، والفعل في المصدر (trinken) في Satzende. الخيار الثاني يضع الفاعل قبل الفعل المصرف، والثالث يضع المصدر في Position 2. راجع جدول Satzbau للسؤال بأداة استفهام.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k3"
     },
     {
       "q": "Wähle die korrekte Ja-Nein-Frage:",
@@ -217,7 +234,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Möchten Sie einen Kaffee trinken?» لأن سؤال نعم/لا (Ja-Nein-Frage) يبدأ بالفعل المصرف في Position 1 (Möchten)، ثم الفاعل (Sie)، ثم بقية الجملة وفي النهاية المصدر (trinken). الجملة الأولى ترتيب خبري، والثالثة تبدأ بالمفعول به. القاعدة: في سؤال نعم/لا يأتي الفعل المصرف في الموقع الأول.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k3"
     },
     {
       "q": "Welcher Satz enthält einen Fehler? (Fehlerkorrektur)",
@@ -229,7 +247,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Es gibt ein Tisch.» لأنها الجملة الخاطئة؛ فبعد «es gibt» نستخدم حالة Akkusativ وليس Nominativ، ولأن Tisch مذكر يجب أن تأتي الأداة einen (Es gibt einen Tisch). الخياران الأول والثالث صحيحان في استخدام Akkusativ للمذكر. تذكّر دائماً: بعد es gibt نستخدم Akkusativ.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k3"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Konjugation im Präsens oder Präteritum?",
@@ -241,7 +260,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Er nimmst einen Tee.» لأنها الجملة الخاطئة؛ فمع الضمير er يكون تصريف nehmen هو nimmt وليس nimmst (-st خاصة بالضمير du). الجملتان الأولى والثانية صحيحتان. راجع الفارق بين نهايتي du (-st) وer/sie/es (-t).",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k3"
     },
     {
       "q": "Im Café fragt die Kellnerin: „Zusammen oder getrennt?“ Was bedeutet das?",
@@ -253,7 +273,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «معاً أم منفصلين (كل واحد يدفع لوحده)؟» لأن النادل يسأل عند الدفع هل سيدفع الضيوف فاتورة واحدة معاً أم يحاسب كل شخص على حدة. الخيار الثاني يسأل عن طريقة الدفع، والثالث عن الإفطار في الفندق. احفظ هذا السؤال الشائع في المقاهي والمطاعم.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k3"
     },
     {
       "q": "Im Hotel möchten Sie ein Einzelzimmer für eine Nacht buchen. Was sagen Sie?",
@@ -265,7 +286,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Ich möchte bitte ein Einzelzimmer für eine Nacht.» لأنها الجملة المخصصة لطلب حجز غرفة مفردة لليلة واحدة في الفندق. الجملة الثانية لدفع الحساب في المقهى، والثالثة للسؤال عن زيارة مدينة. اختر العبارة المناسبة لموقف الفندق.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k3"
     },
     {
       "q": "Welche Kombination von Zeitadverbien passt zur Reihenfolge im Satz?",
@@ -277,7 +299,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Wir gehen gleich ins Restaurant und danach ins Kino.» لأنها توظف ظرف الزمان gleich (حالاً) ثم danach (بعد ذلك) لتسلسل الذهاب إلى المطعم ثم السينما كما ورد في الدرس. الجملتان الأخريان تخلطان حروف جر وتعبيرات لا تناسب السياق. انتبه لمعنى ظروف الزمان gleich وdanach.",
       "difficulty": "medium",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k3"
     },
     {
       "q": "Welche Anrede und welcher Gruß passen zu einer E-Mail aus dem Kapitel?",
@@ -289,7 +312,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Sehr geehrte Damen und Herren, ... – Mit freundlichen Grüßen» لأنها صيغة افتتاح وختام رسمية لرسائل البريد الإلكتروني المذكورة في الدرس. الخياران الآخران يخصان المقهى والفندق وليس البريد الإلكتروني. راجع قسم E-Mails: Anrede und Gruß (1).",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k3"
     },
     {
       "q": "„Warst du schon mal in München? – Nein, da war ich noch nicht.“ Was bedeutet die Antwort?",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «لا، لم أكن هناك بعد.» لأن «Nein, da war ich noch nicht» تنفي وجود زيارة سابقة للمكان حتى الآن باستخدام war وnoch nicht. اختيار «نعم، كنت هناك من قبل» يقابله «Ja, da war ich schon»، و«لا فكرة لديّ» يقابله «Keine Ahnung». ميّز بين الردود الإيجابية والسلبية في الدرس.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k3"
     },
     {
       "q": "Ordne die Satzteile richtig: „einen Kaffee / Ich / gern / möchte / trinken“.",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Ich möchte gern einen Kaffee trinken.» لأنها تطابق ترتيب الجملة الخبرية في الدرس: الفاعل (Ich) في Position 1، الفعل المصرف (möchte) في Position 2، الوسط (gern einen Kaffee) في Mittelfeld، والفعل في المصدر (trinken) في Satzende. الخيار الثاني يضع المصدر قبل الوسط، والثالث يجعل الفعل المصرف في الموقع الثالث. التزم بموقع المصدر في نهاية الجملة.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k3"
     },
     {
       "q": "Welcher Satz kombiniert korrekt das Präteritum von „sein“ und „haben“?",
@@ -325,7 +351,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Wir waren in Deutschland und hatten ein Haus.» لأن الضمير wir في الماضي البسيط (Präteritum) يأخذ waren مع sein، وhatten مع haben. الجملة الثانية استخدمت صيغة المفرد war/hatte مع الجمع wir، والثالثة مزجت المضارع (sind) مع الماضي (hatten). راجع تصريف sein وhaben في الماضي مع wir.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Welcher Satz verknüpft korrekt den Akkusativ eines maskulinen Nomens und eines Personalpronomens?",
@@ -337,7 +364,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Er sucht einen Parkplatz und sie kennt ihn.» لأن Parkplatz مذكر في Akkusativ فيأخذ einen، والضمير العائد على المذكر في Akkusativ هو ihn. الجملة الثانية أخطأت في أداة Parkplatz وفي ضمير Akkusativ (er بدلاً من ihn)، والثالثة كتبت ihm الخطأ في هذا السياق. تحقق من حالة Akkusativ للمذكر في الاسم والضمير معاً.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "In einer Stadt möchten Sie nach einem Rabatt fragen und eine Fahrkarte kaufen. Was passt?",
@@ -349,7 +377,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Gibt es einen Rabatt darauf? Ich möchte eine Fahrkarte kaufen.» لأن Rabatt مذكر في Akkusativ بعد es gibt فيأخذ einen، وFahrkarte مؤنث فيأخذ eine، والفعل möchte يأتي مع المصدر kaufen في النهاية. الجملة الثانية أخطأت في أداة Rabatt وأداة Fahrkarte، والثالثة استخدمت bin بدلاً من möchte. راجع جنس كل اسم وحالة Akkusativ بدقة.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k3"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Verschmelzung mit „in“ oder beim Ort?",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Ich bin heute in Frankfurt und gehe gleich im Museum.» لأنها الجملة الخاطئة؛ فمع الفعل gehen (التوجه إلى الداخل) نستخدم ins (= in das) وليس im (= in dem). الجملتان الأولى والثالثة صحيحتان نحوياً وسياقياً. فرّق بين حركة التوجه إلى مكان (ins) والوجود الثابت فيه (im).",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k3"
     },
     {
       "q": "Was ist laut dem Kapitel über Frankfurt richtig?",
@@ -373,7 +403,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Frankfurt ist über 1 200 Jahre alt und liegt in der Mitte von Deutschland.» لأنها تطابق المعلومات الواردة في الدرس عن عمر فرانكفورت وموقعها. الخياران الآخران يخالفان المعلومات المذكورة صراحة في الدرس. اعتمد دائماً على الحقائق الواردة في نص الدرس.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k3"
     },
     {
       "q": "Wie reagiert man im Gespräch passend auf den Vorschlag: „Dann essen wir jetzt ein Schnitzel.“?",
@@ -385,7 +416,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Prima Idee! Das machen wir!» لأنها تعبير مناسب للموافقة الحماسية على اقتراح تناول الطعام معاً في الحوار. الخيار الثاني سؤال في الفندق، والثالث تحية افتتاحية لرسالة بريد إلكتروني. اختر رد المحادثة المناسب للسياق.",
       "difficulty": "hard",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k3"
     },
     {
       "q": "Welche Aussage über den Akkusativ bei Nomen und Artikeln stimmt nach diesem Kapitel?",
@@ -397,7 +429,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Nur der maskuline Artikel ändert sich im Akkusativ (der -> den, ein -> einen, kein -> keinen).» لأن قاعدة الدرس تنص على أن الاسم المذكر المفرد فقط هو الذي تتغير أداته في Akkusativ بينما تبقى أدوات المؤنث والمحايد والجمع كما هي. الخياران الآخران خطأ نحوي صريح. هذه قاعدة أساسية في حالة Akkusativ.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k3"
     },
     {
       "q": "Du möchtest im Hotel nach dem Preis pro Nacht und dem Frühstück fragen. Welche Formulierung passt?",
@@ -409,7 +442,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Was kostet das Zimmer pro Nacht, und ist der Preis mit Frühstück?» لأنها تجمع السؤال عن سعر الغرفة لليلة الواحدة مع السؤال عن شمولية الإفطار في الفندق. الخياران الآخران يخلطان بين سياقات المقهى أو السفر أو التسوق. اربط الصيغ اللغوية بموقف الفندق.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k3"
     }
   ]
 }
