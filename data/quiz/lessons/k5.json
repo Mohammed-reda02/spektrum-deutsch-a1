@@ -13,7 +13,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي mag لأن الفاعل هو ich، وفي زمن المضارع يأخذ الفعل mögen مع الضمير ich (وكذلك er/sie/es) صيغة mag بدون نهاية. اختيار magst خاص بالضمير du، وmögen خاص بالجمع wir/sie/Sie. القاعدة: تصريف mögen في المفرد مع ich وer/sie/es هو mag.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "Österreicher ___ Kaffee und Tee.",
@@ -25,7 +26,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي mögen لأن الفاعل جمع (Österreicher = النمساويون، ويعادل الضمير sie الجمع)، وتصريف mögen مع sie الجمع هو mögen. اختيار mag خاص بالمفرد ich/er/sie/es، وmögt خاص بالضمير ihr. تذكّر مطابقة الفعل للفاعل الجمع.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k5"
     },
     {
       "q": "Welchen Artikel bekommt das Kompositum „der Tomatensaft“?",
@@ -37,7 +39,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «der (wegen „der Saft“)» لأن الاسم الأخير في الكلمة المركبة (Kompositum) هو الذي يحدد الأداة، وهنا der Saft مذكر فيأخذ der. اختيار die يعتمد خطأً على الكلمة الأولى (die Tomate)، وdas لا يناسب Saft. القاعدة: الكلمة الأخيرة في الاسم المركب تحدد الأداة.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "Ich trinke ___ Alkohol.",
@@ -49,7 +52,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي keinen لأن Alkohol مذكر (der Alkohol) ويأتي مفعولاً به في حالة Akkusativ بدون أداة تنكير، فننفيه بـ kein- الذي يأخذ نهاية -en للمذكر في Akkusativ فيصبح keinen. اختيار nicht خطأ لأن النفي هنا لاسم بدون أداة في Akkusativ وليس نفياً للفعل في نهاية الجملة، وkein ناقص نهاية -en للمذكر في Akkusativ. تذكّر: kein- لنفي الأسماء النكرة أو غير المعرفة بأداة.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k5"
     },
     {
       "q": "Ich trinke den Kaffee ___.",
@@ -61,7 +65,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي nicht لأن الاسم هنا معرف بأداة التعريف (den Kaffee) والجملة تنفي حدوث الفعل مع هذا الاسم المحدد، فتأتي nicht في نهاية الجملة. اختيار keinen وkein خطأ لأن kein- تنفي اسماً غير معرف بأداة وليس اسماً معرفاً بأداة تعريف. احفظ: اسم معرف بأداة تعريف = nicht.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "Was bedeutet „Guten Appetit!“ im Restaurant?",
@@ -73,7 +78,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «شهية طيبة! (تُقال عند بدء الأكل)» لأنها عبارة تمنٍّ شائعة عند تناول الطعام، ويكون الرد عليها غالباً: Danke, gleichfalls!. الخياران الآخران يخصان الحساب أو توفر الطعام. احفظ العبارات المرتبطة بالمطعم.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k5"
     },
     {
       "q": "Welches Lebensmittel gehört zu „Gemüse“ im Kapitel 5?",
@@ -85,7 +91,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي die Gurke لأن الخيار/الفقوس من الخضروات (Gemüse) المذكورة في الدرس إلى جانب die Zwiebel وdas Kraut. اختيار die Birne من الفاكهة (Obst)، وdie Sahne من الدهون/المنتجات الأخرى (Fette). راجع تصنيف الأطعمة في الدرس.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k5"
     },
     {
       "q": "„Toblerone gibt es ___ 1908.“ Welche Präposition passt?",
@@ -97,7 +104,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي seit لأنها تعني «منذ» وتُستخدم للحديث عن بداية شيء في الماضي مستمر حتى الآن (seit 1908). اختيار ohne يعني «بدون»، وgegen يعني «ضد/نحو/حوالي». تذكّر: seit + نقطة زمنية في الماضي مستمرة حتى الحاضر.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k5"
     },
     {
       "q": "„Das Restaurant ist von 12.00 bis 23.00 Uhr ___ .“ Welches Wort passt?",
@@ -109,7 +117,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي geöffnet لأن التعبير «geöffnet sein» يُستخدم لبيان أن المطعم أو المكان مفتوح خلال ساعات عمل محددة. اختيار gesund يعني «صحي»، وbekannt يعني «مشهور». اختر الصفة المناسبة لساعات فتح المطعم.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k5"
     },
     {
       "q": "Was fragt man mit „Wie schmeckt das Schnitzel?“",
@@ -121,7 +130,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «كيف تجد مذاق / طعم الشنيتزل؟» لأن السؤال بـ Wie schmeckt ...? يسأل عن تذوق الطعام وطعمه، وتكون الإجابة مثل: Es schmeckt sehr gut / ausgezeichnet أو nicht gut. الخياران الآخران لا علاقة لهما بتذوق الطعام. اربط schmecken بالطعم والمذاق.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k5"
     },
     {
       "q": "Welche Kombination von Adjektivendungen ohne Artikel im Nominativ stimmt?",
@@ -133,7 +143,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «französischer Käse / ungarische Salami / deutsches Brot» لأن الصفة بدون أداة في Nominativ تأخذ -er للمذكر (Käse -> der)، و-e للمؤنث (Salami -> die)، و-es للمحايد (Brot -> das). الخيارات الأخرى تخلط بين نهايات المذكر والمؤنث والمحايد. راجع جدول الصفات بدون أداة في Nominativ.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "Ich esse ___ Käse und ___ Brot. (Akkusativ ohne Artikel)",
@@ -145,7 +156,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «französischen / deutsches» لأن Käse مذكر في حالة Akkusativ فيأخذ -en في نهاية الصفة (französischen)، بينما Brot محايد فيبقى -es في Nominativ وAkkusativ (deutsches). الخيار الأول أبقى -er للمذكر في Akkusativ، والخيار الثالث غيّر المحايد إلى -en خطأً. ميّز تغير المذكر فقط في Akkusativ.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k5"
     },
     {
       "q": "Wo steht „nicht“ im Satz: „Der Salat ist ___ lecker.“?",
@@ -157,7 +169,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «vor dem Adjektiv (vor „lecker“)» لأن قاعدة الدرس تنص على أن nicht تأتي مباشرة قبل الصفة أو الظرف الذي تنفيه (Der Salat ist nicht lecker). وضعها في البداية أو بعد الاسم لا يطابق قاعدة موضع nicht. احفظ: nicht تأتي قبل الصفة المراد نفيها.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k5"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Negation oder bei „mögen“? (Fehlerkorrektur)",
@@ -169,7 +182,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Ich magst keinen Spinat.» لأنها الجملة الخاطئة؛ فمع الضمير ich نستخدم mag وليس magst (magst خاصة بالضمير du). الجملتان الأولى والثانية صحيحتان في موضع nicht قبل المصدر وقبل المكان. راجع تصريف mögen مع الضمير ich.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k5"
     },
     {
       "q": "Im Restaurant möchten Sie höflich ein Wiener Schnitzel bestellen. Was sagen Sie?",
@@ -181,7 +195,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Ich hätte gern ein Wiener Schnitzel.» لأنها الصياغة المهذبة المعتمدة في الدرس لطلب وجبة في المطعم. الجملة الثانية للسؤال عن الواي فاي، والثالثة للتعريف بأحد أفراد الأسرة. استخدم Ich hätte gern لطلب الطعام والقهوة بأدب.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k5"
     },
     {
       "q": "Wie fragt man im Restaurant oder Café nach der Rechnung / beim Bezahlen?",
@@ -193,7 +208,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Die Rechnung, bitte. / Zusammen oder getrennt?» لأنها العبارات المستخدمة عند طلب الفاتورة والسؤال عن الدفع معاً أو منفصلين. الخياران الآخران لا يتعلقان بدفع الحساب. احفظ تعبيرات الدفع في المطعم والمقهى.",
       "difficulty": "medium",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k5"
     },
     {
       "q": "Welche Kombination bildet korrekt ein Kompositum mit „Kartoffel-“ und „Apfel-“?",
@@ -205,7 +221,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «die Kartoffelsuppe / der Apfelkuchen» لأنها مركبات صحيحة واردة في الدرس (die Suppe مؤنث -> die Kartoffelsuppe؛ der Kuchen مذكر -> der Apfelkuchen). الخياران الآخران يخطئان في الكلمة المركبة أو الأداة المحددة للكلمة الأخيرة. احفظ الكلمات المركبة مع أداة الجزء الأخير.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k5"
     },
     {
       "q": "Wo steht „nicht“ in einem Satz mit Infinitiv wie „kochen“?",
@@ -217,7 +234,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Vor dem Infinitiv: „Ich kann heute nicht kochen.“» لأن قاعدة الدرس توضح أن nicht تأتي قبل الفعل في المصدر (vor dem Infinitiv). الخياران الآخران يخالفان ترتيب موضع nicht في الجملة. راجع جدول Position von nicht.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k5"
     },
     {
       "q": "Welcher Satz drückt korrekt aus, wofür ein Land bekannt ist?",
@@ -229,7 +247,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Die Schweiz ist für Käse und Schokolade bekannt.» لأن التعبير الثابت في الدرس هو «bekannt sein für» (مشهور بـ). اختيار geöffnet خاص بالفتح/العمل، وgesund خاص بالصحة. احفظ التعبيرات الثابتة مع sein بدقة.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "Beim Essen möchten Sie einen Tisch für vier Personen reservieren. Welche Formulierung passt?",
@@ -241,7 +260,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Ich möchte gern einen Tisch für vier Personen reservieren.» لأنها الصياغة المباشرة لحجز طاولة لعدد محدد من الأشخاص في المطعم. الخياران الآخران يخصان مواقف أخرى. اربط كل تركيب لغوي بموقفه العملي.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k5"
     },
     {
       "q": "Welche Formulierung ist die neutrale Standardstellung, wenn Sie sagen möchten, dass die Fahrt nach Köln heute nicht stattfindet – ohne einen besonderen Gegensatz zu betonen?",
@@ -253,7 +273,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Wir fahren heute nicht nach Köln.» لأنها الصياغة المحايدة المعتادة لنفي السفر إلى كولونيا اليوم. أما «Wir fahren nicht heute nach Köln» فليست خطأً مطلقًا؛ يمكن استعمالها عند التأكيد على أن السفر ليس اليوم بل في يوم آخر (nicht heute, sondern morgen). الخيار الثالث غير صحيح في الجملة الرئيسية لأن الفعل المصرف fahren يجب أن يأتي في الموقع الثاني. إذن انتبه للفرق بين الترتيب المحايد والتأكيد على عنصر معين.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k5"
     },
     {
       "q": "Was bedeutet „Süßwaren sind nicht gesund“?",
@@ -265,7 +286,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «الحلويات ليست صحية.» لأن Süßwaren تعني الحلويات، وsind nicht gesund تعني ليست صحية. الخياران الآخران يخلطان بين صفات أخرى وردت في الدرس. ركّز على معنى الصفة المنفية بـ nicht.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k5"
     },
     {
       "q": "Welcher Satz kombiniert korrekt ein Kompositum, „mögen“ und die Verneinung mit „kein-“?",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Ich mag den Tomatensaft nicht, aber ich esse gern Käsekuchen.» لأن Tomatensaft مذكر (der Saft -> den Tomatensaft في Akkusativ)، والفعل mag مصرف صحيح مع ich، وesse مصرف صحيح مع ich. الخيار الثاني أخطأ في أداة Tomatensaft، والخيار الثالث أخطأ في تصريف mögen مع ich. راجع أداة الاسم المركب وتصريف الفعل مع ich.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "In einem Gespräch über Essgewohnheiten sagt jemand: „Ich esse gern Pasta, aber am liebsten esse ich orientalisches Essen.“ Was drückt das aus?",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «أنه يحب الباستا، ولكن المفضل لديه أكثر من أي شيء هو الطعام الشرقي.» لأن gern تعبر عن الاستحسان، وam liebsten تعبر عن التفضيل الأعلى. الخياران الآخران لا يتفقان مع معنى الجملة. ميّز بين درجات التفضيل gern وam liebsten.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k5"
     },
     {
       "q": "Ordne die Satzteile richtig: „ein Wiener Schnitzel / hätte / Ich / gern“.",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Ich hätte gern ein Wiener Schnitzel.» لأنها جملة خبرية يبدأ فيها الفاعل (Ich) في الموقع الأول ويأتي الفعل (hätte) في الموقع الثاني يليه gern ثم المفعول به في Akkusativ. الخيار الثاني صيغة سؤال/تقديم فعل، والخيار الثالث يضع الفعل في الموقع الثالث. التزم بترتيب الجملة الخبرية.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k5"
     },
     {
       "q": "Welcher Satz ist grammatisch und inhaltlich im Kontext der Spezialitäten aus dem Kapitel richtig?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Mozartkugeln sind in Österreich sehr beliebt und es gibt sie seit 1890.» لأن Mozartkugeln جمع فيأخذ sind، وتاريخ وجودها في الدرس هو seit 1890. الخيار الثاني استخدم ist المفرد وأخطأ في السنة (1908 خاصة بتوبليرون)، والخيار الثالث استخدم ohne بدلاً من seit. راجع حقائق الدرس وتطابق العدد مع الفعل.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k5"
     },
     {
       "q": "Du brauchst ein Messer beim Kochen, aber es ist keines da. Wie fragst du und wie antwortet man passend?",
@@ -325,7 +351,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Ich brauche ein Messer. – Tut mir leid, ich habe kein Messer.» لأنها تتطابق حرفياً مع سياق المطبخ في الدرس عند طلب أداة غير متوفرة ونفيها بـ kein. الخياران الآخران يخصان مواقف أخرى من دروس مختلفة. اربط التعبير بسياق المطبخ والنفـي بـ kein.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k5"
     },
     {
       "q": "Welche Aussage über „kein-“ und „nicht“ im Kapitel 5 ist korrekt?",
@@ -337,7 +364,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «„kein-“ steht vor Nomen mit unbestimmtem Artikel oder ohne Artikel; „nicht“ verneint u. a. Verben, Adjektive und lokale Angaben.» لأنها تلخص بدقة الفرق الوظيفي ومواضع الاستخدام لكل منهما كما ورد في الدرس. الخياران الآخران يعكسان القاعدة أو يعممان بشكل خاطئ. فرّق دائماً بين نفي الاسم غير المعرف بأداة (kein-) ونفي الفعل/الصفة/المكان/الجملة (nicht).",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k5"
     },
     {
       "q": "Wie fragt man nach dem Geschmack und beantwortet die Frage positiv im Restaurant?",
@@ -349,7 +377,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Wie schmeckt das Schnitzel? – Das Schnitzel schmeckt sehr gut / ausgezeichnet.» لأنها تجمع السؤال عن الطعم مع إجابة إيجابية من الدرس. الخياران الآخران يجيبان عن السفر أو الفندق. اختر الإجابة المتوافقة مع سؤال التذوق.",
       "difficulty": "hard",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k5"
     },
     {
       "q": "Du möchtest im Gespräch sagen, dass du mittags in der Kantine isst und abends nicht gern kochst. Was passt?",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Mittags esse ich in der Kantine, und abends koche ich nicht gern.» لأن الظرف الزمني في البداية يتبعه الفعل المصرف (esse ثم koche)، وتأتي nicht قبل الظرف gern في الشطر الثاني. الخياران الآخران يخالفان تصريف الفعل أو موضع nicht. راجع ترتيب الجملة وموضع nicht قبل الظرف.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k5"
     }
   ]
 }
