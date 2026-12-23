@@ -13,7 +13,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي teuerste لأن الجملة تعبّر عن درجة التفضيل العليا مع أداة التعريف المؤنثة (die) والاسم المؤنث Stadt، فتأخذ الصفة teuer نهاية -ste بعد حذف e قبل r/st لتصبح teuerste. اختيار teurer صيغة مقارنة فقط، وteuer الصفة الأساسية. القاعدة: die/das/der + صفة في Superlativ + -ste + الاسم.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Die Waschmaschine steht an ___ Wand.",
@@ -25,7 +26,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي der لأن حرف الجر المتغير an يأتي هنا للسؤال عن المكان الثابت (Wo? تقف الغسالة؟) فيأخذ حالة Dativ، والاسم Wand مؤنث مفرد (die Wand) فيتحول في Dativ إلى der Wand. اختيار die خاص بـ Nominativ أو Akkusativ، وdas خاص بالمحايد. تذكّر: Wo? (مكان ثابت) + an = Dativ (المؤنث يصبح der).",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     },
     {
       "q": "Erika ___ in der Wohnung nicht rauchen.",
@@ -37,7 +39,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي darf لأن الفاعل Erika يعادل الضمير sie المفرد، والفعل الناقص dürfen (للسماح أو المنع مع nicht) يأتي في المفرد مع ich وer/sie/es بصيغة darf بدون نهاية، ويأتي المصدر rauchen في نهاية الجملة. اختيار darfst خاص بالضمير du، وdürfen للجمع. القاعدة: er/sie/es + darf + ... + Infinitiv.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Das Auto gehört ___ und der Anzug passt ___ gut.",
@@ -49,7 +52,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «mir / mir» لأن كلاً من الفعلين gehören وpassen يطلب مفعولاً به في حالة Dativ، ويتحول الضمير ich في Dativ إلى mir. الخيار الأول يستخدم صيغة Akkusativ (mich)، والخيار الثاني يستخدم صيغة Nominativ. احفظ: gehören وpassen يطلبان Dativ (ich -> mir).",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     },
     {
       "q": "Welches Möbelstück gehört zu „das Wohnzimmer“ im Kapitel 11?",
@@ -61,7 +65,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي das Bücherregal لأن رف الكتب من أثاث غرفة المعيشة (das Wohnzimmer) المذكور في الدرس إلى جانب die Couch وdas Sofa وder Sessel. اختيار die Dusche يخص الحمام (das Bad)، وder Kühlschrank يخص المطبخ (die Küche). صنّف الأثاث حسب الغرفة في الدرس.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Was bedeutet „Gehen Sie geradeaus“ bei der Wegbeschreibung?",
@@ -73,7 +78,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «امشِ / اذهب للأمام مباشرة (في خط مستقيم)» لأن geradeaus ظرف اتجاه يعني إلى الأمام دون انعطاف. الخياران الآخران يخصان النزول من الحافلة أو دفع الإيجار. احفظ مفردات وصف الطريق في الدرس.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k11"
     },
     {
       "q": "„Ein Vorteil ist die Ruhe. Ein Nachteil ist der Lärm.“ Was bedeutet das?",
@@ -85,7 +91,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «من المزايا الهدوء، ومن العيوب الضوضاء.» لأن der Vorteil تعني الميزة، وder Nachteil تعني العيب، وdie Ruhe تعني الهدوء، وder Lärm يعني الضوضاء. الخياران الآخران يعكسان أو يخالفان المعنى. اربط Vorteil وNachteil بتقييم المسكن.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Zimmer oder Räume gehören zu „Zimmer und Möbel“ im Kapitel 11?",
@@ -97,7 +104,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «das Schlafzimmer / die Küche / das Bad / der Flur» لأنها من غرف ومساحات المنزل الواردة في الدرس. الخياران الآخران يخصان المطار والمحطة أو المطعم. ميّز مفردات السكن والمنزل في الدرس.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Wie lautet die Superlativform mit „am“ von „schön“, „gut“ und „viel“?",
@@ -109,7 +117,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «am schönsten / am besten / am meisten» لأن صيغة التفضيل المطلقة مع am تنتهي دائماً بـ -(e)sten (مع تغير gut إلى am besten وviel إلى am meisten). الخياران الآخران ينتهيان خطأً بـ -e أو -er. احفظ صيغ am ...-sten والشواذ المرتبطة بها.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Was bedeutet „zur Miete wohnen“ im Unterschied zu „Wohneigentum besitzen“?",
@@ -121,7 +130,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «السكن بالإيجار مقابل امتلاك مسكن خاص» لأن zur Miete wohnen تعني السكن بإيجار (كمستأجر Mieter)، بينما Wohneigentum besitzen يعني امتلاك شقة أو منزل خاص. الخياران الآخران لا صلة لهما بالمعنى. ميّز بين السكن بالإيجار والتمليك في الدرس.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Wohin stellst du die Waschmaschine? – Ich stelle sie an ___ Wand.",
@@ -133,7 +143,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي die لأن السؤال بـ Wohin? (إلى أين؟) مع الفعل stellen (الذي يعبر عن حركة ووضع الغسالة في مكان جديد) يطلب حالة Akkusativ، والاسم Wand مؤنث (die Wand) فتبقى أداته die في Akkusativ. اختيار der خاص بحالة Dativ (المكان الثابت Wo?)، وdem للمذكر أو المحايد في Dativ. فرّق بين Wohin? (+ Akkusativ) وWo? (+ Dativ).",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Wo hängt der Spiegel und wo steht der Schrank im Bad?",
@@ -145,7 +156,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Der Spiegel hängt über dem Waschbecken und der Schrank steht unter dem Waschbecken.» لأن الفعلين hängen وstehen هنا يصفان موقعاً ثابتاً (Wo?) فيأخذان حالة Dativ، والاسم Waschbecken محايد (das Waschbecken) فيتحول في Dativ إلى dem Waschbecken. الخياران الآخران يستخدمان أدوات Akkusativ مع وصف موقع ثابت. راجع قاعدة Wo? + Dativ مع أفعال السكون.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Wähle den richtigen Satzbau bei der Wegbeschreibung:",
@@ -157,7 +169,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «An der Kreuzung gehen Sie nach links bis zur ersten Ampel.» لأن ظرف المكان An der Kreuzung في الموقع الأول يتبعه مباشرة الفعل المصرف gehen ثم الفاعل Sie وبقية الاتجاهات. الجملة الثانية وضعت الفاعل Sie قبل الفعل gehen، والثالثة أضافت كلمة خارج السياق مع ترتيب غير طبيعي. التزم بوضع الفعل المصرف في الموقع الثاني.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei „dürfen“, beim Dativ oder beim Superlativ? (Fehlerkorrektur)",
@@ -169,7 +182,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «München ist die teuerste Stadt, aber Berlin ist am teuersten Stadt.» لأنها الجملة الخاطئة؛ فقبل الاسم المؤنث Stadt مع أداة التعريف نستخدم die teuerste Stadt وليس am teuersten Stadt. الجملتان الأولى والثانية صحيحتان نحوياً. راجع الفرق بين صيغة am ...-sten وصيغة der/die/das ...-ste قبل الاسم.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k11"
     },
     {
       "q": "In der Hausordnung steht, dass man nach 22 Uhr keine lauten Partys feiern darf. Was bedeutet das?",
@@ -181,7 +195,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «لا يُسمح بإقامة حفلات صاخبة بعد الساعة 22:00 حسب نظام السكن.» لأن nicht/keine dürfen تعبر عن المنع والحظر وفق قواعد السكن (Hausordnung). الخياران الآخران يناقضان أو يغيران المعنى. افهم قواعد Hausordnung بدقة.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Tätigkeiten gehören zu „Tätigkeiten im Haushalt“ im Kapitel 11?",
@@ -193,7 +208,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Geschirr spülen / Wäsche waschen und bügeln / das Zimmer aufräumen / Staub saugen» لأنها من المهام المنزلية الواردة في الدرس. الخياران الآخران يمثلان سياقات المطار أو المطعم. صنّف الأنشطة المنزلية في الدرس.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Wie fragt man jemanden nach dem Weg und gibt an, an welcher Haltestelle man aussteigen soll?",
@@ -205,7 +221,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «Nehmen Sie am besten den Bus Richtung Grünwald und steigen Sie an der fünften Haltestelle aus.» لأنها الصياغة المناسبة في قسم Wegbeschreibung لإعطاء إرشادات الحافلة ومحطة النزول. الخياران الآخران يخصان الإيجار أو أنشطة المكتب. اختر العبارة المناسبة لوصف الطريق.",
       "difficulty": "medium",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Präposition und welcher Kasus passen bei: „Das Handtuch hängt ___ dem Waschbecken und der Waschmaschine.“?",
@@ -217,7 +234,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «zwischen (+ Dativ)» لأن المنشفة معلقة في موقع ثابت (Wo?) بين حوض الغسيل والغسالة، فتأتي zwischen مع حالة Dativ (dem Waschbecken وder Waschmaschine). الخياران الآخران لا يناسبان سياق المكان بين شيئين هنا. تذكّر: zwischen + Dativ عند وصف الموقع الثابت.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     },
     {
       "q": "Du möchtest im Haushalt um Hilfe bitten und sagen, dass du noch das Bad putzen musst. Was passt?",
@@ -229,7 +247,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Kannst du mir bitte helfen? Ich muss noch das Bad putzen.» لأنها تجمع طلب المساعدة في المنزل مع ذكر مهمة تنظيف الحمام من الدرس. الخياران الآخران يخلطان بين سياقات السفر أو المطعم. اربط العبارة بموقف المساعدة المنزلية.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Kombination von Verb im Präsens und Perfekt ist im Kapitel 11 korrekt?",
@@ -241,7 +260,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «aufräumen -> räumt auf / hat aufgeräumt; umziehen -> zieht um / ist umgezogen» لأن aufräumen يأخذ haben في Perfekt، بينما umziehen (الانتقال السكني) يأخذ sein في Perfekt (ist umgezogen). الخيارات الأخرى تخطئ في الفعل المساعد أو في فصل البادئة. راجع جدول الأفعال في الدرس.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz kombiniert korrekt eine Wechselpräposition im Dativ (Wo?), ein Dativ-Verb und den Superlativ?",
@@ -253,7 +273,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Die Wohnung liegt im Stadtzentrum, gehört meinen Eltern und ist die schönste Wohnung.» لأن im Stadtzentrum مكان ثابت (Dativ)، وgehören تأخذ Dativ (meinen Eltern)، وdie schönste Wohnung صيغة تفضيل صحيحة مع المؤنث die Wohnung. الخيارات الأخرى تخطئ في ins أو في حالة Dativ أو في صيغة التفضيل. اجمع بين قواعد المكان الثابت وDativ والتفضيل بدقة.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "In einer E-Mail zur Wohnungssuche fragt jemand: „Ist das Zimmer noch frei? Wie hoch ist die Miete mit Nebenkosten? Kann ich mir die Wohnung bald ansehen?“ Was ist das Ziel der E-Mail?",
@@ -265,7 +286,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «الاستفسار عن توفر الغرفة، وقيمة الإيجار شامل المصاريف الإضافية، وإمكانية معاينة الشقة قريباً.» لأنها الأسئلة الأساسية في رسالة الاستفسار عن سكن/غرفة في الدرس. الخياران الآخران يخصان موضوعات أخرى. افهم غرض رسائل البحث عن سكن في الدرس.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Ordne die Satzteile richtig: „nach links / An der Kreuzung / gehen Sie / bis zur ersten Ampel“.",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «An der Kreuzung gehen Sie nach links bis zur ersten Ampel.» لأن الظرف المكاني في البداية يتبعه الفعل المصرف gehen ثم الفاعل Sie ثم الاتجاه nach links حتى bis zur ersten Ampel. الخياران الآخران يخطئان في ترتيب الفعل والفاعل. التزم بترتيب الكلمات في وصف الاتجاهات.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz ist grammatisch und inhaltlich im Kontext des Kapitels 11 korrekt?",
@@ -289,7 +312,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Im Osten von Deutschland sind die Wohnungen preiswerter als im Westen, und München ist die teuerste Stadt.» لأن المقارنة بـ als تستخدم صيغة Komparativ (preiswerter) مع الجمع sind، وصيغة التفضيل قبل die teuerste Stadt صحيحة مع المفرد ist. الخياران الآخران يخلطان بين Komparativ وSuperlativ أو بين als وwie أو بين المفرد والجمع. ميّز بين المقارنة (Komparativ + als) والتفضيل الأعلى (Superlativ).",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k11"
     },
     {
       "q": "Du möchtest jemandem beschreiben, wo dein Zimmer liegt und welche Räume und Vorteile deine Wohnung hat. Was passt?",
@@ -301,7 +325,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Die Wohnung liegt im Stadtzentrum, hat ein Wohnzimmer, einen Balkon und einen Garten, und ein Vorteil ist die Ruhe.» لأنها تجمع وصف الموقع، ومرافق الشقة، ومزاياها كما ورد في الدرس. الخياران الآخران يخلطان بين سياقات أخرى. اختر الوصف المتكامل المناسب للسكن.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Aussage über Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen) stimmt nach dem Kapitel?",
@@ -313,7 +338,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «Sie stehen mit Dativ bei einer Ortsangabe (Wo?) und mit Akkusativ bei einer Richtungsangabe (Wohin?).» لأن هذه هي القاعدة الأساسية لحروف الجر المتغيرة في الدرس. الخياران الآخران يناقضان القاعدة الأساسية. احفظ قاعدة Wo? = Dativ وWohin? = Akkusativ.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Was bedeutet „Stell bitte den Stuhl neben das Fenster“ im Unterschied zu „Der Stuhl steht neben dem Fenster“?",
@@ -325,7 +351,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «الأولى تطلب وضع الكرسي إلى جانب النافذة (حركة -> Akkusativ: das Fenster)، والثانية تصف وجوده الثابت هناك (ثبات -> Dativ: dem Fenster).» لأن stellen يعبر عن حركة/وضع إلى موقع (Akkusativ) بينما stehen يعبر عن وضع ثابت (Dativ). الخياران الآخران لا يميزان بين الحركة والثبات. قارن بين فعل الحركة stellen وفعل السكون stehen.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Kombination von Verben mit Dativ und Wendungen im Kapitel 11 ist korrekt?",
@@ -337,7 +364,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي «helfen + Dativ (Kannst du mir helfen?) / danken + Dativ (Ich danke dir.) / Es tut mir leid.» لأن هذه الأفعال والتعبيرات تأخذ حالة Dativ في اللغة الألمانية. الخياران الآخران يستخدمون Akkusativ أو Nominativ بشكل خاطئ. تذكّر أفعال وتراكيب Dativ في الدرس.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Du möchtest sagen, dass du die Wäsche wäschst, das Zimmer aufräumst und nach 22 Uhr keine Partys feiern darfst. Welche Formulierung passt?",
@@ -349,7 +377,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي «Ich wasche die Wäsche, räume das Zimmer auf und darf nach 22 Uhr keine Partys feiern.» لأن جميع الأفعال مصرفّة مع ich (wasche، räume ... auf مع فصل البادئة auf في نهاية الشطر، وdarf). الخيارات الأخرى تخطئ في التصريف أو في موضع البادئة المنفصلة. راجع تصريف الأفعال وفصل البادئات مع ich.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k11"
     },
     {
       "q": "In einem Bericht über Wohnen in Deutschland heißt es: „Etwa 57 Prozent wohnen zur Miete, rund 43 Prozent besitzen Wohneigentum, und die meisten Haushalte bestehen aus zwei Personen.“ Was trifft zu?",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي «نحو 57 بالمئة يسكنون بالإيجار، وحوالي 43 بالمئة يمتلكون مسكناً خاصاً، ومعظم الأسر تتكون من شخصين.» لأنها تطابق مباشرة الإحصاءات الواردة في الدرس عن السكن في ألمانيا. الخياران الآخران يخالفان المعلومات المذكورة في النص. اعتمد على أرقام وحقائق الدرس في أسئلة الفهم.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     }
   ]
 }

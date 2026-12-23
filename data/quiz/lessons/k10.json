@@ -13,7 +13,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) soll لأن الفاعل Ralf يعادل الضمير er المفرد، والفعل الناقص sollen للتعبير عن نصيحة أو توجيه الطبيب يأتي في المفرد مع ich وer/sie/es بصيغة soll بدون نهاية، ويأتي المصدر schlafen في نهاية الجملة. اختيار B) sollst خاص بالضمير du، وC) sollen للجمع wir/sie/Sie. القاعدة: er/sie/es + soll + ... + Infinitiv.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "___ zwei Tage zu Hause und essen Sie mehr Obst!",
@@ -25,7 +26,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Bleiben Sie لأن الجملة معطوفة على صيغة الأمر الرسمية مع Sie (essen Sie)، وفي الأمر الرسمي نضع الفعل في المصدر متبوعاً بـ Sie في البداية (Bleiben Sie). اختيار C) Bleibst صيغة مضارع عادية وليست أمراً، وA) Bleibt خاص بصيغة الجمع الودية ihr. تذكّر تركيب الأمر الرسمي: فعل في المصدر + Sie.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     },
     {
       "q": "___ mehr Obst und ___ dein Gemüse! (Imperativ an eine Person: du)",
@@ -37,7 +39,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Iss / Nimm لأن الأمر الموجه لشخص واحد بصيغة du يأخذ صيغة الفعل مع du دون نهاية -st ودون الضمير du مع الحفاظ على تغير الجذر (essen -> Iss؛ nehmen -> Nimm). الخيار C خاص بالجمع ihr، والخيار A خاص بصيغة الاحترام Sie. القاعدة: مع du نحذف -st وdu مع بقاء تغير الجذر.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Körperteile gehören zu „Der Körper“ im Kapitel 10?",
@@ -49,7 +52,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) der Kopf, die Hand, der Fuß, der Rücken لأنها من أعضاء الجسم المذكورة في الدرس. الخياران A وC يمثلان مفردات السفر أو المواعيد والأعطال وليس أعضاء الجسم. صنّف المفردات حسب الموضوع.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet „ein Rezept vom Arzt bekommen“?",
@@ -61,7 +65,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) الحصول على وصفة طبية من الطبيب لأن das Rezept في سياق الصحة وزيارة الطبيب يعني وصفة طبية لصرف الدواء. الخياران B وC يخصان سياقات أخرى من دروس سابقة. احفظ تعبيرات زيارة الطبيب.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k10"
     },
     {
       "q": "Martin ___ etwas mit der Familie.",
@@ -73,7 +78,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) unternimmt لأن الفعل غير المنفصل unternehmen مع الفاعل Martin (يعادل er) يغير e إلى i في الجذر ويأخذ -t فيصبح unternimmt. اختيار C) unternimmst خاص بالضمير du، وB) unternehmt خاص بالضمير ihr. القاعدة: unternehmen مع er/sie/es يصبح unternimmt.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     },
     {
       "q": "„Mein Arm tut weh.“ Was drückt dieser Satz aus?",
@@ -85,7 +91,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) ذراعي يؤلمني / أشعر بألم في ذراعي لأن التعبير wehtun (tut weh) يُستخدم في الدرس لوصف الألم في عضو من أعضاء الجسم. الخياران B وC لا معنى لهما هنا. اربط wehtun بوصف الألم الجسدي.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Freizeitaktivität gehört zu „Freizeitaktivitäten“ im Kapitel 10?",
@@ -97,7 +104,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) im Internet surfen / spazieren gehen / wandern لأنها من أنشطة أوقات الفراغ المذكورة في الدرس. الخياران A وC يمثلان مهام العمل والمواعيد أو الفندق والمقهى. ميّز أنشطة أوقات الفراغ في الدرس.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k10"
     },
     {
       "q": "Ich war ___ Arzt und habe ___ Laufen starke Schmerzen.",
@@ -109,7 +117,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) beim / beim لأن حرف الجر bei يأخذ Dativ ويندمج مع dem ليصبح beim في كليهما: عند الطبيب (beim Arzt) وأثناء الجري (beim Laufen). الخياران B وC لا يناسبان هذين التركيبين في الدرس. تذكّر: bei + dem = beim + Dativ.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet „eine Erkältung haben“?",
@@ -121,7 +130,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) الإصابة بنزلة برد (مثل السعال والزكام والحمى) لأن eine Erkältung تعني نزلة برد وترد في الدرس مع Husten وSchnupfen وFieber. الخياران B وC يخصان سياقات أخرى. احفظ مفردات الأمراض والأعراض في الدرس.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Die Deutschen sitzen auf der Couch ___ sie surfen im Internet.",
@@ -133,7 +143,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) oder لأن الرابط oder يربط بين جملتين رئيسيتين لتقديم بديل أو خيار (يجلسون على الأريكة أو يتصفحون الإنترنت) مع بقاء ترتيب الفاعل ثم الفعل في الجملة الثانية. اختيار A) weil يضع الفعل في نهاية الجملة الفرعية، وA) um حرف جر. فرّق بين oder (جملة رئيسية) وweil (جملة فرعية).",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Früher haben die Menschen im Garten gearbeitet, ___ heute sitzen sie nur noch auf der Couch.",
@@ -145,7 +156,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) aber لأن الرابط aber يربط بين جملتين رئيسيتين لإظهار التناقض بين الماضي والحاضر (في السابق عملوا في الحديقة، ولكن اليوم يجلسون فقط على الأريكة). اختيار A) oder للتخيير، وB) beim حرف جر. احفظ وظيفة aber في إظهار التناقض بين جملتين رئيسيتين.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     },
     {
       "q": "Juan läuft jeden Morgen ___ Park.",
@@ -157,7 +169,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) durch den لأن حرف الجر durch يأخذ حالة Akkusativ، والاسم Park مذكر (der Park) فيتحول في Akkusativ إلى den Park. الخياران C وC يخطئان في حرف الجر أو الحالة الإعرابية. القاعدة: durch + Akkusativ (المذكر يصبح den).",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Wähle den richtigen Imperativ für das trennbare Verb „aufstehen“ an eine Person (du):",
@@ -169,7 +182,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Steh auf! لأن فعل الأمر مع du يحذف -st وغالباً يحذف du وتذهب البادئة المنفصلة auf إلى نهاية الجملة. الخيار C لم يفصل البادئة، والخيار B جملة خبرية/سؤال وليس صيغة أمر. تذكّر موقع البادئة المنفصلة في نهاية جملة الأمر.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz enthält einen Fehler beim Imperativ oder beim Verb „sollen“? (Fehlerkorrektur)",
@@ -181,7 +195,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Ich sollst viel schlafen. لأنها الجملة الخاطئة؛ فمع الضمير ich يكون تصريف sollen هو soll وليس sollst (-st خاصة بالضمير du). الجملتان A وB صحيحتان نحوياً. راجع تصريف sollen في المفرد مع ich وer/sie/es.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k10"
     },
     {
       "q": "Im Smalltalk fragt jemand: „Was hast du in der letzten Zeit so gemacht?“ und „Hast du überhaupt noch Freizeit?“ Was passt als Reaktion?",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Tanzen macht Spaß. Du musst es einfach mal machen. / Ein bisschen schon, am Wochenende. لأنها ردود مناسبة تماماً لحديث أوقات الفراغ والأنشطة في قسم Smalltalk. الخياران B وC يخصان سياقات المقهى أو المحطة. اختر الرد المناسب لدردشة أوقات الفراغ.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k10"
     },
     {
       "q": "Wie lautet der Imperativ von „sein“ für „du“, „ihr“ und „Sie“?",
@@ -205,7 +221,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Sei! / Seid! / Seien Sie! لأن هذه هي الصيغ الصحيحة لفعل sein في صيغة الأمر مع du وihr وSie كما في الدرس. الخياران C وC يخلطان بين أشكال المضارع والأمر. احفظ صيغ الأمر لفعل sein: Sei! / Seid! / Seien Sie!.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Formulierung passt, wenn man über Trends in der Freizeit berichtet?",
@@ -217,7 +234,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Am beliebtesten ist das Radfahren. / Meiner Meinung nach ist es in Polen genauso wie in Deutschland. لأنها تعبيرات مخصصة للحديث عن اتجاهات أوقات الفراغ وإبداء الرأي في الدرس. الخياران A وC يخصان الفندق أو المواعيد. اربط التعبير بسياق اتجاهات الفراغ.",
       "difficulty": "medium",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz zeigt den richtigen Satzbau mit dem Verb „sollen“:",
@@ -229,7 +247,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Der Arzt sagt, Ralf soll viel schlafen. لأن الفعل الناقص المصرف (soll) يأتي في الموقع الثاني داخل جملته بعد الفاعل Ralf، وتأتي بقية الجملة في الوسط، ويأتي المصدر (schlafen) في نهاية الجملة. الخياران B وC يخلّان بموقع الفعل المصرف والمصدر. التزم بوضع المصدر في نهاية الجملة.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet „(Tanzen) ist nichts für mich“ im Smalltalk?",
@@ -241,7 +260,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) الرقص ليس مناسباً لي / لا يستهويني. لأن التعبير «ist nichts für mich» يُستخدم للتعبير عن أن نشاطاً معيناً لا يناسب ذوقك أو ميولك. الخياران A وC لا صلة لهما بالمعنى. افهم التعبيرات الاصطلاحية في قسم Smalltalk.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Kombination von Verb im Präsens und Perfekt ist im Kapitel 10 korrekt?",
@@ -253,7 +273,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) ausziehen -> zieht aus / hat ausgezogen; mitbringen -> bringt mit / hat mitgebracht لأن كلا الفعلين منفصلان في المضارع (zieht aus / bringt mit) ويأخذان haben في Perfekt مع وضع -ge- بين البادئة والجذر (ausgezogen / mitgebracht). الخياران B وC يخطئان في صيغة Partizip II أو الفعل المساعد. راجع جدول الأفعال في الدرس.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k10"
     },
     {
       "q": "Beim Arzt möchten Sie einen Termin vereinbaren und sagen, dass Sie Kopfschmerzen und eine Erkältung haben. Was passt?",
@@ -265,7 +286,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Ich möchte einen Termin beim Arzt vereinbaren. Ich habe Kopfschmerzen und eine Erkältung. لأنها تجمع طلب حجز موعد طبي مع ذكر الأعراض المرضية من الدرس. الخياران B وC يخلطان بين سياقات التسوق أو الطقس. اختر الصياغة المتناسقة مع زيارة الطبيب.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz kombiniert korrekt den Imperativ für „du“ mit einem unregelmäßigen Verb und einem trennbaren Verb?",
@@ -277,7 +299,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Iss mehr Obst, nimm dein Buch mit und steh früh auf! لأن essen مع du في الأمر يصبح Iss، وnehmen مع du في الأمر يصبح nimm (مع بقاء mit في النهاية)، وaufstehen مع du في الأمر يصبح steh ... auf. الخيارات الأخرى تخطئ في صيغة الأمر أو في فصل البادئة. راجع قواعد الأمر مع du للأفعال الشاذة والمنفصلة.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "In einem Text über Freizeittrends in Ägypten heißt es: „Meiner Meinung nach ist es in Ägypten genauso wie in Deutschland. Junge Leute verbringen auch viel Zeit mit dem Handy und im Internet.“ Was trifft zu?",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) يرى الكاتب أن الوضع في مصر مشابه لألمانيا، وأن الشباب يقضون أيضاً وقتاً طويلاً مع الهاتف والإنترنت. لأنها تطابق مباشرة ما ورد في النص. الخياران C وC يخالفان نص الدرس. اقرأ النص بدقة وحدد المعنى الصحيح.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Ordne die Satzteile richtig: „auf der Couch / sitzen / Die Deutschen / oder / sie / im Internet / surfen“.",
@@ -301,7 +325,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Die Deutschen sitzen auf der Couch oder sie surfen im Internet. لأن الجملة الأولى تضع الفعل sitzen في الموقع الثاني، وبعد oder يأتي الفاعل sie ثم الفعل المصرف surfen في الموقع الثاني من الجملة الثانية. الخيار B يقدم الفعل surfen قبل الفاعل sie بعد oder، والخيار A يضع الفعل في الموقع الثالث. التزم بترتيب الجملة الرئيسية مع oder.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz ist grammatisch und inhaltlich im Kontext des Kapitels 10 korrekt?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Ich bringe meine Versichertenkarte mit und hole die Medikamente aus der Apotheke. لأن الفعل المنفصل mitbringen يصرف مع ich بصيغة bringe ... mit وتأتي البادئة mit قبل الفاصلة، والفعل hole مصرف صحيح مع ich. الخيار B يستخدم نهاية du (-st)، والخيار C لم يفصل البادئة mit. راجع تصريف الأفعال المنفصلة مع ich.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k10"
     },
     {
       "q": "Du möchtest jemandem einen Rat für ein gesundes Leben geben und sagen, dass er zwei Tage zu Hause bleiben soll. Was passt?",
@@ -325,7 +351,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Bleiben Sie zwei Tage zu Hause und essen Sie mehr Obst. Der Arzt sagt, du sollst viel schlafen. لأنها تجمع نصائح الصحة والبقاء في المنزل وتناول الفاكهة والنوم الكافي مع sollen (du sollst). الخياران C وC يخلطان بنصائح أو أفعال لا تناسب السياق الطبي في الدرس. اربط الجمل بسياق النصائح الصحية.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Aussage über die Konjunktionen „oder“ und „aber“ im Kapitel 10 stimmt?",
@@ -337,7 +364,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) „oder“ zeigt eine Alternative und „aber“ einen Gegensatz; beide verbinden Hauptsätze ohne Veränderung der Verbposition im zweiten Satz. لأنها توضح بدقة وظيفة كل رابط وبقاء موقع الفعل في الجملة الرئيسية الثانية. الخياران B وC يخالفان قاعدة الدرس. فرّق بين الروابط التي لا تغير ترتيب الفعل وبين الظروف الرابطة.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "In einem Gespräch über Freizeit sagt Maria: „Am Wochenende gehe ich oft spazieren. Ich gehe joggen und manchmal mache ich Yoga.“ Was trifft zu?",
@@ -349,7 +377,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) ماريا تتنزه كثيراً في عطلة نهاية الأسبوع، وتمارس الركض واليوغا أحياناً. لأنها تطابق مباشرة ما قالته ماريا في حوار الدرس. الخياران C وC لا يتفقان مع النص. اقرأ الحوار بعناية واستخرج المعلومات بدقة.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Kombination von Präpositionen mit Kasus im Kapitel 10 ist korrekt?",
@@ -361,7 +390,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) bei (+ Dativ: beim Arzt) / mit (+ Dativ: mit der Familie) / durch (+ Akkusativ: durch den Park) لأنها توضح الحالة الإعرابية لكل حرف جر في الدرس بدقة. الخياران B وC يعكسان أو يخطئان في الحالة الإعرابية. راجع جدول Präpositionen في الدرس.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     }
   ]
 }
