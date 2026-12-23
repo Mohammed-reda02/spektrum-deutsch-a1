@@ -306,3 +306,12 @@
 - Restored navigation validation now rejects saved Model 6 routes containing more than four lessons.
 - Kept the 10–70 question choices and availability-based disabling; no questions are borrowed from unselected lessons.
 - Browser interaction/restore tests remain pending; CI syntax/build validation is required before treating this as verified.
+
+
+## Manifest-first runtime loader — 2026-12-23
+
+- Runtime content loading now validates the central lesson manifest and loads every referenced lesson and question file in manifest order, with bounded batches of three lessons.
+- The new snapshot is accepted only when every lesson and question payload passes identity and question-shape validation; otherwise the loader falls back to the legacy aggregate files without replacing the previous valid snapshot.
+- The loader can read JSON payloads from the offline-content IndexedDB cache when network and Service Worker fetches are unavailable.
+- Existing in-memory `bookData` and `quizBank` interfaces are preserved for renderers, exams, and Admin. Manifest and per-lesson source snapshots are retained in GitHub metadata for the dual-write path.
+- CI build/minification and browser/offline acceptance tests are pending.
