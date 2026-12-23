@@ -191,3 +191,13 @@
 - The comparison is main versus the current audit branch, not an isolated A/B test of this one change. Mobile Performance remains mixed: A1 57 vs 52, A2 54 vs 52, B1 47 vs 55. B1 mobile TBT reached 804ms and is a priority diagnostic. Desktop V8 scores were higher in this run. These local simulated results do not replace PSI.
 - Local CLS remained low; however, font swap and visual appearance still require real browser QA. No performance gain is attributed specifically to the font-link change.
 - No merge, deploy, production changes, TinyFish, or login automation.
+
+
+## 2026-12-23 — Self-hosted local fonts
+
+- Replaced the Google Fonts stylesheet/preconnect dependency in `index.html` with `fonts/fonts.css`; Cairo, Inter, and ADLaM Display now resolve from the repository's `fonts/` directory.
+- Kept the original family names used by the site, so existing typography declarations remain intact. Cairo and Inter variable fonts retain their weight ranges; ADLaM Display remains regular 400. All faces use `font-display: swap`.
+- Added the stylesheet and all three font binaries to the PWA app-shell cache and incremented the shell cache version so existing installs refresh the local font assets. Offline visits can use the cached font files.
+- The existing `AgrozzaDemo.ttf` file was left untouched and is not registered as one of these three families.
+- Validation performed: repository asset inventory confirmed all three expected font files exist in `fonts/`; source references and service-worker cache entries updated together. Browser visual QA, offline-install verification, and a fresh PageSpeed/Lighthouse comparison remain pending. No performance improvement is claimed yet.
+- Scope: `V8-audit` only. No changes to `main`, no merge, and no deployment.

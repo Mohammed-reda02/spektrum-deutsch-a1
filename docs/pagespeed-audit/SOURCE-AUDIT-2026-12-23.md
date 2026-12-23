@@ -182,3 +182,13 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - The Lighthouse workflow still compares `main` with the current `V8-audit` snapshot; it is not a before/after isolation of this font-link change. The results are directional only. Mobile scores remain mixed (A1 V8 57 vs main 52; A2 V8 54 vs main 52; B1 V8 47 vs main 55), while desktop V8 scores were higher (A1 84 vs 77; A2 85 vs 81; B1 85 vs 82). B1 mobile TBT rose to 804ms in this run, so it remains a clear investigation item. Do not attribute these differences specifically to Google Fonts loading.
 - CLS stayed low in the local tests (mobile A1/A2/B1: 0.060/0.060/0.000; desktop: 0.064/0.064/0.014). Browser visual QA is still required to check font swap/layout behavior.
 - No JavaScript/CSS feature removal, data splitting, merge, deployment, or changes to `main` occurred.
+
+
+## 2026-12-23 — Self-hosted local fonts
+
+- Replaced the Google Fonts stylesheet/preconnect dependency in `index.html` with `fonts/fonts.css`; Cairo, Inter, and ADLaM Display now resolve from the repository's `fonts/` directory.
+- Kept the original family names used by the site, so existing typography declarations remain intact. Cairo and Inter variable fonts retain their weight ranges; ADLaM Display remains regular 400. All faces use `font-display: swap`.
+- Added the stylesheet and all three font binaries to the PWA app-shell cache and incremented the shell cache version so existing installs refresh the local font assets. Offline visits can use the cached font files.
+- The existing `AgrozzaDemo.ttf` file was left untouched and is not registered as one of these three families.
+- Validation performed: repository asset inventory confirmed all three expected font files exist in `fonts/`; source references and service-worker cache entries updated together. Browser visual QA, offline-install verification, and a fresh PageSpeed/Lighthouse comparison remain pending. No performance improvement is claimed yet.
+- Scope: `V8-audit` only. No changes to `main`, no merge, and no deployment.
