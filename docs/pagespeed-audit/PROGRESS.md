@@ -351,7 +351,7 @@
 
 ## Per-question lesson ID normalization — 2026-12-23
 
-- Added `lessonId` to every question record in the 12 per-lesson question files for A2 (402 records) and B1 (367 records). A1 already had per-question IDs. B1 K1's two-question `TEST EDIT:` fixture was preserved; only the `lessonId` field was added.
+- Added `lessonId` to every question record in all 12 per-lesson question files across A1 (380 records), A2 (402 records), and B1 (367 records). B1 K1's two-question `TEST EDIT:` fixture was preserved; only the `lessonId` field was added.
 - Updated the runtime loader, Admin save/import paths, GitHub dual-write formatting, and exam question projection so newly loaded, added, imported, and saved questions retain the owning lesson ID.
 - Strengthened `tailwind-build.yml` to reject any per-lesson question whose `lessonId` does not match its question-bank lesson.
 - A2 data re-read confirms 402/402 question records and all 12 bank-level IDs match. B1 re-read and all CI runs are pending.
