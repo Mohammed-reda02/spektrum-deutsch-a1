@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-book-index",
+  "level": "A1",
+  "updatedAt": "2026-12-23",
+  "lessons": [
+    {
+      "id": "k1",
+      "order": 1,
+      "code": "K1",
+      "titleDe": "Kapitel 1: Hallo und guten Tag",
+      "titleAr": "الفصل الأول: مرحباً ونهارك سعيد",
+      "curriculumTopics": "Begrüßung und Verabschiedung – Sich vorstellen – Fragen zur Person – Länder und Sprachen – Hobbys – Konjugation der Verben – Personalpronomen – Satzbau – Aussprache (Diphthonge, sch/sp/st, Alphabet)",
+      "contentPath": "data/book/lessons/k1.json",
+      "questionsPath": "data/quiz/lessons/k1.json",
+      "counts": {
+        "rules": 7,
+        "dialogues": 6,
+        "structures": 14
+      }
+    },
+    {
+      "id": "k2",
+      "order": 2,
+      "code": "K2",
+      "titleDe": "Kapitel 2: Beruf und Familie",
+      "titleAr": "المهن والأسرة",
+      "curriculumTopics": "Berufe und Tätigkeiten, Gegenstände in Alltag und Büro, Zahlen, Informationen über Länder, Familie und Familienstand, Nomen und Artikel (bestimmter, unbestimmter, negativer Artikel, Possessivartikel), Nomen: Plural, Verben im Präsens und Besonderheiten, Präpositionen, Adverbien und Vergleiche",
+      "contentPath": "data/book/lessons/k2.json",
+      "questionsPath": "data/quiz/lessons/k2.json",
+      "counts": {
+        "rules": 6,
+        "dialogues": 4,
+        "structures": 8
+      }
+    },
+    {
+      "id": "k3",
+      "order": 3,
+      "code": "K3",
+      "titleDe": "Kapitel 3: In der Stadt",
+      "titleAr": "في المدينة",
+      "curriculumTopics": "Im Café, Getränke und Speisen, Ein Gespräch auf der Straße, In der Stadt: Orte und Gebäude, Im Hotel, Informationen über eine Stadt, E-Mails: Anrede und Gruß (1), Nomen und Artikel: Nominativ und Akkusativ, Personalpronomen im Akkusativ, Verben im Präsens und Besonderheiten (essen, fahren, landen, nehmen, sehen, starten, möchte), Präteritum von sein (war) und haben (hatte), Satzbau (Aussagesatz, Fragesatz mit Fragewort, Ja-Nein-Frage), Präpositionen (in, mit, nach, ohne, über), Adverbien (jetzt/gleich/danach, heute/morgen, hier/dort)",
+      "contentPath": "data/book/lessons/k3.json",
+      "questionsPath": "data/quiz/lessons/k3.json",
+      "counts": {
+        "rules": 6,
+        "dialogues": 4,
+        "structures": 10
+      }
+    },
+    {
+      "id": "k4",
+      "order": 4,
+      "code": "K4",
+      "titleDe": "Kapitel 4: Von morgens bis abends",
+      "titleAr": "من الصباح حتى المساء",
+      "curriculumTopics": "Uhrzeiten, Zeitdauer, Tage und Tageszeiten, Alltägliche Aktivitäten und Tagesablauf, Telefongespräche, Verben: können, Verben mit Präfix (trennbar und untrennbar), Satzbau, Temporalangaben, Präpositionen (an, um, von ... bis, vor, nach, zu, für, durch, gegen, ohne, entlang), Adverbien, Nebensatz (weil, dass, wenn)",
+      "contentPath": "data/book/lessons/k4.json",
+      "questionsPath": "data/quiz/lessons/k4.json",
+      "counts": {
+        "rules": 6,
+        "dialogues": 4,
+        "structures": 8
+      }
+    },
+    {
+      "id": "k5",
+      "order": 5,
+      "code": "K5",
+      "titleDe": "Kapitel 5: Essen und Trinken",
+      "titleAr": "الطعام والشراب",
+      "curriculumTopics": "Beliebte Speisen und Getränke, Essgewohnheiten, Lebensmittel, In der Küche, Im Restaurant, Spezialitäten, Verben: mögen, Höfliche Bitte (Ich hätte gern ...), Komposita, Nomen mit Adjektiven ohne Artikel (Nominativ und Akkusativ), Negation (kein- vs. nicht, Position von nicht), Präpositionen (seit), Wendungen mit sein (bekannt sein, beliebt sein, geöffnet sein, gesund sein)",
+      "contentPath": "data/book/lessons/k5.json",
+      "questionsPath": "data/quiz/lessons/k5.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 8
+      }
+    },
+    {
+      "id": "k6",
+      "order": 6,
+      "code": "K6",
+      "titleDe": "Kapitel 6: Gestern und heute",
+      "titleAr": "الأمس واليوم",
+      "curriculumTopics": "Alltägliche Aktivitäten und Tagesablauf in der Vergangenheit, Smalltalk im Büro, Universitäten und Hochschulen, Die eigene Ausbildung, Verben: Perfekt (haben vs. sein, Partizip II regelmäßig, unregelmäßig, trennbar, untrennbar), Präteritum von haben (hatte) und sein (war), Satzverbindungen: Konjunktion und (identische vs. verschiedene Subjekte), nebenordnende Konjunktionen (aber, oder, denn, sondern), Konjunktionaladverbien (deshalb, deswegen, danach), Zahlwörter (einmal, zweimal)",
+      "contentPath": "data/book/lessons/k6.json",
+      "questionsPath": "data/quiz/lessons/k6.json",
+      "counts": {
+        "rules": 6,
+        "dialogues": 3,
+        "structures": 8
+      }
+    },
+    {
+      "id": "k7",
+      "order": 7,
+      "code": "K7",
+      "titleDe": "Kapitel 7: Unterwegs",
+      "titleAr": "في الطريق / أثناء السفر",
+      "curriculumTopics": "Verkehrsmittel und Verkehr, Verkehrsberichte, Jahreszeiten, Monate und Wetter, Länder und beliebte Reiseziele, Urlaub, Nomen und Artikel im Dativ, Personalpronomen und Possessivartikel im Dativ, Lokalangaben und Richtungsangaben (mit, nach, zu, auf, in), Verben mit Dativ, Verben: wollen und weiterfahren (Präsens und Perfekt)",
+      "contentPath": "data/book/lessons/k7.json",
+      "questionsPath": "data/quiz/lessons/k7.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 8
+      }
+    },
+    {
+      "id": "k8",
+      "order": 8,
+      "code": "K8",
+      "titleDe": "Kapitel 8: Was man so braucht",
+      "titleAr": "ما يحتاجه المرء عادةً",
+      "curriculumTopics": "Dinge für den Urlaub, Kleidung, Farben, Einkaufen, Online-Shopping, Eine Grafik beschreiben, Satzverbindungen: Konjunktion denn, Adjektive: Deklination im Nominativ und Akkusativ (mit bestimmtem Artikel, unbestimmtem Artikel, Possessivartikel, Nullartikel und negativem Artikel), Adjektive: Komparativ, Verben: müssen und Verben mit a -> ä bei du/er/sie/es, Frage- und Demonstrativartikel: dieser, welcher",
+      "contentPath": "data/book/lessons/k8.json",
+      "questionsPath": "data/quiz/lessons/k8.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 3,
+        "structures": 6
+      }
+    },
+    {
+      "id": "k9",
+      "order": 9,
+      "code": "K9",
+      "titleDe": "Kapitel 9: Arbeit, Probleme und Termine",
+      "titleAr": "العمل، المشكلات والمواعيد",
+      "curriculumTopics": "Bürotätigkeiten, Tätigkeiten im Beruf, Probleme im Büro und technische Probleme, Datumsangaben und Ordnungszahlen, Termine vereinbaren, verschieben und absagen, Telefonieren mit dem Kundenservice, Gründe für eine Verspätung (weil), Wichtig im Job und Arbeitsatmosphäre, E-Mails: Anrede und Gruß (2), Personalpronomen im Akkusativ, Temporalangaben und Zeitpräpositionen (um, an, in, vor, nach, zwischen, von ... bis, seit), Verben mit Besonderheiten (halten, laufen) sowie Verben im Präsens und Perfekt",
+      "contentPath": "data/book/lessons/k9.json",
+      "questionsPath": "data/quiz/lessons/k9.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 9
+      }
+    },
+    {
+      "id": "k10",
+      "order": 10,
+      "code": "K10",
+      "titleDe": "Kapitel 10: Freizeit und Gesundheit",
+      "titleAr": "أوقات الفراغ والصحة",
+      "curriculumTopics": "Freizeitaktivitäten und Freizeittrends, Smalltalk (2), Der Körper, Krankheiten und gesundes Leben, Arztbesuch, Verben: sollen, Imperativ (formell, du, ihr, trennbar, unregelmäßig, sein/haben/werden/tun), Satzverbindungen: Konjunktionen oder und aber, Präpositionen (bei + Dativ, mit + Dativ, durch + Akkusativ), Verben mit Besonderheiten (unternehmen, sollen)",
+      "contentPath": "data/book/lessons/k10.json",
+      "questionsPath": "data/quiz/lessons/k10.json",
+      "counts": {
+        "rules": 4,
+        "dialogues": 3,
+        "structures": 7
+      }
+    },
+    {
+      "id": "k11",
+      "order": 11,
+      "code": "K11",
+      "titleDe": "Kapitel 11: Wohnen",
+      "titleAr": "السكن والعيش",
+      "curriculumTopics": "Allgemeine Informationen zum Thema Wohnen, Wohnung und Möbel, Vor- und Nachteile verschiedener Wohnformen, Wohnungsanzeige und Wohnungssuche, Wegbeschreibung, Hausordnung und Tätigkeiten im Haushalt, Adjektive: Superlativ, Lokalangaben und Wechselpräpositionen (Schwerpunkt Ortsangaben: Wo? + Dativ vs. Wohin? + Akkusativ), Verben: dürfen, Personalpronomen im Dativ, Verben und Wendungen mit Dativergänzung (danken, gehören, gratulieren, helfen, passen, Wie geht es dir?, Es tut mir leid)",
+      "contentPath": "data/book/lessons/k11.json",
+      "questionsPath": "data/quiz/lessons/k11.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 8
+      }
+    },
+    {
+      "id": "k12",
+      "order": 12,
+      "code": "K12",
+      "titleDe": "Kapitel 12: Ein Wochenende in Berlin",
+      "titleAr": "عطلة نهاية الأسبوع في برلين",
+      "curriculumTopics": "Sehenswürdigkeiten in Berlin, Touristeninformation, Geburtstagsparty und Einladungen, Glückwünsche und Entschuldigungen, Veranstaltungen und Nachrichten, Verben: werden (Präsens und Perfekt mit sein), Präteritum der Modalverben (konnte, musste, durfte, sollte, wollte), Wendungen mit sein (geöffnet sein, geschlossen sein), Präpositionen (gegen + Akkusativ, zu + Dativ = zum), Verben mit Besonderheiten (einladen, teilnehmen), Gesamtwiederholung",
+      "contentPath": "data/book/lessons/k12.json",
+      "questionsPath": "data/quiz/lessons/k12.json",
+      "counts": {
+        "rules": 4,
+        "dialogues": 4,
+        "structures": 9
+      }
+    }
+  ]
+}
