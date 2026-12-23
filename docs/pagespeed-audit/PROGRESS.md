@@ -201,3 +201,12 @@
 - The existing `AgrozzaDemo.ttf` file was left untouched and is not registered as one of these three families.
 - Validation performed: repository asset inventory confirmed all three expected font files exist in `fonts/`; source references and service-worker cache entries updated together. Browser visual QA, offline-install verification, and a fresh PageSpeed/Lighthouse comparison remain pending. No performance improvement is claimed yet.
 - Scope: `V8-audit` only. No changes to `main`, no merge, and no deployment.
+
+
+## 2026-12-23 — Self-hosted font delivery
+
+- Switched the three site fonts (Cairo, Inter, ADLaM Display) from Google Fonts to the repository's local `fonts/` assets using `fonts/fonts.css`; existing family names and variable weight ranges are retained, with `font-display: swap`.
+- Removed Google Fonts stylesheet/preconnect requests; retained the cdnjs preconnect for Font Awesome.
+- Added the local font stylesheet and all three font binaries to the PWA app shell. Existing cache version remains v30 because these font entries were already present in this branch's worker.
+- Added the upstream SIL Open Font License texts for all three font families in `fonts/OFL-LICENSES.txt`.
+- Static checks: index uses the local stylesheet and contains no Google Fonts host references; service-worker app shell contains the stylesheet and all font files. Browser rendering/offline QA and new PageSpeed measurements remain outstanding; no score gain is claimed.
