@@ -13,7 +13,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) am لأننا نستخدم حرف الجر المدمج am (an + dem) مع التواريخ والأيام (am fünften April). اختيار A) im يُستخدم مع الشهور وفصول السنة دون تاريخ يوم محدد، وA) um يُستخدم مع الساعات المحددة. القاعدة: am + عدد ترتيبي مع -ten/-sten + اسم الشهر.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Können Sie ___ bitte mit Frau Müller verbinden?",
@@ -25,7 +26,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) mich لأن الضمير هنا يقع مفعولاً به مباشراً في حالة Akkusativ للفعل verbinden (يوصلني هاتفياً)، ويتحول الضمير ich في Akkusativ إلى mich. اختيار A) ich خاص بحالة Nominativ (الفاعل)، وB) mir خاص بحالة Dativ. تذكّر: ich في Akkusativ تصبح mich.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k9"
     },
     {
       "q": "Martin ___ heute an der Universität einen Vortrag.",
@@ -37,7 +39,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) hält لأن الفاعل Martin يعادل الضمير er، والفعل halten يغير حرف العلة من a إلى ä مع du وer/sie/es في المضارع فتصبح er hält. اختيار A) halte خاص بالضمير ich، وC) haltet خاص بالضمير ihr. القاعدة: halten مع er/sie/es يصبح hält.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Die Besprechung dauert ___ 11.00 bis 12.00 Uhr.",
@@ -49,7 +52,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) von لأننا نستخدم التركيب «von ... bis ...» لتحديد بداية ونهاية فترة زمنية محددة (من الساعة 11:00 إلى الساعة 12:00). اختيار C) am يُستخدم مع يوم أو تاريخ، وB) seit يُستخدم لبيان مدة مستمرة من الماضي حتى الآن. احفظ: von [بداية الوقت] bis [نهاية الوقت].",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k9"
     },
     {
       "q": "Wie lautet die Ordnungszahl mit „am“ für den Tag „11“ im Datum?",
@@ -61,7 +65,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) am elften لأن الأعداد الترتيبية حتى 19 تأخذ -te في حالة Nominativ، وعندما تأتي بعد am في حالة Dativ تأخذ نهاية -ten (am elften Mai). اختيار A) am elfte ناقص حرف n الخاص بـ Dativ، وC) am elf عدد أصلي وليس ترتيبياً. تذكّر: بعد am مع الأرقام حتى 19 نضيف -ten.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Was bedeutet „Der Drucker ist kaputt“ im Büro?",
@@ -73,7 +78,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) الطابعة معطلة لأن الصفة kaputt تصف عطلاً فنياً أو توقف الجهاز عن العمل ضمن قسم Technische Probleme. الخياران B وC لا علاقة لهما بالأعطال الفنية. اربط kaputt بتعطل الأجهزة والمعدات.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k9"
     },
     {
       "q": "Was bedeutet „Einen Termin verschieben / absagen“?",
@@ -85,7 +91,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) تأجيل موعد / إلغاء موعد لأن verschieben تعني يؤجل (ينقل إلى وقت آخر) وabsagen تعني يلغي في سياق إدارة المواعيد (Termine). الخياران B وC يخصان سياقات أخرى من دروس سابقة. احفظ أفعال المواعيد في الدرس.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k9"
     },
     {
       "q": "Wie fragt man höflich am Telefon nach dem Anliegen des Anrufers?",
@@ -97,7 +104,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Was kann ich für Sie tun? لأنها العبارة الافتتاحية المعتادة في خدمة العملاء والاتصالات الهاتفية الرسمية للسؤال عن كيفية المساعدة. الخياران A وC يسألان عن سعر كيك أو زيارة مدينة. استخدم هذه العبارة عند الرد الهاتفي المهني.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k9"
     },
     {
       "q": "„Wie läuft es?“ / „Wie ist es gelaufen?“ Was fragt man damit?",
@@ -109,7 +117,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) كيف تسير الأمور؟ / كيف سارت؟ لأن الفعل laufen يُستخدم في المضارع والماضي المركب (ist gelaufen) للسؤال عن سير العمل أو مجريات الأمور. الخياران C وC لا صلة لهما بالسؤال عن سير الأمور. احفظ صيغتي laufen في الحاضر والماضي.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k9"
     },
     {
       "q": "Welcher Ausdruck gehört zu „Anrede und Gruß in E-Mails“ im Kapitel 9?",
@@ -121,7 +130,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Sehr geehrte Frau Sommer, ... / Mit besten Grüßen لأنها من صيغ الافتتاح والختام الواردة في قسم E-Mails: Anrede und Gruß (2). الخياران A وC يخصان المقهى والفندق. راجع صيغ التحية والختام في البريد الإلكتروني.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k9"
     },
     {
       "q": "Welche Zeitpräposition passt zu „zwischen dem 3. und 5. Mai“ und „vor/nach dem Mittagessen“?",
@@ -133,7 +143,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) zwischen + Dativ / vor & nach + Dativ لأن حروف الجر zwischen وvor وnach في السياق الزمني المذكور في الدرس تأخذ حالة Dativ (zwischen dem 3. und 5. Mai / vor dem Mittagessen). الخياران C وC يخطئان في الحالة الإعرابية أو يخلطان حروف الجر. راجع جدول Temporalangaben في الدرس.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Wie lautet die Ordnungszahl mit „am“ für den Tag „20“ im Datum?",
@@ -145,7 +156,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) am zwanzigsten لأن الأعداد الترتيبية من 20 فما فوق تأخذ -ste في الأصل وتصبح مع am في حالة Dativ منتهية بـ -sten (am zwanzigsten). اختيار B) am zwanzigten يطبق قاعدة ما دون العشرين خطأً، وB) am zwanzig عدد أصلي. فرّق بين نهاية -ten (حتى 19) و-sten (من 20 فأكثر).",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Welcher Satz zeigt den richtigen Satzbau bei einem Nebensatz mit „weil“?",
@@ -157,7 +169,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Wir haben keinen Kaffee getrunken, weil die Kaffeemaschine kaputt war. لأن الفعل المصرف في جملة weil الفرعية يأتي في نهاية الجملة تماماً (war) بعد الفاعل والصفة. الخياران A وC يضعان الفعل war قبل نهاية الجملة الفرعية. القاعدة: في جملة weil يذهب الفعل المصرف إلى آخر الجملة.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k9"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Konjugation oder bei den Präpositionen? (Fehlerkorrektur)",
@@ -169,7 +182,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Er läuftst jeden Tag im Park. لأنها الجملة الخاطئة؛ فمع الضمير er يكون تصريف laufen هو läuft وليس läuftst (-st خاصة بالضمير du). الجملتان A وB صحيحتان في استخدام seit وPerfekt مع vorbeikommen. راجع نهايات الضمير er/sie/es في المضارع.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k9"
     },
     {
       "q": "Du kommst zu einem Termin ca. 30 Minuten später und möchtest das höflich mitteilen. Was sagst du?",
@@ -181,7 +195,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) Leider kann ich zu dem Termin nicht pünktlich kommen. Ich komme ca. 30 Minuten später. لأنها العبارة المخصصة في الدرس لإبلاغ الطرف الآخر بالتأخر عن الموعد وتقدير وقت الوصول. الخياران B وC يخصان الفندق والمقهى. اختر العبارة المناسبة لموقف التأخر عن موعد.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k9"
     },
     {
       "q": "Welche Formulierung passt, wenn man am Telefon darum bittet, mit einer Person verbunden zu werden?",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Können Sie mich bitte mit Frau Müller verbinden? لأنها الصياغة الواردة في قسم Telefonieren لطلب التحويل الهاتفي إلى شخص معين. الخياران C وC يخصان وصف رسم بياني أو حالة الطقس. اربط التعبير بسياق الاتصال الهاتفي.",
       "difficulty": "medium",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k9"
     },
     {
       "q": "Welche Tätigkeiten gehören zu „Tätigkeiten im Büro/im Beruf“ im Kapitel 9?",
@@ -205,7 +221,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Dokumente übersetzen / E-Mails beantworten / ein Protokoll schreiben لأنها من المهام المكتبية والمهنية الواردة في الدرس. الخياران A وC يمثلان أنشطة الإجازة أو المطعم. صنّف المهام حسب سياق العمل والمكتب.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k9"
     },
     {
       "q": "Welcher Satz zeigt den richtigen Satzbau bei „erst“ und einem trennbaren Verb am Satzende?",
@@ -217,7 +234,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Der Monteur kann erst am elften Mai vorbeikommen. لأن الفعل الناقص المصرف (kann) يأتي في الموقع الثاني (Pos. 2) بعد الفاعل، وتأتي بقية الجملة في الوسط، ويأتي المصدر (vorbeikommen) في نهاية الجملة. الخيار C يضع الفعل في الموقع الثالث، والخيار B يضع المصدر قبل نهاية الجملة. التزم بموقع الفعل المصرف والمصدر.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k9"
     },
     {
       "q": "Was bedeutet „Wir haben keine Internetverbindung“?",
@@ -229,7 +247,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) ليس لدينا اتصال بالإنترنت. لأن die Internetverbindung تعني الاتصال بالإنترنت، وhaben keine تعني عدم توفره ضمن المشكلات الفنية في المكتب. الخياران A وC لا يطابقان معنى الجملة. افهم مصطلحات المشكلات التقنية بدقة.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k9"
     },
     {
       "q": "Welche Kombination von Akkusativ-Pronomen nach Verben im Kapitel 9 ist korrekt?",
@@ -241,7 +260,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) verbinden -> mich / informieren -> mich / anrufen -> dich لأن هذه الأفعال تأخذ مفعولاً به في حالة Akkusativ فتتحول ich إلى mich وdu إلى dich. الخياران B وC يستخدمون صيغ nominativ أو Dativ غير المناسبة هنا. راجع جدول ضمائر Akkusativ.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Im Gespräch über den Arbeitsplatz sagt Anna: „Ich schreibe nicht gern lange Berichte, und manchmal ist die Technik kaputt.“ Was trifft zu?",
@@ -253,7 +273,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) آنا لا تحب كتابة التقارير الطويلة، وأحياناً تكون التقنية معطلة. لأنها تطابق مباشرة ما قالته آنا في المقابلة في الدرس. الخياران A وC يناقضان أو يغيران المعلومات الواردة في النص. اقرأ المقابلة بعناية قبل اختيار المعنى.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k9"
     },
     {
       "q": "Wie fragt man jemanden nach einem alternativen Terminvorschlag?",
@@ -265,7 +286,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) Geht es vielleicht auch am zwölften Mai? لأنها العبارة المخصصة لاقتراح تاريخ بديل للموعد في قسم Termine. الخياران C وC يسألان عن الساعة أو عن الإفطار في الفندق. احفظ صيغ اقتراح المواعيد البديلة.",
       "difficulty": "medium",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k9"
     },
     {
       "q": "Welcher Satz kombiniert korrekt „weil“ mit dem Präteritum/Perfekt und einer Verneinung mit „kein-“?",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Otto hat die Dokumente nicht kopiert, weil er kein Kopierpapier hatte. لأن الفاعل er يأخذ hatte في الماضي البسيط ويأتي الفعل المصرف (hatte) في نهاية جملة weil الفرعية، والاسم Kopierpapier يُنفي بـ kein. الخيار الثاني أخطأ في تصريف hatte مع er، والخيار الثالث قدم hatte قبل الفاعل er. اجمع بين قاعدة weil وتصريف hatte ونفي الاسم بـ kein.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "In einem Interview sagt Mehmet: „Ich mache viele Experimente und analysiere Daten. Ein Experiment hat nicht funktioniert.“ Was trifft zu?",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) محمد يقوم بتجارب كثيرة ويحلل بيانات، وقد فشلت إحدى التجارب ولم تعمل. لأنها تطابق مباشرة ما ورد في مقابلة محمد في الدرس. الخياران C وC يخلطان بين مقابلات أخرى في الدرس. ميّز تفاصيل كل مقابلة في الدرس.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k9"
     },
     {
       "q": "Ordne die Satzteile richtig: „nicht / präsentiert / hat / Martin / das Projekt / weil / funktioniert hat / die Technik“.",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Martin hat das Projekt nicht präsentiert, weil die Technik nicht funktioniert hat. لأن الجملة الأولى تضع الفعل المساعد hat في الموقع الثاني واسم المفعول präsentiert في النهاية، وفي جملة weil يأتي الفعل المساعد المصرف hat في نهاية الجملة الفرعية. الخيار الثاني قدم hat بعد weil، والخيار الثالث وضع الفعل المساعد في الموقع الثالث. التزم بترتيب Perfekt وترتيب جملة weil.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k9"
     },
     {
       "q": "Welcher Satz ist grammatisch und inhaltlich im Kontext des Kapitels 9 korrekt?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Frau Müller hat keinen Termin mit Frau Kaufmann vereinbart, weil Frau Kaufmann nicht im Büro war. لأن Termin مذكر في Akkusativ فيأخذ keinen، وFrau Kaufmann مفرد فيأخذ war في نهاية جملة weil. الخيار الثاني أخطأ في keinen وفي تصريف war مع المفرد، والخيار الثالث قدم war قبل الفاعل. راجع حالة Akkusativ وتصريف war وقاعدة weil.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k9"
     },
     {
       "q": "Im Büro ist der Drucker kaputt und Sie brauchen eine schnelle Reparatur. Wie formulieren Sie das passend?",
@@ -325,7 +351,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Der Drucker ist kaputt und wir brauchen eine schnelle Reparatur. Können Sie das Problem irgendwie lösen? لأنها تجمع عبارات المشكلات الفنية وطلب الإصلاح وحل المشكلة من الدرس. الخياران B وC يخلطان بين سياقات المطعم أو الإجازة. اربط العبارات بموقف المشكلة الفنية في العمل.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k9"
     },
     {
       "q": "Was zeigt die Umfrage zu „Wichtig im Job“ im Kapitel 9?",
@@ -337,7 +364,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي C) أن الموظفين يولون أهمية كبيرة لبيئة العمل الإيجابية، والمدير العادل، والراتب الجيد، والتوازن بين العمل والحياة. لأنها تلخص نتائج الاستطلاع المذكورة في قسم Wichtig im Job. الخياران A وC يخالفان نص الدرس. اعتمد على البيانات الواردة في الدرس.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k9"
     },
     {
       "q": "Welche Kombination von Verb im Präsens und Perfekt ist im Kapitel 9 korrekt?",
@@ -349,7 +377,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي B) absagen -> hat abgesagt / verschieben -> hat verschoben / vorbeikommen -> ist vorbeigekommen لأن absagen وverschieben تأخذان haben في Perfekt، بينما vorbeikommen فعل حركة فيأخذ sein (ist vorbeigekommen). الخياران A وC يخطئان في الفعل المساعد أو في صيغة Partizip II. راجع جدول الأفعال في الدرس.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k9"
     },
     {
       "q": "Du möchtest einen Termin verschieben und sagen, dass du am fünften April den Monteur erwartest. Welche Formulierung passt?",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي A) Leider müssen wir den Termin verschieben, denn ich erwarte den Monteur am fünften April. لأنها تجمع تأجيل الموعد مع denn (فاعل ثم فعل في Pos. II: ich erwarte) مع التاريخ الترتيبي الصحيح (am fünften April). الخيار الثاني قدم الفعل erwarte بعد denn، والخيار الثالث أخطأ في نهاية العدد الترتيبي مع am. اجمع بين قاعدة denn والعدد الترتيبي مع am بدقة.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k9"
     }
   ]
 }
