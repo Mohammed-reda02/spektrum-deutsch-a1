@@ -315,3 +315,9 @@
 - The loader can read JSON payloads from the offline-content IndexedDB cache when network and Service Worker fetches are unavailable.
 - Existing in-memory `bookData` and `quizBank` interfaces are preserved for renderers, exams, and Admin. Manifest and per-lesson source snapshots are retained in GitHub metadata for the dual-write path.
 - CI build/minification, JavaScript syntax checks, and manifest/question validation passed on 2026-12-23. Browser interaction, cold/warm offline, and online-refresh acceptance tests remain pending.
+
+
+## Manifest loader assignment correction — 2026-12-23
+
+- Corrected the fetched aggregate variables to `let` because the validated manifest path replaces the legacy book and quiz payloads with the loaded per-lesson snapshot before the existing normalization pipeline runs.
+- This avoids assignment to a constant at runtime. CI validation is being rerun; browser/offline acceptance remains pending.
