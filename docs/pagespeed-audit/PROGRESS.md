@@ -356,3 +356,13 @@
 - Strengthened `tailwind-build.yml` to reject any per-lesson question whose `lessonId` does not match its question-bank lesson.
 - Re-read validation confirms all 1,149 question records across A1/A2/B1 carry the matching lesson ID. A2 and B1 CI passed after this enforcement; A1's first run exposed the previously missing A1 per-question IDs, which are now corrected on this branch and awaiting the final merge/CI rerun.
 - Browser UI, offline cold/warm start, reconnection, and live exam acceptance remain pending.
+
+
+## Final per-question lesson ID CI confirmation — 2026-12-23
+
+- All 1,149 question records across A1/A2/B1 now contain the matching per-question `lessonId`: A1 380, A2 402, B1 367. Each question bank's top-level `lessonId` also matches its manifest lesson.
+- The B1 K1 two-question test fixture remains intact, including its original `TEST EDIT:` explanation; only the lesson association field was added.
+- Strengthened CI now passes in all three repositories: A1 run `51411181516`, A2 run `51410562588`, B1 run `51410572863`.
+- Passing steps include JavaScript syntax, manifest/question identity and per-question lesson-ID validation, script/style minification, minified-JS syntax, Font Awesome CSS validation, Tailwind compilation, and generated-asset commit.
+- The earlier A1 run failed because the new validator correctly exposed missing per-question IDs; the data was repaired and the final A1 run above passed.
+- Browser interaction, real offline cold/warm start, reconnection refresh, and end-to-end exam-model acceptance remain pending.
