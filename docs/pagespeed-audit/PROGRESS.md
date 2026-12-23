@@ -314,4 +314,4 @@
 - The new snapshot is accepted only when every lesson and question payload passes identity and question-shape validation; otherwise the loader falls back to the legacy aggregate files without replacing the previous valid snapshot.
 - The loader can read JSON payloads from the offline-content IndexedDB cache when network and Service Worker fetches are unavailable.
 - Existing in-memory `bookData` and `quizBank` interfaces are preserved for renderers, exams, and Admin. Manifest and per-lesson source snapshots are retained in GitHub metadata for the dual-write path.
-- CI build/minification and browser/offline acceptance tests are pending.
+- CI build/minification, JavaScript syntax checks, and manifest/question validation passed on 2026-12-23. Browser interaction, cold/warm offline, and online-refresh acceptance tests remain pending.
