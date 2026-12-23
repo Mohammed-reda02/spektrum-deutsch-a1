@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-questions",
+  "lessonId": "k7",
+  "questions": [
+    {
+      "q": "Wir fahren mit ___ Zug nach Österreich.",
+      "options": [
+        "A) der",
+        "B) dem",
+        "C) den"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) dem لأن حرف الجر mit يأخذ دائماً حالة المجرور (Dativ)، والاسم Zug مذكر مفرد (der Zug) فيتحول في Dativ إلى dem. اختيار B) der خاص بالمؤنث المفرد في Dativ، وC) den خاص بحالة Akkusativ للمذكر المفرد وليس Dativ. القاعدة: mit + Dativ، والمذكر المفرد في Dativ يأخذ dem.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ich lese in ___ S-Bahn eine Zeitung.",
+      "options": [
+        "A) dem",
+        "B) das",
+        "C) der"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) der لأن S-Bahn اسم مؤنث مفرد (die S-Bahn) والوجود الثابت داخلها (Wo?) يستخدم in + Dativ فتصبح der S-Bahn. اختيار A) dem خاص بالمذكر أو المحايد، وB) das خاص بالمحايد في Nominativ/Akkusativ. تذكّر: المؤنث المفرد في Dativ يأخذ der.",
+      "difficulty": "easy",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Ich helfe ___ Bruder und danke ___ für die Hilfe.",
+      "options": [
+        "A) meinem / dir",
+        "B) meinen / dich",
+        "C) meine / dir"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) meinem / dir لأن الفعل helfen يطلب حالة Dativ فتأخذ أداة الملكية للمذكر المفرد mein نهاية -em لتصبح meinem، والفعل danken يطلب Dativ أيضاً فتتحول du إلى ضمير Dativ وهو dir. الخيار B يخطئ في حالة Dativ لكليهما، والخيار C يضيف -e للمؤنث خطأً. احفظ أن helfen وdanken يطلبان Dativ.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Susi ___ im Sommer nach Spanien fahren.",
+      "options": [
+        "A) will",
+        "B) willst",
+        "C) wollen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) will لأن الفاعل Susi يعادل الضمير sie المفرد، وتصريف الفعل الناقص wollen مع er/sie/es (وكذلك ich) هو will بدون نهاية، ويأتي الفعل fahren في المصدر في نهاية الجملة. اختيار B) willst خاص بالضمير du، وC) wollen للجمع wir/sie/Sie. القاعدة: ich/er/sie/es + will.",
+      "difficulty": "easy",
+      "category": "Lückentext"
+    },
+    {
+      "q": "___ Januar ist es in meinem Land sehr kalt.",
+      "options": [
+        "A) Am",
+        "B) Um",
+        "C) Im"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) Im لأن شهور السنة وفصولها تأتي مسبوقة بحرف الجر المدمج im (in + dem)، فنقول im Januar أو im Winter. اختيار A) am يُستخدم مع أيام الأسبوع، وB) um للساعات المحددة. تذكّر: شهور السنة وفصولها تأخذ im.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet „Die Züge haben oft Verspätung“?",
+      "options": [
+        "A) القطارات تغسل النوافذ يومياً.",
+        "B) القطارات غالباً ما تتأخر.",
+        "C) القطارات تبيع التذاكر آلياً."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) القطارات غالباً ما تتأخر لأن die Züge تعني القطارات وhaben Verspätung تعني لديها تأخير/تتأخر. الخياران C وC لا علاقة لهما بتأخر القطارات. احفظ تعبيرات حركة القطارات في الدرس.",
+      "difficulty": "easy",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welches Wort gehört zu „Verkehrsmittel“?",
+      "options": [
+        "A) die Straßenbahn",
+        "B) der Dezember",
+        "C) der Frühling"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) die Straßenbahn لأنها من وسائل المواصلات المذكورة في الدرس إلى جانب der Zug وdas Auto وdas Fahrrad. اختيار B) der Frühling من فصول السنة، وB) der Dezember من شهور السنة. صنّف المفردات حسب موضوعها.",
+      "difficulty": "easy",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Wie fragt man nach dem Verkehrsmittel für den Weg zur Arbeit?",
+      "options": [
+        "A) Wie schmeckt das Schnitzel?",
+        "B) Wie hoch ist der Preis?",
+        "C) Womit fährst du zur Arbeit?"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) Womit fährst du zur Arbeit? لأن أداة السؤال Womit تسأل عن الوسيلة المستخدمة (مثل mit dem Auto أو mit dem Zug). الخياران A وC يسألان عن طعم الطعام أو السعر. اربط Womit بالسؤال عن وسيلة المواصلات.",
+      "difficulty": "easy",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Im Winter ___ es oft und die Tage sind kurz.",
+      "options": [
+        "A) klingt",
+        "B) schneit",
+        "C) scheint"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) schneit لأنها فعل الطقس المناسب لفصل الشتاء في الدرس (Es schneit = تثلج). اختيار A) scheint يُستخدم مع الشمس (Die Sonne scheint)، وA) klingt يعني «يبدو مسموعاً». تذكّر أفعال الطقس الواردة في الدرس.",
+      "difficulty": "easy",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Was bedeutet „Das klingt gut!“ im Gespräch über Urlaubspläne?",
+      "options": [
+        "A) هذا يبدو جيداً!",
+        "B) أين يوجد المطار؟",
+        "C) من هو المخترع؟"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) هذا يبدو جيداً! لأن الفعل klingen يُستخدم للتعبير عن انطباع إيجابي تجاه فكرة أو خطة سفر أو إجازة. الخياران B وC لا يعبران عن الاستحسان أو الموافقة. احفظ هذا التعبير الشائع في المحادثات.",
+      "difficulty": "easy",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Welche Richtungspassage passt für ein Ziel mit Artikel wie „die Schweiz“ oder „die Türkei“?",
+      "options": [
+        "A) Ich fahre nach die Schweiz / nach die Türkei.",
+        "B) Ich fahre in die Schweiz / in die Türkei.",
+        "C) Ich fahre zum die Schweiz / zum die Türkei."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) Ich fahre in die Schweiz / in die Türkei. لأن الدول التي لها أداة تعريف في الدرس تأخذ in + Akkusativ (in die Schweiz / in die Türkei)، بينما nach تأتي مع المدن والدول بدون أداة. الخياران A وC يخلطان بين nach/zum وبين الدول ذات الأداة. فرّق بين nach (بدون أداة) وin + Akkusativ (مع أداة).",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Präposition und Verschmelzung passt bei „der Bahnhof“ und „die Arbeit“ als Ziel?",
+      "options": [
+        "A) im Bahnhof / im Arbeit",
+        "B) nach Bahnhof / nach Arbeit",
+        "C) zum Bahnhof (zu dem) / zur Arbeit (zu der)"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) zum Bahnhof (zu dem) / zur Arbeit (zu der) لأن حرف الجر zu يأخذ Dativ ويندمج مع dem ليصبح zum ومع der ليصبح zur. الخيار B يستخدم nach مع أسماء عادية غير مناسبة هنا، والخيار A يعبر عن مكان ثابت بـ im. احفظ اندماج zu + dem = zum و zu + der = zur.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wie lautet der Dativ Plural von „die Kinder“ und „die Fahrräder“?",
+      "options": [
+        "A) der Kinder / der Fahrräder",
+        "B) den Kindern / den Fahrrädern",
+        "C) dem Kindern / dem Fahrrädern"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) den Kindern / den Fahrrädern لأن الجمع في حالة Dativ يأخذ أداة التعريف den، والاسمان ينتهيان بالفعل بحرف n/r وهنا نلاحظ أن Kinder تأخذ den Kindern وFahrräder تأخذ den Fahrrädern حسب جدول الدرس. الخياران A وC يخطئان في أداة الجمع في Dativ. تذكّر أداة الجمع في Dativ: den.",
+      "difficulty": "medium",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welcher Satz enthält einen Fehler bei „mit“, „nach“ oder „wollen“? (Fehlerkorrektur)",
+      "options": [
+        "A) Er willt nach Spanien fahren.",
+        "B) Wir wollen im August nach Italien fahren.",
+        "C) Ich fahre mit dem Zug nach Berlin."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) Er willt nach Spanien fahren. لأنها الجملة الخاطئة؛ فمع الضمير er يكون تصريف wollen هو will وليس willt (بدون نهاية في المفرد). الجملتان A وB صحيحتان نحوياً. راجع تصريف wollen في المفرد.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Wähle den richtigen Satzbau mit „wollen“ und Infinitiv am Satzende:",
+      "options": [
+        "A) Wohin fahren willst du in den Urlaub?",
+        "B) Wohin du willst in den Urlaub fahren?",
+        "C) Wohin willst du in den Urlaub fahren?"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) Wohin willst du in den Urlaub fahren? لأن أداة الاستفهام (Wohin) تأتي أولاً، يليها الفعل المصرف (willst) في الموقع الثاني، ثم الفاعل du والبقية، ويأتي المصدر (fahren) في نهاية الجملة. الخيار B يضع الفاعل قبل الفعل، والخيار A يضع المصدر في الموقع الثاني. التزم بموقع الفعل المصرف والمصدر.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Am Bahnhof sehen Sie, dass der Bus nicht weiterfährt und alle aussteigen müssen. Was bedeutet das?",
+      "options": [
+        "A) الطائرة أقلعت إلى لندن من البوابة B 15.",
+        "B) الجو في الصيف مشمس وحار.",
+        "C) الحافلة لن تواصل سيرها ويجب على جميع الركاب النزول."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) الحافلة لن تواصل سيرها ويجب على جميع الركاب النزول. لأن الجملة تعبر عن توقف الحافلة عن مواصلة السير ونزول الركاب (Fahrgäste müssen aussteigen). الخياران A وC يخصان سياقات أخرى. افهم مصطلحات المحطة والحافلة في الدرس.",
+      "difficulty": "medium",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welche Formulierung passt, wenn jemand fragt: „Warst du schon mal in Bayern?“ und Sie noch nicht dort waren?",
+      "options": [
+        "A) Das macht zusammen 8,60 Euro.",
+        "B) Nein, leider noch nicht.",
+        "C) Ja, es war herrlich!"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) Nein, leider noch nicht. لأنها الإجابة المناسبة في الدرس للنفي عند عدم زيارة المكان حتى الآن. اختيار A) Ja, es war herrlich! إجابة إيجابية، وC عبارة لدفع الحساب. احفظ الردود الجاهزة في قسم Urlaub.",
+      "difficulty": "medium",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Welcher Satz zeigt die richtige Perfekt-Form des trennbaren Verbs „weiterfahren“?",
+      "options": [
+        "A) Der Bus ist nicht weitergefahren.",
+        "B) Der Bus ist nicht geweiterfahren.",
+        "C) Der Bus hat nicht weitergefahren."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) Der Bus ist nicht weitergefahren. لأن weiterfahren فعل حركة فيأخذ الفعل المساعد sein (ist)، ويأتي -ge- بين البادئة weiter والجذر gefahren (weitergefahren). اختيار C يخطئ في الفعل المساعد، وC يضع ge قبل البادئة خطأً. تذكّر موقع -ge- في الأفعال المنفصلة.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Im Urlaub möchten Sie sagen, dass Sie oft schwimmen gehen und Ski fahren. Was passt?",
+      "options": [
+        "A) Im Urlaub ich fahre Ski und gehe oft schwimmen.",
+        "B) Im Urlaub fahre ich Ski und oft schwimmen gehe.",
+        "C) Im Urlaub fahre ich Ski und gehe oft schwimmen."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) Im Urlaub fahre ich Ski und gehe oft schwimmen. لأن الجملة الأولى تبدأ بظرف Im Urlaub، لذلك يأتي الفعل المصرف fahre في الموقع الثاني. وبعد und يمكن حذف الفاعل ich لأنه هو نفسه، فنقول gehe oft schwimmen دون تكرار ich. الخيار A يضع الفعل بعد الفاعل في الجملة الأولى، والخيار B يضع الفعل المصرف في نهاية جملة رئيسية. الصياغة الكاملة مع تكرار الفاعل ممكنة أيضًا: «Im Urlaub fahre ich Ski und ich gehe oft schwimmen.»",
+      "difficulty": "medium",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welche Präposition steht mit Akkusativ für die Fahrkarte oder für eine Insel wie Kreta?",
+      "options": [
+        "A) für den Zug / auf die Insel Kreta",
+        "B) mit den Zug / nach die Insel Kreta",
+        "C) zu den Zug / im die Insel Kreta"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) für den Zug / auf die Insel Kreta لأن für تأخذ Akkusativ (den Zug) وauf تأخذ Akkusativ مع الجزر (auf die Insel Kreta). الخياران B وC يخطئان في حرف الجر أو الحالة الإعرابية. راجع جدول حروف الجر في الدرس.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Jahreszeiten und Monate gehören zusammen bzw. zum Kapitel 7?",
+      "options": [
+        "A) das Schnitzel, die Suppe, die Limonade / die Rechnung",
+        "B) der Frühling, der Sommer, der Herbst, der Winter / der Mai, der Januar",
+        "C) der Montag, der Dienstag, der Mittwoch / der Stuhl, der Tisch"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) der Frühling, der Sommer, der Herbst, der Winter / der Mai, der Januar لأنها فصول السنة والشهور المذكورة في الدرس. الخياران C وC يخلطان بين أيام الأسبوع والأثاث أو الطعام والفاتورة. صنّف المفردات الزمنية بدقة.",
+      "difficulty": "medium",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welcher Satz zeigt einen Fehler beim Dativ eines femininen Nomens oder Possessivartikels?",
+      "options": [
+        "A) Wir fahren mit der Zug nach Wien.",
+        "B) Ich danke meiner Schwester für die Hilfe.",
+        "C) Sie fährt gern mit ihrem Motorrad."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) Wir fahren mit der Zug nach Wien. لأنها الجملة الخاطئة؛ فـ Zug مذكر (der Zug) فيأخذ في Dativ صيغة dem Zug وليس der Zug (der للمؤنث). الجملتان A وB صحيحتان في استخدام Dativ. تحقق دائماً من جنس الاسم (der/die/das) قبل اختيار أداة Dativ.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Welcher Satz kombiniert korrekt „mit + Dativ“, ein Possessivpronomen im Dativ und ein Verb mit Dativ?",
+      "options": [
+        "A) Fahrt ihr mit eure Fahrräder? – Ja, ich helfe meinen Bruder und danke dich.",
+        "B) Fahrt ihr mit euren Fahrrädern? – Ja, ich helfe meinem Bruder und danke dir.",
+        "C) Fahrt ihr mit eurem Fahrrädern? – Ja, ich helfe meine Bruder und danke du."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) Fahrt ihr mit euren Fahrrädern? – Ja, ich helfe meinem Bruder und danke dir. لأن mit + Dativ للجمع تأخذ euren Fahrrädern، وhelfen تأخذ meinem Bruder، وdanken تأخذ dir. الخياران A وC يخطئان في نهايات Dativ للجمع أو المذكر أو الضمير. راجع جدول Dativ للأسماء والضمائر.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "In einem Text über den Urlaub heißt es: „Ich war in Italien, in der Stadt Rom. Das Wetter war sehr schön und die Sonne hat geschienen.“ Was trifft zu?",
+      "options": [
+        "A) المتحدث سافر إلى لندن عبر البوابة B 15 في فصل الشتاء وسط الثلوج.",
+        "B) المتحدث لم يخرج من المنزل لأن القطار تأخر 20 دقيقة.",
+        "C) المتحدث قضى إجازته في إيطاليا (في روما)، وكان الطقس جميلاً جداً وأشرقت الشمس."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) المتحدث قضى إجازته في إيطاليا (في روما)، وكان الطقس جميلاً جداً وأشرقت الشمس. لأنها تطابق مباشرة الجمل الواردة في نص الإجازة في الدرس. الخياران A وC يخلطان بين نصوص ومواقف أخرى. اقرأ النص بدقة واستخرج المعلومات المذكورة فيه.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Ordne die Satzteile richtig: „am Gleis 7 / Der Zug / an / kommt“.",
+      "options": [
+        "A) Der Zug ankommt am Gleis 7.",
+        "B) Am Gleis 7 der Zug kommt an.",
+        "C) Der Zug kommt am Gleis 7 an."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) Der Zug kommt am Gleis 7 an. لأن الفعل المنفصل ankommen يُصرف في الموقع الثاني (kommt) بعد الفاعل Der Zug، وتأتي البادئة المنفصلة (an) في نهاية الجملة. الخيار A لم يفصل البادئة، والخيار B وضع الفاعل بعد الظرف المكاني قبل الفعل. التزم بقاعدة الفعل المنفصل في الجملة الخبرية.",
+      "difficulty": "hard",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welcher Satz ist grammatisch und inhaltlich im Kontext von Bahnhof und Flughafen richtig?",
+      "options": [
+        "A) Peter parkt sein Auto auf der Parkplatz, geht in die Check-in-Schalter und wartet an das Flugsteig.",
+        "B) Peter parkt sein Auto auf dem Parkplatz, geht zum Check-in-Schalter und wartet am Flugsteig.",
+        "C) Peter parkt sein Auto am Flugplan, kauft im Gleis 7 ein Flugticket und fliegt nach Berlin."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) Peter parkt sein Auto auf dem Parkplatz, geht zum Check-in-Schalter und wartet am Flugsteig. لأنها تطابق بدقة أحداث وتسلسل المطار في نص الدرس مع أدوات Dativ الصحيحة. الخياران A وC يخطئان في الأدوات أو يخلطان بين تفاصيل المطار والمحطة. راجع نص Am Flughafen und am Bahnhof.",
+      "difficulty": "hard",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Du möchtest im Gespräch fragen, wann und wohin jemand in den Urlaub fährt und wie lange er bleibt. Was passt?",
+      "options": [
+        "A) Wann und wohin willst du in den Urlaub fahren, und wie lange willst du bleiben?",
+        "B) Wann und wohin fährst du die Rechnung, und wie viel kostet das Schnitzel?",
+        "C) Wann und wohin ist es neblig, und wie heißt dein Lieblingsrestaurant?"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) Wann und wohin willst du in den Urlaub fahren, und wie lange willst du bleiben? لأنها تجمع الأسئلة الأساسية للتخطيط للسفر والإجازة كما في حوار الدرس. الخياران B وC يخلطان بين أسئلة المطعم أو الطقس. اختر الأسئلة المناسبة لموقف التخطيط للإجازة.",
+      "difficulty": "hard",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welche Aussage über die Bedeutung von „ihr“ im Kapitel 7 stimmt?",
+      "options": [
+        "A) „ihr“ ist immer ein Dativ-Artikel für maskuline Nomen im Singular.",
+        "B) „ihr“ und „Ihr“ haben im Deutschen dieselbe Bedeutung und werden nie großgeschrieben.",
+        "C) „ihr“ kann Personalpronomen (2. Person Plural) oder Possessivartikel (3. Person Singular/Plural) sein, und „Ihr“ (groß) ist formell."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي C) „ihr“ kann Personalpronomen (2. Person Plural) oder Possessivartikel (3. Person Singular/Plural) sein, und „Ihr“ (groß) ist formell. لأن الدرس يوضح تعدد استخدامات ihr وIhr (للاحترام الرسمي بحرف كبير). الخياران A وC يتعارضان مع قاعدة الدرس. فرّق بين وظائف ihr وأداة الملكية الرسمية Ihr.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Aussage über Wetter- und Zeitangaben im Kapitel 7 ist korrekt?",
+      "options": [
+        "A) „Es regnet“ bildet das Perfekt mit „es hat geregnet“, „Die Sonne scheint“ mit „die Sonne hat geschienen“, und Monate/Jahreszeiten stehen mit „im“.",
+        "B) „Die Sonne scheint“ steht immer mit „am“ für die Jahreszeit.",
+        "C) „Es regnet“ bildet das Perfekt mit „es ist geregnet“, und Monate stehen mit „um“."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي A) „Es regnet“ bildet das Perfekt mit „es hat geregnet“, „Die Sonne scheint“ mit „die Sonne hat geschienen“, und Monate/Jahreszeiten stehen mit „im“. لأنها تجمع بدقة قواعد أفعال الطقس في الماضي وحرف الجر im مع الشهور والفصول. الخياران C وC يخطئان في الفعل المساعد أو حرف الجر. راجع جداول الأفعال والطقس في الدرس.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Du möchtest sagen, dass du im Sommer nach Italien fährst und dort am Strand liegst und schwimmst. Welche Formulierung passt?",
+      "options": [
+        "A) Im Sommer nach Italien fahre ich und dort liegst am Strand und schwimmst.",
+        "B) Im Sommer fahre ich nach Italien und liege dort am Strand und schwimme.",
+        "C) Im Sommer ich fahre nach Italien und liegen dort am Strand und schwimmen."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي B) Im Sommer fahre ich nach Italien und liege dort am Strand und schwimme. لأن الظرف الزمني Im Sommer في البداية يتبعه الفعل المصرف fahre ثم الفاعل ich، والوجهة nach Italien صحيحة، وتصريف liege وschwimme متوافق مع ich. الخياران C وC يخالفان ترتيب الفعل أو تصريف الضمير ich. راجع ترتيب الكلمات وتصريف الأفعال مع ich.",
+      "difficulty": "hard",
+      "category": "Alltagssituationen"
+    }
+  ]
+}
