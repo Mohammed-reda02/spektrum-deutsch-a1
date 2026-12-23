@@ -79,3 +79,10 @@
 - No CSS loading-mode changes were made: external Google Fonts and Font Awesome remain render-blocking pending a safe strategy that avoids FOUC/icon flash and CLS.
 - This change addresses parser-blocking execution, not bundle size; no PageSpeed improvement is claimed until measured.
 - GitHub Actions validation was triggered by these commits. Browser verification requires a preview; no Vercel deployment, merge, or production change was performed.
+
+
+### CI verification for script scheduling batch
+- GitHub Actions workflow completed successfully for the index/script scheduling change.
+- Run: https://github.com/Mohammed-reda02/spektrum-deutsch-a1/actions/runs/51343963575
+- Tested commit: `d95b3a4e1ab7831a22187fb29a027a1fd70ea8ee`
+- Outcome: JavaScript syntax checks and Tailwind CSS build passed. This validates build/syntax only; browser behavior and performance remain unverified until a preview is available.
