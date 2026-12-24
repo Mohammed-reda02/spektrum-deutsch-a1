@@ -1310,6 +1310,8 @@
           resetAll,
         };
       })();
+      // lesetexte.js reads progress through window; a top-level const is not a window property.
+      window.PROGRESS_APP = PROGRESS_APP;
 
       function filterProgressBookmarks(type) {
         progressBookmarkFilter = type;
