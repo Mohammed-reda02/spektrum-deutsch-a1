@@ -79,6 +79,10 @@ const normTitle=value=>String(value||"").toLocaleLowerCase().replace(/ä/g,"ae")
     shell('<p class="p-8 text-center">جاري تحميل الفهرس...</p>');
     try{
       const [catalog,index]=await Promise.all([getCatalog(),getIndex()]);
+      if(!index.topics.length){
+        shell('<div class="min-h-[55vh] flex items-center justify-center px-2 py-8"><section class="w-full max-w-2xl rounded-[2rem] border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 shadow-xl px-6 py-10 sm:px-10 sm:py-12 text-center space-y-5"><div class="text-5xl" aria-hidden="true">🚧</div><h1 class="text-3xl sm:text-4xl font-black text-emerald-900 dark:text-emerald-300" lang="de" dir="ltr">Bald verfügbar</h1><p class="text-base sm:text-lg text-slate-500 dark:text-slate-300" lang="de" dir="ltr">Die Lesetexte kommen demnächst.</p></section></div>');
+        return;
+      }
       const groups=(catalog.mainTopics||[]).map(main=>{
         const entries=(main.subtopics||[]).map(sub=>{
           const meta=topicMetaForSubtopic(main,sub,index),active=isTopicAvailable(meta);
@@ -90,8 +94,8 @@ const normTitle=value=>String(value||"").toLocaleLowerCase().replace(/ä/g,"ae")
         const available=(main.subtopics||[]).filter(sub=>isTopicAvailable(topicMetaForSubtopic(main,sub,index))).length;
         return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 overflow-hidden"><summary class="cursor-pointer list-none flex items-center justify-between gap-3 p-4 hover:bg-slate-100 dark:hover:bg-slate-800"><span><span class="block font-extrabold text-slate-800 dark:text-slate-100" dir="ltr">'+esc(main.titleDe)+'</span><span class="block text-xs text-slate-500 dark:text-slate-400 mt-1" dir="rtl">'+esc(main.titleAr||"")+'</span></span><span class="text-xs font-bold text-slate-500 shrink-0">'+available+'/'+(main.subtopics||[]).length+'</span></summary><div class="p-3 pt-0 grid gap-2">'+entries+'</div></details>';
       }).join("");
-      shell(heading("فهرس Lesetexte")+'<section class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 space-y-2"><p class="text-sm text-slate-600 dark:text-slate-300">اختار الموضوع الرئيسي، وبعدها اضغط على موضوع فرعي متاح لفتح النص مباشرة.</p><div class="flex flex-wrap gap-3 text-xs"><span class="text-emerald-600 dark:text-emerald-400">● متاح: يوجد نص</span><span class="text-slate-400">● رمادي: لم يُضف نص بعد</span></div></section><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">'+groups+'</div>');
-    }catch(e){shell(heading("فهرس Lesetexte")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
+      shell(heading("Lesetexte")+'<section class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 space-y-2"><p class="text-sm text-slate-600 dark:text-slate-300">اختار الموضوع الرئيسي، وبعدها اضغط على موضوع فرعي متاح لفتح النص مباشرة.</p><div class="flex flex-wrap gap-3 text-xs"><span class="text-emerald-600 dark:text-emerald-400">● متاح: يوجد نص</span><span class="text-slate-400">● رمادي: لم يُضف نص بعد</span></div></section><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">'+groups+'</div>');
+    }catch(e){shell(heading("Lesetexte")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
   }
   async function openAvailableTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);
